@@ -2,15 +2,26 @@
 // Newsprint explainer: one big newspaper sheet in world space, a camera whips between clippings,
 // then pulls back to show the whole page before the book lands on top. Plan: docs/shotlist.md.
 import * as M from './lib/motion.js';
+import { pop, sticker } from './lib/food.js';
 
 const { W, H, E, prog, lerp, clamp, springU, springKeys, SPRING, wobble, font, text, fill, hash01, shake } = M;
 
 const C = { paper: '#E9E5DB', clip: '#F6F4EE', ink: '#141414', grey: '#8C877D', bar: '#C9C4B8', hi: '#F4DF3A' };
 const D = 'Display', UI = 'UI';
 
+// food stickers (screen space): [kind, x, y, size, rot, in-beat, out-beat]
+const STICKERS = [
+  ['apple', 175, 1660, 190, -0.15, 1.75, 3.3], ['orange', 410, 1675, 180, 0.1, 2.0, 3.3],
+  ['grapes', 660, 1655, 190, 0.05, 2.25, 3.3], ['strawberry', 900, 1665, 180, 0.2, 2.5, 3.3],
+  ['syringe', 860, 560, 250, -0.6, 12.5, 15.3],
+  ['syringe', 880, 380, 230, 0.5, 23.25, 27.3],
+  ['soda', 170, 1420, 230, -0.2, 30.25, 33.4], ['candy', 880, 560, 200, 0.4, 30.75, 33.4], ['donut', 870, 1420, 210, 0.1, 31.25, 33.4],
+  ['apple', 150, 330, 190, -0.2, 40.75], ['orange', 940, 320, 190, 0.15, 41.0], ['strawberry', 120, 880, 170, -0.25, 41.25],
+  ['grapes', 960, 880, 190, 0.1, 41.5], ['banana', 175, 1660, 200, 0.3, 41.75], ['watermelon', 905, 1650, 210, -0.15, 42.0],
+];
 const HITS = [
   [0, 'masthead + headline', 'impact'],
-  [0.5, 'word', 'click'], [1, 'word', 'click'], [1.5, 'word', 'click'],
+  [0.5, 'word', 'tick'], [1, 'word', 'tick'], [1.5, 'word', 'tick'],
   [3, 'subhead', 'tick'],
   [2.25, 'highlight CHANGED', 'whoosh', { len: 0.35, from: 3000, to: 5000 }],
   [3.6, 'whip to WHO', 'whoosh', { len: 0.45 }],
@@ -21,6 +32,7 @@ const HITS = [
   [11.5, 'highlight', 'whoosh', { len: 0.3, from: 3000, to: 5000 }],
   [15.6, 'whip to FDA', 'whoosh', { len: 0.45, pan: 0.3 }],
   [16, 'FDA clipping lands', 'thud'],
+  [16.5, 'heart', 'pop', { pitch: 'A3', gain: 0.18 }],
   [17.75, 'marker circle', 'whoosh', { len: 0.4, from: 1800, to: 4200 }],
   [21.6, 'whip to mRNA', 'whoosh', { len: 0.45, pan: -0.3 }],
   [22, 'mRNA clipping lands', 'thud'],
@@ -32,8 +44,9 @@ const HITS = [
   [35, 'question band', 'impact'],
   [37, 'WHO.', 'thud'], [37.75, 'WEF.', 'thud'], [38.5, 'GATES.', 'thud', { pitch: 'A1' }],
   [40, 'book lands', 'impact'],
-  [42, 'title', 'click'],
-  [44, 'know the facts', 'bell', { pitch: 'D6' }],
+  [42, 'title', 'tick'],
+  [44, 'know the facts', 'sub', { len: 1.2, gain: 0.5 }],
+  ...STICKERS.filter((x) => x[6] !== false).map((x) => [x[5], 'pop ' + x[0], 'pop', { pitch: 'D4', gain: 0.16 }]),
 ];
 
 // ---------------------------------------------------------------- the clippings (world coords)
@@ -359,8 +372,17 @@ M.film({
     // dim the page under the question
     const q = E.outCubic(prog(u, 34.8, 35.4));
     if (q > 0 && u < 40.5) { ctx.fillStyle = `rgba(233,229,219,${0.55 * q})`; ctx.fillRect(0, 0, W, H); }
+    STICKERS.filter((x) => x[5] < 40).forEach(([k, x, y, sz, r, a, b], i) => pop(ctx, u, k, x, y, sz, a, b, r, i));
+    // beating heart on the heart-risk clipping, pulsing with the score's heartbeat
+    if (u > 16.4 && u < 21.9) {
+      const k = springU(u, 16.5, { stiffness: 300, damping: 11 });
+      const out = E.inBack(prog(u, 21.3, 21.8), 1.6);
+      const ph = (u - 16) % 1, beat = Math.exp(-ph * 9) + 0.7 * Math.exp(-Math.max(0, ph - 0.35) * 9) * (ph > 0.35);
+      sticker(ctx, 'heart', 890, 620, 210, 0.15, k * (1 - out) * (1 + 0.09 * beat));
+    }
     drawQuestion(ctx, u);
     drawEnd(ctx, u, IMG);
+    STICKERS.filter((x) => x[5] >= 40).forEach(([k, x, y, sz, r, a], i) => pop(ctx, u, k, x, y, sz, a, 1e9, r, i + 20));
   },
   post(ctx, u) {
     // newsprint grain: a seeded speckle that changes every frame
