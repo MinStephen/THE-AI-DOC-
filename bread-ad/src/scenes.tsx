@@ -1,6 +1,11 @@
 import React from 'react';
-import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {BODY, C, HEAD} from './theme';
+import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame as useRealFrame} from 'remotion';
+import {BEAT, BODY, C, HEAD, SPEED} from './theme';
+
+// effective clock: real frames / SPEED (see theme.ts)
+const useCurrentFrame = () => useRealFrame() / SPEED;
+// a beat expressed on the effective clock
+const EB = BEAT / SPEED;
 import {expoIn, expoOut, Flash, Grid, Icon, inOut, io, Rings, shake, Shards, Slam, snap, SpeedLines, Ticks} from './fx';
 
 // ---------- brand pieces (always the site's own SVG / pixels) ----------
@@ -49,12 +54,12 @@ const Crumbs: React.FC<{f: number; start: number; x: number; y: number; n?: numb
 export const Cut01: React.FC = () => {
   const f = useCurrentFrame();
   const words = ['WHAT', 'ARE', 'YOU', 'SWAPPING?'];
-  const hits = [0, 8, 16, 24];
+  const hits = [0, 1, 2, 3].map((b) => b * EB);
   const sizes = [250, 250, 250, 168];
   return (
     <AbsoluteFill style={{background: C.deep, overflow: 'hidden'}}>
       <Grid color={C.purple} opacity={0.22} step={54} offset={-f * 3} />
-      <Glow x={540} y={900} r={700} color={C.purple} o={0.35 + 0.2 * io(f, 24, 32)} />
+      <Glow x={540} y={900} r={700} color={C.purple} o={0.35 + 0.2 * io(f, 3 * EB, 3 * EB + 8)} />
       <div style={{position: 'absolute', inset: 0, transform: shake(f, hits, 24)}}>
         {words.map((w, i) => (
           <div key={w} style={{position: 'absolute', left: 90, top: 380 + i * 250, width: 900}}>
@@ -63,10 +68,10 @@ export const Cut01: React.FC = () => {
             </Slam>
           </div>
         ))}
-        <div style={abs(90, 1390, {width: 900, height: 12, background: C.purple, transformOrigin: 'left', transform: `scaleX(${io(f, 24, 34)})`})} />
+        <div style={abs(90, 1390, {width: 900, height: 12, background: C.purple, transformOrigin: 'left', transform: `scaleX(${io(f, 3 * EB, 3 * EB + 10)})`})} />
       </div>
-      {f >= 2 && <Ticks x={60} y={300} w={960} h={1240} color={C.purple} len={48} flicker={f < 16 ? 0.5 : 0} f={f} />}
-      <Flash f={f} at={24} len={3} color={C.purple} peak={0.6} />
+      {f >= 2 && <Ticks x={60} y={300} w={960} h={1240} color={C.purple} len={48} flicker={f < 3 * EB ? 0.5 : 0} f={f} />}
+      <Flash f={f} at={3 * EB} len={3} color={C.purple} peak={0.6} />
     </AbsoluteFill>
   );
 };
@@ -75,7 +80,7 @@ export const Cut01: React.FC = () => {
 export const Cut02: React.FC = () => {
   const f = useCurrentFrame();
   const tabs = ['Cash', 'Airtime', 'Crypto'];
-  const sel = interpolate(f, [4, 9, 12, 17, 20, 25], [0, 1, 1, 2, 2, 2], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: inOut});
+  const sel = interpolate(f, [EB - 3, EB + 2, 2 * EB - 3, 2 * EB + 2], [0, 1, 1, 2], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: inOut});
   const box = snap(f, 0, 360, 20);
   const pairs = ['st-fiat-fiat', 'st-crypto-airtime', 'st-crypto-cyypto'];
   const cur = Math.round(sel);
@@ -94,12 +99,12 @@ export const Cut02: React.FC = () => {
         </div>
       </div>
       <div style={centerAt(540, 1110)}>
-        <div key={cur} style={{transform: `scale(${snap(f, [0, 9, 17][cur], 480, 16)}) rotate(${(1 - snap(f, [0, 9, 17][cur], 480, 16)) * -25}deg)`}}>
+        <div key={cur} style={{transform: `scale(${snap(f, [0, EB, 2 * EB][cur], 480, 16)}) rotate(${(1 - snap(f, [0, EB, 2 * EB][cur], 480, 16)) * -25}deg)`}}>
           <Pair name={pairs[cur]} w={560} />
         </div>
       </div>
-      <Crumbs f={f} start={9} x={540} y={1110} n={12} seed="c2a" spread={480} life={10} />
-      <Crumbs f={f} start={17} x={540} y={1110} n={14} seed="c2b" spread={560} life={10} />
+      <Crumbs f={f} start={EB} x={540} y={1110} n={12} seed="c2a" spread={480} life={10} />
+      <Crumbs f={f} start={2 * EB} x={540} y={1110} n={14} seed="c2b" spread={560} life={10} />
     </AbsoluteFill>
   );
 };
@@ -111,7 +116,7 @@ export const Cut03: React.FC = () => {
   const key = new Set(['off-ramp', 'seamless', 'crypto', 'fiat.']);
   const ring = io(f, 0, 14, 0, 1, inOut);
   const av = snap(f, 2, 300, 18);
-  const pan = interpolate(f, [0, 86], [0, -50]);
+  const pan = interpolate(f, [0, 8 * EB], [0, -50]);
   return (
     <AbsoluteFill style={{background: C.deep, overflow: 'hidden'}}>
       <Grid color={C.purple} opacity={0.14} step={54} />
@@ -203,7 +208,7 @@ const SwapType: React.FC<{title: string[]; sub: string; pair: string; bg: string
         {title.map((t, i) => (
           <Rise key={i} f={f} at={i * 3} h={150}><div style={head(158, i === title.length - 1 ? accent : fg)}>{t}</div></Rise>
         ))}
-        <div style={{marginTop: 26, maxWidth: 820, ...body(44, fg, {opacity: io(f, 8, 14) * 0.9, transform: `translateY(${io(f, 8, 14, 20, 0)}px)`})}}>{sub}</div>
+        <div style={{marginTop: 30, maxWidth: 860, ...body(50, fg, {opacity: io(f, 8, 14) * 0.9, transform: `translateY(${io(f, 8, 14, 20, 0)}px)`})}}>{sub}</div>
       </div>
       {/* swap arrows orbiting the coin pair */}
       <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
@@ -227,13 +232,13 @@ const SwapType: React.FC<{title: string[]; sub: string; pair: string; bg: string
   );
 };
 export const Cut05: React.FC = () => (
-  <SwapType title={['CRYPTO', 'TO CASH']} sub="Transfer your crypto and get cash in your bank account" pair="st-crypto-fiat" bg={C.white} fg={C.deep} accent={C.purple} len={52} />
+  <SwapType title={['CRYPTO', 'TO CASH']} sub="Transfer your crypto and get cash in your bank account" pair="st-crypto-fiat" bg={C.white} fg={C.deep} accent={C.purple} len={5 * EB} />
 );
 export const Cut06: React.FC = () => (
-  <SwapType title={['CRYPTO', 'TO AIRTIME']} sub="Top up airtime with the crypto in your wallet" pair="st-crypto-airtime" bg={C.purple} fg={C.white} accent={C.amber} len={35} flip />
+  <SwapType title={['CRYPTO', 'TO AIRTIME']} sub="Top up airtime with the crypto in your wallet" pair="st-crypto-airtime" bg={C.purple} fg={C.white} accent={C.amber} len={5 * EB} flip />
 );
 export const Cut07: React.FC = () => (
-  <SwapType title={['CRYPTO', 'TO CRYPTO']} sub="Swap tokens across chains in a few seconds" pair="st-crypto-cyypto" bg={C.deep} fg={C.white} accent={C.mint} len={34} />
+  <SwapType title={['CRYPTO', 'TO CRYPTO']} sub="Swap tokens across chains in a few seconds" pair="st-crypto-cyypto" bg={C.deep} fg={C.white} accent={C.mint} len={5 * EB} />
 );
 
 // ============ 08 | 10.0–12.5  the real flow, in a phone ============
@@ -245,7 +250,7 @@ export const Cut08: React.FC = () => {
     {img: 's4', t: 'Make Your Payment'},
     {img: 's5', t: 'Transaction Processing'},
   ];
-  const starts = [0, 17, 35, 52];
+  const starts = [0, 3, 6, 9].map((b) => b * EB);
   const idx = starts.filter((s) => f >= s).length - 1;
   const lf = f - starts[idx];
   const ph = snap(f, 0, 300, 22);
@@ -292,9 +297,9 @@ export const Cut09: React.FC = () => {
   const f = useCurrentFrame();
   const words = [
     {t: ['NO', 'SIGN-UPS.'], at: 0, bg: C.deep, fg: C.white, acc: C.amber},
-    {t: ['NO', 'KYC.'], at: 17, bg: C.purple, fg: C.white, acc: C.amber},
-    {t: ['NO WALLET', 'CONNECTIONS.'], at: 35, bg: C.amber, fg: C.deep, acc: C.purple},
-    {t: ['WEB', '-BASED.'], at: 52, bg: C.white, fg: C.deep, acc: C.purple},
+    {t: ['NO', 'KYC.'], at: 2 * EB, bg: C.purple, fg: C.white, acc: C.amber},
+    {t: ['NO WALLET', 'CONNECTIONS.'], at: 4 * EB, bg: C.amber, fg: C.deep, acc: C.purple},
+    {t: ['WEB', '-BASED.'], at: 6 * EB, bg: C.white, fg: C.deep, acc: C.purple},
   ];
   const cur = [...words].reverse().find((w) => f >= w.at)!;
   const lf = f - cur.at;
@@ -312,8 +317,8 @@ export const Cut09: React.FC = () => {
         </div>
         <div style={abs(90, 1130, {width: 900, height: 10, background: cur.acc, transformOrigin: 'left', transform: `scaleX(${io(lf, 2, 9)})`})} />
       </div>
-      <Flash f={f} at={17} len={3} color={C.white} peak={0.7} />
-      <Flash f={f} at={52} len={3} color={C.white} peak={0.6} />
+      <Flash f={f} at={2 * EB} len={3} color={C.white} peak={0.7} />
+      <Flash f={f} at={6 * EB} len={3} color={C.white} peak={0.6} />
     </AbsoluteFill>
   );
 };
@@ -353,8 +358,8 @@ export const Cut11: React.FC = () => {
   const cx = 540, cy = 860;
   // three slices drop in one per beat (bands of the real icon)
   const bands = [[0.62, 1], [0.31, 0.69], [0, 0.38]]; // bottom, middle, top (overlapping so edges never gap)
-  const drops = [0, 6, 12];
-  const blast = io(f, 14, 50, 0, 1, expoOut);
+  const drops = [0, 1, 2].map((b) => b * EB);
+  const blast = io(f, 2 * EB, 2 * EB + 36, 0, 1, expoOut);
   const lines = ['SWAP', 'WITH', 'BREAD'];
   return (
     <AbsoluteFill style={{background: C.deep, overflow: 'hidden'}}>
@@ -377,12 +382,12 @@ export const Cut11: React.FC = () => {
       </div>
       <div style={abs(0, 1200, {width: 1080, textAlign: 'center'})}>
         {lines.map((l, i) => (
-          <Rise key={l} f={f} at={18 + i * 4} h={120} style={{display: 'flex', justifyContent: 'center'}}>
+          <Rise key={l} f={f} at={2 * EB + 4 + i * 4} h={120} style={{display: 'flex', justifyContent: 'center'}}>
             <div style={head(132, i === 2 ? C.amber : C.white, {letterSpacing: '0.02em'})}>{l}</div>
           </Rise>
         ))}
       </div>
-      <Crumbs f={f} start={12} x={cx} y={cy} n={30} seed="c11" spread={800} life={24} />
+      <Crumbs f={f} start={2 * EB} x={cx} y={cy} n={30} seed="c11" spread={800} life={24} />
       <SpeedLines f={f} color={C.purple} vertical opacity={io(f, 0, 14, 0.5, 0)} count={18} dir={1} />
     </AbsoluteFill>
   );
@@ -428,7 +433,7 @@ export const Cut13: React.FC = () => {
   const f = useCurrentFrame();
   const ring = io(f, 0, 14, 0, 1, inOut);
   const ph = snap(f, 2, 300, 20);
-  const fade = io(f, 52, 62, 0, 1, expoIn); // ends on black
+  const fade = io(f, 5 * EB - 10, 5 * EB - 1, 0, 1, expoIn); // ends on black
   const nameLetters = 'STEPHEN WISDOM'.split('');
   return (
     <AbsoluteFill style={{background: '#0B0716', overflow: 'hidden'}}>

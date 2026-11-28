@@ -34,10 +34,14 @@ export const C = {
 export const W = 1080, H = 1920, FPS = 30;
 export const SAFE = {top: 250, bottom: 1580, left: 90, right: 960};
 
-// 13 cuts, 690 frames = 23.00 s, locked to the music's beat grid (104 BPM, beat = 17.31 frames;
-// track starts 2.8 s in, so its first big build lands on the 6.5 s product drop)
-export const CUTS: [number, number][] = [
-  [0, 39], [39, 74], [74, 160], [160, 195], [195, 247], [247, 282], [282, 316],
-  [316, 385], [385, 455], [455, 489], [489, 558], [558, 628], [628, 690],
-];
+// Readable cut: every cut on the music's beat grid (104 BPM, 1 beat = 17.31 frames).
+// Beats per cut: hook 6, tabs 4, founder 8, chapter 5, 3 products x 5, phone 12, benefits 8,
+// payment 3, hero 5, end card 6, credit 5  -> 77 beats = 44.4 s.
 export const BEAT = 30 * 60 / 104;
+export const CUT_BEATS = [6, 4, 8, 5, 5, 5, 5, 12, 8, 3, 5, 6, 5];
+const edges = CUT_BEATS.reduce<number[]>((a, b) => [...a, a[a.length - 1] + b], [0]).map((b) => Math.round(b * BEAT));
+export const CUTS: [number, number][] = CUT_BEATS.map((_, i) => [edges[i], edges[i + 1]]);
+export const TOTAL = edges[edges.length - 1];
+// Scenes animate on an effective clock (frame / SPEED): entrances ~1.4x slower and smoother,
+// and the longer cut durations become still, readable holds.
+export const SPEED = 1.4;

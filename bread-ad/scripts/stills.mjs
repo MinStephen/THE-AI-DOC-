@@ -4,7 +4,7 @@ import {renderStill, selectComposition} from '@remotion/renderer';
 import path from 'node:path';
 import fs from 'node:fs';
 
-const frames = (process.argv[2] || '38,68,140,185,232,262,292,350,400,440,500,580').split(',').map(Number);
+const frames = (process.argv[2] || '73,152,270,372,459,545,632,803,962,1040,1116,1215,1307').split(',').map(Number);
 const out = path.resolve('out/stills');
 fs.mkdirSync(out, {recursive: true});
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});

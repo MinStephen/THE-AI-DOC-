@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Composition, Sequence, staticFile} from 'remotion';
-import {CUTS, FPS, H, W} from './theme';
+import {CUTS, FPS, H, TOTAL, W} from './theme';
 import {Cut01, Cut02, Cut03, Cut04, Cut05, Cut06, Cut07, Cut08, Cut09, Cut10, Cut11, Cut12, Cut13} from './scenes';
 
 const SCENES = [Cut01, Cut02, Cut03, Cut04, Cut05, Cut06, Cut07, Cut08, Cut09, Cut10, Cut11, Cut12, Cut13];
@@ -18,5 +18,5 @@ export const BreadAd: React.FC<AdProps> = ({music}) => (
 );
 
 export const Root: React.FC = () => (
-  <Composition id="BreadAd" component={BreadAd} width={W} height={H} fps={FPS} durationInFrames={690} defaultProps={{music: 'audio/score.wav'} as AdProps} />
+  <Composition id="BreadAd" component={BreadAd} width={W} height={H} fps={FPS} durationInFrames={TOTAL} defaultProps={{music: 'audio/score.wav'} as AdProps} />
 );

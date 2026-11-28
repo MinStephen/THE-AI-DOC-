@@ -6,7 +6,7 @@ import sys, wave
 import numpy as np
 
 SR = 48000
-DUR = 23.0
+DUR = 1333 / 30
 N = int(SR * DUR)
 BPM = 120
 BEAT = 60 / BPM
@@ -235,59 +235,69 @@ def place_rec(name, at, gain=1.0, align_peak=False, bus='fx'):
         at -= np.argmax(np.abs(d).sum(1)) / SR
     place_st(d[:, 0], d[:, 1], max(0, at), gain, bus)
 
-# ---------------- arrangement: licensed CC0 track + effects on the cuts ----------------
-# Music: "Kemet | Afro Instrumental" by kontraamusic, Freesound #788623, CC0. ~104 BPM.
-# Starts 2.8 s into the track so its first build lands on the 6.5 s product drop.
+# ---------------- arrangement: licensed CC0 track + effects, all from the picture's frame table ----------------
+# Music: "Kemet | Afro Instrumental" by kontraamusic, Freesound #788623, CC0. 104 BPM.
 import subprocess
+BEATF = 30 * 60 / 104                      # frames per beat (same as theme.ts)
+SPEED = 1.4                                # scenes' effective clock (same as theme.ts)
+CUT_BEATS = [6, 4, 8, 5, 5, 5, 5, 12, 8, 3, 5, 6, 5]
+EDGES = [round(sum(CUT_BEATS[:i]) * BEATF) for i in range(len(CUT_BEATS) + 1)]
+def T(cut, beats=0.0, eff=0.0):            # seconds for (cut index 1-based, beats, effective frames)
+    return (EDGES[cut - 1] + beats * BEATF + eff * SPEED) / 30
+OFFSET = 4.11                              # track second at ad 0: product drop (cut 5) lands on the big build
 MUSIC = os.path.join(os.path.dirname(__file__), '..', 'research', 'music', 'kemet.mp3')
-raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', '2.8', '-t', str(DUR), '-i', MUSIC, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(OFFSET), '-t', str(DUR), '-i', MUSIC, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
 m = np.frombuffer(raw, np.float32).reshape(-1, 2).astype(np.float64)
 n = min(len(m), N)
 g = np.ones(n)
-fi = int(0.25 * SR); g[:fi] = np.linspace(0.4, 1, fi)            # quick fade-in so the hook still hits hard
-fo0, fo1 = int(21.6 * SR), int(22.95 * SR); g[fo0:fo1] = np.linspace(1, 0, fo1 - fo0) ** 1.5; g[fo1:] = 0
-# dip the bed under the founder quote (2.47-5.33 s) so the words lead
-d0, d1 = int(2.47 * SR), int(5.33 * SR); ramp = int(0.2 * SR)
-dip = np.ones(n); dip[d0:d1] = 0.62; dip[d0:d0 + ramp] = np.linspace(1, 0.62, ramp); dip[d1 - ramp:d1] = np.linspace(0.62, 1, ramp)
+fi = int(0.3 * SR); g[:fi] = np.linspace(0.35, 1, fi)
+fo0, fo1 = int((DUR - 1.6) * SR), int((DUR - 0.05) * SR); g[fo0:fo1] = np.linspace(1, 0, fo1 - fo0) ** 1.5; g[fo1:] = 0
+d0, d1 = int(T(3) * SR), int(T(4) * SR); ramp = int(0.25 * SR)      # dip under the founder quote
+dip = np.ones(n); dip[d0:d1] = 0.6; dip[d0:d0 + ramp] = np.linspace(1, 0.6, ramp); dip[d1 - ramp:d1] = np.linspace(0.6, 1, ramp)
 music_L[:n] += m[:n, 0] * g * dip * 0.9; music_R[:n] += m[:n, 1] * g * dip * 0.9
-
 KICK_HITS = []
-fr = lambda k: k / 30
-# 01 hook: WHAT / ARE / YOU / SWAPPING?
-for k, nf in enumerate([0, 8, 16, 24]):
-    place(slam(0.8 if k < 3 else 1.05), fr(nf), pan=[-.3, .3, -.2, 0][k]); KICK_HITS.append(fr(nf))
-place(sub(1.2, hz(25), 0.8), 0, 0.6)
-place_rec('whoosh_c', fr(24), 0.5, align_peak=True)
-# 02 tabs
-place(slam(0.6), fr(39))
-for nf in (39 + 4, 39 + 12): place_rec('click2', fr(nf), 0.8)
-for nf in (39, 39 + 9, 39 + 17): place_rec('pop2', fr(nf + 3), 0.8)
-# 03 founder
-place_rec('whoosh_deep', fr(74), 0.45)
-for k in range(13): place_rec('pop4', fr(74 + 16 + k * 2.6), 0.22)
-# 04 new chapter
-place_rec('whoosh_a', fr(160 + 11), 0.75, align_peak=True)
-place(slam(0.9), fr(160 + 20)); place(bell(76, 1.0, 0.4), fr(160 + 20), 0.18)
-# 05-07 swap types
-for nf, w in ((195, 'whoosh_b'), (247, 'whoosh_a'), (282, 'whoosh_c'), (316, 'whoosh_b')):
-    place_rec(w, fr(nf), 0.55, align_peak=True)
-for nf in (195 + 3, 247 + 3, 282 + 3): place_rec('pop5', fr(nf), 0.75)
-# 08 phone steps
-for nf in (316 + 17, 316 + 35, 316 + 52): place_rec('click2', fr(nf), 0.9)
-# 09 NO SIGN-UPS / NO KYC / NO WALLET CONNECTIONS / WEB-BASED
-for nf in (385, 402, 420, 437):
-    place(slam(0.85), fr(nf)); place_rec('whoosh_c', fr(nf), 0.35, align_peak=True); KICK_HITS.append(fr(nf))
+
+# 01 hook: one word per beat
+for k in range(4):
+    place(slam(0.8 if k < 3 else 1.05), T(1, k), pan=[-.3, .3, -.2, 0][k]); KICK_HITS.append(T(1, k))
+place(sub(1.4, hz(25), 0.9), 0, 0.6)
+place_rec('whoosh_c', T(2), 0.45, align_peak=True)
+# 02 tabs: Cash -> Airtime (beat 1) -> Crypto (beat 2)
+place(slam(0.6), T(2))
+for k in (1, 2):
+    place_rec('click2', T(2, k) - 0.12, 0.8)
+for k in (0, 1, 2):
+    place_rec('pop2', T(2, k, 3), 0.8)
+# 03 founder: soft tick as each quote word lands
+place_rec('whoosh_deep', T(3), 0.45)
+for i in range(13):
+    place_rec('pop4', T(3, 0, 16 + i * 2.6), 0.22)
+# 04 Bread Africa struck -> Swap with Bread
+place_rec('whoosh_a', T(4, 0, 11), 0.75, align_peak=True)
+place(slam(0.9), T(4, 0, 20)); place(bell(76, 1.0, 0.4), T(4, 0, 20), 0.18)
+# 05-07 products, 08 phone
+for c, w in ((5, 'whoosh_b'), (6, 'whoosh_a'), (7, 'whoosh_c'), (8, 'whoosh_b')):
+    place_rec(w, T(c), 0.55, align_peak=True)
+for c in (5, 6, 7):
+    place_rec('pop5', T(c, 0, 3), 0.75)
+for k in (3, 6, 9):
+    place_rec('click2', T(8, k), 0.9)
+# 09 NO SIGN-UPS / NO KYC / NO WALLET CONNECTIONS / WEB-BASED, every 2 beats
+for k in (0, 2, 4, 6):
+    place(slam(0.85), T(9, k)); place_rec('whoosh_c', T(9, k), 0.35, align_peak=True); KICK_HITS.append(T(9, k))
 # 10 payment received
-place_rec('register', fr(455), 0.7); place_rec('chime', fr(455 + 8), 0.65)
-# 11 hero: slices drop
-for k, nf in enumerate((489, 495, 501)):
-    place(kick(0.5, 200, 38, 1.2), fr(nf), 0.8); place(sub(0.6, hz(27 + 2 * k)), fr(nf), 0.45); KICK_HITS.append(fr(nf))
-for nf in (489 + 18, 489 + 22, 489 + 26): place_rec('pop2', fr(nf), 0.5)
+place_rec('register', T(10), 0.7); place_rec('chime', T(10, 0, 8), 0.65)
+# 11 hero: one slice per beat, then SWAP / WITH / BREAD
+for k in range(3):
+    place(kick(0.5, 200, 38, 1.2), T(11, k), 0.8); place(sub(0.6, hz(27 + 2 * k)), T(11, k), 0.45); KICK_HITS.append(T(11, k))
+for i in range(3):
+    place_rec('pop2', T(11, 2, 4 + i * 4), 0.5)
 # 12 end card
-place_rec('click2', fr(558 + 7), 0.35); place_rec('chime', fr(558 + 16), 0.45)
+place_rec('click2', T(12, 0, 7), 0.35); place_rec('chime', T(12, 0, 16), 0.45)
 # 13 credit
-place_rec('whoosh_deep', fr(628) - 0.3, 0.35)
-place(bell(76, 2.0, 0.3) * 0.6 + bell(83, 2.0, 0.3) * 0.4, fr(628 + 8), 0.25)
+place_rec('whoosh_deep', T(13) - 0.3, 0.35)
+place(bell(76, 2.0, 0.3) * 0.6 + bell(83, 2.0, 0.3) * 0.4, T(13, 0, 8), 0.25)
+print('cut starts (s):', [round(T(i), 2) for i in range(1, 14)])
 
 # ---------------- mix ----------------
 # sidechain the music bus to kicks
