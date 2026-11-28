@@ -315,7 +315,7 @@ export const Cut09: React.FC = () => {
             </Slam>
           ))}
         </div>
-        <div style={abs(90, 1130, {width: 900, height: 10, background: cur.acc, transformOrigin: 'left', transform: `scaleX(${io(lf, 2, 9)})`})} />
+        <div style={abs(90, cur.t[1] === 'KYC.' ? 1205 : 1130, {width: 900, height: 10, background: cur.acc, transformOrigin: 'left', transform: `scaleX(${io(lf, 2, 9)})`})} />
       </div>
       <Flash f={f} at={2 * EB} len={3} color={C.white} peak={0.7} />
       <Flash f={f} at={6 * EB} len={3} color={C.white} peak={0.6} />
