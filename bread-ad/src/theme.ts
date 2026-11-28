@@ -34,8 +34,10 @@ export const C = {
 export const W = 1080, H = 1920, FPS = 30;
 export const SAFE = {top: 250, bottom: 1580, left: 90, right: 960};
 
-// 12 cuts, 600 frames = 20.00 s at 120 BPM (one beat = 15 frames)
+// 13 cuts, 690 frames = 23.00 s, locked to the music's beat grid (104 BPM, beat = 17.31 frames;
+// track starts 2.8 s in, so its first big build lands on the 6.5 s product drop)
 export const CUTS: [number, number][] = [
-  [0, 45], [45, 75], [75, 150], [150, 195], [195, 240], [240, 270],
-  [270, 300], [300, 375], [375, 420], [420, 450], [450, 510], [510, 600],
+  [0, 39], [39, 74], [74, 160], [160, 195], [195, 247], [247, 282], [282, 316],
+  [316, 385], [385, 455], [455, 489], [489, 558], [558, 628], [628, 690],
 ];
+export const BEAT = 30 * 60 / 104;

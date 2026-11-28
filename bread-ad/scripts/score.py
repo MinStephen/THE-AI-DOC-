@@ -6,7 +6,7 @@ import sys, wave
 import numpy as np
 
 SR = 48000
-DUR = 20.0
+DUR = 23.0
 N = int(SR * DUR)
 BPM = 120
 BEAT = 60 / BPM
@@ -235,96 +235,59 @@ def place_rec(name, at, gain=1.0, align_peak=False, bus='fx'):
         at -= np.argmax(np.abs(d).sum(1)) / SR
     place_st(d[:, 0], d[:, 1], max(0, at), gain, bus)
 
-# ---------------- arrangement (C# minor / E major, 120 BPM, bar = 2 s) ----------------
-CH = {'vi': [49, 52, 56, 61], 'IV': [45, 49, 52, 57], 'I': [52, 56, 59, 64], 'V': [47, 51, 54, 59]}
-ROOT = {'vi': 37, 'IV': 33, 'I': 40, 'V': 35}
+# ---------------- arrangement: licensed CC0 track + effects on the cuts ----------------
+# Music: "Kemet | Afro Instrumental" by kontraamusic, Freesound #788623, CC0. ~104 BPM.
+# Starts 2.8 s into the track so its first build lands on the 6.5 s product drop.
+import subprocess
+MUSIC = os.path.join(os.path.dirname(__file__), '..', 'research', 'music', 'kemet.mp3')
+raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', '2.8', '-t', str(DUR), '-i', MUSIC, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+m = np.frombuffer(raw, np.float32).reshape(-1, 2).astype(np.float64)
+n = min(len(m), N)
+g = np.ones(n)
+fi = int(0.25 * SR); g[:fi] = np.linspace(0.4, 1, fi)            # quick fade-in so the hook still hits hard
+fo0, fo1 = int(21.6 * SR), int(22.95 * SR); g[fo0:fo1] = np.linspace(1, 0, fo1 - fo0) ** 1.5; g[fo1:] = 0
+# dip the bed under the founder quote (2.47-5.33 s) so the words lead
+d0, d1 = int(2.47 * SR), int(5.33 * SR); ramp = int(0.2 * SR)
+dip = np.ones(n); dip[d0:d1] = 0.62; dip[d0:d0 + ramp] = np.linspace(1, 0.62, ramp); dip[d1 - ramp:d1] = np.linspace(0.62, 1, ramp)
+music_L[:n] += m[:n, 0] * g * dip * 0.9; music_R[:n] += m[:n, 1] * g * dip * 0.9
+
 KICK_HITS = []
-fr = lambda n: n / 30
-
-def groove(b0, bars, level='full', prog=('vi', 'IV', 'I', 'V')):
-    for b in range(bars):
-        t_bar = b0 + b * 2.0
-        ch = prog[b % len(prog)]
-        for i in range(16):
-            t0 = t_bar + i * BEAT / 4
-            sw = 0.02 if i % 2 else 0
-            if level in ('full', 'drive') and i % 4 == 0:
-                place(kick(), t0, 0.9); KICK_HITS.append(t0)
-            if level == 'full' and i in (4, 12):
-                place(clap(), t0, 0.5)
-            if level == 'full':
-                place(hat(open_=(i % 4 == 2)), t0 + sw, 0.13 if i % 4 == 2 else 0.08, pan=0.3)
-            place(shaker(), t0 + sw, (0.08 if i % 2 else 0.04) * (0.6 if level == 'soft' else 1), pan=-0.35)
-            if i in (3, 6, 10, 13, 15):  # amapiano log drum
-                place(log_drum(ROOT[ch] + (12 if i == 15 else 0)), t0 + sw, 0.5 if level != 'soft' else 0.32, bus='music')
-            if i in (2, 7, 10) and level != 'drive':  # piano-ish stabs
-                stab = supersaw([m + 12 for m in CH[ch]], 0.18, cutoff=3200 if level == 'full' else 1400, voices=3, detune=0.06) * env(0.18, 0.003, 0.08)
-                place(stab, t0 + sw, 0.34 if level == 'full' else 0.22, bus='music')
-        pad = supersaw(CH[ch], 2.0, cutoff=2400 if level == 'full' else 1100) * np.minimum(1, t_(2.0) / 0.04) * np.minimum(1, (2.0 - t_(2.0)) / 0.05)
-        place(pad, t_bar, 0.16 if level == 'full' else 0.12, bus='music')
-
-# 0.0–1.5  WHAT / ARE / YOU / SWAPPING?
-for k, n in enumerate([0, 7, 14, 22]):
-    place(slam(0.85 if k < 3 else 1.1), fr(n), pan=[-.3, .3, -.2, 0][k])
-place(sub(1.4, hz(25), 0.9), 0, 0.8)
-place_rec('whoosh_c', fr(22), 0.5, align_peak=True)
-place(riser(0.75, 300, 7000, (56, 68)), 0.75, 0.35)
-# 1.5–2.5  tabs: Cash -> Airtime -> Crypto
-place(slam(0.7), 1.5)
-for n in (45 + 4, 45 + 12):
-    place_rec('click2', fr(n), 0.8)
-for n in (45 + 0, 45 + 9, 45 + 17):
-    place_rec('pop2', fr(n + 3), 0.9)
-groove(1.5, 1, 'drive', prog=('vi',))  # half-bar of kick drive under the tabs (runs into the founder bar)
-# 2.5–5.0  founder: pulled back so the quote reads
-place_rec('whoosh_deep', 2.5, 0.55, align_peak=False)
-groove(2.5, 1, 'soft', prog=('vi',)); groove(4.5, 1, 'soft', prog=('IV',))
-for k in range(13):  # soft taps as quote words land
-    place_rec('pop4', fr(75 + 16 + k * 2.6), 0.25)
-place(riser(0.6, 400, 8000, (52, 64)), 4.4, 0.4)
-# 5.0–6.5  Bread Africa -> Swap with Bread
-place_rec('whoosh_a', fr(150 + 11), 0.8, align_peak=True)
-place(slam(1.0), fr(150 + 20)); place(sub(0.9, hz(28)), fr(150 + 20), 0.7)
-place(bell(76, 1.2, 0.4), fr(150 + 20), 0.25); place(bell(80, 1.2, 0.4), fr(150 + 21), 0.2)
-# 6.5–12.5  full groove under the product
-groove(6.5, 3, 'full')
-for n, w in ((195, 'whoosh_b'), (240, 'whoosh_a'), (270, 'whoosh_c'), (300, 'whoosh_b')):
-    place_rec(w, fr(n), 0.6, align_peak=True)
-for n in (195 + 3, 240 + 3, 270 + 3):
-    place_rec('pop5', fr(n), 0.8); place(slam(0.5), fr(n))
-for n in (300 + 19, 300 + 38, 300 + 56):  # phone step changes
-    place_rec('click2', fr(n), 0.9)
-# 12.5–14.0  NO SIGN-UPS / NO WALLET CONNECTIONS / WEB-BASED
-for n in (375, 390, 405):
-    place(slam(1.0), fr(n)); place_rec('whoosh_c', fr(n), 0.4, align_peak=True)
-groove(12.5, 1, 'drive', prog=('I',))
-place(riser(0.6, 500, 9000, (64, 76)), 13.4, 0.45)
-# 14.0–15.0  Payment Received
-place_rec('register', 14.0, 0.75)
-place_rec('chime', fr(420 + 8), 0.7)
-groove(14.0, 1, 'drive', prog=('V',))
-place(riser(0.9, 300, 10000, (59, 83)), 14.1, 0.5)
-# 15.0–17.0  hero: three slices drop, the peak
-for k, n in enumerate((450, 456, 462)):
-    place(kick(0.5, 200, 38, 1.3), fr(n), 1.0); place(sub(0.7, hz(27 + k * 2)), fr(n), 0.6)
-place_rec('whoosh_deep', 14.9, 0.5)
-groove(15.0, 1, 'full', prog=('I',))
-place(supersaw([52, 56, 59, 64, 68], 2.0, cutoff=6000) * np.exp(-t_(2.0) * 0.8), 15.0, 0.3, bus='music')
-for n in (450 + 18, 450 + 22, 450 + 26):
-    place_rec('pop2', fr(n), 0.6)
-# 17.0–20.0  end card sting (E major add9, bright), gold pulse shimmer
-sting = np.zeros(int(3.0 * SR))
-for m, g in [(52, 0.5), (59, 0.45), (64, 0.4), (66, 0.3), (68, 0.4), (76, 0.25)]:
-    b = bell(m, 3.0, 0.35); sting[:len(b)] += b * g
-pad = supersaw([52, 56, 59, 66], 3.0, cutoff=2600) * np.exp(-t_(3.0) * 1.1) * np.minimum(1, t_(3.0) / 0.01)
-place(reverb(sting * 0.55 + pad * 0.3, 2.4, 0.45, seed=4), 17.0, 0.9)
-place(sub(1.5, hz(28), 0.9), 17.0, 0.7); place(kick(0.5, 150, 40), 17.0, 0.7)
-place_rec('chime', fr(510 + 16), 0.45)
-hold = supersaw([52, 59, 64, 68], 2.8, cutoff=1800, voices=5) * np.minimum(1, t_(2.8) / 0.3) * np.exp(-t_(2.8) * 0.9)
-place(hold, 17.05, 0.22)
-for k in range(4):
-    place(log_drum(40, 0.5), 17.0 + 0.5 + k * 0.5, 0.25 * (1 - k / 4), bus='fx')
-place_rec('click2', fr(510 + 7), 0.4)
+fr = lambda k: k / 30
+# 01 hook: WHAT / ARE / YOU / SWAPPING?
+for k, nf in enumerate([0, 8, 16, 24]):
+    place(slam(0.8 if k < 3 else 1.05), fr(nf), pan=[-.3, .3, -.2, 0][k]); KICK_HITS.append(fr(nf))
+place(sub(1.2, hz(25), 0.8), 0, 0.6)
+place_rec('whoosh_c', fr(24), 0.5, align_peak=True)
+# 02 tabs
+place(slam(0.6), fr(39))
+for nf in (39 + 4, 39 + 12): place_rec('click2', fr(nf), 0.8)
+for nf in (39, 39 + 9, 39 + 17): place_rec('pop2', fr(nf + 3), 0.8)
+# 03 founder
+place_rec('whoosh_deep', fr(74), 0.45)
+for k in range(13): place_rec('pop4', fr(74 + 16 + k * 2.6), 0.22)
+# 04 new chapter
+place_rec('whoosh_a', fr(160 + 11), 0.75, align_peak=True)
+place(slam(0.9), fr(160 + 20)); place(bell(76, 1.0, 0.4), fr(160 + 20), 0.18)
+# 05-07 swap types
+for nf, w in ((195, 'whoosh_b'), (247, 'whoosh_a'), (282, 'whoosh_c'), (316, 'whoosh_b')):
+    place_rec(w, fr(nf), 0.55, align_peak=True)
+for nf in (195 + 3, 247 + 3, 282 + 3): place_rec('pop5', fr(nf), 0.75)
+# 08 phone steps
+for nf in (316 + 17, 316 + 35, 316 + 52): place_rec('click2', fr(nf), 0.9)
+# 09 NO SIGN-UPS / NO KYC / NO WALLET CONNECTIONS / WEB-BASED
+for nf in (385, 402, 420, 437):
+    place(slam(0.85), fr(nf)); place_rec('whoosh_c', fr(nf), 0.35, align_peak=True); KICK_HITS.append(fr(nf))
+# 10 payment received
+place_rec('register', fr(455), 0.7); place_rec('chime', fr(455 + 8), 0.65)
+# 11 hero: slices drop
+for k, nf in enumerate((489, 495, 501)):
+    place(kick(0.5, 200, 38, 1.2), fr(nf), 0.8); place(sub(0.6, hz(27 + 2 * k)), fr(nf), 0.45); KICK_HITS.append(fr(nf))
+for nf in (489 + 18, 489 + 22, 489 + 26): place_rec('pop2', fr(nf), 0.5)
+# 12 end card
+place_rec('click2', fr(558 + 7), 0.35); place_rec('chime', fr(558 + 16), 0.45)
+# 13 credit
+place_rec('whoosh_deep', fr(628) - 0.3, 0.35)
+place(bell(76, 2.0, 0.3) * 0.6 + bell(83, 2.0, 0.3) * 0.4, fr(628 + 8), 0.25)
 
 # ---------------- mix ----------------
 # sidechain the music bus to kicks
@@ -332,7 +295,7 @@ duck = np.ones(N)
 for k in KICK_HITS:
     i = int(k * SR)
     n = int(0.22 * SR)
-    seg = 1 - 0.65 * np.exp(-np.arange(n) / (0.07 * SR))
+    seg = 1 - 0.3 * np.exp(-np.arange(n) / (0.07 * SR))
     j = min(N, i + n)
     duck[i:j] = np.minimum(duck[i:j], seg[: j - i])
 L += music_L * duck; R += music_R * duck

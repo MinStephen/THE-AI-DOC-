@@ -49,12 +49,12 @@ const Crumbs: React.FC<{f: number; start: number; x: number; y: number; n?: numb
 export const Cut01: React.FC = () => {
   const f = useCurrentFrame();
   const words = ['WHAT', 'ARE', 'YOU', 'SWAPPING?'];
-  const hits = [0, 7, 14, 22];
+  const hits = [0, 8, 16, 24];
   const sizes = [250, 250, 250, 168];
   return (
     <AbsoluteFill style={{background: C.deep, overflow: 'hidden'}}>
       <Grid color={C.purple} opacity={0.22} step={54} offset={-f * 3} />
-      <Glow x={540} y={900} r={700} color={C.purple} o={0.35 + 0.2 * io(f, 22, 30)} />
+      <Glow x={540} y={900} r={700} color={C.purple} o={0.35 + 0.2 * io(f, 24, 32)} />
       <div style={{position: 'absolute', inset: 0, transform: shake(f, hits, 24)}}>
         {words.map((w, i) => (
           <div key={w} style={{position: 'absolute', left: 90, top: 380 + i * 250, width: 900}}>
@@ -63,10 +63,10 @@ export const Cut01: React.FC = () => {
             </Slam>
           </div>
         ))}
-        <div style={abs(90, 1390, {width: 900, height: 12, background: C.purple, transformOrigin: 'left', transform: `scaleX(${io(f, 22, 32)})`})} />
+        <div style={abs(90, 1390, {width: 900, height: 12, background: C.purple, transformOrigin: 'left', transform: `scaleX(${io(f, 24, 34)})`})} />
       </div>
       {f >= 2 && <Ticks x={60} y={300} w={960} h={1240} color={C.purple} len={48} flicker={f < 16 ? 0.5 : 0} f={f} />}
-      <Flash f={f} at={22} len={3} color={C.purple} peak={0.6} />
+      <Flash f={f} at={24} len={3} color={C.purple} peak={0.6} />
     </AbsoluteFill>
   );
 };
@@ -111,7 +111,7 @@ export const Cut03: React.FC = () => {
   const key = new Set(['off-ramp', 'seamless', 'crypto', 'fiat.']);
   const ring = io(f, 0, 14, 0, 1, inOut);
   const av = snap(f, 2, 300, 18);
-  const pan = interpolate(f, [0, 75], [0, -40]);
+  const pan = interpolate(f, [0, 86], [0, -50]);
   return (
     <AbsoluteFill style={{background: C.deep, overflow: 'hidden'}}>
       <Grid color={C.purple} opacity={0.14} step={54} />
@@ -227,13 +227,13 @@ const SwapType: React.FC<{title: string[]; sub: string; pair: string; bg: string
   );
 };
 export const Cut05: React.FC = () => (
-  <SwapType title={['CRYPTO', 'TO CASH']} sub="Transfer your crypto and get cash in your bank account" pair="st-crypto-fiat" bg={C.white} fg={C.deep} accent={C.purple} len={45} />
+  <SwapType title={['CRYPTO', 'TO CASH']} sub="Transfer your crypto and get cash in your bank account" pair="st-crypto-fiat" bg={C.white} fg={C.deep} accent={C.purple} len={52} />
 );
 export const Cut06: React.FC = () => (
-  <SwapType title={['CRYPTO', 'TO AIRTIME']} sub="Top up airtime with the crypto in your wallet" pair="st-crypto-airtime" bg={C.purple} fg={C.white} accent={C.amber} len={30} flip />
+  <SwapType title={['CRYPTO', 'TO AIRTIME']} sub="Top up airtime with the crypto in your wallet" pair="st-crypto-airtime" bg={C.purple} fg={C.white} accent={C.amber} len={35} flip />
 );
 export const Cut07: React.FC = () => (
-  <SwapType title={['CRYPTO', 'TO CRYPTO']} sub="Swap tokens across chains in a few seconds" pair="st-crypto-cyypto" bg={C.deep} fg={C.white} accent={C.mint} len={30} />
+  <SwapType title={['CRYPTO', 'TO CRYPTO']} sub="Swap tokens across chains in a few seconds" pair="st-crypto-cyypto" bg={C.deep} fg={C.white} accent={C.mint} len={34} />
 );
 
 // ============ 08 | 10.0–12.5  the real flow, in a phone ============
@@ -245,7 +245,7 @@ export const Cut08: React.FC = () => {
     {img: 's4', t: 'Make Your Payment'},
     {img: 's5', t: 'Transaction Processing'},
   ];
-  const starts = [0, 19, 38, 56];
+  const starts = [0, 17, 35, 52];
   const idx = starts.filter((s) => f >= s).length - 1;
   const lf = f - starts[idx];
   const ph = snap(f, 0, 300, 22);
@@ -292,8 +292,9 @@ export const Cut09: React.FC = () => {
   const f = useCurrentFrame();
   const words = [
     {t: ['NO', 'SIGN-UPS.'], at: 0, bg: C.deep, fg: C.white, acc: C.amber},
-    {t: ['NO WALLET', 'CONNECTIONS.'], at: 15, bg: C.amber, fg: C.deep, acc: C.purple},
-    {t: ['WEB', '-BASED.'], at: 30, bg: C.white, fg: C.deep, acc: C.purple},
+    {t: ['NO', 'KYC.'], at: 17, bg: C.purple, fg: C.white, acc: C.amber},
+    {t: ['NO WALLET', 'CONNECTIONS.'], at: 35, bg: C.amber, fg: C.deep, acc: C.purple},
+    {t: ['WEB', '-BASED.'], at: 52, bg: C.white, fg: C.deep, acc: C.purple},
   ];
   const cur = [...words].reverse().find((w) => f >= w.at)!;
   const lf = f - cur.at;
@@ -305,13 +306,14 @@ export const Cut09: React.FC = () => {
         <div style={{position: 'absolute', left: 90, top: 640, width: 900}}>
           {cur.t.map((line, i) => (
             <Slam key={cur.at + i} f={lf} at={i * 3} from={1.8}>
-              <div style={head(cur.t[1].length > 9 ? 120 : 190, i === 1 ? cur.acc : cur.fg, {transformOrigin: 'left', whiteSpace: 'nowrap'})}>{line}</div>
+              <div style={head(cur.t[1].length > 9 ? 120 : cur.t[1] === 'KYC.' ? 300 : 190, i === 1 ? cur.acc : cur.fg, {transformOrigin: 'left', whiteSpace: 'nowrap'})}>{line}</div>
             </Slam>
           ))}
         </div>
         <div style={abs(90, 1130, {width: 900, height: 10, background: cur.acc, transformOrigin: 'left', transform: `scaleX(${io(lf, 2, 9)})`})} />
       </div>
-      <Flash f={f} at={15} len={3} color={C.white} peak={0.7} />
+      <Flash f={f} at={17} len={3} color={C.white} peak={0.7} />
+      <Flash f={f} at={52} len={3} color={C.white} peak={0.6} />
     </AbsoluteFill>
   );
 };
@@ -414,12 +416,49 @@ export const Cut12: React.FC = () => {
         <div style={{...body(42, C.purple), fontWeight: 500}}>swapwithbread.com</div>
       </div>
       <div style={{position: 'absolute', top: 1448, width: 1080, textAlign: 'center', ...enter(9, 15, 0)}}>
-        <div style={body(30, C.grey)}>@SwapwithBread · an SMC DAO product</div>
-      </div>
-      <div style={{position: 'absolute', top: 1528, width: 1080, textAlign: 'center', ...enter(10, 16, 0)}}>
-        <div style={body(24, C.grey, {opacity: 0.8})}>Made by Stephen Wisdom - Full Stack Digital Creative</div>
+        <div style={body(30, C.grey)}>@SwapwithBread</div>
       </div>
       {pulseOn && <Rings cx={540} cy={560} radii={[180 + 480 * pulse]} color={C.purple} width={10 * (1 - pulse)} />}
+    </AbsoluteFill>
+  );
+};
+
+// ============ 13 | 20.93–23.0  Credit: Stephen Wisdom ============
+export const Cut13: React.FC = () => {
+  const f = useCurrentFrame();
+  const ring = io(f, 0, 14, 0, 1, inOut);
+  const ph = snap(f, 2, 300, 20);
+  const fade = io(f, 52, 62, 0, 1, expoIn); // ends on black
+  const nameLetters = 'STEPHEN WISDOM'.split('');
+  return (
+    <AbsoluteFill style={{background: '#0B0716', overflow: 'hidden'}}>
+      <Grid color={C.purple} opacity={0.1} step={54} />
+      <Glow x={540} y={820} r={560} color={C.purple} o={0.45} />
+      <Glow x={540} y={820} r={300} color="#22E3D8" o={0.12} />
+      <Rings cx={540} cy={820} radii={[250]} color={C.purple} width={4} progress={ring} />
+      <Rings cx={540} cy={820} radii={[282, 330]} color={C.white} width={1.2} progress={ring} opacity={0.25} />
+      <div style={centerAt(540, 820)}>
+        <div style={{width: 440, height: 440, borderRadius: '50%', overflow: 'hidden', transform: `scale(${0.7 + 0.3 * ph})`, opacity: io(f, 2, 7),
+          boxShadow: '0 30px 90px rgba(115,54,255,0.45)'}}>
+          <Img src={staticFile('brand/stephen.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.24)'}} />
+        </div>
+      </div>
+      <div style={abs(0, 1135, {width: 1080, display: 'flex', justifyContent: 'center'})}>
+        {nameLetters.map((ch, i) => {
+          const at = 8 + i * 0.9;
+          const s = snap(f, at, 420, 26);
+          return (
+            <div key={i} style={{overflow: 'hidden', height: 100}}>
+              <div style={head(88, C.white, {letterSpacing: '0.06em', whiteSpace: 'pre', transform: `translateY(${f < at ? 110 : (1 - s) * 100}px)`})}>{ch}</div>
+            </div>
+          );
+        })}
+      </div>
+      <div style={abs(390, 1262, {width: 300, height: 4, background: C.purple, transformOrigin: 'center', transform: `scaleX(${io(f, 16, 26)})`})} />
+      <div style={{position: 'absolute', top: 1295, width: 1080, textAlign: 'center', opacity: io(f, 20, 28), transform: `translateY(${io(f, 20, 28, 20, 0)}px)`}}>
+        <div style={{...body(40, '#CFC6E6'), fontWeight: 500, letterSpacing: '0.16em'}}>FULL STACK DIGITAL CREATIVE</div>
+      </div>
+      <AbsoluteFill style={{background: '#000', opacity: fade}} />
     </AbsoluteFill>
   );
 };

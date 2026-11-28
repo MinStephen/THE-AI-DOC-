@@ -14,11 +14,10 @@
 - Crypto to Airtime: "Top up airtime with the crypto in your wallet" (site)
 - Crypto to Crypto: "Swap tokens across chains in a few seconds" (site)
 - Tour steps: "Choose What You're Sending", "Review Your Quote", "Make Your Payment", "Transaction Processing", "Payment Received", "Start Swapping" (site)
-- "no sign-ups, wallet connections" and "web-based app" (Sir Mapy)
+- "no sign-ups, wallet connections, or KYC required" and "web-based app" (Sir Mapy). Shown as NO SIGN-UPS / NO KYC / NO WALLET CONNECTIONS / WEB-BASED (added at the client's request; demo piece)
 - "Transfer any Crypto to your bank account in seconds." (site title)
 
 ## Not claimed
-- No "no KYC" (it is in Sir Mapy's post, but it's a regulatory flag in an ad, so it's left out)
 - No rates, fees or limits. The ₦50,000 / 32 USDC figures appear only inside the site's own demo tour screens.
 - No Ghana or Kenya availability (the UI lists them, but nothing confirms they are live)
 - No security, licence, insurance or partnership claims
@@ -27,4 +26,5 @@
 - Logo, icon and coin-pair icons: the site's own SVGs. Fonts: the site's own Tomato Grotesk and DM Sans.
 - Screens: the site's onboarding tour (demo data only; no personal data).
 - Sir Mapy avatar: his public X profile image. Needs his OK before publishing.
-- Music: original, synthesised in code. Effects: CC0 Freesound (research/sfx/CREDITS.md).
+- Music: "Kemet | Afro Instrumental" by kontraamusic (Freesound #788623, CC0), starting 2.8 s in; cuts retimed to its 104 BPM grid. Effects: CC0 Freesound (docs/SOUND_CREDITS.md).
+- Closing credit: STEPHEN WISDOM / Full Stack Digital Creative, using avatar.jpg from the repo.

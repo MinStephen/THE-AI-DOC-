@@ -8,4 +8,4 @@
 - pop2/pop4/pop5: freesound 244654 / 244652 / 244657 "Pop"
 - chime: freesound 380482 "Chime Notification"
 - jingle1: freesound 255100 "jingle1"
-Music: original, synthesised in code (scripts/score.py). No samples.
+Music: "Kemet | Afro Instrumental" by kontraamusic, freesound 788623, CC0. Impacts and bells synthesised in scripts/score.py.
