@@ -32,6 +32,6 @@ export const Root: React.FC = () => (
     height={H}
     fps={FPS}
     durationInFrames={450}
-    defaultProps={{music: null, sfx: []} as AdProps}
+    defaultProps={{music: 'audio/score.wav', sfx: []} as AdProps}
   />
 );
