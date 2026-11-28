@@ -1,0 +1,183 @@
+== step 0
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Welcome to Swap
+
+Swap crypto across chains or convert Naira to crypto in just a few steps.
+
+Back
+Next
+Cash
+Crypto
+Airtime
+
+Choose a country
+
+Search country
+Nigeria
+Ghana cedis
+Kenyan Shilling
+
+Options
+
+Select any of the options provided
+
+Search by name
+
+Country's currency
+
+Naira
+== step 1
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Choose What You're Sending
+
+Select whether you're sending Naira or Crypto, then enter the amount you want to swap.
+
+Back
+Next
+You'll send
+0.00
+Select
+₦0.00
+You'll receive
+0.00
+Select
+Min. 0.00 USDC
+USDC
+USDC on Base
+Enter recipient wallet address
+== step 2
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Choose What You'll Receive
+
+Choose what you want to receive, crypto or cash, then enter the recipient's wallet address or bank account.
+
+Back
+Next
+You'll send
+32
+USDC
+₦50,000
+USDC on Base
+You'll receive
+0.00
+NGN
+Min. 0.00 USDC
+Nigerian Naira
+Choose bank
+Enter account number
+== step 3
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Review Your Quote
+
+Before you continue, check the:
+
+Amount you'll receive
+Estimated completion time
+And other necessary info
+Back
+Next
+You'll send
+50,000
+NGN
+₦50,000
+Nigerian Naira
+You'll receive
+32
+USDC
+Min. 32 USDC
+USDC on Base
+USDC
+USDC on Base
+0xeC7919a6...48a9687f94
+Make transfer
+Swap ₦50,000 to 32 USDC
+Est. time:
+30 secs
+== step 4
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Make Your Payment
+
+We'll generate a secure payment account or wallet for you.
+
+If paying with Naira, transfer to the provided bank account.
+If paying with Crypto, send to the generated wallet address.
+Back
+Next
+
+Transfer ₦50,000 to Providus Bank
+
+Account Name: Bread Technologies
+
+Account Number: 1234567890
+
+Send the exact amount to the account above.
+Your crypto will be delivered automatically once payment is confirmed.
+
+I've made transfer
+== step 5
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Transaction Processing
+
+Once payment is detected, we'll process your swap automatically and notify you when it's complete.
+
+You can safely leave the page while processing continues in the background.
+
+Back
+Start Swapping
+Payment Received
+
+Transaction Processing
+
+We've detected your payment and your transaction is currently being verified and will continue processing in the background. No further action is required.
+
+You can safely leave this page. Your payment is being processed.
+
+Done

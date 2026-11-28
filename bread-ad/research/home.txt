@@ -1,0 +1,43 @@
+Swap
+Payment
+History
+Earn
+VIP
+Rewards
+Support
+4 Online
+Login
+What are you swapping?
+
+Select one option
+
+We couldn't load swap options. Please check your connection and try again.
+
+Retry
+
+Welcome to Bread
+
+Here's a quick tour to help you get the most out of Bread.
+
+Get Started
+Skip Tour
+
+What are you swapping?
+
+Select one option
+
+Cash
+Airtime
+Crypto
+
+Crypto to Cash
+
+Transfer your crypto and get cash in your bank account
+
+Crypto to Airtime
+
+Top up airtime with the crypto in your wallet
+
+Crypto to Crypto
+
+Swap tokens across chains in a few seconds
