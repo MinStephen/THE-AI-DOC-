@@ -435,12 +435,12 @@ export const Cut13: React.FC = () => {
       <Grid color={C.purple} opacity={0.1} step={54} />
       <Glow x={540} y={820} r={560} color={C.purple} o={0.45} />
       <Glow x={540} y={820} r={300} color="#22E3D8" o={0.12} />
-      <Rings cx={540} cy={820} radii={[250]} color={C.purple} width={4} progress={ring} />
-      <Rings cx={540} cy={820} radii={[282, 330]} color={C.white} width={1.2} progress={ring} opacity={0.25} />
+      <Rings cx={540} cy={820} radii={[222]} color={C.purple} width={5} progress={ring} />
+      <Rings cx={540} cy={820} radii={[256, 310]} color={C.white} width={1.2} progress={ring} opacity={0.25} />
       <div style={centerAt(540, 820)}>
-        <div style={{width: 440, height: 440, borderRadius: '50%', overflow: 'hidden', transform: `scale(${0.7 + 0.3 * ph})`, opacity: io(f, 2, 7),
-          boxShadow: '0 30px 90px rgba(115,54,255,0.45)'}}>
-          <Img src={staticFile('brand/stephen.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.24)'}} />
+        <div style={{width: 392, height: 392, borderRadius: '50%', overflow: 'hidden', position: 'relative', transform: `scale(${0.82 + 0.18 * ph})`, opacity: io(f, 2, 7),
+          boxShadow: '0 0 0 6px rgba(255,255,255,0.95), 0 30px 90px rgba(115,54,255,0.5)'}}>
+          <Img src={staticFile('brand/stephen.jpg')} style={{position: 'absolute', left: -4, top: -4, width: 400, height: 400, display: 'block'}} />
         </div>
       </div>
       <div style={abs(0, 1135, {width: 1080, display: 'flex', justifyContent: 'center'})}>

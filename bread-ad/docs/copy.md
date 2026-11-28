@@ -27,4 +27,4 @@
 - Screens: the site's onboarding tour (demo data only; no personal data).
 - Sir Mapy avatar: his public X profile image. Needs his OK before publishing.
 - Music: "Kemet | Afro Instrumental" by kontraamusic (Freesound #788623, CC0), starting 2.8 s in; cuts retimed to its 104 BPM grid. Effects: CC0 Freesound (docs/SOUND_CREDITS.md).
-- Closing credit: STEPHEN WISDOM / Full Stack Digital Creative, using avatar.jpg from the repo.
+- Closing credit: STEPHEN WISDOM / Full Stack Digital Creative, using the client-supplied 400×400 portrait, shown at native size (never upscaled).
