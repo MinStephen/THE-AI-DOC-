@@ -291,7 +291,7 @@ const Awning: React.FC<{y: number; color?: string; flip?: boolean}> = ({y, color
 
 // ================= 2 | YOU DON CHOW? (35.6 – 37.4) =================
 export const Burst: React.FC = () => {
-  const t = useT() + 35.6;
+  const t = useT() + 35.2;
   const f = useCurrentFrame();
   const greet = ['Se o ti jeun?', 'I riela nri?', 'Kun ci abinci?', 'You don chow?'];
   const g = greet[Math.min(3, Math.floor(Math.max(0, t - 36.5) / 0.22))];
@@ -321,7 +321,7 @@ export const Burst: React.FC = () => {
       <div style={{...center(540, 1290), opacity: io(t, 36.45, 36.6)}}>
         <div style={{padding: '18px 40px', borderRadius: 999, background: C.cream, ...sans(52, C.green, {fontWeight: 800, letterSpacing: '-0.01em', whiteSpace: 'nowrap'})}}>{g}</div>
       </div>
-      <Flash f={f} at={0} len={3} color={C.yellow} peak={0.5} />
+      <Flash f={f} at={Math.round(0.55 * FPS)} len={3} color={C.yellow} peak={0.5} />
     </AbsoluteFill>
   );
 };

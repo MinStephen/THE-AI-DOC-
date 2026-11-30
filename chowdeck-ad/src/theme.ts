@@ -33,7 +33,7 @@ export const sec = (s: number) => Math.round(s * FPS);
 // narrator words land at src + 0.5 s; brand voice at src + 35.76 s (see scripts/audio.py)
 export const SCENES = {
   vox: [0, 35.8],
-  burst: [35.6, 37.4],
+  burst: [35.2, 37.4],
   cats: [37.4, 43.3],
   app: [43.3, 45.0],
   steps: [45.0, 49.0],
