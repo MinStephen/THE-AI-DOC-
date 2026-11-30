@@ -191,7 +191,7 @@ export const Browse: React.FC = () => {
     {src: 'tv.png', w: 220, at: 2.04, label: 'TVS', slot: [660, 420]},
     {src: 'ac.png', w: 230, at: 2.76, label: 'ACS', slot: [900, 420]},
   ];
-  const count = Math.round(interpolate(t, [5.35, 6.3], [0, 2500], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: expoOut}));
+  const count = Math.round(interpolate(t, [5.45, 6.4], [0, 2500], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: expoOut}));
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <BlueField />
@@ -234,10 +234,10 @@ export const Browse: React.FC = () => {
         <Pose src="chars/girl-phone.png" who="girl" from={from} w={1143} h={1818} width={600} x={-70 - io(t, 3.86, 4.3) * 520} y={830 + (1 - sp(t, 0.15, 240, 20)) * 600} />
       </div>
       {/* 2,500+ products */}
-      {t > 5.2 && (
-        <div style={{position: 'absolute', inset: 0}}>
+      {t > 5.4 && (
+        <div style={{position: 'absolute', inset: 0, opacity: io(t, 5.4, 5.6)}}>
           <div style={center(540, 820)}>
-            <div style={{transform: `scale(${0.7 + 0.3 * sp(t, 5.3, 300, 18)})`, textAlign: 'center'}}>
+            <div style={{transform: `scale(${0.7 + 0.3 * sp(t, 5.4, 300, 18)})`, textAlign: 'center'}}>
               <div style={head(250, C.white, {letterSpacing: '-0.05em'})}>{count.toLocaleString('en-US')}+</div>
               <div style={head(92, C.amber, {letterSpacing: '0.06em', marginTop: 10})}>PRODUCTS</div>
               <div style={body(44, C.white, {opacity: io(t, 6.2, 6.6) * 0.9, marginTop: 26})}>One store. Delivered free.</div>
@@ -256,7 +256,8 @@ export const Build: React.FC = () => {
   const f = useCurrentFrame();
   const from = Math.round(SCENES.build[0] * FPS);
   const merge = io(t, 3.45, 4.15, 0, 1, inOut);
-  const steps = io(t, 5.2, 5.6, 0, 1, expoOut);
+  const steps = io(t, 5.3, 5.65, 0, 1, expoOut);
+  const clear = io(t, 4.95, 5.3, 0, 1, expoIn);
   const parts = [
     {src: 'monitor.jpg', w: 300, card: true, x: 690, y: 640, r: -8},
     {src: 'keyboard.jpg', w: 300, card: true, x: 820, y: 980, r: 7},
@@ -267,7 +268,7 @@ export const Build: React.FC = () => {
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <BlueField dark />
-      <div style={{position: 'absolute', inset: 0, opacity: 1 - steps, transform: `translateY(${-steps * 80}px)`}}>
+      <div style={{position: 'absolute', inset: 0, opacity: 1 - clear, transform: `translateY(${-clear * 80}px)`}}>
         {/* headline swaps from his doubt to her answer */}
         {t < 3.3 && (
           <div style={abs(90, 270, {width: 900})}>
@@ -315,7 +316,7 @@ export const Build: React.FC = () => {
         )}
       </div>
       {/* their 3 steps, in their words */}
-      {t > 5.1 && (
+      {t > 5.3 && (
         <div style={{position: 'absolute', inset: 0, opacity: steps, transform: `translateY(${(1 - steps) * 160}px)`}}>
           <div style={abs(90, 300, {width: 900})}>
             <div style={head(54, C.amber, {letterSpacing: '0.02em'})}>BUILD YOUR SETUP</div>
