@@ -1,0 +1,19 @@
+{
+  "name": "neo-ad",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "stills": "node scripts/stills.mjs",
+    "render": "remotion render PhoenixAd out/bread-ad.mp4 --codec h264 --audio-codec aac"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "@types/react": "^18.3.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547",
+    "typescript": "^5.6.3"
+  }
+}

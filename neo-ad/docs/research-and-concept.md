@@ -29,3 +29,13 @@ The girl (phone in hand) is the fast-talking guide; the boy (arms crossed) is th
 
 ## Sound
 CC0 Afrobeats/amapiano track (Freesound), real CC0 effects on every morph and stamp, the kids' voices on top (music ducked under every line).
+
+## Build log (what is in the 45 s cut)
+- Characters: NEO's own mascots (X cover / site hero). New poses (girl with phone, boy thumbs-up) and a mid-speech version made with Seedream 5.5 image edits from the cover; mouths transplanted onto the Real-ESRGAN-upscaled original so faces never change. Lip-flap driven by each kid's own voice track (src/lips.json).
+- Voices (ElevenLabs eleven_v4): girl "Ifeoma – Bold Nigerian Ads", boy "Eminiic" (young Nigerian male). Word timings from ElevenLabs Scribe.
+- Lines (as approved): Boy "Online shopping? Fake products, late deliveries…" · Girl "That's because you haven't met NEO!" · Girl "Laptops, phones, TVs, ACs… even cars and bikes!" · Boy "Gaming setup? I'll get the wrong parts." · Girl "NEO checks it works together." · Girl "Pay with Flutterwave, card or transfer." · Boy "Free delivery across Nigeria. One hundred percent authentic." · Both "Browse, Pay, Relax!"
+- On-screen copy from neostore.ng: 2,500+ Products · Build your setup steps · Secure payments (Visa · Mastercard · Verve · Flutterwave) · 100% authentic — From authorized distributors · 7-day defect returns — For verified factory defects · Redefining the way you shop · Free Delivery across Nigeria. · Shop now → · neostore.ng · @neo_officialll. "One store. Delivered free." is a summary line, not their wording.
+- Media: NeoStore product tiles, gaming-setup photo, car video and bike image from neostore.ng and its media CDN; app screen = live neostore.ng mobile homepage. Logo traced from their 192 px icon (potrace) and shown on a white badge as on their site.
+- Map: Natural Earth outline (johan/world.geo.json). City routes are illustrative, not a delivery-time claim.
+- Music: "Kemet | Afro Instrumental" by kontraamusic (Freesound 788623, CC0). Effects: CC0 Freesound (see research/sfx/CREDITS.md) + synthesised impacts.
+- Licence caveat: voices and AI images were made on the ElevenLabs FREE plan (not licensed for commercial use). Fine as a pitch to NEO; regenerate on a paid plan before NEO runs it as a paid ad.
