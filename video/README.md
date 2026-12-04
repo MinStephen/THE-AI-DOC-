@@ -1,0 +1,8 @@
+# THE AIDOC — brand intro video
+
+`aidoc-intro.mp4`: 16s, 1920×1080, 30fps. It was made entirely in code, with no editing app.
+
+- `scene.html`: every frame is drawn by `render(t)` using the site palette (#161D27 / #4FE8E2 / #A78BFA) and `avatar.jpg`.
+- `audio.js`: synthesizes an original soundtrack synced to the cuts (`node audio.js soundtrack.wav`).
+- `render.js`: screenshots each frame with Playwright (`node render.js <framesDir> 30`).
+- Encode: `ffmpeg -framerate 30 -i frames/f%04d.png -i soundtrack.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -shortest aidoc-intro.mp4`
