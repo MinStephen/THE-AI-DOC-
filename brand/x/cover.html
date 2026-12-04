@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>X cover — Faith Health Wealth</title>
+<style>
+  :root{
+    --cream:#F6F0E4; --cream-2:#EFE5D2; --ink:#0B0B0C;
+    --gold-1:#7A5A1C; --gold-2:#C9A24A; --gold-3:#F1D894; --gold-4:#FFF3CF;
+    --cyan:#4FE8E2; --violet:#A78BFA;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1500px;height:500px;overflow:hidden;background:var(--cream)}
+  .cover{position:relative;width:1500px;height:500px;overflow:hidden;isolation:isolate;
+    background:
+      radial-gradient(60% 90% at 50% 55%, #FFFDF8 0%, rgba(255,253,248,0) 60%),
+      var(--cream);}
+
+  /* ---- gradient mesh: soft blurred blobs of black, gold and cream ---- */
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);z-index:0}
+  .b1{width:820px;height:620px;right:-260px;top:-330px;background:radial-gradient(circle at 40% 60%,#000 0%,#141210 45%,rgba(20,18,16,0) 72%)}
+  .b2{width:700px;height:560px;left:-300px;bottom:-330px;background:radial-gradient(circle,#050505 0%,#1a1612 45%,rgba(26,22,18,0) 72%)}
+  .b3{width:640px;height:420px;right:120px;bottom:-250px;background:radial-gradient(circle,var(--gold-2) 0%,rgba(201,162,74,.55) 40%,rgba(201,162,74,0) 72%)}
+  .b4{width:520px;height:380px;left:120px;top:-230px;background:radial-gradient(circle,var(--gold-3) 0%,rgba(241,216,148,.6) 40%,rgba(241,216,148,0) 72%)}
+  .b5{width:420px;height:300px;right:-120px;top:170px;background:radial-gradient(circle,var(--gold-1) 0%,rgba(122,90,28,.5) 45%,rgba(122,90,28,0) 72%)}
+  .b7{width:460px;height:300px;left:820px;top:40px;background:radial-gradient(circle,#1a1510 0%,rgba(26,21,16,.55) 40%,rgba(26,21,16,0) 72%)}
+  .b8{width:520px;height:300px;left:420px;top:250px;background:radial-gradient(circle,var(--gold-2) 0%,rgba(201,162,74,.5) 40%,rgba(201,162,74,0) 72%)}
+  .b6{width:520px;height:360px;left:500px;top:80px;background:radial-gradient(circle,#FFFFFF 0%,rgba(255,255,255,.7) 40%,rgba(255,255,255,0) 72%)}
+
+  /* fine gold contour lines for a premium, engraved feel */
+  .lines{position:absolute;inset:0;z-index:1;opacity:.55}
+
+  /* film grain */
+  .grain{position:absolute;inset:0;z-index:5;opacity:.12;mix-blend-mode:multiply;pointer-events:none}
+
+  /* ---- glass panel ---- */
+  .glass{position:absolute;z-index:3;left:430px;top:92px;width:960px;height:316px;border-radius:34px;
+    background:linear-gradient(135deg,rgba(255,252,244,.50) 0%,rgba(255,248,232,.22) 55%,rgba(255,244,220,.12) 100%);
+    backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+    border:1.5px solid rgba(255,255,255,.75);
+    box-shadow:
+      0 30px 60px -20px rgba(20,14,4,.35),
+      0 10px 24px -12px rgba(20,14,4,.25),
+      inset 0 1.5px 0 rgba(255,255,255,.95),
+      inset 0 -1px 0 rgba(201,162,74,.35);
+    overflow:hidden}
+  /* glass specular sweep */
+  .glass:before{content:"";position:absolute;left:-20%;top:-120%;width:70%;height:300%;
+    background:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 70%);
+    transform:rotate(18deg)}
+  /* gold hairline frame inside the glass */
+  .glass:after{content:"";position:absolute;inset:12px;border-radius:24px;border:1px solid rgba(169,128,46,.45)}
+
+  .content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;text-align:center}
+
+  .pillars{display:flex;align-items:center;gap:26px;
+    font-family:"Inter Display","Inter",sans-serif;font-weight:400;font-size:28px;letter-spacing:.52em;
+    color:var(--ink);padding-left:.52em}
+  .pillars .d{width:9px;height:9px;transform:rotate(45deg);
+    background:linear-gradient(135deg,var(--gold-4),var(--gold-2) 50%,var(--gold-1));
+    box-shadow:0 0 0 1px rgba(122,90,28,.35)}
+
+  .rule{display:flex;align-items:center;gap:14px;margin:18px 0 14px}
+  .rule i{display:block;height:1.5px;width:210px;background:linear-gradient(90deg,rgba(122,90,28,0),var(--gold-2),rgba(122,90,28,0))}
+  .rule b{display:block;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+
+  .headline{font-family:"Inter Display","Inter",sans-serif;font-weight:900;font-size:70px;line-height:.98;letter-spacing:-.01em;text-transform:uppercase}
+  .headline span{display:block}
+  .headline .full{color:var(--ink);font-size:.62em;letter-spacing:.32em;padding-left:.32em;font-weight:800;margin-bottom:4px}
+  .headline .gold{
+    background:linear-gradient(180deg,var(--gold-4) 0%,var(--gold-3) 22%,var(--gold-2) 52%,var(--gold-1) 78%,#B88D35 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    -webkit-text-stroke:1.2px rgba(70,50,12,.55);
+    filter:drop-shadow(0 2px 0 rgba(0,0,0,.18)) drop-shadow(0 8px 14px rgba(90,62,10,.28))}
+
+  .sub{margin-top:16px;display:flex;align-items:center;gap:12px;
+    font-family:"Inter",sans-serif;font-weight:600;font-size:13px;letter-spacing:.42em;color:#3a3226;text-transform:uppercase}
+  /* small nod to the existing brand colours */
+  .sub .spark{width:40px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),var(--violet))}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="blob b4"></div><div class="blob b5"></div><div class="blob b6"></div><div class="blob b7"></div><div class="blob b8"></div>
+
+  <svg class="lines" viewBox="0 0 1500 500" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#C9A24A" stop-opacity="0"/><stop offset=".5" stop-color="#C9A24A"/><stop offset="1" stop-color="#C9A24A" stop-opacity="0"/></linearGradient></defs>
+    <g fill="none" stroke="url(#g)" stroke-width="1">
+      <path d="M-50 380 C 300 260, 600 520, 900 360 S 1400 220, 1560 300"/>
+      <path d="M-50 400 C 300 285, 600 545, 900 385 S 1400 245, 1560 325" opacity=".7"/>
+      <path d="M-50 420 C 300 310, 600 570, 900 410 S 1400 270, 1560 350" opacity=".45"/>
+      <path d="M-50 120 C 260 40, 560 220, 880 110 S 1380 -10, 1560 60" opacity=".6"/>
+      <path d="M-50 140 C 260 65, 560 245, 880 135 S 1380 15, 1560 85" opacity=".35"/>
+    </g>
+  </svg>
+
+  <div class="glass">
+    <div class="content">
+      <div class="pillars"><span>FAITH</span><span class="d"></span><span>HEALTH</span><span class="d"></span><span>WEALTH</span></div>
+      <div class="rule"><i></i><b></b><i></i></div>
+      <div class="headline"><span class="full">Full Stack</span> <span class="gold">Digital Creative</span></div>
+      <div class="sub"><span class="spark"></span>Design &nbsp;·&nbsp; Build &nbsp;·&nbsp; Brand &nbsp;·&nbsp; Grow<span class="spark"></span></div>
+    </div>
+  </div>
+
+  <svg class="grain" width="1500" height="500" aria-hidden="true">
+    <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0"/></filter>
+    <rect width="100%" height="100%" filter="url(#n)"/>
+  </svg>
+</div>
+</body>
+</html>
