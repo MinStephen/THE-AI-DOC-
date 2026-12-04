@@ -78,13 +78,13 @@
   /* --------------------------------------------------------------- theme */
   var themeBtn = $('#themeToggle');
   function applyTheme(t) {
-    root.setAttribute('data-theme', t); store.set('sw-theme', t);
+    root.setAttribute('data-mode', t); store.set('sw-theme', t);
     var m = $('meta[name="theme-color"]'); if (m) m.setAttribute('content', t === 'ivory' ? '#F4EFE6' : '#0B0A08');
     themeBtn.setAttribute('aria-label', t === 'ivory' ? 'Switch to dark theme' : 'Switch to light theme');
   }
-  applyTheme(root.getAttribute('data-theme') || 'noir');
+  applyTheme(root.getAttribute('data-mode') || 'noir');
   themeBtn.addEventListener('click', function (e) {
-    var next = root.getAttribute('data-theme') === 'ivory' ? 'noir' : 'ivory';
+    var next = root.getAttribute('data-mode') === 'ivory' ? 'noir' : 'ivory';
     var r = themeBtn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
     sfx.click();
     if (doc.startViewTransition && !reduced) {

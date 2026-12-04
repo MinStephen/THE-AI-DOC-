@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="noir">
+<html lang="en" data-mode="noir">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -21,7 +21,7 @@
     (function () {
       var d = document.documentElement, t = null, seen = null;
       try { t = localStorage.getItem('sw-theme'); seen = localStorage.getItem('sw-gate-v1'); } catch (e) {}
-      if (t === 'ivory' || t === 'noir') d.setAttribute('data-theme', t);
+      if (t === 'ivory' || t === 'noir') d.setAttribute('data-mode', t);
       var force = /[?&]intro=1/.test(location.search);
       d.classList.add(seen && !force ? 'no-gate' : 'has-gate');
     })();
