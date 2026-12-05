@@ -67,6 +67,11 @@ music (genre, BPM, where the drop lands) · SFX (whoosh, riser, impact, clicks) 
 
 ## Making a new video in this style
 
+**Rules from the user:** never default to THE AIDOC as the subject; ask what the video is about.
+Never substitute text-on-gradient motion graphics for real footage. If no footage, credits or
+video-generation tool is available, say you cannot make it and what is needed.
+
+
 1. Load the Style Bible above. If it still says TBD, run the analysis first.
 2. Match the shot count and shot-length rhythm from `shots.txt` and put cuts on the audio peaks.
 3. Use the user's own footage, assets and music. Copy the *techniques*, not the reference's
