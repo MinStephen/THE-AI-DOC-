@@ -1,0 +1,861 @@
+{
+ "title": "WorldStreet | Trade the world. Own your future.",
+ "meta": "One financial world for trading global markets, holding dollars, moving money and finding your edge.",
+ "colors": [
+  [
+   "rgba(0, 0, 0, 0)",
+   2941
+  ],
+  [
+   "rgb(255, 255, 255)",
+   1475
+  ],
+  [
+   "rgb(12, 10, 9)",
+   260
+  ],
+  [
+   "rgb(246, 243, 236)",
+   258
+  ],
+  [
+   "rgb(28, 25, 23)",
+   225
+  ],
+  [
+   "rgb(251, 250, 249)",
+   147
+  ],
+  [
+   "rgba(246, 243, 236, 0.6)",
+   103
+  ],
+  [
+   "rgb(10, 10, 10)",
+   42
+  ],
+  [
+   "oklab(0.999994 0.0000455678 0.0000200868 / 0.75)",
+   40
+  ],
+  [
+   "rgb(66, 32, 6)",
+   36
+  ],
+  [
+   "rgb(234, 179, 8)",
+   32
+  ],
+  [
+   "rgba(246, 243, 236, 0.45)",
+   28
+  ],
+  [
+   "rgb(107, 83, 56)",
+   28
+  ],
+  [
+   "rgb(21, 15, 38)",
+   26
+  ],
+  [
+   "rgb(123, 198, 206)",
+   26
+  ],
+  [
+   "rgb(253, 230, 138)",
+   26
+  ],
+  [
+   "rgb(250, 250, 249)",
+   25
+  ],
+  [
+   "rgba(255, 228, 176, 0.6)",
+   24
+  ],
+  [
+   "rgb(255, 214, 107)",
+   24
+  ],
+  [
+   "rgb(255, 204, 45)",
+   22
+  ],
+  [
+   "rgb(168, 162, 158)",
+   21
+  ],
+  [
+   "rgb(250, 200, 0)",
+   20
+  ],
+  [
+   "rgb(45, 212, 191)",
+   20
+  ],
+  [
+   "rgb(245, 235, 211)",
+   20
+  ],
+  [
+   "rgba(250, 250, 249, 0.25)",
+   20
+  ],
+  [
+   "GRAD linear-gradient(90deg, rgba(0, 0, 0, 0) 16%, rgba(242, 238, 230, 0.75) 16%, rgba(242, 238, 230, 0.75) 36%, rgba(0, 0, 0, 0) 36%, rgba(0, 0, 0, 0) 64%, rgba(242,",
+   18
+  ],
+  [
+   "rgb(27, 31, 57)",
+   18
+  ],
+  [
+   "rgb(238, 243, 241)",
+   17
+  ],
+  [
+   "rgba(12, 10, 9, 0.66)",
+   17
+  ],
+  [
+   "rgb(230, 237, 247)",
+   17
+  ]
+ ],
+ "fonts": [
+  "manrope, \"manrope Fallback\", system-ui, sans-serif",
+  "manrope, \"manrope Fallback\", noto, \"noto Fallback\", system-ui, sans-serif",
+  "manrope, \"manrope Fallback\", noto, system-ui, sans-serif"
+ ],
+ "links": [
+  "Skip to content -> https://worldstreetgold.com/#main",
+  "WorldStreet -> https://worldstreetgold.com/",
+  "Leaderboard -> https://worldstreetgold.com/leaderboard",
+  "Community (sign in to see it) -> https://worldstreetgold.com/community",
+  "About -> https://worldstreetgold.com/about",
+  "Legal -> https://worldstreetgold.com/legal",
+  "Sign in -> https://worldstreetgold.com/login",
+  "Open an account -> https://worldstreetgold.com/register",
+  " -> https://portal.worldstreetgold.com/",
+  "Explore WorldStreet -> https://worldstreetgold.com/#discover",
+  "Explore Prediction Market -> https://prediction.worldstreetgold.com/",
+  "Exit 1 WorldSpace Find your people -> https://social.worldstreetgold.com/",
+  "Exit 2 WorldMeet One link for every call -> https://meet.worldstreetgold.com/",
+  "Exit 3 Xstream Live battles you can back -> https://xtream.worldstreetgold.com/",
+  "Exit 4 Vsion Our films, watched together -> https://vision.worldstreetgold.com/",
+  "Exit 5 AI Studio Direct your first film -> https://movie.worldstreetgold.com/",
+  "Exit 6 Arcade Play for the streak -> https://arcade.worldstreetgold.com/",
+  "Exit 7 WorldStore Buy and sell, safely -> https://shop.worldstreetgold.com/",
+  "Exit 8 Worldwork Trades near you -> https://work.worldstreetgold.com/",
+  "Exit 9 Mastery Academy Eight schools, one path -> https://academy.worldstreetgold.com/",
+  "Exit 10 WorldHealth See a doctor, anywhere -> https://health.worldstreetgold.com/",
+  "Exit 11 E-Embassy Visas and flights, sorted -> https://embassy.worldstreetgold.com/",
+  "Exit 12 Forex The pairs that move the world -> https://portal.worldstreetgold.com/",
+  "Exit 13 Crypto Spot and perps, round the clock -> https://dashboard.worldstreetgold.com/",
+  "Exit 15 Prediction Market Call it before it happen -> https://prediction.worldstreetgold.com/",
+  "Open your wallet -> https://worldstreetgold.com/register",
+  "Not sure where to start? Ask Vivid AI “What can I  -> https://worldstreetgold.com/#vivid",
+  "Vivid points you to Wallet Tap Add money on your w -> https://worldstreetgold.com/welcome",
+  "Vivid points you to WorldHealth WorldHealth has do -> https://health.worldstreetgold.com/",
+  "Vivid points you to Forex The smallest move a curr -> https://portal.worldstreetgold.com/",
+  "Vivid points you to Crypto Pro I’ll watch the pric -> https://dashboard.worldstreetgold.com/",
+  "Open Vivid -> https://worldstreetgold.com/vivid",
+  "Get Vivid Pro -> https://worldstreetgold.com/register",
+  "Create your account -> https://worldstreetgold.com/register",
+  "Ask Vivid first -> https://worldstreetgold.com/vivid",
+  " -> https://www.tiktok.com/@worldstreetgold",
+  " -> https://x.com/WorldStreetGold",
+  " -> https://www.instagram.com/worldstreetgold/",
+  "WorldSpace -> https://social.worldstreetgold.com/",
+  "WorldMeet -> https://meet.worldstreetgold.com/",
+  "Xstream -> https://xtream.worldstreetgold.com/",
+  "Vsion -> https://vision.worldstreetgold.com/",
+  "AI Studio -> https://movie.worldstreetgold.com/",
+  "Arcade -> https://arcade.worldstreetgold.com/",
+  "WorldStore -> https://shop.worldstreetgold.com/",
+  "Worldwork -> https://work.worldstreetgold.com/",
+  "Mastery Academy -> https://academy.worldstreetgold.com/",
+  "WorldHealth -> https://health.worldstreetgold.com/",
+  "E-Embassy -> https://embassy.worldstreetgold.com/",
+  "Forex -> https://portal.worldstreetgold.com/",
+  "Crypto -> https://dashboard.worldstreetgold.com/",
+  "Prediction Market -> https://prediction.worldstreetgold.com/",
+  "Ask Vivid -> https://worldstreetgold.com/vivid",
+  "Discover -> https://worldstreetgold.com/#discover",
+  "Email support -> mailto:support@worldstreetgold.com",
+  "Contact -> https://worldstreetgold.com/contact",
+  "Financial risk disclosures -> https://worldstreetgold.com/legal#risk-disclaimer",
+  "Eligibility -> https://worldstreetgold.com/legal#account-opening",
+  "Regulatory information -> https://worldstreetgold.com/legal",
+  "Terms and conditions -> https://worldstreetgold.com/legal#terms-of-business",
+  "Privacy policy -> https://worldstreetgold.com/legal#privacy-policy",
+  "Cookie policy -> https://worldstreetgold.com/legal#cookie-policy",
+  "Create an account -> https://worldstreetgold.com/register"
+ ],
+ "imgs": [
+  [
+   "https://worldstreetgold.com/ws-landing/assets/logos/ws-logo-icon.svg",
+   82,
+   56,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-bank.webp",
+   1245,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-tall.webp",
+   1200,
+   582,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-tall.webp",
+   1200,
+   582,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-bank.webp",
+   1245,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-puff.webp",
+   728,
+   511,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/images/currencies/eu.svg",
+   200,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/images/currencies/us.svg",
+   200,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/images/currencies/us.svg",
+   200,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/images/currencies/ng.svg",
+   200,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-wisp.webp",
+   1171,
+   183,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-wisp.webp",
+   1171,
+   183,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-puff.webp",
+   728,
+   511,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-puff.webp",
+   728,
+   511,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-bank.webp",
+   1245,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-tall.webp",
+   1200,
+   582,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-tall.webp",
+   1200,
+   582,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-bank.webp",
+   1245,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-bank.webp",
+   1245,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/sky/cloud-puff.webp",
+   728,
+   511,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fpeople%2Ftolu.webp&w=256&q=75",
+   128,
+   128,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fpeople%2Fchidi.webp&w=256&q=75",
+   128,
+   128,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworldspace%2Fhelmet.webp&w=384&q=75",
+   259,
+   259,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/worldmeet/mark.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fpeople%2Ftolu.webp&w=256&q=75",
+   256,
+   256,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fpeople%2Fchidi.webp&w=256&q=75",
+   256,
+   256,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fdanfo.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fthird-mainland.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fmarket-women.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fbull-run.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fnight-shift.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fgold-season.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fthe-floor.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Flagos-after-dark.webp&w=640&q=75",
+   146,
+   262,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fdanfo.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fgold-season.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fthe-floor.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fbull-run.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fthird-mainland.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fmarket-women.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fnight-shift.webp&w=256&q=75",
+   187,
+   335,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Fowambe.webp&w=256&q=75",
+   230,
+   413,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Farcade%2Fcontroller.webp&w=384&q=75",
+   201,
+   201,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fimages%2Fxtream-live.webp&w=256&q=75",
+   187,
+   332,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fxtream%2Fkojo.webp&w=256&q=75",
+   187,
+   332,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/xtream/gifts/crown.webp",
+   112,
+   112,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/xtream/gifts/fire.webp",
+   112,
+   112,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/xtream/gifts/heart.webp",
+   112,
+   112,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/xtream/gifts/rocket.webp",
+   112,
+   112,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fvision%2Flagos-after-dark.webp&w=640&q=75",
+   359,
+   645,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fkunle.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fzainab.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Ffemi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fchidi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Famara.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fngozi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fefe.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fbisi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fmusa.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fkunle.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fzainab.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Ffemi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fchidi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Famara.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fngozi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fefe.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fbisi.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fai-movie%2Fcast%2Fmusa.webp&w=128&q=75",
+   115,
+   206,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Farcade%2Fcontroller.webp&w=384&q=75",
+   374,
+   374,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworldstore%2Ftote.webp&w=256&q=75",
+   144,
+   78,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Ftailor.webp&w=256&q=75",
+   144,
+   81,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Facademy%2Fsoftware-app-development.webp&w=256&q=75",
+   144,
+   90,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworldhealth%2Fconsultation.webp&w=640&q=75",
+   144,
+   61,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworldstore%2Fvase.webp&w=256&q=75",
+   201,
+   201,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworldstore%2Fperfume.webp&w=384&q=75",
+   216,
+   216,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Fbarber.webp&w=256&q=75",
+   201,
+   126,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Felectrician.webp&w=256&q=75",
+   201,
+   113,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Ftailor.webp&w=256&q=75",
+   201,
+   113,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Fwelder.webp&w=256&q=75",
+   201,
+   113,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Fmechanic.webp&w=256&q=75",
+   201,
+   113,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworkworld%2Fplumber.webp&w=256&q=75",
+   201,
+   113,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Facademy%2Fdigital-business-remote-careers.webp&w=828&q=75",
+   765,
+   478,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fworldhealth%2Fconsultation.webp&w=640&q=75",
+   432,
+   183,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/worldhealth/mark.svg",
+   256,
+   256,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fembassy%2Flisbon.webp&w=384&q=75",
+   345,
+   619,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/forex/jpy.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/forex/gbp.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/forex/eur.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/forex/usd.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/crypto/eth.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/crypto/bnb.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/crypto/btc.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/crypto/sol.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/crypto/xrp.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fsports%2Fplayer-adeyemi.webp&w=96&q=75",
+   96,
+   172,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fdashboard%2Fcountdown-pedestals.webp&w=256&q=75",
+   239,
+   134,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/_next/image?url=%2Fws-landing%2Fassets%2Fdashboard%2Fxstream.webp&w=256&q=75",
+   239,
+   149,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/logos/ws-logo-icon.svg",
+   82,
+   56,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/icons/tiktok.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/icons/x.svg",
+   150,
+   150,
+   ""
+  ],
+  [
+   "https://worldstreetgold.com/ws-landing/assets/icons/instagram.svg",
+   150,
+   150,
+   ""
+  ]
+ ],
+ "svgs": 209,
+ "res": [
+  "200 https://worldstreetgold.com/_next/static/media/GeistMono_Variable-s.p.41v1eixzgm5h6.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/InstrumentSerif_400_italic_latin-s.p.3j3877k49yy0l.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/InstrumentSerif_400_latin-s.p.1g73gv09-xcb6.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/InstrumentSans_latin-s.p.2874ccu1_u7jf.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Caveat_latin-s.p.3174gmb7yd72v.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Manrope_latin-s.p.3mbsihvb8fg7z.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Poppins_300_latin-s.p.1h18_wedhzk4h.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/NotoSans_currency.p.430vg1h1gjrj6.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/NotoSans_naira-s.p.2hr6_rey_pwo3.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Poppins_400_latin-s.p.43zbiuwnnoiok.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Poppins_500_latin-s.p.2o7m9ogm38dql.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Manrope_latin-s.p.1p_a2k8qd5zhp.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Poppins_600_latin-s.p.3o_v2fun1jzxk.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Poppins_700_latin-s.p.3bh2vc0w-r-ll.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/Poppins_800_latin-s.p.2mm3nq9i83l-m.woff2",
+  "200 https://worldstreetgold.com/_next/static/media/PublicSans_latin-s.p.33u8lzvd44aqk.woff2",
+  "200 https://worldstreetgold.com/ws-landing/assets/globe/black-marble-2016.jpg",
+  "200 https://worldstreetgold.com/ws-landing/assets/logos/ws-logo-icon.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/logos/worldstreet-phoenix-cap.png",
+  "200 https://worldstreetgold.com/ws-landing/assets/globe/blue-marble-day.jpg",
+  "200 https://worldstreetgold.com/ws-landing/assets/sky/cloud-wisp.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/sky/cloud-puff.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/sky/cloud-tall.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/sky/cloud-bank.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/worldmeet/mark.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/gifts/fire.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/gifts/heart.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/gifts/crown.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/gifts/rocket.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/ai-movie/mark.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/worldhealth/mark.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/forex/jpy.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/forex/gbp.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/forex/eur.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/forex/usd.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/crypto/eth.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/crypto/bnb.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/crypto/btc.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/crypto/sol.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/crypto/xrp.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/icons/tiktok.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/icons/x.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/icons/instagram.svg",
+  "200 https://worldstreetgold.com/ws-landing/assets/globe/clouds.jpg",
+  "200 https://worldstreetgold.com/ws-landing/assets/globe/water-mask.png",
+  "200 https://worldstreetgold.com/ws-landing/assets/images/xtream-live.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/kojo.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/gifts/clap.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/gifts/diamond.webp",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/kojo.mp4",
+  "200 https://worldstreetgold.com/ws-landing/assets/xtream/zara.mp4",
+  "200 https://worldstreetgold.com/ws-landing/images/currencies/us.svg",
+  "200 https://worldstreetgold.com/ws-landing/images/currencies/eu.svg",
+  "200 https://worldstreetgold.com/ws-landing/images/currencies/ng.svg"
+ ]
+}

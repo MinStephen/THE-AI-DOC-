@@ -1,0 +1,2 @@
+https://dashboard.worldstreetgold.com/
+chrome-error://chromewebdata/

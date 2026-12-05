@@ -1,0 +1,175 @@
+<title>WorldStreet Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a creative director's storyboard for a brand film, shown to the client
+   IDEA the page is WorldStreet itself: one gold road, every scene is an exit you pass
+   PICTURE three rendered 3D style frames from the film, phone-shaped, side by side
+   COLOUR WorldStreet night #0C0A09, cream ink #F6F3EC, logo gold #FFC21F, teal #7BC6CE, district tints
+   TYPE Manrope (the site's own face), 800 display + 500 text
+   LAYOUT laptop: title left, three frames right; road timeline below. Phone: title, frames in a swipe row, road */
+:root{color-scheme:dark;--bg:#0C0A09;--card:#16130f;--line:#2a241c;--ink:#F6F3EC;--mute:#b9b1a3;--gold:#FFC21F;--teal:#7BC6CE;--rose:#FF6B81;--violet:#B79CFF;--green:#5BE49B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;background:radial-gradient(70% 60% at 85% 10%,rgba(255,194,31,.16),transparent 70%),radial-gradient(50% 50% at 0% 100%,rgba(123,198,206,.12),transparent 70%)}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--mute)}
+.logo svg{width:44px;height:30px}
+h1{font-size:clamp(38px,5vw,58px);line-height:1.04;letter-spacing:-.025em;margin:18px 0 14px;font-weight:800}
+.gold{color:var(--gold)}
+.lede{font-size:18px;color:var(--mute);margin:0 0 22px;max-width:46ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.fact{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;white-space:nowrap}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.frames figure{margin:0}
+.frames img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;border:1px solid #3a3226;display:block}
+.frames figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 26px;max-width:70ch}
+.decide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.opt h3{margin:0 0 6px;font-size:19px}
+.opt p{margin:0 0 10px;color:var(--mute);font-size:15px}
+.opt ul{margin:0;padding-left:18px;font-size:15px}
+.opt li{margin:4px 0}
+.opt li b{color:var(--gold)}
+.road{position:relative;padding-left:58px}
+.road::before{content:"";position:absolute;left:18px;top:6px;bottom:6px;width:10px;border-radius:6px;background:#1d1913;border:1px solid #2f281e}
+.road::after{content:"";position:absolute;left:22px;top:12px;bottom:12px;width:2px;background:repeating-linear-gradient(var(--gold) 0 14px,transparent 14px 26px)}
+.district{position:relative;margin:34px 0 14px;font-weight:800;font-size:15px;color:var(--d,var(--gold))}
+.district::before{content:"";position:absolute;left:-46px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--d,var(--gold));box-shadow:0 0 0 5px var(--bg)}
+.scene{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin:0 0 14px}
+.scene::before{content:"";position:absolute;left:-38px;top:28px;width:28px;height:2px;background:var(--d,var(--gold))}
+.when{font-weight:800;font-size:22px;white-space:nowrap}
+.when small{display:block;font-weight:600;font-size:13px;color:var(--mute);margin-top:2px;white-space:normal}
+.scene h3{margin:0 0 8px;font-size:20px;letter-spacing:-.01em}
+.vo{margin:0 0 12px;font-size:17px;border-left:3px solid var(--d,var(--gold));padding-left:12px}
+.rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;font-size:14.5px;color:var(--mute)}
+.rows b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+.thumb{display:block;width:100%;max-width:150px;aspect-ratio:9/16;object-fit:cover;border-radius:14px;margin-top:12px;border:1px solid #3a3226}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.notes .opt ul{color:var(--mute)}
+a{color:var(--teal)}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:900px){.top{grid-template-columns:1fr}.decide,.notes{grid-template-columns:1fr}}
+@media(max-width:700px){.scene{grid-template-columns:1fr;gap:8px}.rows{grid-template-columns:1fr}.thumb{max-width:120px}.frames{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.frames figure{flex:0 0 62%;scroll-snap-align:start}.road{padding-left:46px}.road::before{left:12px}.road::after{left:16px}.district::before{left:-40px}.scene::before{left:-32px;width:24px}}
+</style>
+
+<section class="band top"><div class="wrap" style="display:contents">
+  <div>
+    <div class="logo"><svg viewBox="0 0 82 56" aria-hidden="true"><path d="M40.9 25.2 27.6 49 4 7h26.7z" fill="#FFC21F"/><path d="M77.9 7 54.3 49 40.9 25.2 51.2 7z" fill="#FFC21F"/></svg>WorldStreet · brand film storyboard</div>
+    <h1>The world, on <span class="gold">one street.</span></h1>
+    <p class="lede">A 90-second 3D brand film. Vivid, WorldStreet’s AI, is our Pixar-style guide: he drives us down one gold road past all 15 platforms, every exit pays into one wallet, and the road wraps around the globe at the end. Glass tiles, gradient-mesh light and pop-up motion throughout.</p>
+    <div class="facts"><span class="fact">90 s master · 9:16</span><span class="fact">+ 16:9 and 30 s / 15 s cuts</span><span class="fact">Voiceover + kinetic text</span><span class="fact">Licensed music, synced SFX</span></div>
+  </div>
+  <div class="frames">
+    <figure><img src="style1.jpg" alt="Style frame: gold WorldStreet W in 3D with 15 glass platform tiles orbiting it on a gradient-mesh background"><figcaption>Scene 3 · Every platform, one account</figcaption></figure>
+    <figure><img src="style2.jpg" alt="Style frame: Vivid the robot guide floating down a dark road lined with glass exit signs"><figcaption>Scene 4 · Vivid drives the street</figcaption></figure>
+    <figure><img src="style3.jpg" alt="Style frame: glass universal wallet card with gold currency coins popping around it"><figcaption>Scene 8 · One wallet, every currency</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Before I build: four decisions</h2>
+  <p class="sub">Everything in the frames above is built in code and costs nothing. Two parts need a paid tool, because both accounts are empty right now (invideo: 0 credits; ElevenLabs: 27 characters left until about 24 December).</p>
+  <div class="decide">
+    <div class="opt"><h3>1. The voiceover</h3><p>About 215 words.</p><ul>
+      <li><b>Recommended:</b> ElevenLabs Starter (about $5/month). Best voices, and it includes a commercial licence, which the free plan does not.</li>
+      <li>Free option: let me install Kokoro, an open-source voice that is licensed for commercial use. An earlier install was blocked by a safety check, so I need your OK first.</li>
+      <li>No voice: the story runs on kinetic text and music alone.</li></ul></div>
+    <div class="opt"><h3>2. Pixar-style characters</h3><p>The film already has a character: Vivid, built in 3D code (frame 2).</p><ul>
+      <li><b>Recommended:</b> keep it all code-built 3D. That gives crisp glass and logo work at no cost.</li>
+      <li>Upgrade: add 2–3 film-quality CGI shots of people (the cold open and the doctor call) using AI video. That needs invideo credits, on its cheapest paid plan.</li></ul></div>
+    <div class="opt"><h3>3. Length</h3><ul>
+      <li><b>Recommended:</b> a 90 s hero film. 15 platforms + wallet + Vivid at a readable pace needs about 90 s; 60 s would mean 2 s per platform.</li>
+      <li>Plus a 30 s and a 15 s cut for paid ads, taken from the same build.</li></ul></div>
+    <div class="opt"><h3>4. Formats</h3><ul>
+      <li><b>Recommended:</b> 9:16 for Reels, TikTok and Status, and 16:9 for X, YouTube and the website, from one build.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The storyboard</h2>
+  <p class="sub">Times are for the 90 s master. Every cut lands on the music’s beat; every pop has its own sound.</p>
+  <div class="road">
+
+    <div class="district" style="--d:var(--rose)">The problem</div>
+    <article class="scene" style="--d:var(--rose)"><div class="when">0:00–0:07<small>Cold open</small></div><div>
+      <h3>One life, fifteen apps</h3>
+      <p class="vo">“One life. Fifteen apps. Chat here, pay there, trade somewhere else.”</p>
+      <div class="rows"><div><b>Picture</b>A glossy 3D phone, Pixar-style, sweats under 15 bouncing glass app icons; notification bubbles stack and burst.</div><div><b>Motion</b>Icons jostle and bump with squash and stretch; the camera shakes slightly; the screen cracks into gold light.</div><div><b>Sound</b>Pings stacking faster and faster, a buzz, then a glass crack.</div></div></div></article>
+
+    <article class="scene" style="--d:var(--gold)"><div class="when">0:07–0:13<small>Title</small></div><div>
+      <h3>Welcome to the new economy</h3>
+      <p class="vo">“What if the whole world lived on one street?”</p>
+      <div class="rows"><div><b>Picture</b>All the icons get sucked into the gold W; WorldStreet’s night globe ignites with gold city lights.</div><div><b>On screen</b>“Welcome to the new economy.”</div><div><b>Sound</b>Reverse swell, sub drop, then the music kicks in.</div></div></div></article>
+
+    <article class="scene" style="--d:var(--gold)"><div class="when">0:13–0:20<small>Meet Vivid</small></div><div>
+      <h3>Every platform. One account.</h3>
+      <p class="vo">“This is WorldStreet. One account, fifteen platforms, and Vivid, your AI, to show you around.”</p>
+      <div class="rows"><div><b>Picture</b>15 glass tiles orbit the W (frame 1). Vivid pops out of the gold light, halo spinning, and waves.</div><div><b>On screen</b>“Every platform. One account.”</div><div><b>Sound</b>A glass pop for each tile, plus Vivid’s little chirp.</div></div><img class="thumb" src="style1.jpg" alt=""></div></article>
+
+    <div class="district" style="--d:var(--teal)">Connect Ave · exits 1–2</div>
+    <article class="scene" style="--d:var(--teal)"><div class="when">0:20–0:27<small>On the street</small></div><div>
+      <h3>Nobody’s far away</h3>
+      <p class="vo">“On Connect Avenue: find your people on WorldSpace, and call up to a thousand of them, free, on WorldMeet.”</p>
+      <div class="rows"><div><b>Picture</b>Vivid speeds down the gold road (frame 2); glass exit signs flip up. A call grid connects Lagos, London, Toronto and Nairobi.</div><div><b>On screen</b>WorldSpace · WorldMeet · “1,000 people. Free. No time limit.”</div><div><b>Sound</b>Road whoosh, sign flips, a call-connect chime.</div></div><img class="thumb" src="style2.jpg" alt=""></div></article>
+
+    <div class="district" style="--d:var(--violet)">Entertainment Blvd · exits 3–6</div>
+    <article class="scene" style="--d:var(--violet)"><div class="when">0:27–0:37<small>4 beats</small></div><div>
+      <h3>Something good is always on</h3>
+      <p class="vo">“Entertainment Boulevard: go live and get backed on Xstream, watch films together on Vsion, direct your first film in AI Studio, and play for the streak in Arcade.”</p>
+      <div class="rows"><div><b>Picture</b>A live-battle card with gifts flying in, a wall of film posters, a 3D clapperboard snapping, a streak counter ticking up.</div><div><b>On screen</b>“Go live. Get backed. Get paid.” · “Watch together” · “Direct your first film” · “Play for the streak”</div><div><b>Sound</b>Crowd cheer, projector click, clapper snap, arcade blip.</div></div></div></article>
+
+    <div class="district" style="--d:var(--green)">Lifestyle St · exits 7–11</div>
+    <article class="scene" style="--d:var(--green)"><div class="when">0:37–0:50<small>5 beats</small></div><div>
+      <h3>Life, handled</h3>
+      <p class="vo">“Lifestyle Street: buy and sell safely on WorldStore, find trusted hands nearby on Worldwork, learn at Mastery Academy, see a doctor anywhere on WorldHealth, and get your visa and flights sorted on E-Embassy.”</p>
+      <div class="rows"><div><b>Picture</b>A parcel with a “payment held until it arrives” badge, a map pin “2 km away”, a graduation cap, a doctor video call, a passport stamped “Visa approved”.</div><div><b>On screen</b>Each platform’s own one-line promise, in glass tags.</div><div><b>Sound</b>Box thud, map ping, page flip, call ring, stamp.</div></div></div></article>
+
+    <div class="district" style="--d:var(--gold)">Markets Row · exits 12–15</div>
+    <article class="scene" style="--d:var(--gold)"><div class="when">0:50–1:01<small>4 beats</small></div><div>
+      <h3>Put your money to work</h3>
+      <p class="vo">“Markets Row: trade the pairs that move the world, crypto around the clock, and call what happens next on Prediction Market.”</p>
+      <div class="rows"><div><b>Picture</b>A glass ticker tape (EUR/USD, BTC, ETH), candles rising like towers, and a prediction card showing 58% yes. WorldSports is tagged “coming soon”.</div><div><b>On screen</b>Forex · Crypto · WorldSports (soon) · Prediction Market</div><div><b>Sound</b>Ticker clicks and a rising synth.</div></div></div></article>
+
+    <div class="district" style="--d:var(--gold)">End of the street</div>
+    <article class="scene" style="--d:var(--gold)"><div class="when">1:01–1:11<small>Universal wallet</small></div><div>
+      <h3>One wallet. Every currency.</h3>
+      <p class="vo">“And every exit pays into one wallet. Dollars, pounds, euros, naira, cedis. Hold, send, convert.”</p>
+      <div class="rows"><div><b>Picture</b>The road ends at a glass wallet (frame 3). Coins fly in from the exits: +$180 from Xstream, +$250 from Worldwork, +$34.48 from a prediction. WorldStreet Kash spins in last.</div><div><b>On screen</b>“One wallet. Every currency.”</div><div><b>Sound</b>A coin clink on each arrival, then a cash-register sting.</div></div><img class="thumb" src="style3.jpg" alt=""></div></article>
+
+    <article class="scene" style="--d:var(--teal)"><div class="when">1:11–1:20<small>Ask Vivid</small></div><div>
+      <h3>You don’t have to remember every platform</h3>
+      <p class="vo">“Lost? Just ask Vivid. It knows every platform.”</p>
+      <div class="rows"><div><b>Picture</b>Vivid’s chat bubbles: “I need to see a doctor today” points to WorldHealth; “Tell me if Bitcoin drops below $60,000” gets “Alert set” (Pro).</div><div><b>On screen</b>The questions type out; the answers pop in as glass cards.</div><div><b>Sound</b>Typing ticks and a soft AI chime.</div></div></div></article>
+
+    <article class="scene" style="--d:var(--gold)"><div class="when">1:20–1:31<small>Climax + end card</small></div><div>
+      <h3>From here to everywhere</h3>
+      <p class="vo">“No more switching apps. The world, on one street. WorldStreet. From here to everywhere.”</p>
+      <div class="rows"><div><b>Picture</b>The camera rises: the street curls into a gold ring around the globe, the 15 tiles orbit the W, and Vivid salutes.</div><div><b>On screen</b>WorldStreet · “From here to everywhere.” · worldstreetgold.com · @WorldStreetGold · “18+. Trading and predictions involve risk.”</div><div><b>Sound</b>Full music peak, then a single bell on the logo.</div></div></div></article>
+
+    <article class="scene"><div class="when">1:31–1:34<small>Credit</small></div><div>
+      <h3>Stephen Wisdom · Full Stack Digital Creative</h3>
+      <div class="rows"><div><b>Picture</b>Your photo card in a gold ring, as on all your films.</div></div></div></article>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What I used, and what I left out</h2>
+  <div class="notes">
+    <div class="opt"><h3>Taken from worldstreetgold.com</h3><ul>
+      <li>The street idea itself: 4 districts, 15 exits, the wallet at the end of the road.</li>
+      <li>Each platform’s own line: “Find your people”, “Live battles you can back”, “See a doctor, anywhere”, “Call it before it happens”…</li>
+      <li>WorldMeet: up to 1,000 people, free, no time limit. Wallet: dollars, pounds, euros, naira, cedis. Vivid Free vs Pro.</li>
+      <li>Brand: the gold W (#FFC21F), the near-black night, the cream type, Manrope, and the gold-lit globe.</li></ul></div>
+    <div class="opt"><h3>Left out on purpose</h3><ul>
+      <li>“2M+ traders”, “Regulated &amp; Secure”, “AI-powered signals” and “copy trading” appear in their X bio but nowhere on the site, so they are not used.</li>
+      <li>No returns or profit promises, and a risk line on the end card, because forex, crypto and predictions are regulated, high-risk products.</li>
+      <li>Worth asking them for their licence details before you promote the trading side: a broker review notes limited licensing transparency, and ScamAdviser’s automated score for the domain is low.</li></ul></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">Sources: <a href="https://www.worldstreetgold.com/">worldstreetgold.com</a> (home, About, Legal and every platform site) · X <a href="https://x.com/WorldStreetGold">@WorldStreetGold</a> (68 followers) · TikTok @worldstreetgold (562 followers) · <a href="https://brokertribunal.com/en/brokers/worldstreet">Broker Tribunal</a> · <a href="https://www.scamadviser.com/check-website/worldstreetgold.com">ScamAdviser</a>. Storyboard by Stephen Wisdom, December 2026.</div></footer>

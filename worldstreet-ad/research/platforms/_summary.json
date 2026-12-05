@@ -1,0 +1,16 @@
+[
+ [
+  "https://xtream.worldstreetgold.com/",
+  "ERR page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://xtream.worldstreetgold.c",
+  "chrome-error://chromewebdata/",
+  "",
+  0
+ ],
+ [
+  "https://dashboard.worldstreetgold.com/",
+  "ERR page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://dashboard.worldstreetgol",
+  "chrome-error://chromewebdata/",
+  "",
+  0
+ ]
+]
