@@ -9,5 +9,5 @@
 
 ## Stephen Wisdom personal brand intro
 
-`stephen-wisdom/stephen-wisdom-intro.mp4`: 19s, 1920×1080, 30fps. It is built from the Stephen Wisdom portfolio site, using its noir/ivory/gold-foil palette, the Instrument Serif/Sans fonts, the SW lock-and-key gate, the hero line, the services list and the concept-commercial posters in `stephen-wisdom/assets/`.
+`stephen-wisdom/stephen-wisdom-intro.mp4`: 20s, 1920×1080, 30fps. It is built from the Stephen Wisdom portfolio site, using its noir/ivory/gold-foil palette, the Instrument Serif/Sans fonts, the SW lock-and-key gate, the hero line, the services list and the concept-commercial posters in `stephen-wisdom/assets/`. It closes on the house creator credit card from the Swap with Bread ad (photo in purple ring, STEPHEN WISDOM, Full Stack Digital Creative, fade to black).
 Render: `cd video/stephen-wisdom && node audio.js sw.wav && SCENE=scene.html node ../render.js <framesDir> 30`, then encode with ffmpeg as above.

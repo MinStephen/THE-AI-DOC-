@@ -1,6 +1,6 @@
 // Original score + sound design for scene.html (19s). Usage: node audio.js out.wav
 const fs = require('fs');
-const SR = 44100, DUR = 19, N = SR * DUR;
+const SR = 44100, DUR = 20, N = SR * DUR;
 const L = new Float32Array(N), R = new Float32Array(N);
 let seed = 11; const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647 * 2 - 1;
 const add = (i, l, r = l) => { if (i >= 0 && i < N) { L[i] += l; R[i] += r; } };
@@ -80,9 +80,11 @@ whoosh(11.5, 11.9, 0.18);
 for (let i = 0; i < 4; i++) thump(12.05 + i * 0.16, 0.3);
 whoosh(14.0, 14.5, 0.3);
 thump(14.7, 0.3); thump(14.88, 0.35);
-whoosh(16.2, 16.6, 0.3);
-kick(16.6, 1.0); keys(16.6, [62, 69, 72, 76, 81], 0.08, 2.6); pad(16.6, 19, [38, 50, 57, 64, 69], 0.045, 0.05, 1.6);
-metal(16.75, 1760, 0.05, 1.6);
+whoosh(16.2, 16.6, 0.42, true);
+kick(16.6, 1.0); keys(16.6, [62, 69, 72, 76, 81], 0.08, 2.6); pad(16.6, 20, [38, 50, 57, 64, 69], 0.045, 0.05, 2.0);
+// creator credit card: deep whoosh in, two-bell chime as the name rises (as in the Swap with Bread ad)
+function bell(t, m, g, d) { const s = Math.floor(t * SR), f = hz(m); for (let i = 0; i < SR * d; i++) { const tt = i / SR; const e = Math.exp(-tt * 2.4) * Math.min(1, tt * 500); const v = (Math.sin(2 * Math.PI * f * tt) + 0.3 * Math.sin(2 * Math.PI * f * 2.76 * tt) * Math.exp(-tt * 5)) * e * g; add(s + i, v * 0.95, v * 1.05); } }
+bell(16.6 + 8 / 30 * 1.4, 76, 0.11, 2.4); bell(16.6 + 8 / 30 * 1.4, 83, 0.07, 2.4);
 
 // master
 let peak = 0; const fl = 0;

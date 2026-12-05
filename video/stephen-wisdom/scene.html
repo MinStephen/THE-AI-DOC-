@@ -99,6 +99,20 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--noir)}
 #epill span{border:1px solid rgba(232,204,138,.32);border-radius:999px;padding:18px 34px;font-size:23px;color:var(--noir-t)}
 #epill i{display:inline-block;width:11px;height:11px;border-radius:50%;background:#5FD08A;margin-right:12px;vertical-align:1px}
 
+
+/* S7 creator credit card (house placard, as in the Swap with Bread ad) */
+#S7{background:#0B0716;overflow:hidden}
+#cgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(115,54,255,.1) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(115,54,255,.1) 1.5px,transparent 1.5px);background-size:54px 54px;background-position:-6px 4px}
+.cglow{position:absolute;border-radius:50%}
+#crings{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#cph{position:absolute;left:764px;top:204px;width:392px;height:392px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px rgba(255,255,255,.95),0 30px 90px rgba(115,54,255,.5);background:#fff}
+#cph img{width:100%;height:100%;object-fit:cover}
+#cname{position:absolute;left:0;top:690px;width:1920px;display:flex;justify-content:center}
+#cname div{overflow:hidden;height:100px}
+#cname span{display:block;font-family:"Inter Display",Inter,sans-serif;font-weight:700;font-size:88px;line-height:100px;color:#FBFBFB;letter-spacing:.06em;white-space:pre}
+#crule{position:absolute;left:810px;top:812px;width:300px;height:4px;background:#7336FF}
+#crole{position:absolute;left:0;top:845px;width:1920px;text-align:center;font-family:Inter,sans-serif;font-weight:500;font-size:40px;letter-spacing:.16em;color:#CFC6E6}
+#cblack{position:absolute;inset:0;background:#000;opacity:0}
 #grain{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;mix-blend-mode:overlay;opacity:.16}
 #fade{position:absolute;inset:0;background:#000;opacity:0}
 </style>
@@ -193,6 +207,23 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--noir)}
   </div>
 </div>
 
+<!-- S7: creator credit card -->
+<div class="scene" id="S7">
+  <div id="cgrid"></div>
+  <div class="cglow" style="left:400px;top:-160px;width:1120px;height:1120px;background:radial-gradient(circle,rgba(115,54,255,.45) 0%,rgba(115,54,255,0) 70%)"></div>
+  <div class="cglow" style="left:660px;top:100px;width:600px;height:600px;background:radial-gradient(circle,rgba(34,227,216,.12) 0%,rgba(34,227,216,0) 70%)"></div>
+  <svg id="crings" viewBox="0 0 1920 1080">
+    <circle class="cr" cx="960" cy="400" r="222" fill="none" stroke="#7336FF" stroke-width="5" transform="rotate(-90 960 400)"/>
+    <circle class="cr" cx="960" cy="400" r="256" fill="none" stroke="rgba(251,251,251,.25)" stroke-width="1.2" transform="rotate(-90 960 400)"/>
+    <circle class="cr" cx="960" cy="400" r="310" fill="none" stroke="rgba(251,251,251,.25)" stroke-width="1.2" transform="rotate(-90 960 400)"/>
+  </svg>
+  <div id="cph"><img src="assets/stephen.webp"></div>
+  <div id="cname"></div>
+  <div id="crule"></div>
+  <div id="crole">FULL STACK DIGITAL CREATIVE</div>
+  <div id="cblack"></div>
+</div>
+
 <div class="abs" id="iris"></div>
 <svg class="abs" id="cursor" viewBox="0 0 24 24"><path d="M3 2 L3 19 L7.6 14.8 L10.6 21.4 L13.4 20.2 L10.4 13.7 L16.6 13.6 Z" fill="#fff" stroke="#0B0A08" stroke-width="1.2" stroke-linejoin="round"/></svg>
 <canvas id="grain" width="640" height="360"></canvas>
@@ -210,9 +241,9 @@ const lerp=(a,b,x)=>a+(b-a)*x;
 const vis=(id,on)=>{$(id).style.visibility=on?'visible':'hidden'};
 const tf=(el,s)=>{el.style.transform=s};
 
-window.DURATION=19;
+window.DURATION=20;
 // scene windows
-const W={S1:[0,2.45],S2:[1.95,6.35],S3:[6.05,8.75],S4:[8.45,12.0],S5:[11.7,14.75],S6:[14.35,19]};
+const W={S1:[0,2.45],S2:[1.95,6.35],S3:[6.05,8.75],S4:[8.45,12.0],S5:[11.7,14.75],S6:[14.35,16.62],S7:[16.6,20]};
 
 // ---- builds
 const RING=2*Math.PI*224;$('ringc').style.strokeDasharray=RING;
@@ -233,6 +264,8 @@ const ICONS=[ // stroke icons, drawn in gold
 ];
 const POS=['chowdeck','ibomair','item7go','swapwithbread'],CAP=['Chowdeck','Ibom Air','Item7Go','Swap with Bread'];
 $('cards').innerHTML=POS.map((p,i)=>`<div class="card"><img src="assets/${p}.jpg"></div><div class="cap mono">${CAP[i]}</div>`).join('');
+$('cname').innerHTML='STEPHEN WISDOM'.split('').map(c=>`<div><span>${c}</span></div>`).join('');
+const cLet=[...document.querySelectorAll('#cname span')],cRings=[...document.querySelectorAll('.cr')].map(c=>{const L=2*Math.PI*c.r.baseVal.value;c.style.strokeDasharray=L;return [c,L]});
 const cards=[...document.querySelectorAll('.card')],caps=[...document.querySelectorAll('.cap')];
 // grain (deterministic)
 const gc=$('grain').getContext('2d'),gimg=gc.createImageData(640,360);
@@ -241,7 +274,7 @@ function grain(f){let s=(f*9301+49297)%233280||1;const d=gimg.data;for(let i=0;i
 function maskIn(span,t,a,dur=.55,dir=1){const p=eo(seg(t,a,a+dur));tf(span,`translateY(${(1-p)*105*dir}%)`);return p}
 
 window.render=function(t){
-  grain(Math.floor(t*24));
+  grain(Math.floor(t*24));$('grain').style.opacity=t>=16.6?0:'';
   for(const k in W)vis(k,t>=W[k][0]&&t<W[k][1]);
 
   /* ---------- S1 gate ---------- */
@@ -357,7 +390,15 @@ window.render=function(t){
    [['ename',.45],['erole',.6],['epill',.75]].forEach(([id,o])=>{const p=eo(seg(t,e+o,e+o+.45));$(id).style.opacity=p;tf($(id),`translateY(${(1-p)*26}px)`);});
    document.querySelector('#ename .foil-n').style.backgroundPosition=`${lerp(100,0,eio(seg(t,e+.5,e+2)))}% 0`;
   }
-  $('fade').style.opacity=seg(t,18.45,19);
+  /* ---------- S7 creator credit card ---------- */
+  {const a=16.6, f=(t-a)*30/1.4; const io=(x,p,q)=>cl((x-p)/(q-p));
+   const ring=eio(io(f,0,14));cRings.forEach(([c,L])=>{c.style.strokeDashoffset=L*(1-ring)});
+   const ph=eback(io(f,2,20));$('cph').style.opacity=io(f,2,7);tf($('cph'),`scale(${0.82+0.18*ph})`);
+   cLet.forEach((e,i)=>{const at=8+i*0.9;const sp=eback(io(f,at,at+9));tf(e,`translateY(${f<at?110:(1-sp)*100}px)`)});
+   tf($('crule'),`scaleX(${io(f,16,26)})`);
+   const r=io(f,20,28);$('crole').style.opacity=r;tf($('crole'),`translateY(${(1-r)*20}px)`);
+   $('cblack').style.opacity=Math.pow(seg(t,19.55,20),2);
+  }
 };
 document.fonts.ready.then(()=>{fitSlot();window.render(0);});
 </script>
