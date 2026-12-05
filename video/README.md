@@ -6,3 +6,8 @@
 - `audio.js`: synthesizes an original soundtrack synced to the cuts (`node audio.js soundtrack.wav`).
 - `render.js`: screenshots each frame with Playwright (`node render.js <framesDir> 30`).
 - Encode: `ffmpeg -framerate 30 -i frames/f%04d.png -i soundtrack.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -shortest aidoc-intro.mp4`
+
+## Stephen Wisdom personal brand intro
+
+`stephen-wisdom/stephen-wisdom-intro.mp4`: 16s, 1920×1080, white and gold, built from @SteveFrosh60708's profile.
+Render: `cd video/stephen-wisdom && node audio.js sw.wav && SCENE=scene.html node ../render.js <framesDir> 30`, then encode with ffmpeg as above.

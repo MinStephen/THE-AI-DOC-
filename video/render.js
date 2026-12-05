@@ -6,7 +6,7 @@ const path = require('path');
   const only = process.argv[4] ? process.argv[4].split(',').map(Number) : null;
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
-  await p.goto('file://' + path.join(__dirname, 'scene.html'));
+  await p.goto('file://' + path.resolve(process.env.SCENE || path.join(__dirname, 'scene.html')));
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(300);
   const dur = await p.evaluate(() => window.DURATION);
