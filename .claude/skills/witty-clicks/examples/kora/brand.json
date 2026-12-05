@@ -1,0 +1,19 @@
+{
+  "name": "Kora Springs",
+  "tagline": "Water from the source",
+  "industry": "Natural spring water",
+  "about": "Bottled at the foot of the hills, straight from a protected mountain spring. Nothing added, nothing taken away.",
+  "website": "korasprings.com",
+  "email": "hello@korasprings.com",
+  "handle": "@korasprings",
+  "mark": "mark.svg",
+  "lockup": "horizontal",
+  "wordmark": { "text": "kora", "case": "lower", "letterSpacing": "0.01em" },
+  "colors": { "primary": "#0F5A66", "secondary": "#BFE3DA", "accent": "#F2A541", "dark": "#0C2026", "light": "#F4F1EA" },
+  "colorNames": { "primary": "Spring Teal", "secondary": "Mist", "accent": "Sunrise", "dark": "Deep Pool", "light": "Limestone" },
+  "fonts": { "display": "Outfit:700", "body": "Inter:400" },
+  "story": "Kora means source. The mark is a single drop of water, and the mountain it came from lives inside it, cut out in negative space. Read it once and you see water; look again and you see where it was born.",
+  "flyer": { "kicker": "Now in stores", "headline": "Taste the mountain.", "body": "Spring water bottled at the source, in 500 ml, 750 ml and 1.5 L. Find us at your nearest supermarket.", "cta": "korasprings.com", "details": ["500 ml", "750 ml", "1.5 L"] },
+  "poster": { "headline": "Straight from the source.", "sub": "korasprings.com" },
+  "card": { "person": "Amara Obi", "role": "Founder", "phone": "+234 800 000 0000", "email": "amara@korasprings.com" }
+}

@@ -1,0 +1,10 @@
+{ "name": "Fade Lab", "tagline": "Precision cuts, every time", "industry": "Barbershop · Abuja",
+  "about": "A barbershop that treats every fade like an experiment done right.",
+  "website": "fadelab.ng", "handle": "@fadelab.abj", "mark": "mark.svg", "lockup": "stacked",
+  "wordmark": {"text": "Fade Lab", "case": "upper", "letterSpacing": "0.08em"},
+  "colors": {"primary": "#2B2FD9", "secondary": "#E9E6DF", "accent": "#FF5A36", "dark": "#0E0F14", "light": "#F5F3EE"},
+  "fonts": {"display": "Space Grotesk:700", "body": "Inter:400"},
+  "story": "Fade Lab treats every cut like an experiment done right. The mark is a lab flask, and its liquid lines fade out towards the top, like a clean skin fade.",
+  "flyer": {"kicker": "Grand opening", "headline": "Your fade, perfected.", "body": "Walk in or book ahead. Free beard line-up for the first 50 clients this Saturday.", "cta": "Book at fadelab.ng", "details": ["Sat 12 Dec", "Wuse 2, Abuja", "10am – 8pm"]},
+  "poster": {"headline": "Cut with precision.", "sub": "fadelab.ng"},
+  "card": {"person": "Tunde Bello", "role": "Head barber", "phone": "+234 900 000 0000", "email": "book@fadelab.ng"} }
