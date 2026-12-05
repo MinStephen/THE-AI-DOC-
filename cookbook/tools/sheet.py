@@ -9,7 +9,9 @@ for k in keys:
     data = json.load(open(os.path.join(ov, k + '.json')))
     tiles = []
     for i, x in enumerate(data):
-        fn = os.path.join(ov, k, f'ov_{i:02d}.jpg')
+        fn = next((f for f in (os.path.join(ov, k, f'{p}_{i:02d}.jpg') for p in ('ov', 'cm')) if os.path.exists(f)), '')
+        if not fn:
+            continue
         t = Image.new('RGB', (cell, cell + 26), 'white')
         if os.path.exists(fn):
             try:
