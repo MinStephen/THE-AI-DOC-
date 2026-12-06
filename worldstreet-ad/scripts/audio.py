@@ -11,7 +11,10 @@ import numpy as np
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')); R = lambda *p: os.path.join(ROOT, *p)
 REPO = os.path.dirname(ROOT)
 TL = json.load(open(R('src/timeline.json'))); SEG = json.load(open(R('src/vo_segments.json')))
-SR = 48000; DUR = TL['dur']; N = int(SR * DUR)
+# CLIENT=1 builds the client cut: it ends on the end card (no creator credit) and fades out
+CLIENT = bool(os.environ.get('CLIENT'))
+SR = 48000; DUR = TL['scenes']['credit'][0] if CLIENT else TL['dur']; N = int(SR * DUR)
+OUT = 'public/audio/mix_client.wav' if CLIENT else 'public/audio/mix.wav'
 VO = TL['vo']; SC = TL['scenes']
 S = lambda k, i: VO[k] + SEG[k][i][0]
 E = lambda k, i: VO[k] + SEG[k][i][1]
@@ -63,7 +66,7 @@ for j, (f0, a, b) in enumerate(TL['music']['edits']):
     if j: seg[:k] *= w[:, None]
     if j < len(TL['music']['edits']) - 1: seg[-k:] *= w[::-1][:, None]
     place(music, seg, f0 - XF / 2)
-music *= env([(0, 0), (0.25, 1), (DUR - 0.5, 1), (DUR, 0)])[:, None]
+music *= env([(0, 0), (0.25, 1), (DUR - (1.0 if CLIENT else 0.5), 1), (DUR, 0)])[:, None]
 
 # ------------------------------------------------------------------ voiceover: placed by the table, gently levelled
 vo = np.zeros((N, 2))
@@ -193,7 +196,7 @@ for j in range(6): bub(a + 0.2 + j * 0.07, j, 0.14)
 for tt in (S('L07', 0) + 0.3, S('L07', 1), S('L07', 2)): rec('click2', tt, 0.35); ping(tt + 0.01, 0.04, 2093)
 a = CARD[2][0]  # Xstream: live crowd, gift backing
 rec('cheer', a + 0.15, 0.22, start=0.0, dur=1.7, f_out=0.6); rec('click2', a + 0.2, 0.3); rec('coin', a + 0.9, 0.4); ping(a + 0.92, 0.05, 2637)
-a = CARD[3][0]  # Vsion: posters
+a = CARD[3][0]  # Vision: posters
 for j in range(3): rec('plop', a + 0.15 + j * 0.08, 0.15, ratio=0.9 + j * 0.08)
 a = CARD[4][0]  # AI Studio: the prompt types, three shots land
 for j in range(14): rec('type_key', a + 0.32 + j * 0.075, 0.07, ratio=1 + 0.1 * np.sin(j * 1.7))
@@ -259,10 +262,11 @@ thud(end0, 0.45, 150, 36, 1.0); bell(end0 + 0.02, 0.14, 1318.5); rec('whoosh_dee
 rec('chime', S('L20', 1) + 0.55, 0.3)  # the URL button lands
 # ---- credit (house style: soft whoosh, ring draws, bell)
 cr = SC['credit'][0]
-rec('whoosh_deep', cr - 0.05, 0.3, peak=True); riser(cr, 0.5, 0.06, 2000, 9000); bell(cr + 0.55, 0.12, 1046.5)
+if not CLIENT: rec('whoosh_deep', cr - 0.05, 0.3, peak=True); riser(cr, 0.5, 0.06, 2000, 9000); bell(cr + 0.55, 0.12, 1046.5)
 
 # ================================================================== mix
 mix = music * 0.62 + vo * 1.0 + fx * 0.85
+if CLIENT: mix *= env([(0, 1), (DUR - 1.0, 1), (DUR, 0)])[:, None]
 if os.environ.get('STEMS'):
     for nm, x in (('music', music * 0.62), ('vo', vo), ('fx', fx * 0.85)): np.save(R(f'out/stem_{nm}.npy'), x[::4].astype(np.float32))
 pk = np.abs(mix).max(); mix = np.tanh(mix / pk * 1.15) * 0.9
@@ -275,5 +279,5 @@ m = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
 os.makedirs(R('public/audio'), exist_ok=True)
 af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
       f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.83:level=false,aresample=48000")
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', R('out/mix_raw.wav'), '-af', af, '-t', str(DUR), '-ar', '48000', '-c:a', 'pcm_s16le', R('public/audio/mix.wav')], check=True)
-print('measured', m['input_i'], 'LUFS ->', R('public/audio/mix.wav'))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', R('out/mix_raw.wav'), '-af', af, '-t', str(DUR), '-ar', '48000', '-c:a', 'pcm_s16le', R(OUT)], check=True)
+print('measured', m['input_i'], 'LUFS ->', R(OUT))

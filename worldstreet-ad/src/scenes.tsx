@@ -131,7 +131,7 @@ const Xstream = (t: number, at: number) => {
     </>
   );
 };
-const Vsion = (t: number, at: number) => (
+const Vision = (t: number, at: number) => (
   <>
     <Row gap={18} style={{flexWrap: 'nowrap'}}>{[['Lagos Nights', 330], ['The Long Road', 25], ['Gold Coast', 200]].map(([n, h], i) => (
       <div key={n} style={{flex: 1, height: 400, borderRadius: 26, position: 'relative', overflow: 'hidden', background: `linear-gradient(170deg, hsl(${h},70%,55%), hsl(${(+h + 40) % 360},60%,18%) 70%)`,
@@ -315,7 +315,7 @@ const Prediction = (t: number, at: number) => {
   );
 };
 
-const VIS = [WorldSpace, WorldMeet, Xstream, Vsion, AIStudio, Arcade, WorldStore, Worldwork, Academy, WorldHealth, EEmbassy,
+const VIS = [WorldSpace, WorldMeet, Xstream, Vision, AIStudio, Arcade, WorldStore, Worldwork, Academy, WorldHealth, EEmbassy,
   (t: number, at: number) => Ticker(t, at, [['EUR/USD', 1.1355, '+0.42%', 1], ['GBP/USD', 1.3247, '+0.18%', 2.2], ['USD/JPY', 148.62, '-0.27%', 3.1]]),
   (t: number, at: number) => (<>{Ticker(t, at, [['BTC', 67240, '+2.1%', 4], ['ETH', 3520, '+1.6%', 5.5], ['SOL', 174.2, '+3.4%', 6.2]])}<Row><Chip t={t} at={at + 0.6} text="Open 24/7" icon="bitcoin" solid /><Chip t={t} at={at + 0.75} text="Spot and perps" /></Row></>),
   null, Prediction];

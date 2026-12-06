@@ -9,7 +9,7 @@ export const PLATFORMS: {name: string; line: string; ic: string; acc: string; d:
   {name: 'WorldSpace', line: 'Find your people', ic: 'users', acc: C.teal, d: 'connect'},
   {name: 'WorldMeet', line: 'One link for every call', ic: 'video', acc: C.teal, d: 'connect'},
   {name: 'Xstream', line: 'Live battles you can back', ic: 'radio', acc: C.violet, d: 'ent'},
-  {name: 'Vsion', line: 'Our films, watched together', ic: 'film', acc: C.violet, d: 'ent'},
+  {name: 'Vision', line: 'Our films, watched together', ic: 'film', acc: C.violet, d: 'ent'},
   {name: 'AI Studio', line: 'Direct your first film', ic: 'clapperboard', acc: C.violet, d: 'ent'},
   {name: 'Arcade', line: 'Play for the streak', ic: 'gamepad-2', acc: C.violet, d: 'ent'},
   {name: 'WorldStore', line: 'Buy and sell, safely', ic: 'shopping-bag', acc: C.green, d: 'life'},

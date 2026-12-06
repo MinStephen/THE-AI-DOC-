@@ -1,5 +1,5 @@
 """Voiceover: Kokoro-82M (Apache-2.0), voice af_heart. Run with the Kokoro venv: /home/user/kokoro/venv/bin/python scripts/vo.py
-Spellings for the voice: naira -> nyra, cedis -> seedies, Vsion -> Vision (said 'vision')."""
+Spellings for the voice: naira -> nyra, cedis -> seedies, Vision."""
 import json, os, sys
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
