@@ -240,5 +240,159 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "source": "flickr",
   "foreign_landing_url": "https://www.flickr.com/photos/35468144810@N01/5249607570"
+ },
+ "n_moimoi": {
+  "id": "File:Moin Moin.jpg",
+  "title": "Moin Moin",
+  "creator": "Rka11111",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Moin_Moin.jpg"
+ },
+ "n_okra": {
+  "id": "File:Okro soup 1.jpg",
+  "title": "Okro soup 1",
+  "creator": "Isaac Gyamfi Essumeng",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Okro_soup_1.jpg"
+ },
+ "n_ogbono": {
+  "id": "File:Ogbono soup 20th April.jpg",
+  "title": "Ogbono soup 20th April",
+  "creator": "Sasu photography",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Ogbono_soup_20th_April.jpg"
+ },
+ "n_banga": {
+  "id": "File:Banga Soup Preparation.jpg",
+  "title": "Banga Soup Preparation",
+  "creator": "Adesolive",
+  "creator_url": null,
+  "license": "cc0",
+  "license_version": null,
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Banga_Soup_Preparation.jpg"
+ },
+ "n_ofada": {
+  "id": "File:Unpolished local rice and stew ( Nigerian cuisine).jpg",
+  "title": "Unpolished local rice and stew ( Nigerian cuisine)",
+  "creator": "Beendy234",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Unpolished_local_rice_and_stew_(_Nigerian_cuisine).jpg"
+ },
+ "n_groundnut": {
+  "id": "File:Banku and groundnut soup 01.jpg",
+  "title": "Banku and groundnut soup 01",
+  "creator": "Zakaria Tunsung",
+  "creator_url": null,
+  "license": "cc0",
+  "license_version": null,
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Banku_and_groundnut_soup_01.jpg"
+ },
+ "n_kuka": {
+  "id": "File:Tuwo with miyan kuka and fried fish.jpg",
+  "title": "Tuwo with miyan kuka and fried fish",
+  "creator": "Suleiman213",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Tuwo_with_miyan_kuka_and_fried_fish.jpg"
+ },
+ "n_peppersoup": {
+  "id": "File:Assorted meat pepper soup at Lagos Island.jpg",
+  "title": "Assorted meat pepper soup at Lagos Island",
+  "creator": "bob walker",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Assorted_meat_pepper_soup_at_Lagos_Island.jpg"
+ },
+ "n_agoyin": {
+  "id": "File:Aganyin Beans with Plantain and Meat.jpg",
+  "title": "Aganyin Beans with Plantain and Meat",
+  "creator": "secretlondon123",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Aganyin_Beans_with_Plantain_and_Meat.jpg"
+ },
+ "n_porridge": {
+  "id": "File:Beans porridge with fried plantain.jpg",
+  "title": "Beans porridge with fried plantain",
+  "creator": "Adimora chidinma",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Beans_porridge_with_fried_plantain.jpg"
+ },
+ "n_asaro": {
+  "id": "File:Asaro ( Yam Porridge).jpg",
+  "title": "Asaro ( Yam Porridge)",
+  "creator": "Oyebolaesther",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Asaro_(_Yam_Porridge).jpg"
+ },
+ "n_yamegg": {
+  "id": "File:Egg sauce with boiled yam.jpg",
+  "title": "Egg sauce with boiled yam",
+  "creator": "QueenSaysay",
+  "creator_url": null,
+  "license": "by",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Egg_sauce_with_boiled_yam.jpg"
+ },
+ "n_drinks": {
+  "id": "File:A glass of hibiscus tea 02.jpg",
+  "title": "A glass of hibiscus tea 02",
+  "creator": "claralieu",
+  "creator_url": null,
+  "license": "by",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:A_glass_of_hibiscus_tea_02.jpg"
+ },
+ "n_swallow": {
+  "id": "File:A Plate of Pounded Yam (Iyan) served in Birmingham UK.JPG",
+  "title": "A Plate of Pounded Yam (Iyan) served in Birmingham UK",
+  "creator": "Toludpilgrim",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:A_Plate_of_Pounded_Yam_(Iyan)_served_in_Birmingham_UK.JPG"
  }
 }
