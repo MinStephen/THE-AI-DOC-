@@ -7,7 +7,7 @@ SRC = os.path.join(HERE, '..', 'assets', 'photos')
 OUT = os.path.join(HERE, 'out', 'img')
 
 # focal point (x, y as 0-1 of the source) where the default centre crop would cut the dish badly
-FOCUS = {'w_oats': (0.5, 0.55), 'w_shakshuka': (0.5, 0.55), 'w_pancakes': (0.5, 0.42), 'w_fish': (0.5, 0.5), 'w_peppers': (0.5, 0.45)}
+FOCUS = {'n_gbegiri': (0.5, 0.64), 'w_oats': (0.5, 0.55), 'w_shakshuka': (0.5, 0.55), 'w_pancakes': (0.5, 0.42), 'w_fish': (0.5, 0.5), 'w_peppers': (0.5, 0.45)}
 
 
 def have(key):

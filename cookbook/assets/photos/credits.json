@@ -319,15 +319,15 @@
   "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Tuwo_with_miyan_kuka_and_fried_fish.jpg"
  },
  "n_peppersoup": {
-  "id": "File:Assorted meat pepper soup at Lagos Island.jpg",
-  "title": "Assorted meat pepper soup at Lagos Island",
-  "creator": "bob walker",
+  "id": "File:Native Catfish Pepper soup.jpg",
+  "title": "Native Catfish Pepper soup",
+  "creator": "Globalgab",
   "creator_url": null,
   "license": "by-sa",
-  "license_version": "2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "wikimedia",
-  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Assorted_meat_pepper_soup_at_Lagos_Island.jpg"
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Native_Catfish_Pepper_soup.jpg"
  },
  "n_agoyin": {
   "id": "File:Aganyin Beans with Plantain and Meat.jpg",
@@ -438,5 +438,49 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "wikimedia",
   "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:A_plate_of_Egusi_and_Ugwu_Soup_garnished_with_ponmo_also_known_as_roasted_cowskin.jpg"
+ },
+ "n_gbegiri": {
+  "id": "File:Amala and gbegiri.jpg",
+  "title": "Amala and gbegiri",
+  "creator": "Ebiojo",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Amala_and_gbegiri.jpg"
+ },
+ "n_plantain": {
+  "id": "File:Ripe Plantain with Egg sauce.jpg",
+  "title": "Ripe Plantain with Egg sauce",
+  "creator": "TessiDon",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Ripe_Plantain_with_Egg_sauce.jpg"
+ },
+ "n_edikang": {
+  "id": "File:Afang soup.jpg",
+  "title": "Afang soup",
+  "creator": "Ukpong1",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Afang_soup.jpg"
+ },
+ "n_coconut": {
+  "id": "File:Coconut Rice - Easythaiger 2026-04-21.jpg",
+  "title": "Coconut Rice - Easythaiger 2026-04-21",
+  "creator": "Andy Li",
+  "creator_url": null,
+  "license": "cc0",
+  "license_version": null,
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Coconut_Rice_-_Easythaiger_2026-04-21.jpg"
  }
 }

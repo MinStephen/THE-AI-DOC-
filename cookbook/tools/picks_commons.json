@@ -1,5 +1,22 @@
 {
- "n_jollof": 3, "n_suya": 28, "n_egusi": 0, "n_akara": 27, "n_moimoi": 11, "n_okra": 8, "n_ogbono": 0,
- "n_banga": 0, "n_ofada": 1, "n_groundnut": 12, "n_kuka": 0, "n_peppersoup": 32, "n_agoyin": 0,
- "n_porridge": 6, "n_asaro": 1, "n_yamegg": 4, "n_drinks": 17, "n_swallow": 0
+ "n_jollof": 3,
+ "n_suya": 28,
+ "n_egusi": 0,
+ "n_akara": 27,
+ "n_moimoi": 11,
+ "n_okra": 8,
+ "n_ogbono": 0,
+ "n_banga": 0,
+ "n_ofada": 1,
+ "n_groundnut": 12,
+ "n_kuka": 0,
+ "n_peppersoup": 22,
+ "n_agoyin": 0,
+ "n_porridge": 6,
+ "n_asaro": 1,
+ "n_yamegg": 4,
+ "n_drinks": 17,
+ "n_swallow": 0,
+ "n_gbegiri": 2,
+ "n_coconut": 5
 }
