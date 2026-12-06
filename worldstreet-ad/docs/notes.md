@@ -80,3 +80,17 @@ npx remotion render src/index.ts WorldStreet out/render.mp4 --codec h264 --crf 1
 ```
 
 **One timing table.** All timing lives in `src/timeline.json` (scenes, voiceover starts, music edits). The picture (`src/shots.ts`, `src/scenes.tsx`) and the sound (`scripts/audio.py`) both read it, so a retime moves picture and sound together.
+
+## QA (on the encoded file)
+
+**File:** `deliverables/worldstreet-brand-film-9x16.mp4`, H.264 High at CRF 18 plus AAC 256k, 71 MB. The CRF 15 master is 105 MB, too big for GitHub; side by side at full resolution the two are indistinguishable.
+
+**Checks**
+- **Duration:** 96.300 s, 2,889 frames at 30 fps; the audio trimmed to the same length.
+- **Flashes:** no frame-to-frame luminance jumps of 20 % or more anywhere, so 0 flashes per second against the limit of 3.
+- **Loudness:** -14.0 LUFS integrated, LRA 3.2 LU, true peak about -1.2 dBFS after AAC.
+- **Voice over music:** 7.6 to 12 dB on every line, from measured stems. Splice transients match the original track, so there are no clicks.
+- **Safe area:** nothing important sits below y 1580; the type stays between x 70 and 1010.
+- **Contact sheet:** `deliverables/film-sheet.jpg`, taken from the encoded MP4.
+
+**Not checked:** the audio was checked by measurement only. Nobody has listened to it yet.
