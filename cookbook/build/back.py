@@ -246,6 +246,9 @@ def credits(cover_keys=('w_shakshuka',)):
         lics[lic] = c.get('license_url') or ''
         src = (c.get('foreign_landing_url') or '').replace('https://', '').replace('http://', '').replace('www.', '')
         title = (c.get('title') or 'Untitled').strip()
+        if c.get('source') == 'wikimedia' and (c.get('id') or '').startswith('File:'):
+            # the file name is the address: commons.wikimedia.org/wiki/File:<name> (explained in the note above)
+            title, src = c['id'][5:].replace('_', ' '), 'Wikimedia Commons'
         pages = ', '.join(str(p) for p in sorted(pgs))
         rows.append(f'<div><b>{e(names.get(k, k))}</b> (p. {pages}): “{e(title)}” by {e(c.get("creator") or "unknown")}, {lic}. {e(src)}</div>')
     lic_note = ' · '.join(f'{e(l)}: {e(u.replace("https://", ""))}' for l, u in sorted(lics.items()) if u)
@@ -255,6 +258,7 @@ def credits(cover_keys=('w_shakshuka',)):
              + f'<div class="h3" style="margin-top:5mm">Photo credits</div>'
              + f'<div class="xs" style="margin-bottom:2.4mm">Every dish photograph is by the photographer named and is used under the Creative Commons licence shown. '
                f'Photos were cropped, resized and colour-adjusted for print; adaptations of ShareAlike (BY-SA) photos are shared under the same licence. '
+               f'Wikimedia Commons photos are found at commons.wikimedia.org/wiki/File: followed by the file name in quotes. '
                f'Licences: {lic_note}. All drawings, icons and patterns are original to this book.</div>'
              + f'<div class="cred">{"".join(rows)}</div>')
     return f'<section class="page odd x"><div class="pad fill">{inner}</div>{folio(119, "Sources & Credits")}</section>'

@@ -299,8 +299,8 @@ mark{{background:#F7D35C;padding:0 .4mm;border-radius:.6mm}}
 .idx .grp{{font-size:6.8pt;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:{c['ink2']};border-bottom:.35mm solid {c['ink']};padding-bottom:1mm;margin:0 0 1.6mm;column-span:none}}
 .about .coh{{width:56mm;box-shadow:0 2mm 6mm rgba(0,0,0,.35);display:block}}
 .about p{{font-size:10.2pt;line-height:1.62}}
-.cred{{columns:2;column-gap:7mm;font-size:6.5pt;line-height:1.36;color:{c['ink2']}}}
-.cred div{{break-inside:avoid;margin-bottom:1.2mm}}
+.cred{{columns:2;column-gap:6mm;font-size:6pt;line-height:1.3;color:{c['ink2']}}}
+.cred div{{break-inside:avoid;margin-bottom:.9mm}}
 .cred b{{color:{c['ink']}}}
 .srcs div{{font-size:7.6pt;line-height:1.45;margin-bottom:1.6mm}} .srcs b{{color:{c['ink']}}}
 .bk{{background:{c['forest']};color:{c['cream']}}}
