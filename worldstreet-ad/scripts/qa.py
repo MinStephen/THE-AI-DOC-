@@ -4,7 +4,8 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 src, dst, sheet = sys.argv[1], sys.argv[2], sys.argv[3]
-TL = json.load(open(os.path.join(os.path.dirname(__file__), '../src/timeline.json'))); D = TL['dur']
+TL = json.load(open(os.path.join(os.path.dirname(__file__), '../src/timeline.json')))
+D = float(sys.argv[4]) if len(sys.argv) > 4 else TL['dur']  # client cut: pass its length (the credit start)
 # 1. exact container duration (video stream copied, audio trimmed)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:v', 'copy', '-af', f'atrim=0:{D}', '-c:a', 'aac', '-b:a', '256k', '-t', str(D), '-movflags', '+faststart', dst], check=True)
 p = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size:stream=codec_name,width,height,r_frame_rate,nb_frames,duration', '-of', 'json', dst], capture_output=True, text=True).stdout)
@@ -19,7 +20,8 @@ print('luma jumps >= 20%:', [round(e / 30, 2) for e in ev], '| max in any 1 s:',
 r = subprocess.run(['ffmpeg', '-hide_banner', '-i', dst, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
 s = r[r.rindex('Summary:'):]; print('audio', ' '.join(s.split())[:200])
 # 4. contact sheet from the encoded file (what the viewer gets)
-ts = [1.2, 3.6, 6.2, 8.3, 11.5, 16.6, 19.6, 22.6, 25.8, 31.6, 34.6, 36.9, 39.6, 42.8, 45.4, 48.0, 50.4, 53.4, 56.4, 57.8, 59.8, 62.0, 66.2, 69.9, 73.0, 75.2, 77.2, 79.2, 81.6, 84.2, 87.2, 90.5, 95.0]
+ts = [1.2, 3.6, 6.2, 8.3, 11.5, 16.6, 19.6, 22.6, 25.8, 31.6, 34.6, 36.9, 39.6, 42.8, 45.4, 48.0, 50.4, 53.4, 56.4, 57.8, 59.8, 62.0, 66.2, 69.9, 73.0, 75.2, 77.2, 79.2, 81.6, 84.2, 87.2, 90.5, 92.6, 95.0]
+ts = [t for t in ts if t < D - 0.05]
 W, H = 216, 384; cols = 11; rows = (len(ts) + cols - 1) // cols
 img = Image.new('RGB', (W * cols, (H + 20) * rows), (14, 14, 14)); dr = ImageDraw.Draw(img)
 for i, t in enumerate(ts):

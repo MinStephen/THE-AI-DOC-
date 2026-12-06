@@ -1,5 +1,7 @@
 # WorldStreet brand film: notes
 
+**Two versions.** *With credit* (96.3 s) ends on the STEPHEN WISDOM / Full Stack Digital Creative card. *Client* (92.9 s, composition `WorldStreetClient`, mix `public/audio/mix_client.wav` via `CLIENT=1 python3 scripts/audio.py`) ends on the end card; picture and music fade to black over the last 0.6–1.0 s, with no credit or credit sounds.
+
 **Film:** 96.3 s, 9:16 (1080×1920, 30 fps), H.264 + AAC 256k. Loudness is -14 LUFS integrated, with true peak at -1.5 dBTP.
 
 **Built from code.** The 3D is three.js inside Remotion, and the 2D glass layer is React. Nothing in the film was made with AI video.
@@ -83,12 +85,13 @@ npx remotion render src/index.ts WorldStreet out/render.mp4 --codec h264 --crf 1
 
 ## QA (on the encoded file)
 
-**File:** `deliverables/worldstreet-brand-film-9x16.mp4`, H.264 High at CRF 18 plus AAC 256k, 71 MB. The CRF 15 master is 105 MB, too big for GitHub; side by side at full resolution the two are indistinguishable.
+**Files:** `deliverables/worldstreet-film-with-credit-9x16.mp4` and `deliverables/worldstreet-film-client-9x16.mp4`, H.264 High at CRF 18 plus AAC 256k, about 71 MB each. The CRF 15 masters (about 105 MB each) are too big for GitHub and were sent directly; side by side at full resolution they are indistinguishable. QA: `python3 scripts/qa.py <render> <out> <sheet> [duration]` (pass 92.9 for the client cut).
 
 **Checks**
-- **Duration:** 96.300 s, 2,889 frames at 30 fps; the audio trimmed to the same length.
-- **Flashes:** no frame-to-frame luminance jumps of 20 % or more anywhere, so 0 flashes per second against the limit of 3.
-- **Loudness:** -14.0 LUFS integrated, LRA 3.2 LU, true peak about -1.2 dBFS after AAC.
+- **Duration:** 96.300 s, 2,889 frames (with credit) and 92.900 s, 2,787 frames (client) at 30 fps; the audio trimmed to the same length.
+- **Spelling:** "Vision" checked on the encoded frames of both versions.
+- **Flashes (both versions):** no frame-to-frame luminance jumps of 20 % or more anywhere, so 0 flashes per second against the limit of 3.
+- **Loudness:** -14.0 LUFS integrated, LRA 3.2 LU, true peak about -1.2 dBFS after AAC (client: -14.0 LUFS, -0.9 dBFS).
 - **Voice over music:** 7.6 to 12 dB on every line, from measured stems. Splice transients match the original track, so there are no clicks.
 - **Safe area:** nothing important sits below y 1580; the type stays between x 70 and 1010.
 - **Contact sheet:** `deliverables/film-sheet.jpg`, taken from the encoded MP4.
