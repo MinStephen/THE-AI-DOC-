@@ -75,7 +75,7 @@ def build():
     return pages
 
 
-COVER = dict(wkey='w_shakshuka', nkey=None)
+COVER = dict(wkey='w_shakshuka', nkey='n_jollof')
 
 
 def parse(spec):

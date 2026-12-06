@@ -394,5 +394,49 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "wikimedia",
   "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:A_Plate_of_Pounded_Yam_(Iyan)_served_in_Birmingham_UK.JPG"
+ },
+ "n_akara": {
+  "id": "File:Beans to Bean cake.jpg",
+  "title": "Beans to Bean cake",
+  "creator": "Afroscope",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Beans_to_Bean_cake.jpg"
+ },
+ "n_jollof": {
+  "id": "File:A plate of jollof rice at Sidney Pizzeria.jpg",
+  "title": "A plate of jollof rice at Sidney Pizzeria",
+  "creator": "Major Lyte",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:A_plate_of_jollof_rice_at_Sidney_Pizzeria.jpg"
+ },
+ "n_suya": {
+  "id": "File:Steak Suya.jpg",
+  "title": "Steak Suya",
+  "creator": "Wikipedianaija",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:Steak_Suya.jpg"
+ },
+ "n_egusi": {
+  "id": "File:A plate of Egusi and Ugwu Soup garnished with ponmo also known as roasted cowskin.jpg",
+  "title": "A plate of Egusi and Ugwu Soup garnished with ponmo also known as roasted cowskin",
+  "creator": "Bukky658",
+  "creator_url": null,
+  "license": "by-sa",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "wikimedia",
+  "foreign_landing_url": "https://commons.wikimedia.org/wiki/File:A_plate_of_Egusi_and_Ugwu_Soup_garnished_with_ponmo_also_known_as_roasted_cowskin.jpg"
  }
 }
