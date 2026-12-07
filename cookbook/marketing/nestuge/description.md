@@ -43,8 +43,6 @@ Two kitchens. One table.
 
 Start cooking food you can trust today.
 
-*This book is for general information and healthy home cooking. It is not medical advice. If you have a health condition, speak with your doctor about your diet.*
-
 ## Tags / keywords
 cookbook, healthy recipes, Nigerian food, Nigerian recipes, non-GMO, whole food, clean eating, jollof rice, egusi soup, healthy cooking, budget meals, meal plan, Stephen Wisdom, Commandments of Health, recipe ebook
 
