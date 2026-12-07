@@ -268,9 +268,14 @@ def credits(cover_keys=('w_shakshuka',)):
 def back_cover():
     B = M.BACK
     pts = ''.join(f'<li>{e(p)}</li>' for p in B['points'])
+    dishes = [('w_pancakes', 'Banana Pancakes'), ('n_egusi', 'Egusi Soup'), ('w_roastchk', 'Roast Chicken'), ('n_suya', 'Beef Suya'),
+              ('n_akara', 'Akara'), ('w_minestrone', 'Minestrone'), ('n_porridge', 'Beans & Plantain'), ('w_pizza', 'Whole-Wheat Pizza')]
+    grid = ''.join(f'<figure><i style="background-image:url({photos.square(k, 0.86, size=700, tag="bk")})"></i><figcaption>{e(t)}</figcaption></figure>'
+                   for k, t in dishes if photos.have(k))
     return (f'<section class="page even bk"><div class="in">'
-            f'<div style="display:flex;justify-content:center">{emblem(34, 15)}</div>'
-            f'<div class="bl">{e(B["blurb"])}</div><ul>{pts}</ul>'
-            f'<q>{e(B["quote"][0])}</q><div class="qs">{e(B["quote"][1])}</div>'
-            f'<div class="au">{e(M.AUTHOR.upper())}</div></div>'
-            f'<div class="band2"><i style="background-image:{gingham(C["w"], 0.26, 30)}"></i><i style="background-image:{adire(C["indigo"], C["indigo_soft"], 54)}"></i></div></section>')
+            f'<div style="display:flex;justify-content:center">{emblem(24, 11)}</div>'
+            f'<div class="bl">{e(B["blurb"])}</div>'
+            f'<div class="grid">{grid}</div><ul>{pts}</ul>'
+            f'<q>{e(B["quote"][0])}</q><div class="qs">{e(B["quote"][1])}</div></div>'
+            f'<div class="band2"><i style="background-image:{gingham(C["w"], 0.26, 30)}"></i><i style="background-image:{adire(C["indigo"], C["indigo_soft"], 54)}"></i></div>'
+            f'<div class="au">{e(M.AUTHOR.upper())}<small>From the author of <em>Commandments of Health</em></small></div></section>')

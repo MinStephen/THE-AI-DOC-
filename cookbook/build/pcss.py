@@ -304,13 +304,17 @@ mark{{background:#F7D35C;padding:0 .4mm;border-radius:.6mm}}
 .cred b{{color:{c['ink']}}}
 .srcs div{{font-size:7.6pt;line-height:1.45;margin-bottom:1.6mm}} .srcs b{{color:{c['ink']}}}
 .bk{{background:{c['forest']};color:{c['cream']}}}
-.bk .in{{position:absolute;left:22mm;right:22mm;top:24mm;bottom:24mm;text-align:center}}
-.bk .bl{{font-family:'Playfair Display';font-size:17pt;line-height:1.45;margin:10mm 0 8mm;text-wrap:balance}}
-.bk .band2{{position:absolute;left:0;right:0;bottom:30mm;height:10mm;display:flex}} .bk .band2 i{{flex:1}}
-.bk ul{{list-style:none;margin:0 auto;padding:0;max-width:130mm;text-align:left;font-size:10pt;line-height:1.5}}
-.bk li{{display:flex;gap:3mm;margin-bottom:2.6mm}} .bk li::before{{content:'';width:2.2mm;height:2.2mm;margin-top:1.8mm;border-radius:50%;background:{c['gold']};flex:none}}
-.bk q{{display:block;font-family:'Playfair Display';font-style:italic;font-size:20pt;color:{c['gold2']};quotes:'“' '”';margin-top:12mm}}
-.bk .qs{{font-size:7.4pt;letter-spacing:.24em;text-transform:uppercase;color:{c['gold']};font-weight:700;margin-top:2.6mm}}
-.bk .au{{position:absolute;left:0;right:0;bottom:0;font-size:13pt;letter-spacing:.42em;font-weight:700;padding-left:.42em}}
+.bk .in{{position:absolute;left:20mm;right:20mm;top:16mm;bottom:46mm;text-align:center;display:flex;flex-direction:column;align-items:center}}
+.bk .bl{{font-family:'Playfair Display';font-size:15.5pt;line-height:1.42;margin:5mm 0 6mm;text-wrap:balance}}
+.bk .grid{{display:grid;grid-template-columns:repeat(4,1fr);gap:3.2mm;width:100%;margin-bottom:7mm}}
+.bk figure{{margin:0}} .bk figure i{{display:block;aspect-ratio:1;border-radius:2.2mm;background-size:cover;background-position:center;box-shadow:0 0 0 .5mm {c['gold']}}}
+.bk figcaption{{font-size:6.6pt;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:{c['gold2']};margin-top:1.6mm}}
+.bk .band2{{position:absolute;left:0;right:0;bottom:30mm;height:9mm;display:flex}} .bk .band2 i{{flex:1}}
+.bk ul{{list-style:none;margin:0 auto;padding:0;max-width:140mm;text-align:left;font-size:9.6pt;line-height:1.45}}
+.bk li{{display:flex;gap:3mm;margin-bottom:2.1mm}} .bk li::before{{content:'';width:2.2mm;height:2.2mm;margin-top:1.7mm;border-radius:50%;background:{c['gold']};flex:none}}
+.bk q{{display:block;font-family:'Playfair Display';font-style:italic;font-size:18pt;color:{c['gold2']};quotes:'“' '”';margin-top:6mm}}
+.bk .qs{{font-size:7.2pt;letter-spacing:.24em;text-transform:uppercase;color:{c['gold']};font-weight:700;margin-top:2.2mm}}
+.bk .au{{position:absolute;left:0;right:0;bottom:10mm;text-align:center;font-size:13pt;letter-spacing:.42em;font-weight:700;padding-left:.42em}}
+.bk .au small{{display:block;font-family:'Playfair Display';font-style:italic;font-weight:400;letter-spacing:0;font-size:9.5pt;color:{c['gold2']};margin-top:2.4mm;padding-right:.42em}}
 """
 
