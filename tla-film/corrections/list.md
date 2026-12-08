@@ -9,3 +9,19 @@
   - Ele Bassey, Chief Data Analyst (team_ele_bassey.jpg)
   - Mary-Magdalene Isika, Brand Strategist (team_mary_magdalene_isika.jpg)
   - Peace Archibong, HRM (team_peace_archibong.jpg)
+
+## Round 2 (photos in corrections/round2/)
+Answers to round-1 questions:
+- Founder portrait (1.jpg) and Stephen's credit photo: keep unless a sent photo is better. Founder studio portrait stays (sharpest, cleanest face).
+- Faith Odida Abanung: keep current photo; clean it up so it fits the circle.
+- Photos: client has enough; use only round-2 photos for every other image spot.
+- KPO: not answered; keep "KPO" as written.
+- Peace Archibong title: "HUMAN RESOURCE MANAGER (HRM)" (full name in front of HRM).
+- Team order confirmed: Patrick, Ele, Mary-Magdalene, Peace, Faith.
+
+New corrections:
+- Pillars scene ("Unlocking Africa's potential in"): bands become LEADERSHIP, ECONOMY, TECHNOLOGY in that order; EDUCATION removed.
+  -> Voiceover line L14 must be re-recorded: "...unlocking Africa's potential in leadership, economy, and technology."
+- Logo end card: replace "takeleadafrica.web.app · @takeleadafrica" with real Facebook, Instagram, X and TikTok logos followed by "@takeleadafrica" (same handle on all four). Website line removed.
+
+Photo pool (round2/02-18; 07 was sent twice, kept once). Founder = man in navy suit, red striped tie.
