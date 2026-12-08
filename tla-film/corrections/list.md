@@ -25,3 +25,8 @@ New corrections:
 - Logo end card: replace "takeleadafrica.web.app · @takeleadafrica" with real Facebook, Instagram, X and TikTok logos followed by "@takeleadafrica" (same handle on all four). Website line removed.
 
 Photo pool (round2/02-18; 07 was sent twice, kept once). Founder = man in navy suit, red striped tie.
+
+## Round 3
+- Conference name: change "TLA Leadership Conference" to "LET Conference" in on-screen text and voiceover (re-record line L16).
+- Logo end card: keep the website. Show it with a web (globe) icon, styled like the social icons:
+  [globe] takeleadafrica.web.app   +   [Facebook][Instagram][X][TikTok] @takeleadafrica
