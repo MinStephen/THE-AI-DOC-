@@ -2,3 +2,5 @@ node_modules/
 out/
 vox/audio/*.wav
 !vox/audio/mix.wav
+receipt/audio/*.wav
+!receipt/audio/mix.wav
