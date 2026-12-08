@@ -19,7 +19,7 @@ const IT: Record<string, Item> = {
   E2: {x: 1750, y: 2490, w: 760, h: 420, r: 2, at: CUE.pinE2},
   E3: {x: 1270, y: 3000, w: 740, h: 330, r: 1.5, at: CUE.pinE3},
   E4: {x: 1770, y: 3430, w: 740, h: 330, r: -2, at: CUE.pinE4},
-  E5: {x: 1200, y: 3850, w: 660, h: 300, r: 1, at: CUE.pinE5},
+  E5: {x: 1200, y: 3850, w: 660, h: 360, r: 1, at: CUE.pinE5},
   P2: {x: 1900, y: 3930, w: 560, h: 540, r: 4, at: CUE.pinP2},
   CLIP: {x: 1420, y: 4380, w: 840, h: 460, r: -1.5, at: CUE.pinClip},
   WHY: {x: 1760, y: 4880, w: 360, h: 360, r: 5, at: CUE.why},
@@ -157,7 +157,7 @@ const ItemBody: React.FC<{id: string; t: number}> = ({id, t}) => {
   const it = IT[id];
   switch (id) {
     case 'P1': return <Polaroid w={it.w} h={it.h} src={img('1')} nat={NAT['1']} caption="WISDOM ESEH ARONG" fy={0.3} />;
-    case 'P2': return <Polaroid w={it.w} h={it.h} src={img('5')} nat={NAT['5']} caption="TLA SESSION" />;
+    case 'P2': return <Polaroid w={it.w} h={it.h} src={img('p08')} nat={NAT['p08']} caption="TLA SESSION" />;
     case 'C0': return (
       <Card w={it.w} h={it.h} label="SUBJECT">
         <div style={typed(44)}>NAME: WISDOM ESEH ARONG<br />OCCUPATION: <HL t={t} at={wt('L02', 3) - 0.05}>ECONOMIST</HL><br />BASE: <HL t={t} at={wt('L02', 4)}>CALABAR, NIGERIA</HL></div>
@@ -169,9 +169,9 @@ const ItemBody: React.FC<{id: string; t: number}> = ({id, t}) => {
         <div style={typed(46)}><HL t={t} at={CUE.pinE2 + 0.2}>PRESIDENT</HL><br /><HL t={t} at={CUE.hlE2}>NIGERIAN ECONOMICS</HL><br /><HL t={t} at={CUE.hlE2 + 0.6}>STUDENTS' ASSOCIATION</HL><br /><span style={{fontSize: 36}}>UNIVERSITY OF CALABAR CHAPTER</span></div>
       </Card>
     );
-    case 'E3': return <Card w={it.w} h={it.h} label="EVIDENCE 03 · FIELD"><div style={typed(46)}><HL t={t} at={CUE.pinE3 + 0.2}>SUPERVISOR</HL>, PITCHERS<br />COVERING <HL t={t} at={CUE.hlE3 - 0.25}>CROSS RIVER STATE</HL></div></Card>;
+    case 'E3': return <Card w={it.w} h={it.h} label="EVIDENCE 03 · FIELD"><div style={typed(46)}><HL t={t} at={CUE.pinE3 + 0.2}>KPO SUPERVISOR,</HL><br /><HL t={t} at={CUE.hlE3 - 0.25}>CROSS RIVER STATE</HL> REGION</div></Card>;
     case 'E4': return <Card w={it.w} h={it.h} label="EVIDENCE 04 · TECHNOLOGY"><div style={typed(46)}><HL t={t} at={CUE.pinE4 + 0.1}>TECH LEAD</HL><br />AT A <HL t={t} at={wt('L05', 11)}>MILITARY BASE</HL>, NIGERIA</div></Card>;
-    case 'E5': return <Card w={it.w} h={it.h} label="EVIDENCE 05 · VOICE"><div style={typed(54)}><HL t={t} at={CUE.pinE5 + 0.1}>AUTHOR.</HL><br /><HL t={t} at={CUE.pinP2 + 0.05}>PUBLIC SPEAKER.</HL></div></Card>;
+    case 'E5': return <Card w={it.w} h={it.h} label="EVIDENCE 05 · VOICE"><div style={typed(50)}><HL t={t} at={CUE.pinE5 + 0.1}>AUTHOR.</HL><br /><HL t={t} at={(CUE.pinE5 + CUE.pinP2) / 2 + 0.05}>THOUGHT LEADER.</HL><br /><HL t={t} at={CUE.pinP2 + 0.05}>PUBLIC SPEAKER.</HL></div></Card>;
     case 'CLIP': return (
       <div style={{width: it.w, height: it.h, boxSizing: 'border-box', padding: '40px 50px', background: `linear-gradient(rgba(235,228,212,.55), rgba(235,228,212,.55)), url(${staticFile('tex/paper.jpg')}) 0 0 / 512px`,
         clipPath: 'polygon(0 2%, 6% 0, 14% 2%, 22% 0, 31% 1.5%, 40% 0, 50% 2%, 60% 0, 70% 1.6%, 80% 0, 90% 2%, 100% 0, 99% 50%, 100% 100%, 90% 98%, 80% 100%, 70% 98.4%, 60% 100%, 50% 98%, 40% 100%, 30% 98.5%, 20% 100%, 10% 98%, 0 100%, 1% 50%)',

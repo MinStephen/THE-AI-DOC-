@@ -8,10 +8,15 @@ import {Grain, Kicker, NAT, Photo, Words, cl, eio, eis, eo, font, img, k01, lerp
 
 const inScene = (t: number, k: keyof typeof SC, pre = 0.05, post = 0.05) => t >= SC[k][0] - pre && t <= SC[k][1] + post;
 const shade = (a = 0.35, b = 0.92, from = 42, to = 66) => `linear-gradient(180deg, rgba(7,17,31,${a * 0.6}) 0%, transparent 22%, transparent ${from}%, rgba(7,17,31,${b * 0.8}) ${to}%, rgba(7,17,31,${b}) 100%)`;
-// a full-height landscape photo at its native size (1920 px tall), panning sideways
-const Pan: React.FC<{t: number; n: string; a: number; b: number; x0: number; x1: number; style?: React.CSSProperties}> = ({t, n, a, b, x0, x1, style}) => {
-  const [w] = NAT[n]; const x = lerp(x0, x1, eis(k01(t, a, b)) * 0.3 + k01(t, a, b) * 0.7);
-  return <Img src={staticFile(img(n))} style={{position: 'absolute', top: 0, left: x, width: w, height: 1920, maxWidth: 'none', ...style}} />;
+// a photo drawn h px tall from the top, panning sideways; below h it fades into the night
+const Pan: React.FC<{t: number; n: string; a: number; b: number; x0: number; x1: number; h?: number; style?: React.CSSProperties}> = ({t, n, a, b, x0, x1, h = 1920, style}) => {
+  const [nw, nh] = NAT[n]; const w = (nw * h) / nh; const x = lerp(x0, x1, eis(k01(t, a, b)) * 0.3 + k01(t, a, b) * 0.7);
+  return (
+    <>
+      <Img src={staticFile(img(n))} style={{position: 'absolute', top: 0, left: x, width: w, height: h, maxWidth: 'none', ...style}} />
+      {h < 1920 && <div style={{position: 'absolute', left: 0, width: 1080, top: h - 420, height: 422, background: `linear-gradient(180deg, transparent, ${C.night})`}} />}
+    </>
+  );
 };
 const PhotoCard: React.FC<{t: number; at: number; n: string; x: number; y: number; w: number; h: number; r?: number; from?: [number, number]; fy?: number; out?: number}> = (
   {t, at, n, x, y, w, h, r = 0, from = [0, 80], fy, out = 999}) => {
@@ -28,13 +33,17 @@ const PhotoCard: React.FC<{t: number; at: number; n: string; x: number; y: numbe
 export const Mission: React.FC = () => {
   const t = useT(); if (!inScene(t, 'mission', 0, 0.05)) return null;
   const e = 1 + 13 * eio(k01(t, CUE.drop, CUE.drop + 0.6)); const K = AFS.w / (AF.w + 48);
-  const x = lerp(-120, -1240, k01(t, SC.mission[0], SC.mission[1]));
+  const x = lerp(-40, -880, k01(t, SC.mission[0], SC.mission[1]));
   const head = [wt('L12', 6), wt('L12', 7), wt('L12', 8), wt('L12', 9), wt('L12', 10), wt('L12', 11), wt('L12', 12)];
   return (
     <AbsoluteFill style={{background: C.night}}>
       <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
-        <defs><clipPath id="afmask"><path d={AF.d} transform={`translate(${AF_C[0]} ${AF_C[1]}) scale(${e}) translate(${-AF_C[0]} ${-AF_C[1]}) translate(${AFS.x + 24 * K} ${AFS.y + 24 * K}) scale(${K})`} /></clipPath></defs>
-        <image href={staticFile('img/group-picture.jpg')} x={x} y={0} width={2560} height={1920} clipPath={e < 13.9 ? 'url(#afmask)' : undefined} />
+        <defs><linearGradient id="mfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.night} stopOpacity={0} /><stop offset="1" stopColor={C.night} /></linearGradient><clipPath id="afmask"><path d={AF.d} transform={`translate(${AF_C[0]} ${AF_C[1]}) scale(${e}) translate(${-AF_C[0]} ${-AF_C[1]}) translate(${AFS.x + 24 * K} ${AFS.y + 24 * K}) scale(${K})`} /></clipPath></defs>
+        <g clipPath={e < 13.9 ? 'url(#afmask)' : undefined}>
+          <image href={staticFile(img('p11'))} x={x} y={0} width={2000} height={1500} preserveAspectRatio="none" />
+          <rect x={0} y={1080} width={1080} height={422} fill="url(#mfade)" />
+          <rect x={0} y={1500} width={1080} height={420} fill={C.night} />
+        </g>
       </svg>
       <AbsoluteFill style={{background: shade(0.4, 0.94, 36, 58)}} />
       <Words t={t} text={'TAKE LEAD\nAFRICA'} at={wt('L12', 0)} out={48.35} times={[wt('L12', 0), wt('L12', 1), wt('L12', 2)]} size={170} y={1150} emph={{AFRICA: C.yellow}} />
@@ -45,7 +54,7 @@ export const Mission: React.FC = () => {
 };
 
 // ======================================================================= break decades of ...: two rivers of photos, three words struck through and broken
-const ROW = ['6', '7', '8', '9', '10', '11', '12', '5'];
+const ROW = ['p02', 'p03', 'p06', 'p07', 'p08', 'p10', 'p13', 'p18'];
 const PhotoRow: React.FC<{t: number; y: number; dir: number; set: string[]; r: number; o?: number}> = ({t, y, dir, set, r, o = 1}) => {
   const cw = 470, ch = 352, gap = 28, span = (cw + gap) * set.length; const off = ((t * 230 * dir) % span + span) % span;
   return (
@@ -88,8 +97,8 @@ export const Break: React.FC = () => {
   );
 };
 
-// ======================================================================= pillars: training, collaboration, innovation -> education, economy, leadership
-const PIL: [string, string, string][] = [['EDUCATION', C.yellow, '6'], ['ECONOMY', C.orange, '10'], ['LEADERSHIP', C.sky, '11']];
+// ======================================================================= pillars: training, collaboration, innovation -> leadership, economy, technology
+const PIL: [string, string, string][] = [['LEADERSHIP', C.yellow, 'p13'], ['ECONOMY', C.orange, 'p10'], ['TECHNOLOGY', C.sky, 'p18']];
 export const Pillars: React.FC = () => {
   const t = useT(); if (!inScene(t, 'pillars')) return null; const P = CUE.pil as number[]; const [a, b] = SC.pillars;
   const up = eio(k01(t, P[3] - 0.3, P[3] + 0.35)); const bgO = 1 - 0.7 * up;
@@ -99,8 +108,8 @@ export const Pillars: React.FC = () => {
       {/* two slow columns of photos behind the list */}
       {[0, 1].map((ci) => (
         <div key={ci} style={{position: 'absolute', left: ci ? 556 : 24, top: -colScroll * (ci ? 0.8 : 1) - (ci ? 300 : 0), opacity: 0.45 * bgO}}>
-          {['7', '9', '12', '5', '8', '6', '10', '11'].slice(ci * 2).concat(['7', '9']).map((n, i) => (
-            <div key={i} style={{marginBottom: 28}}><Photo src={img(n)} w={500} h={375} nat={NAT[n]} /></div>
+          {['p09', 'p15', 'p04', 'p11', 'p12', 'p05', 'p14', 'p16'].slice(ci * 2).concat(['p09', 'p15']).map((n, i) => (
+            <div key={i} style={{marginBottom: 28}}><Photo src={img(n)} w={500} h={375} nat={NAT[n]} fy={0.3} /></div>
           ))}
         </div>
       ))}
@@ -162,10 +171,10 @@ export const Impact: React.FC = () => {
         </svg>
       )}
       <div style={{position: 'absolute', left: cx + 32, top: cy - 70, ...font(34, 800, C.yellow), letterSpacing: '0.14em', opacity: eo(k01(t, 67.9, 68.3))}}>CALABAR</div>
-      <PhotoCard t={t} at={I[3] + 0.6} n="7" x={60} y={330} w={300} h={225} r={-6} from={[-160, 0]} out={72.1} />
-      <PhotoCard t={t} at={I[3] + 0.72} n="9" x={700} y={320} w={300} h={225} r={5} from={[160, 0]} out={72.1} />
-      <PhotoCard t={t} at={I[3] + 0.84} n="12" x={70} y={880} w={300} h={225} r={4} from={[-160, 0]} out={72.1} />
-      <PhotoCard t={t} at={I[3] + 0.96} n="8" x={712} y={870} w={300} h={225} r={-5} from={[160, 0]} out={72.1} />
+      <PhotoCard t={t} at={I[3] + 0.6} n="p10" x={60} y={330} w={300} h={225} r={-6} from={[-160, 0]} out={72.1} />
+      <PhotoCard t={t} at={I[3] + 0.72} n="p11" x={700} y={320} w={300} h={225} r={5} from={[160, 0]} out={72.1} />
+      <PhotoCard t={t} at={I[3] + 0.84} n="p03" x={70} y={880} w={300} h={225} r={4} from={[-160, 0]} out={72.1} />
+      <PhotoCard t={t} at={I[3] + 0.96} n="p02" x={712} y={870} w={300} h={225} r={-5} from={[160, 0]} out={72.1} />
       <Kicker t={t} text="TLA HAS RECORDED" at={I[2]} out={69.75} y={1150} />
       <Words t={t} text={'MILESTONE\nACHIEVEMENTS'} at={I[3]} times={[I[3], wt('L15', 6)]} out={69.75} size={110} y={1215} emph={{ACHIEVEMENTS: C.yellow}} />
       <Words t={t} text={'SCHOOL STUDENTS\n& YOUNG PEOPLE\nACROSS NIGERIA.'} at={I[4]} times={[I[4], wt('L15', 9), wt('L15', 10), I[5], wt('L15', 12), I[6], wt('L15', 14)]} size={88} y={1180} emph={{NIGERIA: C.yellow}} />
@@ -174,10 +183,12 @@ export const Impact: React.FC = () => {
 };
 
 // ======================================================================= community: the people, the classroom, the conference, the team
-const TEAM: [string, string, string, number][] = [
-  ['2', 'BILL-CLINTON NDIKWE', 'Director of Education and Training', 0.3],
-  ['3', 'HOPE IKPE', 'Director of Media', 0.25],
-  ['4', 'FAITH ODIDA ABANUNG', 'Chief Liaison Officer', 0.25],
+const TEAM: [string, string, string][] = [
+  ['t1', 'PATRICK ABUA', 'Head of Governments & International Relations'],
+  ['t2', 'ELE BASSEY', 'Chief Data Analyst'],
+  ['t3', 'MARY-MAGDALENE ISIKA', 'Brand Strategist'],
+  ['t4', 'PEACE ARCHIBONG', 'Human Resource Manager (HRM)'],
+  ['t5', 'FAITH ODIDA ABANUNG', 'Chief Liaison Officer'],
 ];
 const Chip: React.FC<{t: number; at: number; text: string; col: string}> = ({t, at, text, col}) => {
   const s = spring(t - at, 12, 0.5); const k = eo(k01(t, at - 0.03, at + 0.25)); if (t < at - 0.03) return null;
@@ -185,40 +196,40 @@ const Chip: React.FC<{t: number; at: number; text: string; col: string}> = ({t, 
 };
 export const Community: React.FC = () => {
   const t = useT(); if (!inScene(t, 'community')) return null; const M = CUE.com as number[]; const [a, b] = SC.community;
-  const c3 = 79.45; const dim = eio(k01(t, c3 - 0.2, c3 + 0.4)); const classO = win(t, wt('L16', 7) - 0.15, c3 - 0.3, 0.3, 0.3);
+  const c3 = CUE.team as number; const dim = eio(k01(t, c3 - 0.2, c3 + 0.4)); const classO = win(t, wt('L16', 7) - 0.15, c3 - 0.3, 0.3, 0.3);
   return (
     <AbsoluteFill style={{background: C.night, overflow: 'hidden'}}>
-      <Pan t={t} n="16" a={a} b={b} x0={-60} x1={-1100} />
+      <Pan t={t} n="p06" a={a} b={b} x0={-40} x1={-700} h={1350} />
       <AbsoluteFill style={{background: shade(0.35, 0.94, 34, 56)}} />
       <AbsoluteFill style={{background: `rgba(7,17,31,${0.55 * classO + 0.8 * dim})`}} />
       {/* (a) community */}
       <Kicker t={t} text="A COMMUNITY OF" at={M[0]} out={76.3} y={1080} size={40} />
       <Words t={t} text={'YOUNG MEN\n& WOMEN'} at={M[1]} times={[M[1], wt('L16', 4), wt('L16', 5), wt('L16', 6)]} out={76.3} size={150} y={1150} />
       {/* (b) from the classroom to the conference */}
-      <PhotoCard t={t} at={wt('L16', 7) - 0.1} n="6" x={70} y={260} w={620} h={465} r={-4} from={[-500, 0]} out={c3 - 0.3} />
+      <PhotoCard t={t} at={wt('L16', 7) - 0.1} n="p09" x={70} y={260} w={620} h={465} r={-4} from={[-500, 0]} out={c3 - 0.3} />
       {t > M[3] - 0.2 && (() => { const s = spring(t - (M[3] - 0.15), 11, 0.55); const o = win(t, M[3] - 0.15, c3 - 0.3, 0.2, 0.3);
         return <div style={{position: 'absolute', left: 470, top: 470, opacity: o, transform: `translate(${(1 - s) * 500}px, 0) rotate(${5 * s}deg)`, border: '10px solid #f5efe2', borderRadius: 6, boxShadow: '0 30px 60px rgba(0,0,0,.6)'}}>
-          <Photo src={img('14')} w={520} h={488} nat={[898, 1080]} fy={0} zoom={1} style={{}} />
+          <Photo src={img('p15')} w={520} h={488} nat={NAT['p15']} fx={0.5} fy={0} />
         </div>; })()}
       <Words t={t} text={'FROM THE\nCLASSROOM'} at={wt('L16', 7)} times={[wt('L16', 7), wt('L16', 8), M[2]]} out={M[3] - 0.25} size={130} y={1170} />
-      <Words t={t} text={'TO THE TLA\nLEADERSHIP\nCONFERENCE'} at={wt('L16', 10)} times={[wt('L16', 10), wt('L16', 11), M[3], wt('L16', 13), wt('L16', 14)]} out={c3 - 0.3} size={110} y={1140} emph={{TLA: C.yellow}} />
+      <Words t={t} text={'TO THE LET\nCONFERENCE'} at={wt('L16', 10)} times={[wt('L16', 10), wt('L16', 11), M[3], wt('L16', 13)]} out={c3 - 0.3} size={130} y={1170} emph={{LET: C.yellow}} />
       {/* (c) the team, and what they drive */}
       {TEAM.map(([n, name, role], i) => {
-        const at = c3 + 0.05 + i * 0.16; const k = eo(k01(t, at, at + 0.45)); if (t < at) return null; const y = 250 + i * 270;
+        const at = c3 + 0.05 + i * 0.16; const k = eo(k01(t, at, at + 0.45)); if (t < at) return null; const y = 150 + i * 186;
         return (
-          <div key={n} style={{position: 'absolute', left: 90, top: y, display: 'flex', alignItems: 'center', gap: 40, opacity: k, transform: `translateX(${(1 - k) * -70}px)`}}>
-            <div style={{width: 210, height: 210, borderRadius: 105, overflow: 'hidden', border: `6px solid ${[C.sky, C.orange, C.yellow][i]}`, flex: 'none'}}>
-              <Photo src={img(n)} w={210} h={210} nat={NAT[n]} fy={TEAM[i][3]} />
+          <div key={n} style={{position: 'absolute', left: 80, top: y, display: 'flex', alignItems: 'center', gap: 34, opacity: k, transform: `translateX(${(1 - k) * -70}px)`}}>
+            <div style={{width: 160, height: 160, borderRadius: 80, overflow: 'hidden', border: `5px solid ${[C.sky, C.orange, C.yellow, C.sky, C.orange][i]}`, flex: 'none', boxSizing: 'border-box'}}>
+              <Photo src={img(n)} w={150} h={150} nat={NAT[n]} />
             </div>
-            <div>
-              <div style={{...font(44, 900), letterSpacing: '0.01em', whiteSpace: 'nowrap'}}>{name}</div>
-              <div style={{...font(36, 600, C.mute), marginTop: 12, whiteSpace: 'nowrap'}}>{role}</div>
+            <div style={{width: 780}}>
+              <div style={{...font(42, 900), letterSpacing: '0.01em', whiteSpace: 'nowrap'}}>{name}</div>
+              <div style={{...font(30, 600, C.mute), marginTop: 8, lineHeight: 1.2}}>{role}</div>
             </div>
           </div>
         );
       })}
-      <Kicker t={t} text="DRIVING CHANGE IN" at={M[4]} y={1110} />
-      <div style={{position: 'absolute', left: 90, top: 1180, display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 22}}>
+      <Kicker t={t} text="DRIVING CHANGE IN" at={M[4]} y={1150} />
+      <div style={{position: 'absolute', left: 90, top: 1220, display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 22}}>
         <Chip t={t} at={M[5]} text="TECHNOLOGY" col={C.sky} />
         <Chip t={t} at={M[6]} text="BUSINESS" col={C.orange} />
         <Chip t={t} at={M[7]} text="LEADERSHIP" col={C.yellow} />
@@ -233,7 +244,7 @@ export const Invite: React.FC = () => {
   const you = wt('L18', 6); const ys = spring(t - you, 11, 0.42);
   return (
     <AbsoluteFill style={{background: C.night, overflow: 'hidden'}}>
-      <Pan t={t} n="15" a={a} b={b + 0.3} x0={-1300} x1={-520} />
+      <Pan t={t} n="p17" a={a} b={b + 0.3} x0={-330} x1={-60} />
       <AbsoluteFill style={{background: shade(0.35, 0.95, 32, 54)}} />
       <Kicker t={t} text="THE MOVEMENT IS STILL GROWING" at={V[0]} y={1070} size={36} />
       <Words t={t} text={'THE NEXT LEADER\nCOULD BE'} at={wt('L18', 1)} times={[wt('L18', 1), V[1], wt('L18', 3), V[2], wt('L18', 5)]} size={90} y={1140} />

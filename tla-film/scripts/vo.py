@@ -1,6 +1,7 @@
 """Voiceover for "The Arong File" (Take Lead Africa). Kokoro-82M (Apache-2.0), run locally.
 Usage: python3 vo.py <voice> <speed> <outdir> [L01,L02,...]
-Spoken spellings: "twenty nineteen" for 2019, TLA written plainly (spaced or dotted letters made long pauses)."""
+Spoken spellings: "twenty nineteen" for 2019, TLA written plainly (spaced or dotted letters made long pauses);
+LET is written "L E T" so it is spelled out as letters (Whisper hears "L.E.T.")."""
 import json, os, sys
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -19,9 +20,9 @@ LINES = [
  ('L11', "It's a case about a continent."),
  ('L12', 'Take Lead Africa was founded to empower the next generation of African leaders,'),
  ('L13', 'to break decades of decadence, underdevelopment, and poverty.'),
- ('L14', "Through training, collaboration and innovation, unlocking Africa's potential in education, economy, and leadership."),
+ ('L14', "Through training, collaboration and innovation, unlocking Africa's potential in leadership, economy, and technology."),
  ('L15', 'Since twenty nineteen, TLA has recorded milestone achievements with school students and young people across Nigeria.'),
- ('L16', 'A community of young men and women, from the classroom to the TLA Leadership Conference, driving change in technology, business, and leadership.'),
+ ('L16', 'A community of young men and women, from the classroom to the L E T Conference, driving change in technology, business, and leadership.'),
  ('L17', 'The movement is still growing.'),
  ('L18', 'And the next leader, could be you.'),
  ('L19', 'Take Lead Africa.'),

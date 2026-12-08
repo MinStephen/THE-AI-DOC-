@@ -3,6 +3,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {C, CUE, HITS, SC, wt} from './theme';
 import {Mark} from './mark';
+import {BADGE, Glyph} from './social';
 import {eio, eo, font, k01, spring, useT} from './ui';
 
 export const Logo: React.FC = () => {
@@ -33,8 +34,35 @@ export const Logo: React.FC = () => {
         {['DISCOVER', 'GROW', 'LEAD'].map((w, i) => { const k = eo(k01(t, L[i] - 0.05, L[i] + 0.35));
           return <React.Fragment key={w}>{i > 0 && <span style={{opacity: k, color: C.mute}}>·</span>}<span style={{color: [C.sky, C.orange, C.yellow][i], opacity: k, transform: `translateY(${(1 - k) * 24}px)`, display: 'inline-block'}}>{w}</span></React.Fragment>; })}
       </div>
-      <div style={{position: 'absolute', top: 1356, left: 0, right: 0, textAlign: 'center', ...font(34, 600, C.mute, {letterSpacing: '0.06em'}), opacity: eo(k01(t, 95.35, 95.75))}}>takeleadafrica.web.app  ·  @takeleadafrica</div>
+      <Contacts t={t} at={L[2] + 0.4} />
     </AbsoluteFill>
+  );
+};
+
+// website and social handles, each with its icon (same handle on Facebook, Instagram, X and TikTok)
+const Badge: React.FC<{t: number; at: number; name: string; d?: number}> = ({t, at, name, d = 64}) => {
+  const s = t < at ? 0 : spring(t - at, 13, 0.5);
+  return (
+    <div style={{width: d, height: d, borderRadius: d / 2, background: BADGE[name], display: 'flex', alignItems: 'center', justifyContent: 'center', flex: 'none',
+      boxShadow: '0 0 0 2px rgba(245,239,226,.22), 0 8px 20px rgba(0,0,0,.35)', transform: `scale(${s})`, opacity: Math.min(1, s * 1.5)}}>
+      <Glyph name={name} size={name === 'facebook' ? d * 0.62 : d * 0.5} />
+    </div>
+  );
+};
+const Contacts: React.FC<{t: number; at: number}> = ({t, at}) => {
+  const k1 = eo(k01(t, at + 0.05, at + 0.4)), k2 = eo(k01(t, at + 0.45, at + 0.8));
+  const txt = (k: number) => ({...font(38, 700, C.cream, {letterSpacing: '0.02em'}), opacity: k, transform: `translateX(${(1 - k) * 18}px)`, whiteSpace: 'nowrap' as const});
+  return (
+    <div style={{position: 'absolute', top: 1340, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 20}}>
+        <Badge t={t} at={at} name="web" />
+        <span style={txt(k1)}>takeleadafrica.web.app</span>
+      </div>
+      <div style={{display: 'flex', alignItems: 'center', gap: 14}}>
+        {['facebook', 'instagram', 'x', 'tiktok'].map((n, i) => <Badge key={n} t={t} at={at + 0.3 + i * 0.08} name={n} />)}
+        <span style={{...txt(k2), marginLeft: 8, color: C.yellow}}>@takeleadafrica</span>
+      </div>
+    </div>
   );
 };
 
