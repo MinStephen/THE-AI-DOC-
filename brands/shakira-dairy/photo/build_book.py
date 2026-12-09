@@ -64,7 +64,7 @@ pages.append(f'''<section class="page navy"><div class="split">
   <h1 style="font-size:40pt;line-height:1.02;margin-top:5mm">Fresh Vanilla<br>Drinking Yoghurt</h1>
   <p style="margin-top:8mm;font-size:11pt;line-height:1.6;opacity:.85;max-width:100mm">{B['tagline']}. A product of Ophir Zoe Farms &amp; Allied Company, delivered cold anywhere in Uyo.</p>
 </div>
-<div class="img"><img src="{hero}"></div></div>{foot('Shakira Dairy', 'Rebrand')}</section>''')
+<div class="img"><img src="{hero}"></div></div>{foot('Shakira Dairy', 'Brand book')}</section>''')
 
 pages.append(f'''<section class="page cream"><div class="split">
 <div class="txt" style="flex:none;width:130mm;align-items:center"><img src="{uri(os.path.join(LOGO, 'mark-primary.png'))}" style="width:92mm"></div>
@@ -103,19 +103,13 @@ for i, sh in enumerate(shots):
         pages.append(f'''<section class="page wide"><img class="full" style="object-position:{sh.get('pos', 'center')}" src="{uri(p)}">
 <div class="cap"><div><div class="kicker">{sh['kicker']}</div><h2>{sh['title']}</h2></div><p>{sh['text']}</p></div></section>''')
 
-cr = "".join(f"<li>{c['title'].replace('File:', '')}: {c.get('author_plain', '')} {c['license']} ({c['source']}). {c.get('note', '')}</li>" for c in credits if c.get('used'))
-pages.append(f'''<section class="page cream" style="padding:22mm 18mm"><div class="kicker">Notes</div>
-<h2 class="display" style="font-size:26pt;color:{C['primary']};margin:5mm 0 8mm">Next steps</h2>
-<ul style="font-size:10.5pt;line-height:1.7;max-width:200mm;padding-left:5mm">
-<li>Confirm the 50 cl and 1 L sizes and prices (they're shown on the lineup without prices for now).</li>
-<li>Confirm the Instagram/WhatsApp handle and phone number for the cards, flyer and truck.</li>
-<li>Add the NAFDAC registration number and the barcode to the back label once issued.</li>
-<li>Print check: navy on kraft prints darker. Proof the carton before a full run.</li>
-</ul>
-<div class="kicker" style="margin-top:14mm">How these images were made</div>
-<p style="font-size:9.5pt;line-height:1.6;max-width:230mm;margin-top:3mm">The bottle, lineup, carton, chiller and flat-lay are photoreal 3D studio renders (Blender Cycles) of the real label artwork. The billboard and delivery scooter are real photographs with the new artwork applied in perspective.</p>
-<ul style="font-size:8.5pt;line-height:1.6;max-width:240mm;padding-left:5mm;margin-top:3mm;opacity:.8">{cr}</ul>
-{foot('Shakira Dairy', 'Notes & credits')}</section>''')
+photo_credit = " · ".join(f"{c['file'].split('.')[0].capitalize()} photo: {c.get('author_plain', '').replace('Photo by ', '').rstrip(',')}, {c['license']}" for c in credits if c.get('used') and c['license'] != 'CC0')
+pages.append(f'''<section class="page navy" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+<img src="{uri(os.path.join(LOGO, 'lockup-stacked-white.png'))}" style="width:62mm">
+<p class="display" style="font-size:24pt;margin-top:14mm;color:{C['secondary']}">Cold. Creamy. Vanilla.</p>
+<p style="font-size:11pt;line-height:1.7;margin-top:6mm;opacity:.85">A product of Ophir Zoe Farms &amp; Allied Company<br>Delivered anywhere in Uyo</p>
+<p style="position:absolute;bottom:9mm;font-size:6.5pt;opacity:.4">{photo_credit}</p>
+</section>''')
 
 html = f'''<!doctype html><html><head><meta charset="utf-8"><title>Shakira Dairy — Brand Book</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
