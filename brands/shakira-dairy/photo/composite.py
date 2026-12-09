@@ -89,9 +89,10 @@ def billboard_art(W=2400, H=1200):
     d.rounded_rectangle([x0, y0, x0 + tw + H * 0.1, y0 + H * 0.115], radius=H * 0.06, fill=GOLD)
     d.text((x0 + H * 0.05, y0 + H * 0.022), t, font=fp, fill=BEAN)
     b = Image.open(os.path.join(TEX, "bottle-cutout-cold.png")).convert("RGBA")
-    bh = int(H * 1.0)
+    b = b.crop(b.getbbox())
+    bh = int(H * 0.9)
     b = b.resize((int(b.width * bh / b.height), bh), Image.LANCZOS)
-    im.alpha_composite(b, (int(W * 0.80 - b.width / 2), int(H * 0.02)))
+    im.alpha_composite(b, (int(W * 0.80 - b.width / 2), int(H * 0.05)))
     return im
 
 
@@ -115,9 +116,10 @@ def truck_art(W=2870, H=1400):
     if not os.path.exists(os.path.join(TEX, "bottle-cutout.png")):
         return im
     b = Image.open(os.path.join(TEX, "bottle-cutout.png")).convert("RGBA")
-    bh = int(H * 0.92)
+    b = b.crop(b.getbbox())
+    bh = int(H * 0.86)
     b = b.resize((int(b.width * bh / b.height), bh), Image.LANCZOS)
-    im.alpha_composite(b, (int(W * 0.84 - b.width / 2), int(H * 0.05)))
+    im.alpha_composite(b, (int(W * 0.86 - b.width / 2), int(H * 0.07)))
     return im
 
 
