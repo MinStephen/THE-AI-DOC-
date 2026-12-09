@@ -39,7 +39,8 @@ The client's corrections (rounds 1-3, `corrections/list.md`) override the site:
 - Evidence 03 reads "KPO SUPERVISOR, CROSS RIVER STATE REGION"; Evidence 05 reads "AUTHOR · THOUGHT LEADER · PUBLIC SPEAKER".
 - The areas TLA unlocks are leadership, economy and technology.
 - The conference is the LET Conference (Leadership, Economy, Technology), 2026.
-- The team: Patrick Abua, Ele Bassey, Mary-Magdalene Isika, Peace Archibong and Faith Odida Abanung, with the titles the client gave.
+- The team, in this order: Patrick Abua, Mary-Magdalene Isika, Peace Archibong, Faith Odida Abanung and Ele Bassey, with the titles the client gave.
+- "Driving change in": leadership, business, technology.
 - The end card shows takeleadafrica.web.app and @takeleadafrica (the handle on Facebook, Instagram, X and TikTok).
 
 No impact numbers appear anywhere, because none were given. Instagram (@takeleadafrica) could not be read from this environment.
@@ -66,10 +67,9 @@ npm install
 python3 scripts/timeline.py                 # timing table
 python3 -I scripts/audio.py                 # public/audio/mix.wav
 CLIENT=1 python3 -I scripts/audio.py        # public/audio/mix_client.wav
-npx remotion render src/index.ts TLAFilm out/render.mp4 --codec h264 --audio-codec aac --crf 14 --jpeg-quality 100
-sh scripts/client_cut.sh                    # out/render_client.mp4: the master's frames + the client's own fade to black
-python3 -I scripts/qa.py out/render.mp4 out/TLA_The_Arong_File_credit.mp4 out/sheet_credit.jpg          # delivery encode + QA
-python3 -I scripts/qa.py out/render_client.mp4 out/TLA_The_Arong_File_client.mp4 out/sheet_client.jpg 97.6
+npx remotion render src/index.ts TLAFilm out/render.mp4 --scale=2 --codec h264 --crf 12 --jpeg-quality 100 --audio-codec aac --audio-bitrate 320k --concurrency 3   # 4K master
+SCALE=2 sh scripts/client_cut.sh            # out/render_client.mov: the master's frames + the client's own fade to black
+sh scripts/deliver.sh                       # out/delivery/: 4K and 1080p files for both versions, with QA
 ```
 
 QA checks:
@@ -78,7 +78,7 @@ QA checks:
 - big brightness jumps (at most 3 in any second);
 - loudness (-14 LUFS, true peak under -1 dBTP).
 
-The delivery encode is H.264 at CRF 18, capped at 14 Mbit/s. The CRF 14 master stays in `out/`.
+The film renders at 4K (2160x3840): text, graphics and the logo are drawn at full 4K; the photos are as sharp as the client's originals allow (about 1280 px on the long side, enlarged with Lanczos, no AI detail added to faces). Delivery: 4K H.264 High@5.1 (CRF 14, max 45 Mbit/s) and 1080p H.264 High@4.1 (CRF 15, max 18 Mbit/s, downscaled from 4K so edges are supersampled), AAC 320k, both with faststart for phones.
 
 `node scripts/stills.mjs 12.5,46.6 tag` renders single frames for review, and `python3 scripts/tile.py tag` tiles them into a sheet.
 

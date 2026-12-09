@@ -30,3 +30,11 @@ Photo pool (round2/02-18; 07 was sent twice, kept once). Founder = man in navy s
 - Conference name: change "TLA Leadership Conference" to "LET Conference" in on-screen text and voiceover (re-record line L16).
 - Logo end card: keep the website. Show it with a web (globe) icon, styled like the social icons:
   [globe] takeleadafrica.web.app   +   [Facebook][Instagram][X][TikTok] @takeleadafrica
+
+## Round 4 (photos in corrections/round4/)
+- Impact map: conference hall photo (02) replaces the top-left card; school students photo (01) replaces the bottom-right card, next to "SCHOOL STUDENTS".
+- Board "TLA SESSION" polaroid: Cafe One session photo (04), cropped close on the speaker; the camera leans in on it as it is pinned.
+- "Break decades" photo rows: volunteers training (06) and conference hall (07) replace the LET team / volunteers-training-presenter photos; the TLA group (10) replaces the red-dress session photo.
+- "Driving change in": LEADERSHIP, BUSINESS, TECHNOLOGY (voiceover line L16 re-recorded in that order).
+- Team order: Patrick Abua, Mary-Magdalene Isika, Peace Archibong, Faith Odida Abanung, Ele Bassey.
+- Quality: render at 4K (2160x3840); deliver 4K and 1080p files with clean names.

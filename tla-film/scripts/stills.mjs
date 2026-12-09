@@ -12,7 +12,7 @@ const composition = await selectComposition({serveUrl, id: 'TLAFilmSilent', inpu
 for (const s of secs) {
   const frame = Math.round(s * 30); const file = path.join(out, `${tag}_${String(frame).padStart(4, '0')}.png`);
   const t0 = Date.now();
-  await renderStill({serveUrl, composition, frame, output: file, puppeteerInstance: browser, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 240000,
+  await renderStill({serveUrl, composition, frame, output: file, scale: Number(process.env.SCALE || 1), puppeteerInstance: browser, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 240000,
     onBrowserLog: (l) => { if (l.type === 'error') console.log('  browser:', l.text.slice(0, 300)); }});
   console.log('rendered', s, 's', file, ((Date.now() - t0) / 1000).toFixed(1) + 's');
 }

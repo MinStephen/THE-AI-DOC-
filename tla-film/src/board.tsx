@@ -33,7 +33,7 @@ const IT: Record<string, Item> = {
 };
 const POLAROIDS = ['P1', 'P2'];
 const pinOf = (id: string, bottom = false): [number, number] => {
-  const it = IT[id]; const a = (it.r * Math.PI) / 180; const dy = bottom ? it.h / 2 - 62 : -it.h / 2 + 34;
+  const it = IT[id]; const a = (it.r * Math.PI) / 180; const dy = bottom ? it.h / 2 - 24 : -it.h / 2 + 34;  // lower pin sits in the margin under the caption
   return [it.x - Math.sin(a) * dy, it.y + Math.cos(a) * dy];
 };
 // where a string attaches: polaroids use their lower pin for anything below them, so no thread crosses a face
@@ -63,6 +63,7 @@ const MOVES: [number, number, Cam, (x: number) => number][] = [
   [CUE.whipE4, 0.42, [1690, 3430, 1.06, 1.5], eio],
   [CUE.whipE4 + 0.42, 2.25, [1690, 3440, 1.0, 1], eis],
   [CUE.whipE5, 0.42, [1540, 3930, 0.8, 0], eio],
+  [CUE.pinP2 - 0.15, 0.6, [1740, 3925, 0.96, 0.5], eio],  // lean in on the session photo as it is pinned
   [CUE.wideRoles, 0.9, [1530, 3200, 0.55, 0], eio],
   [CUE.wideRoles + 0.9, CUE.toClip - CUE.wideRoles - 0.9, [1520, 3260, 0.53, 0], eis],
   [CUE.toClip, 0.7, [1500, 4440, 1.0, -1], eio],
@@ -157,7 +158,7 @@ const ItemBody: React.FC<{id: string; t: number}> = ({id, t}) => {
   const it = IT[id];
   switch (id) {
     case 'P1': return <Polaroid w={it.w} h={it.h} src={img('1')} nat={NAT['1']} caption="WISDOM ESEH ARONG" fy={0.3} />;
-    case 'P2': return <Polaroid w={it.w} h={it.h} src={img('p08')} nat={NAT['p08']} caption="TLA SESSION" />;
+    case 'P2': return <Polaroid w={it.w} h={it.h} src={img('q04s')} nat={NAT['q04s']} caption="TLA SESSION" />;
     case 'C0': return (
       <Card w={it.w} h={it.h} label="SUBJECT">
         <div style={typed(44)}>NAME: WISDOM ESEH ARONG<br />OCCUPATION: <HL t={t} at={wt('L02', 3) - 0.05}>ECONOMIST</HL><br />BASE: <HL t={t} at={wt('L02', 4)}>CALABAR, NIGERIA</HL></div>

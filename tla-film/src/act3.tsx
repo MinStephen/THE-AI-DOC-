@@ -54,7 +54,7 @@ export const Mission: React.FC = () => {
 };
 
 // ======================================================================= break decades of ...: two rivers of photos, three words struck through and broken
-const ROW = ['p02', 'p03', 'p06', 'p07', 'p08', 'p10', 'p13', 'p18'];
+const ROW = ['p02', 'p03', 'p06', 'q06', 'q07', 'p10', 'q10', 'p18'];
 const PhotoRow: React.FC<{t: number; y: number; dir: number; set: string[]; r: number; o?: number}> = ({t, y, dir, set, r, o = 1}) => {
   const cw = 470, ch = 352, gap = 28, span = (cw + gap) * set.length; const off = ((t * 230 * dir) % span + span) % span;
   return (
@@ -171,10 +171,10 @@ export const Impact: React.FC = () => {
         </svg>
       )}
       <div style={{position: 'absolute', left: cx + 32, top: cy - 70, ...font(34, 800, C.yellow), letterSpacing: '0.14em', opacity: eo(k01(t, 67.9, 68.3))}}>CALABAR</div>
-      <PhotoCard t={t} at={I[3] + 0.6} n="p10" x={60} y={330} w={300} h={225} r={-6} from={[-160, 0]} out={72.1} />
+      <PhotoCard t={t} at={I[3] + 0.6} n="q02" x={60} y={330} w={300} h={225} r={-6} from={[-160, 0]} out={72.1} />
       <PhotoCard t={t} at={I[3] + 0.72} n="p11" x={700} y={320} w={300} h={225} r={5} from={[160, 0]} out={72.1} />
       <PhotoCard t={t} at={I[3] + 0.84} n="p03" x={70} y={880} w={300} h={225} r={4} from={[-160, 0]} out={72.1} />
-      <PhotoCard t={t} at={I[3] + 0.96} n="p02" x={712} y={870} w={300} h={225} r={-5} from={[160, 0]} out={72.1} />
+      <PhotoCard t={t} at={I[3] + 0.96} n="q01" x={712} y={870} w={300} h={225} fy={0.62} r={-5} from={[160, 0]} out={72.1} />
       <Kicker t={t} text="TLA HAS RECORDED" at={I[2]} out={69.75} y={1150} />
       <Words t={t} text={'MILESTONE\nACHIEVEMENTS'} at={I[3]} times={[I[3], wt('L15', 6)]} out={69.75} size={110} y={1215} emph={{ACHIEVEMENTS: C.yellow}} />
       <Words t={t} text={'SCHOOL STUDENTS\n& YOUNG PEOPLE\nACROSS NIGERIA.'} at={I[4]} times={[I[4], wt('L15', 9), wt('L15', 10), I[5], wt('L15', 12), I[6], wt('L15', 14)]} size={88} y={1180} emph={{NIGERIA: C.yellow}} />
@@ -185,10 +185,10 @@ export const Impact: React.FC = () => {
 // ======================================================================= community: the people, the classroom, the conference, the team
 const TEAM: [string, string, string][] = [
   ['t1', 'PATRICK ABUA', 'Head of Governments & International Relations'],
-  ['t2', 'ELE BASSEY', 'Chief Data Analyst'],
   ['t3', 'MARY-MAGDALENE ISIKA', 'Brand Strategist'],
   ['t4', 'PEACE ARCHIBONG', 'Human Resource Manager (HRM)'],
   ['t5', 'FAITH ODIDA ABANUNG', 'Chief Liaison Officer'],
+  ['t2', 'ELE BASSEY', 'Chief Data Analyst'],
 ];
 const Chip: React.FC<{t: number; at: number; text: string; col: string}> = ({t, at, text, col}) => {
   const s = spring(t - at, 12, 0.5); const k = eo(k01(t, at - 0.03, at + 0.25)); if (t < at - 0.03) return null;
@@ -230,9 +230,9 @@ export const Community: React.FC = () => {
       })}
       <Kicker t={t} text="DRIVING CHANGE IN" at={M[4]} y={1150} />
       <div style={{position: 'absolute', left: 90, top: 1220, display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 22}}>
-        <Chip t={t} at={M[5]} text="TECHNOLOGY" col={C.sky} />
+        <Chip t={t} at={M[5]} text="LEADERSHIP" col={C.yellow} />
         <Chip t={t} at={M[6]} text="BUSINESS" col={C.orange} />
-        <Chip t={t} at={M[7]} text="LEADERSHIP" col={C.yellow} />
+        <Chip t={t} at={M[7]} text="TECHNOLOGY" col={C.sky} />
       </div>
     </AbsoluteFill>
   );

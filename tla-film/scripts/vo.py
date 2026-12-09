@@ -22,7 +22,7 @@ LINES = [
  ('L13', 'to break decades of decadence, underdevelopment, and poverty.'),
  ('L14', "Through training, collaboration and innovation, unlocking Africa's potential in leadership, economy, and technology."),
  ('L15', 'Since twenty nineteen, TLA has recorded milestone achievements with school students and young people across Nigeria.'),
- ('L16', 'A community of young men and women, from the classroom to the L E T Conference, driving change in technology, business, and leadership.'),
+ ('L16', 'A community of young men and women, from the classroom to the L E T Conference, driving change in leadership, business, and technology.'),
  ('L17', 'The movement is still growing.'),
  ('L18', 'And the next leader, could be you.'),
  ('L19', 'Take Lead Africa.'),

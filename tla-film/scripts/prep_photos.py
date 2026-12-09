@@ -20,3 +20,8 @@ for f in sorted(glob.glob(R2 + '[0-9][0-9]_*.jpg')):
     k = os.path.basename(f)[:2]
     if k in ('00', '01'): continue
     save(Image.open(f).convert('RGB'), f'p{k}.jpg')
+# round 4 (q01..q10 = round4 file numbers); q04s is the session polaroid, cropped close on the speaker
+R4 = 'corrections/round4/'
+for k in ('01', '02', '06', '07', '10'):
+    f = glob.glob(R4 + k + '_*.jpg')[0]; save(Image.open(f).convert('RGB'), f'q{k}.jpg')
+save(Image.open(glob.glob(R4 + '04_*.jpg')[0]).convert('RGB').crop((600, 90, 1180, 531)), 'q04s.jpg')

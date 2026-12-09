@@ -1,4 +1,4 @@
-"""Delivery encode (H.264 CRF 18, max 14 Mbit/s) + QA on it: exact duration, frame count, luminance flashes (<= 3 per second), audio loudness, a contact sheet from the MP4."""
+"""(CHECK_ONLY=1: skip the encode and check dst as it is.) Delivery encode (H.264 CRF 18, max 14 Mbit/s) + QA on it: exact duration, frame count, luminance flashes (<= 3 per second), audio loudness, a contact sheet from the MP4."""
 import json, subprocess, sys, os
 import numpy as np
 from PIL import Image, ImageDraw
@@ -7,7 +7,7 @@ src, dst, sheet = sys.argv[1], sys.argv[2], sys.argv[3]
 TL = json.load(open(os.path.join(os.path.dirname(__file__), '../src/timeline.json')))
 D = float(sys.argv[4]) if len(sys.argv) > 4 else TL['dur']  # client cut: pass its length (the credit start)
 # 1. exact container duration (video stream copied, audio trimmed)
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-maxrate', '14M', '-bufsize', '28M', '-pix_fmt', 'yuv420p', '-tune', 'grain', '-af', f'atrim=0:{D}', '-c:a', 'aac', '-b:a', '256k', '-t', str(D), '-movflags', '+faststart', dst], check=True)
+if os.environ.get('CHECK_ONLY') != '1': subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-maxrate', '14M', '-bufsize', '28M', '-pix_fmt', 'yuv420p', '-tune', 'grain', '-af', f'atrim=0:{D}', '-c:a', 'aac', '-b:a', '256k', '-t', str(D), '-movflags', '+faststart', dst], check=True)
 p = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size:stream=codec_name,width,height,r_frame_rate,nb_frames,duration', '-of', 'json', dst], capture_output=True, text=True).stdout)
 print('format', p['format']['duration'], 's', round(int(p['format']['size']) / 1e6, 1), 'MB')
 for s in p['streams']: print(' ', s.get('codec_name'), s.get('width'), s.get('height'), s.get('r_frame_rate'), 'frames', s.get('nb_frames'), 'dur', s.get('duration'))
@@ -25,7 +25,7 @@ ts = [t for t in ts if t < D - 0.05]
 W, H = 216, 384; cols = 11; rows = (len(ts) + cols - 1) // cols
 img = Image.new('RGB', (W * cols, (H + 20) * rows), (14, 14, 14)); dr = ImageDraw.Draw(img)
 for i, t in enumerate(ts):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(t), '-i', dst, '-frames:v', '1', '-vf', f'scale={W}:{H}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(t), '-i', dst, '-frames:v', '1', '-vf', f'scale={W}:{H}:flags=area', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     fr = Image.frombytes('RGB', (W, H), raw); x, yy = (i % cols) * W, (i // cols) * (H + 20)
     img.paste(fr, (x, yy + 20)); dr.text((x + 5, yy + 4), f'{t:.1f}s', fill=(255, 200, 60))
 img.save(sheet, quality=88); print('sheet', sheet)
