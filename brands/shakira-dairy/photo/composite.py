@@ -188,8 +188,42 @@ def scooter():
     out.save(os.path.join(OUT, "09-scooter.jpg"), quality=95)
 
 
+
+
+def truck_front_art(W=1050, H=1330):
+    im = Image.new("RGBA", (W, H), NAVY + (255,))
+    lk = logo_img("lockup-stacked-white.png", int(H * 0.36))
+    im.alpha_composite(lk, ((W - lk.width) // 2, int(H * 0.04)))
+    return im
+
+
+def truck():
+    ph = Image.open(os.path.join(SRC, "truck.jpg")).convert("RGB")
+    d = ImageDraw.Draw(ph)
+    # blank the foreign number plate
+    d.rounded_rectangle([203, 1038, 279, 1086], radius=4, fill=(236, 236, 232), outline=(120, 120, 120), width=2)
+    side = [(1000, 142), (1820, 190), (1834, 815), (1016, 866)]
+    front = [(385, 213), (908, 196), (915, 866), (387, 880)]
+    front_vis = [(385, 213), (908, 196), (915, 866), (815, 866), (812, 512), (385, 516)]
+    out = ph
+    # a copy without the box maker's decals, used only to read the panel lighting
+    clean = ph.copy(); cd = ImageDraw.Draw(clean)
+    for r in ((768, 208, 868, 242), (1016, 826, 1094, 856)):
+        cd.rectangle(r, fill=tuple(int(v) for v in np.median(np.array(ph.crop((r[0], r[3] + 4, r[2], r[3] + 30))).reshape(-1, 3), 0)))
+    layer = warp(truck_art(), side, ph.size, ss=2)
+    sh = shade_map(clean, side, lo=0.86, hi=1.08, blur=1.2, gamma=0.9)
+    out = apply(out, np.array(layer), sh)
+    layer = np.array(warp(truck_front_art(), front, ph.size, ss=2))
+    m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).polygon(front_vis, fill=255)
+    m = np.array(m.filter(ImageFilter.GaussianBlur(0.8))) / 255
+    layer[..., 3] = (layer[..., 3] * m).astype(np.uint8)
+    sh = shade_map(clean, front_vis, lo=0.8, hi=1.1, blur=1.2, gamma=0.9)
+    out = apply(out, layer, sh)
+    out.save(os.path.join(OUT, "07-truck.jpg"), quality=95)
+
+
 if __name__ == "__main__":
-    which = sys.argv[1:] or ["billboard", "scooter"]
+    which = sys.argv[1:] or ["textures", "truck", "billboard", "scooter"]
     for w in which:
         globals()[w]()
         print("done", w)
