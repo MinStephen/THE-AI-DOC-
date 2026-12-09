@@ -48,7 +48,7 @@ h1, h2, .display {{ font-family: Fraunces, serif; font-weight: 700; letter-spaci
 .wide .cap h2 {{ font-size: 22pt; color: {C['primary']}; white-space: nowrap }}
 .wide .cap p {{ font-size: 10.5pt; line-height: 1.5; max-width: 150mm }}
 .sw {{ display: flex; gap: 5mm; margin-top: 8mm }}
-.sw div {{ flex: 1; height: 70mm; border-radius: 3mm; padding: 5mm; display: flex; flex-direction: column; justify-content: flex-end; font-size: 9pt; line-height: 1.4 }}
+.sw div {{ border: 1px solid rgba(34,22,15,.12); flex: 1; height: 70mm; border-radius: 3mm; padding: 5mm; display: flex; flex-direction: column; justify-content: flex-end; font-size: 9pt; line-height: 1.4 }}
 .sw b {{ font-size: 11pt; display: block }}
 """
 
@@ -56,7 +56,7 @@ def foot(left, right, dark=False):
     return f'<div class="foot"><span>{left}</span><span>{right}</span></div>'
 
 pages = []
-hero = uri(os.path.join(R, shots[0]["file"]))
+hero = uri(os.path.join(R, "02-cold.png"))
 pages.append(f'''<section class="page navy"><div class="split">
 <div class="txt" style="padding:20mm 18mm">
   <img src="{uri(os.path.join(LOGO, 'lockup-horizontal-white.png'))}" style="width:95mm">
@@ -100,7 +100,7 @@ for i, sh in enumerate(shots):
         pages.append(f'''<section class="page {cls}"><div class="split"><div class="img"><img src="{uri(p)}"></div>
 <div class="txt"><div class="kicker">{sh['kicker']}</div><h2>{sh['title']}</h2><p>{sh['text']}</p></div></div>{foot('Shakira Dairy', n + ' · ' + sh['kicker'])}</section>''')
     else:
-        pages.append(f'''<section class="page wide"><img class="full" src="{uri(p)}">
+        pages.append(f'''<section class="page wide"><img class="full" style="object-position:{sh.get('pos', 'center')}" src="{uri(p)}">
 <div class="cap"><div><div class="kicker">{sh['kicker']}</div><h2>{sh['title']}</h2></div><p>{sh['text']}</p></div></section>''')
 
 cr = "".join(f"<li>{c['title'].replace('File:', '')}: {c.get('author_plain', '')} {c['license']} ({c['source']}). {c.get('note', '')}</li>" for c in credits if c.get('used'))

@@ -1,11 +1,60 @@
 [
- {"file": "01-hero.png", "kicker": "The bottle", "title": "One clean face on every bottle.", "text": "Clear PET so you can see the yoghurt, a navy cap, and a vanilla-cream label with the drop, the name and the flavour, in that order."},
- {"file": "02-cold.png", "kicker": "Served cold", "title": "Cold. Creamy. Vanilla.", "text": "The hero image for adverts and the Instagram grid: the bottle straight from the fridge on Ophir Navy.", "dark": true},
- {"file": "03-lineup.png", "kicker": "The range", "title": "35 cl · 50 cl · 1 L", "text": "One label system across sizes. The 50 cl and 1 L prices stay off the label until they're confirmed."},
- {"file": "04-carton.png", "kicker": "Shipper carton", "title": "Twelve to a box.", "text": "One-colour navy flexo print on kraft: cheap to print and easy to read from across a shop."},
- {"file": "05-fridge.png", "kicker": "In the shop", "title": "A chiller that sells.", "text": "Branded header, navy frame and gold shelf strips: the brand is recognisable before anyone reads a word."},
- {"file": "07-truck.jpg", "kicker": "Delivery truck", "title": "Delivered cold, anywhere in Uyo.", "text": "Cream on top and navy below, with the lockup big and calm. The bottle is the product shot, not a drawing."},
- {"file": "08-billboard.jpg", "kicker": "Billboard", "title": "Cold. Creamy. Vanilla.", "text": "Three words, the price and the promise: something drivers can read in two seconds."},
- {"file": "09-scooter.jpg", "kicker": "Last mile", "title": "The delivery box.", "text": "Navy top box with the lockup on the side and the drop on the back: a moving advert on every street in Uyo."},
- {"file": "06-flatlay.png", "kicker": "Print", "title": "Flyer and cards.", "text": "A thank-you flyer for every order, and a two-sided business card: navy with the stacked lockup, cream with the details."}
+ {
+  "file": "01-hero.png",
+  "kicker": "The bottle",
+  "title": "One clean face on every bottle.",
+  "text": "Clear PET so you can see the yoghurt, a navy cap, and a vanilla-cream label with the drop, the name and the flavour, in that order."
+ },
+ {
+  "file": "02-cold.png",
+  "kicker": "Served cold",
+  "title": "Cold. Creamy. Vanilla.",
+  "text": "The hero image for adverts and the Instagram grid: the bottle straight from the fridge on Ophir Navy.",
+  "dark": true
+ },
+ {
+  "file": "03-lineup.png",
+  "kicker": "The range",
+  "title": "35 cl · 50 cl · 1 L",
+  "text": "One label system across sizes. The 50 cl and 1 L prices stay off the label until they're confirmed."
+ },
+ {
+  "file": "04-carton.png",
+  "kicker": "Shipper carton",
+  "title": "Twelve to a box.",
+  "text": "One-colour navy flexo print on kraft: cheap to print and easy to read from across a shop."
+ },
+ {
+  "file": "05-fridge.png",
+  "kicker": "In the shop",
+  "title": "A chiller that sells.",
+  "text": "Branded header, navy frame and gold shelf strips: the brand is recognisable before anyone reads a word."
+ },
+ {
+  "file": "07-truck.jpg",
+  "kicker": "Delivery truck",
+  "title": "Delivered cold, anywhere in Uyo.",
+  "text": "Cream on top and navy below, with the lockup big and calm. The bottle is the product shot, not a drawing.",
+  "pos": "center 85%"
+ },
+ {
+  "file": "08-billboard.jpg",
+  "kicker": "Billboard",
+  "title": "Cold. Creamy. Vanilla.",
+  "text": "Three words, the price and the promise: something drivers can read in two seconds.",
+  "pos": "center 35%"
+ },
+ {
+  "file": "09-scooter.jpg",
+  "kicker": "Last mile",
+  "title": "The delivery box.",
+  "text": "Navy top box with the lockup on the side and the drop on the back: a moving advert on every street in Uyo.",
+  "pos": "center 60%"
+ },
+ {
+  "file": "06-flatlay.png",
+  "kicker": "Print",
+  "title": "Flyer and cards.",
+  "text": "A thank-you flyer for every order, and a two-sided business card: navy with the stacked lockup, cream with the details."
+ }
 ]
