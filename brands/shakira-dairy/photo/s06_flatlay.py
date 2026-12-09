@@ -1,0 +1,22 @@
+import sys, os, math
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from blib import *
+SAMPLES = int(os.environ.get("SAMPLES", 256)); SC = int(os.environ.get("SC", 100))
+K = float(os.environ.get("K", 0.4))
+s = reset(samples=SAMPLES); s.render.resolution_percentage = SC
+world_color(srgb("#F2E6CC"), 0.1)
+linen()
+sheet("poster", os.path.join(REFS, "poster-art.png"), 0.21, 0.297, (-0.095, 0.085, 0), rotz=math.radians(7))
+sheet("card1", os.path.join(TEX, "card-front.png"), 0.085, 0.055, (-0.13, -0.15, 0), rotz=math.radians(-14), thick=0.0007, rough=0.35)
+sheet("card2", os.path.join(TEX, "card-back.png"), 0.085, 0.055, (-0.04, -0.19, 0.0008), rotz=math.radians(9), thick=0.0007, rough=0.35)
+sheet("card3", os.path.join(TEX, "card-front.png"), 0.085, 0.055, (-0.045, -0.19, 0), rotz=math.radians(5), thick=0.0007, rough=0.35)
+b = bottle("lay", os.path.join(REFS, "label-wrap.png"), loc=(0.125, -0.075, 0.0331))
+b.rotation_euler = (-math.pi / 2, 0, math.radians(-8))
+sheet("card4", os.path.join(TEX, "card-back.png"), 0.085, 0.055, (0.14, 0.20, 0), rotz=math.radians(-20), thick=0.0007, rough=0.35)
+vanilla_pod("pod1", [(0.06, -0.215, 0.0042), (0.12, -0.205, 0.0042), (0.19, -0.21, 0.0042)])
+vanilla_pod("pod2", [(0.07, -0.235, 0.0042), (0.13, -0.228, 0.0042), (0.20, -0.236, 0.0042)])
+camera((0.0, 0.0, 0.86), (0.0, 0.0, 0.0), lens=50)
+bpy.context.scene.camera.rotation_euler = (0, 0, 0)
+area("window", (-1.0, 0.35, 0.9), (0, 0, 0), 1.2, 70*K, color=(1, 0.95, 0.88))
+area("bounce", (0.9, -0.3, 0.7), (0, 0, 0), 1.0, 12*K, color=(1, 0.97, 0.93))
+render(os.path.join(HERE, "renders", os.environ.get("OUT", "06-flatlay.png")))
