@@ -78,17 +78,17 @@ if __name__ == "__main__":
     print("ok")
 
 
-def header(w=2400, h=520):
+def header(w=2400, h=750):
     im = Image.new("RGB", (w, h), NAVY)
     lk = Image.open(os.path.join(LOGO, "lockup-horizontal-white.png")).convert("RGBA")
-    lk = lk.resize((int(lk.width * h * 0.62 / lk.height), int(h * 0.62)), Image.LANCZOS)
+    lk = lk.resize((int(lk.width * h * 0.5 / lk.height), int(h * 0.5)), Image.LANCZOS)
     im.paste(lk, (int(w * 0.05), (h - lk.height) // 2), lk)
     d = ImageDraw.Draw(im)
-    f = ImageFont.truetype(F_SB, int(h * 0.15))
+    f = ImageFont.truetype(F_SB, int(h * 0.105))
     t1, t2 = "Served cold.", "Delivered anywhere in Uyo."
     for i, t in enumerate((t1, t2)):
         tw = d.textlength(t, font=f)
-        d.text((w * 0.95 - tw, h * (0.30 + 0.22 * i)), t, font=f, fill=(242, 230, 204) if i == 0 else (201, 154, 58))
+        d.text((w * 0.95 - tw, h * (0.34 + 0.16 * i)), t, font=f, fill=(242, 230, 204) if i == 0 else (201, 154, 58))
     d.rectangle([0, h - 14, w, h], fill=(201, 154, 58))
     return im
 
