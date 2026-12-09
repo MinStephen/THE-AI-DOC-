@@ -29,6 +29,16 @@ only if there's no brand name *and* no way to propose one. Otherwise state your 
 Slide order follows the reveal arc: **logo → lockup → construction → colour → type → bottle →
 tote → cap → tee → business cards → flyer → poster → car → helmet → cup → social profile.**
 
+For a **product brand** (drink, food, anything in a pack; also a **rebrand** from photos of the
+current pack) add a `product` block to `brand.json` and you get 21 slides instead: the real
+product bottle with its new wrap label, the flat label, the size range, a carton, a delivery
+cooler, the **delivery truck**, a billboard, flyer, poster, tote, staff apron, cap, tee, rider
+helmet, cards and social (see `references/brand-json.md`).
+
+**Rebrands:** study the photos first. Note what the brand already owns (colours, flavour cues,
+any symbol customers recognise) and what's broken (several logos, too many colours, effects,
+clutter). Keep the equity and fix the mess, and say both in the story.
+
 ## Workflow
 
 Paths below are relative to this skill's folder (`.claude/skills/witty-clicks/`). Work in

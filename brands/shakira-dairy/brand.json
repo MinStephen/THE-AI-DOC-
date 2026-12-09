@@ -1,0 +1,48 @@
+{
+  "name": "Shakira Dairy",
+  "tagline": "Fresh from the farm",
+  "industry": "Fresh vanilla drinking yoghurt",
+  "about": "Fresh vanilla drinking yoghurt from Ophir Zoe Farms, delivered cold anywhere in Uyo.",
+  "handle": "@shakiradairy",
+  "mark": "mark.svg",
+  "lockup": "horizontal",
+  "wordmark": { "text": "Shakira", "sub": "Dairy", "case": "none", "letterSpacing": "0em" },
+  "colors": { "primary": "#16294F", "secondary": "#F2E6CC", "accent": "#C9973A", "dark": "#22160F", "light": "#FBF7EE" },
+  "colorNames": { "primary": "Ophir Navy", "secondary": "Vanilla Cream", "accent": "Orchid Gold", "dark": "Vanilla Bean", "light": "Fresh Milk" },
+  "fonts": { "display": "Fraunces:700", "body": "Inter:400" },
+  "story": "Shakira means grateful. The new mark is a single drop of fresh yoghurt with an S swirled into it, the way vanilla folds into cream. Read it once and you see the drop; look again and you see Shakira's S, signed on every bottle. Navy and gold carry over from the brand's own flyer; vanilla cream comes straight from the yoghurt.",
+  "product": {
+    "name": "Fresh Vanilla Drinking Yoghurt",
+    "kicker": "Fresh",
+    "flavor": "Vanilla",
+    "type": "Drinking Yoghurt",
+    "size": "35 cl",
+    "sizes": ["35 cl", "50 cl", "1 L"],
+    "price": "₦1,000",
+    "maker": "A product of Ophir Zoe Farms & Allied Company",
+    "icon": "vanilla.svg",
+    "liquid": "#F3E9D2"
+  },
+  "label": {
+    "backTitle": "Fresh Vanilla Drinking Yoghurt",
+    "backText": "Made fresh on Ophir Zoe Farms and delivered cold anywhere in Uyo.",
+    "notes": ["Shake well before drinking", "Keep refrigerated", "Best enjoyed cold"],
+    "maker": "Ophir Zoe Farms & Allied Company, Uyo, Akwa Ibom",
+    "contacts": ["@shakiradairy", "Order on WhatsApp"],
+    "reg": "NAFDAC REG. NO: __________"
+  },
+  "truck": { "headline": "Fresh Vanilla Drinking Yoghurt", "line1": "Delivery anywhere in Uyo", "line2": "Order: @shakiradairy" },
+  "billboard": { "headline": "Cold. Creamy. Vanilla.", "cta": "₦1,000 · Delivery anywhere in Uyo" },
+  "flyer": { "kicker": "Order now", "headline": "Order your yoghurt today.", "body": "Fresh vanilla drinking yoghurt for just ₦1,000 a bottle, delivered cold anywhere in Uyo.", "cta": "Order on WhatsApp", "details": ["₦1,000 / bottle", "Delivery in Uyo", "Fresh vanilla"] },
+  "poster": { "headline": "Thank you for choosing fresh.", "sub": "@shakiradairy" },
+  "card": { "person": "Your Name", "role": "Sales & Delivery", "phone": "+234 000 000 0000", "email": "@shakiradairy" },
+  "products": {
+    "pet": { "bg": "primary" },
+    "label_flat": { "bg": "#E6DFD2" },
+    "lineup": { "bg": "accent" },
+    "cap": { "body": "primary", "logo": "light", "bg": "secondary" },
+    "tee": { "body": "light", "logo": "primary", "bg": "accent" },
+    "helmet": { "body": "primary", "stripe": "accent", "bg": "dark" },
+    "tote": { "logo": "primary", "layout": "horizontal" }
+  }
+}

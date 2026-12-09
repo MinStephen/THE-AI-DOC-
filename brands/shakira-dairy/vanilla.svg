@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- vanilla orchid over two vanilla pods (label illustration, not part of the logo) -->
+  <path d="M4 84 Q48 63 96 57 Q52 71 4 84 Z" fill="#3A2416"/>
+  <path d="M8 63 Q52 69 94 88 Q50 78 8 63 Z" fill="#4A2F1C"/>
+  <path d="M30 78 Q22 92 10 96 Q20 84 30 78 Z" fill="#5E8C4A"/>
+  <ellipse cx="50" cy="31" rx="9.5" ry="19" transform="rotate(0 50 50)" fill="#FFFBEA" stroke="#C9973A" stroke-width="1.6"/><ellipse cx="50" cy="31" rx="9.5" ry="19" transform="rotate(72 50 50)" fill="#FFFBEA" stroke="#C9973A" stroke-width="1.6"/><ellipse cx="50" cy="31" rx="9.5" ry="19" transform="rotate(144 50 50)" fill="#FFFBEA" stroke="#C9973A" stroke-width="1.6"/><ellipse cx="50" cy="31" rx="9.5" ry="19" transform="rotate(216 50 50)" fill="#FFFBEA" stroke="#C9973A" stroke-width="1.6"/><ellipse cx="50" cy="31" rx="9.5" ry="19" transform="rotate(288 50 50)" fill="#FFFBEA" stroke="#C9973A" stroke-width="1.6"/>
+  <circle cx="50" cy="50" r="8" fill="#E9B949"/><circle cx="50" cy="50" r="3.4" fill="#C9973A"/>
+</svg>

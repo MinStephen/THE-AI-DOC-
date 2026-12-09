@@ -100,10 +100,22 @@ const LS = WM.letterSpacing;
 const LSEM = /em$/.test(String(LS)) ? parseFloat(LS) || 0 : 0; // trailing tracking to compensate when centring
 let WMR = 0.62; // wordmark width / font-size, measured at startup
 
-const wordEl = (size, c, style = '') =>
-  `<div style="font-family:${DISP};font-weight:${FD.weight};font-size:${size}px;letter-spacing:${LS};margin-right:${-LSEM}em;line-height:1;color:${c};white-space:nowrap;${style}">${esc(wmText)}</div>`;
-const wordIn = (x, y, size, c, anchor = 'middle') =>
-  `<text x="${anchor === 'middle' ? x + LSEM * size / 2 : x}" y="${y}" text-anchor="${anchor}" dominant-baseline="central" style="font-family:${DISP};font-weight:${FD.weight};font-size:${size}px;letter-spacing:${LS};fill:${c}">${esc(wmText)}</text>`;
+const SUB = WM.sub ? String(WM.sub) : ''; // optional descriptor under the wordmark, e.g. "DAIRY"
+const TH = SUB ? 1.42 : 1; // wordmark block height / font-size
+const subEl = (size, c, align) => SUB ? `<div style="font:600 ${size * 0.26}px/1 ${BODY};letter-spacing:.42em;margin-right:${align === 'center' ? -0.42 : 0}em;margin-top:${size * 0.14}px;color:${c};text-transform:uppercase;white-space:nowrap">${esc(SUB)}</div>` : '';
+const wordEl = (size, c, style = '', align = 'center') => {
+  const main = `<div style="font-family:${DISP};font-weight:${FD.weight};font-size:${size}px;letter-spacing:${LS};margin-right:${-LSEM}em;line-height:1;color:${c};white-space:nowrap;${SUB ? '' : style}">${esc(wmText)}</div>`;
+  if (!SUB) return main;
+  return `<div style="display:flex;flex-direction:column;align-items:${align === 'center' ? 'center' : 'flex-start'};${style}">${main}${subEl(size, c, align)}</div>`;
+};
+// wordmark (plus optional sub line) in SVG, the block centred vertically on y
+const wordIn = (x, y, size, c, anchor = 'middle') => {
+  const xm = anchor === 'middle' ? x + LSEM * size / 2 : x;
+  const ym = SUB ? y - 0.21 * size : y;
+  let out = `<text x="${xm}" y="${ym}" text-anchor="${anchor}" dominant-baseline="central" style="font-family:${DISP};font-weight:${FD.weight};font-size:${size}px;letter-spacing:${LS};fill:${c}">${esc(wmText)}</text>`;
+  if (SUB) out += `<text x="${anchor === 'middle' ? x + 0.21 * size * 0.26 : x}" y="${y + 0.58 * size}" text-anchor="${anchor}" dominant-baseline="central" style="font-family:${BODY};font-weight:600;font-size:${size * 0.26}px;letter-spacing:.42em;fill:${c}">${esc(SUB.toUpperCase())}</text>`;
+  return out;
+};
 
 // lockups (HTML)
 const LOCKUP = B.lockup || 'stacked';
@@ -111,7 +123,7 @@ function lockupEl(markW, c, layout = LOCKUP, wordC) {
   wordC = wordC || c;
   if (layout === 'horizontal') {
     const fs_ = markW * AR * 0.62;
-    return `<div style="display:flex;align-items:center;gap:${markW * 0.28}px">${markEl(markW, c)}${wordEl(fs_, wordC)}</div>`;
+    return `<div style="display:flex;align-items:center;gap:${markW * 0.28}px">${markEl(markW, c)}${wordEl(fs_, wordC, '', 'start')}</div>`;
   }
   if (layout === 'mark') return markEl(markW, c);
   if (layout === 'word') return wordEl(markW * 0.42, wordC);
@@ -132,9 +144,9 @@ function lockupIn(cx, cy, bw, c, layout = LOCKUP, wordC) {
   // stacked: mark width = bw*0.55, text under
   let mw = bw * 0.55, fsz = mw * 0.34;
   if (fsz * WMR > bw) { fsz = bw / WMR; }
-  const mh = mw * AR, gap = mw * 0.16, total = mh + gap + fsz;
+  const mh = mw * AR, gap = mw * 0.16, total = mh + gap + fsz * TH;
   const y0 = cy - total / 2;
-  return markIn(cx - mw / 2, y0, mw, mh, c) + wordIn(cx, y0 + mh + gap + fsz / 2, fsz, wordC);
+  return markIn(cx - mw / 2, y0, mw, mh, c) + wordIn(cx, y0 + mh + gap + fsz * TH / 2, fsz, wordC);
 }
 
 // ---------------------------------------------------------------- page shell
@@ -489,10 +501,224 @@ S.phone = () => {
      </div></div>`, bg, 'Social');
 };
 
+// ---------------------------------------------------------------- product brands (drinks, food, packaged goods)
+// Enabled when brand.json has a "product" block. See references/brand-json.md.
+const PR = Object.assign({ name: '', flavor: '', type: '', size: '', price: '', maker: '', icon: '', liquid: '#F3E9D2', sizes: [] }, B.product || {});
+const ICON = PR.icon ? fs.readFileSync(path.resolve(brandDir, PR.icon), 'utf8') : '';
+const ICON_VB = ((ICON.match(/viewBox\s*=\s*"([^"]+)"/) || [])[1] || '0 0 100 100');
+const ICON_IN = ICON.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+const iconEl = (w, style = '') => ICON ? `<svg viewBox="${ICON_VB}" width="${w}" style="display:block;height:auto;${style}" xmlns="http://www.w3.org/2000/svg">${ICON_IN}</svg>` : '';
+
+// Front panel of the pack label, designed at 520x640
+const LW = 520, LH = 640;
+function labelArt(size) {
+  const L = P('label');
+  const bg = col(L.bg, C.secondary), band = col(L.band, C.primary), fl = col(L.flavor, C.accent);
+  const logo = col(L.logo, C.primary), bandInk = ink(band, 'light'), txt = contrast(bg, C.dark) >= 4.5 ? C.dark : ink(bg);
+  size = size || PR.size;
+  const price = size === PR.size ? PR.price : ((PR.prices || {})[size] || '');
+  return `<div style="width:${LW}px;height:${LH}px;background:${bg};position:relative;overflow:hidden;font-family:${BODY}">
+    <div style="position:absolute;left:0;right:0;top:0;height:58px;background:${band};color:${bandInk};display:flex;align-items:center;justify-content:center;font:600 16px/1 ${BODY};letter-spacing:.04em;opacity:.98">${esc(PR.maker)}</div>
+    <div style="position:absolute;left:0;right:0;top:86px;display:flex;justify-content:center">${markEl(104, logo)}</div>
+    <div style="position:absolute;left:0;right:0;top:226px;display:flex;justify-content:center">${wordEl(74, logo)}</div>
+    <div style="position:absolute;left:0;right:0;top:368px;height:128px;background:${band};color:${bandInk};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+      ${PR.kicker ? `<div style="font:600 14px/1 ${BODY};letter-spacing:.34em;margin-right:-.34em;opacity:.8;text-transform:uppercase">${esc(PR.kicker)}</div>` : ''}
+      <div style="font:${FD.weight} 52px/1 ${DISP};color:${contrast(band, fl) >= 3 ? fl : bandInk}">${esc(PR.flavor)}</div>
+      <div style="font:600 17px/1 ${BODY};letter-spacing:.3em;margin-right:-.3em;text-transform:uppercase">${esc(PR.type)}</div>
+    </div>
+    <div style="position:absolute;left:34px;right:34px;top:496px;bottom:10px;display:flex;align-items:center;justify-content:space-between">
+      <div style="width:110px;font:700 22px/1 ${BODY};color:${txt}">${esc(size)}</div>
+      <div style="flex:none">${iconEl(150)}</div>
+      <div style="width:110px;display:flex;justify-content:flex-end">${price ? `<div style="width:104px;height:104px;border-radius:50%;background:${fl};color:${ink(fl, 'dark')};display:flex;align-items:center;justify-content:center;font:800 23px/1 ${BODY};box-shadow:inset 0 0 0 4px ${mix(fl, '#fff', .35)}">${esc(price)}</div>` : ''}</div>
+    </div>
+    <div style="position:absolute;left:0;right:0;bottom:0;height:10px;background:${fl}"></div>
+  </div>`;
+}
+
+// A PET bottle with the label, in three layers so HTML (the label) sits between SVG body and SVG gloss.
+// Bottle artwork spans x 380-700, y 196-1190 at scale 1; (tx,ty) translate, s scale.
+let PET_N = 0;
+function pet(tx, ty, s, size) {
+  const p = P('pet'), id = 'pb' + (PET_N++);
+  const cap = col(p.cap, C.dark), liquid = col(p.liquid, PR.liquid);
+  const body = 'M480 300 L600 300 L600 330 Q600 350 640 375 L690 410 Q700 418 700 432 L700 1150 Q700 1185 665 1185 L415 1185 Q380 1185 380 1150 L380 432 Q380 418 390 410 L440 375 Q480 350 480 330 Z';
+  const g = `transform="translate(${tx.toFixed(1)},${ty.toFixed(1)}) scale(${s})"`;
+  let ribs = '';
+  for (let y = 905; y < 1160; y += 26) ribs += `<path d="M380 ${y} Q540 ${y + 14} 700 ${y}" stroke="#000" stroke-opacity=".13" stroke-width="6" fill="none"/><path d="M380 ${y + 7} Q540 ${y + 21} 700 ${y + 7}" stroke="#fff" stroke-opacity=".45" stroke-width="3" fill="none"/>`;
+  const base = `<g ${g}><clipPath id="${id}"><path d="${body}"/></clipPath>
+    <path d="${body}" fill="${liquid}"/>
+    <g clip-path="url(#${id})">${ribs}<rect x="470" y="296" width="140" height="52" fill="#fff" opacity=".55"/></g></g>`;
+  const label = `<div class="abs" style="left:${tx + 380 * s}px;top:${ty + 470 * s}px;width:${LW}px;height:${LH}px;transform:scale(${(320 * s / LW).toFixed(4)});transform-origin:0 0">${labelArt(size)}</div>`;
+  let ridges = '';
+  for (let x = 478; x < 606; x += 9) ridges += `<line x1="${x}" y1="212" x2="${x}" y2="292" stroke="#fff" stroke-opacity=".09" stroke-width="3"/>`;
+  const over = `<g ${g}>
+    <path d="${body}" fill="url(#cyl)" opacity=".7"/>
+    <rect x="414" y="438" width="15" height="700" rx="7" fill="#fff" opacity=".38"/>
+    <rect x="650" y="438" width="8" height="700" rx="4" fill="#fff" opacity=".18"/>
+    <rect x="472" y="296" width="136" height="14" rx="4" fill="#cfcfcf"/>
+    <rect x="464" y="194" width="152" height="108" rx="16" fill="${cap}"/>${ridges}
+    <rect x="464" y="194" width="152" height="108" rx="16" fill="url(#cyl)"/></g>`;
+  return { base, label, over };
+}
+const petShadow = (cx, gy, s) => shadow(cx, gy, 175 * s, 18 * s, .4);
+// place a bottle by centre x and ground y
+function petAt(cx, gy, s, size) { return pet(cx - 540 * s, gy - 1188 * s, s, size); }
+function petLayers(list) {
+  return svgWrap(list.map(b => b.shadow || '').join('') + list.map(b => b.p.base).join('')) + list.map(b => b.p.label).join('') + svgWrap(list.map(b => b.p.over).join(''));
+}
+
+S.label = () => {
+  const p = P('label_flat'), bg = col(p.bg, C.dark), L = P('label');
+  const lbg = col(L.bg, C.secondary), band = col(L.band, C.primary), txt = contrast(lbg, C.dark) >= 4.5 ? C.dark : ink(lbg);
+  const info = B.label || {};
+  const side = (inner) => `<div style="width:${LW}px;height:${LH}px;background:${lbg};position:relative;padding:58px 46px;color:${txt};font:400 19px/1.55 ${BODY}">${inner}</div>`;
+  let bars = ''; let x = 0; const seed = (wmText + PR.flavor).split('').map(c => c.charCodeAt(0));
+  for (let i = 0; i < 46; i++) { const w = 2 + (seed[i % seed.length] + i) % 4; bars += i % 2 ? '' : `<rect x="${x}" y="0" width="${w}" height="80" fill="${txt}"/>`; x += w; }
+  const left = side(`<div style="font:${FD.weight} 30px/1.1 ${DISP};color:${C.primary}">${esc(info.backTitle || PR.name)}</div>
+      <div style="margin-top:18px;opacity:.85">${esc(info.backText || B.about || '')}</div>
+      <div style="margin-top:22px;display:flex;flex-direction:column;gap:8px">${(info.notes || []).map(n => `<div style="display:flex;gap:10px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:${C.accent};flex:none"></span>${esc(n)}</div>`).join('')}</div>`);
+  const right = side(`<div style="display:flex;flex-direction:column;height:100%;justify-content:space-between">
+      <div>${lockupEl(60, C.primary, 'horizontal', C.primary)}
+        <div style="margin-top:22px;opacity:.85">${esc(info.maker || PR.maker)}</div>
+        ${(info.contacts || [B.website, B.handle].filter(Boolean)).map(c => `<div style="font-weight:600;margin-top:4px">${esc(c)}</div>`).join('')}</div>
+      <div><div style="font:500 15px/1.4 ${MONO};opacity:.75;margin-bottom:10px">${esc(info.reg || '')}</div>
+        <svg width="${x}" height="80" style="display:block;background:#fff;padding:6px 10px;box-sizing:content-box">${bars}</svg></div></div>`);
+  const k = 1000 / (LW * 3), top = 170, sh = LH * k;
+  const bottle = petAt(790, 1215, .5);
+  return page(backdrop(bg) + `
+    <div class="abs" style="left:40px;right:40px;top:96px;font:600 18px/1 ${BODY};letter-spacing:.22em;text-transform:uppercase;color:${ink(bg)};opacity:.6">Wrap label · ${esc(PR.size)}</div>
+    <div class="abs" style="left:40px;top:${top}px;width:${LW * 3}px;height:${LH}px;transform:scale(${k});transform-origin:0 0;display:flex;box-shadow:0 40px 80px -20px rgba(0,0,0,.45)">
+      ${left}<div style="width:${LW}px;height:${LH}px;box-shadow:-1px 0 0 ${txt}22,1px 0 0 ${txt}22">${labelArt()}</div>${right}</div>
+    <div class="abs" style="left:40px;top:${top + sh + 18}px;width:1000px;display:flex;justify-content:space-between;font:500 15px/1 ${MONO};color:${ink(bg)};opacity:.5"><span>BACK</span><span>FRONT</span><span>SIDE</span></div>
+    <div class="abs" style="left:110px;top:${top + sh + 90}px;width:${LW}px;height:${LH}px;transform:scale(.76) rotate(-4deg);transform-origin:0 0;box-shadow:0 30px 60px -16px rgba(0,0,0,.5)">${labelArt()}</div>` +
+    petLayers([{ p: bottle, shadow: petShadow(790, 1215, .5) }]), bg, 'Label');
+};
+
+S.pet = () => {
+  const p = P('pet'), bg = col(p.bg, C.secondary);
+  const b = petAt(540, 1196, .9);
+  return page(backdrop(bg) + `<div class="abs" style="left:110px;top:240px;width:860px;height:860px;border-radius:50%;background:${mix(bg, '#ffffff', .35)}"></div>` +
+    petLayers([{ p: b, shadow: petShadow(540, 1196, .9) }]), bg, 'Product');
+};
+
+S.lineup = () => {
+  const p = P('lineup'), bg = col(p.bg, C.primary), sizes = PR.sizes.length ? PR.sizes : [PR.size, PR.size, PR.size];
+  const conf = sizes.length >= 3 ? [[240, .56, sizes[0]], [840, .64, sizes[1]], [540, .8, sizes[2]]] : [[360, .62, sizes[0]], [720, .7, sizes[1] || sizes[0]]];
+  const gy = 1150;
+  return page(backdrop(bg) + petLayers(conf.map(([cx, s, sz]) => ({ p: petAt(cx, gy, s, sz), shadow: petShadow(cx, gy, s) }))) +
+    `<div class="abs" style="left:0;right:0;top:110px;text-align:center;font:600 18px/1 ${BODY};letter-spacing:.22em;margin-right:-.22em;text-transform:uppercase;color:${ink(bg, 'light')};opacity:.7">${esc(sizes.filter(Boolean).join('  ·  '))}</div>`, bg, 'Range');
+};
+
+S.carton = () => {
+  const p = P('carton'), bg = col(p.bg, C.secondary), face = col(p.body, C.light), band = col(p.band, C.primary), tape = col(p.tape, C.primary);
+  const fin = ink(face), side = mix(face, '#000', .14), top = mix(face, '#fff', .25);
+  const svg = svgWrap(`${shadow(570, 1062, 360, 26, .45)}
+    <polygon points="700,600 880,510 880,960 700,1050" fill="${side}"/>
+    <polygon points="250,600 430,510 880,510 700,600" fill="${top}"/>
+    <polygon points="445,600 505,600 685,510 625,510" fill="${tape}" opacity=".92"/>
+    <line x1="250" y1="600" x2="700" y2="600" stroke="#000" stroke-opacity=".12" stroke-width="2"/>`);
+  return page(backdrop(bg) + svg + `
+    <div class="abs" style="left:250px;top:600px;width:450px;height:450px;background:${face};overflow:hidden">
+      <div style="position:absolute;left:0;right:0;top:56px;display:flex;justify-content:center">${lockupEl(150, C.primary, 'stacked', C.primary)}</div>
+      <div style="position:absolute;left:0;right:0;bottom:0;height:96px;background:${band};color:${ink(band, 'light')};display:flex;align-items:center;justify-content:space-between;padding:0 30px;font:600 17px/1.2 ${BODY}">
+        <span style="font:${FD.weight} 26px ${DISP}">${esc(PR.flavor)}</span><span style="opacity:.85">${esc(p.count || '12 × ' + PR.size)}</span></div>
+    </div>
+    <div class="abs" style="left:700px;top:600px;width:180px;height:450px;transform:skewY(-26.565deg);transform-origin:0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:${fin}">
+      ${markEl(70, C.primary)}<div style="font:600 14px/1.5 ${BODY};text-align:center;letter-spacing:.12em;text-transform:uppercase;opacity:.75">${esc(p.sideText || 'Keep refrigerated')}<br>↑ This side up</div></div>
+    <div class="abs" style="left:700px;top:600px;width:180px;height:450px;transform:skewY(-26.565deg);transform-origin:0 0;background:linear-gradient(90deg,rgba(0,0,0,.10),rgba(0,0,0,0))"></div>`, bg, 'Carton');
+};
+
+S.cooler = () => {
+  const p = P('cooler'), bg = col(p.bg, C.light), body = col(p.body, C.primary), lid = col(p.lid, C.secondary), fg = col(p.logo, ink(body, 'light'));
+  const bp = 'M262 610 L818 610 L818 1020 Q818 1060 778 1060 L302 1060 Q262 1060 262 1020 Z';
+  const svg = svgWrap(`${shadow(540, 1066, 330, 24, .45)}
+    <path d="${bp}" fill="${body}"/>
+    <clipPath id="cool"><path d="${bp}"/></clipPath>
+    <g clip-path="url(#cool)">${lockupIn(540, 812, 330, fg, p.layout || 'stacked')}
+      <rect x="262" y="990" width="556" height="12" fill="${C.accent}"/></g>
+    <path d="${bp}" fill="url(#vshade)"/>
+    <polygon points="300,474 780,474 832,544 248,544" fill="${mix(lid, '#fff', .3)}"/>
+    <rect x="248" y="540" width="584" height="76" rx="14" fill="${lid}"/>
+    <rect x="248" y="540" width="584" height="76" rx="14" fill="url(#vshade)"/>
+    <rect x="430" y="492" width="220" height="30" rx="15" fill="${mix(lid, '#000', .3)}"/>
+    <rect x="222" y="700" width="40" height="90" rx="10" fill="${mix(body, '#000', .3)}"/><rect x="818" y="700" width="40" height="90" rx="10" fill="${mix(body, '#000', .3)}"/>
+    <circle cx="300" cy="1030" r="10" fill="${mix(body, '#000', .35)}"/>`);
+  return page(backdrop(bg) + svg, bg, 'Delivery cooler');
+};
+
+S.truck = () => {
+  const p = P('truck'), bg = col(p.bg, C.light), cab = col(p.cab, C.primary), box = col(p.box, C.light), wave = col(p.wave, C.primary);
+  const T = B.truck || {}, oy = 60;
+  const wheel = (x, y) => `<circle cx="${x}" cy="${y}" r="70" fill="#15181c"/><circle cx="${x}" cy="${y}" r="40" fill="#a3a9b0"/><circle cx="${x}" cy="${y}" r="40" fill="url(#dome)"/><circle cx="${x}" cy="${y}" r="12" fill="#3a3f45"/>
+    <g fill="#5f656d">${[0, 60, 120, 180, 240, 300].map(a => `<circle cx="${(x + 26 * Math.cos(a * Math.PI / 180)).toFixed(1)}" cy="${(y + 26 * Math.sin(a * Math.PI / 180)).toFixed(1)}" r="4"/>`).join('')}</g>`;
+  const cabP = 'M712 560 L880 560 Q918 560 938 598 L986 716 Q1014 730 1014 768 L1014 922 Q1014 942 994 942 L712 942 Z';
+  const base = svgWrap(`<g transform="translate(0,${oy})">
+    ${shadow(540, 1052, 500, 22, .5)}
+    <rect x="40" y="936" width="980" height="34" rx="6" fill="#2a2d33"/>
+    <path d="${cabP}" fill="${cab}"/>
+    <path d="M730 580 L872 580 Q898 582 912 612 L954 718 L730 718 Z" fill="url(#glass)"/>
+    <path d="M728 580 L728 900 M904 740 L904 900" stroke="#000" stroke-opacity=".2" stroke-width="3" fill="none"/>
+    <rect x="740" y="760" width="40" height="9" rx="4" fill="#000" opacity=".3"/>
+    <path d="${cabP}" fill="url(#vshade)"/>
+    <rect x="996" y="790" width="22" height="34" rx="6" fill="#fff4cf"/>
+    <rect x="980" y="900" width="44" height="40" rx="8" fill="#c9ccd1"/>
+    <rect x="700" y="600" width="12" height="130" rx="4" fill="#2a2d33"/>
+    <rect x="44" y="412" width="672" height="530" rx="10" fill="${mix(box, '#000', .15)}"/>
+    ${wheel(232, 970)}${wheel(862, 970)}</g>`);
+  const bx = 52, by = 420 + oy, bw = 656, bh = 514;
+  const bottle = petAt(bx + 540, by + bh - 34, .37);
+  const art = `<div class="abs" style="left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px;background:${box};overflow:hidden;border-radius:6px">
+    <svg width="${bw}" height="${bh}" style="position:absolute;left:0;top:0"><path d="M0 318 C170 262 330 378 ${bw} 286 L${bw} ${bh} L0 ${bh} Z" fill="${wave}"/>
+      <path d="M0 304 C170 248 330 364 ${bw} 272" fill="none" stroke="${C.accent}" stroke-width="7"/></svg>
+    <div style="position:absolute;left:40px;top:40px">${lockupEl(70, C.primary, 'horizontal', C.primary)}</div>
+    <div style="position:absolute;left:40px;top:186px;font:${FD.weight} 40px/1.05 ${DISP};color:${C.primary};max-width:400px">${esc(T.headline || PR.name)}</div>
+    <div style="position:absolute;left:40px;bottom:40px;color:${ink(wave, 'light')}">
+      <div style="font:700 24px/1.2 ${BODY}">${esc(T.line1 || '')}</div>
+      <div style="font:500 18px/1.3 ${BODY};opacity:.8;margin-top:6px">${esc(T.line2 || B.handle || '')}</div></div>
+  </div>`;
+  const gloss = svgWrap(`<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="6" fill="url(#vshade)" opacity=".55"/>`);
+  return page(backdrop(bg) + `<div class="abs" style="left:0;right:0;top:1052px;bottom:0;background:${mix(bg, '#000', .07)}"></div>` + base + art + petLayers([{ p: bottle }]) + gloss, bg, 'Delivery truck');
+};
+
+S.billboard = () => {
+  const p = P('billboard'), sky = col(p.bg, mix(C.secondary, '#9fc3e8', .45)), board = col(p.board, C.primary);
+  const BB = B.billboard || {};
+  const fg = ink(board, 'light'), ac = contrast(board, C.accent) >= 3 ? C.accent : fg;
+  const legs = svgWrap(`<rect x="300" y="780" width="30" height="430" fill="#3b3f46"/><rect x="750" y="780" width="30" height="430" fill="#3b3f46"/>
+    <rect x="110" y="790" width="860" height="14" fill="#4a4f57"/><rect x="40" y="290" width="1000" height="510" rx="6" fill="#23262b"/>`);
+  const bottle = petAt(840, 760, .44);
+  return page(`<div class="abs" style="inset:0;background:linear-gradient(180deg, ${sky} 0%, ${mix(sky, '#ffffff', .55)} 80%)"></div>
+    <div class="abs" style="left:0;right:0;top:1200px;bottom:0;background:${mix(C.dark, '#4b6b3a', .55)}"></div>` + legs + `
+    <div class="abs" style="left:52px;top:302px;width:976px;height:486px;background:${board};overflow:hidden">
+      <div style="position:absolute;left:470px;top:-40px;opacity:.10">${markEl(520, fg)}</div>
+      <div style="position:absolute;left:52px;top:46px">${lockupEl(64, fg, 'horizontal', fg)}</div>
+      <div data-fit style="position:absolute;left:52px;top:170px;width:560px;height:200px;font:${FD.weight} 74px/1.02 ${DISP};color:${fg}">${esc(BB.headline || B.tagline || '')}</div>
+      <div style="position:absolute;left:52px;bottom:44px;background:${ac};color:${ink(ac, 'dark')};border-radius:999px;padding:14px 26px;font:700 21px/1 ${BODY}">${esc(BB.cta || B.website || '')}</div>
+    </div>` + petLayers([{ p: bottle, shadow: shadow(840, 762, 80, 9, .5) }]), sky, 'Billboard', ink(mix(C.dark, '#4b6b3a', .55)));
+};
+
+S.apron = () => {
+  const p = P('apron'), bg = col(p.bg, C.secondary), body = col(p.body, C.primary), fg = col(p.logo, ink(body, 'light')), st = col(p.stitch, C.accent);
+  const ap = 'M445 300 L635 300 L642 480 Q706 520 762 600 L782 1200 L298 1200 L318 600 Q374 520 438 480 Z';
+  const svg = svgWrap(`${shadow(540, 1206, 270, 18, .35)}
+    <path d="M445 304 C440 170 640 170 635 304" fill="none" stroke="${mix(body, '#000', .25)}" stroke-width="16"/>
+    <path d="M322 612 C260 640 250 700 212 760 M758 612 C820 640 830 700 868 760" fill="none" stroke="${mix(body, '#000', .25)}" stroke-width="12" stroke-linecap="round"/>
+    <path d="${ap}" fill="${body}"/>
+    <clipPath id="apc"><path d="${ap}"/></clipPath>
+    <g clip-path="url(#apc)">${lockupIn(540, 560, 230, fg, p.layout || 'stacked')}
+      <rect x="380" y="880" width="320" height="170" rx="10" fill="#000" opacity=".12"/>
+      <rect x="388" y="888" width="304" height="154" rx="8" fill="none" stroke="${st}" stroke-width="2.5" stroke-dasharray="9 7"/>
+      <line x1="540" y1="890" x2="540" y2="1040" stroke="${st}" stroke-width="2.5" stroke-dasharray="9 7"/></g>
+    <path d="${ap}" fill="url(#fabric)"/>`);
+  return page(backdrop(bg) + svg, bg, 'Staff apron');
+};
+
 S.board = null; // built after renders
 
-const ORDER = ['reveal', 'reveal_light', 'construction', 'palette', 'type', 'bottle', 'tote', 'cap', 'tee', 'cards', 'flyer', 'poster', 'car', 'helmet', 'cup', 'phone'];
-const LABEL = { reveal: 'Primary logo', reveal_light: 'Logo lockup', construction: 'Construction', palette: 'Colour palette', type: 'Typography', bottle: 'Water bottle', tote: 'Tote bag', cap: 'Cap', tee: 'T-shirt', cards: 'Business cards', flyer: 'Flyer', poster: 'Poster', car: 'Vehicle wrap', helmet: 'Helmet', cup: 'Coffee cup', phone: 'Social profile' };
+const BASE_ORDER = ['reveal', 'reveal_light', 'construction', 'palette', 'type', 'bottle', 'tote', 'cap', 'tee', 'cards', 'flyer', 'poster', 'car', 'helmet', 'cup', 'phone'];
+const PRODUCT_ORDER = ['reveal', 'reveal_light', 'construction', 'palette', 'type', 'pet', 'label', 'lineup', 'carton', 'cooler', 'truck', 'billboard', 'flyer', 'poster', 'tote', 'apron', 'cap', 'tee', 'helmet', 'cards', 'phone'];
+const ORDER = B.product ? PRODUCT_ORDER : BASE_ORDER;
+const LABEL = { reveal: 'Primary logo', reveal_light: 'Logo lockup', construction: 'Construction', palette: 'Colour palette', type: 'Typography', bottle: 'Water bottle', tote: 'Tote bag', cap: 'Cap', tee: 'T-shirt', cards: 'Business cards', flyer: 'Flyer', poster: 'Poster', car: 'Vehicle wrap', helmet: 'Helmet', cup: 'Coffee cup', phone: 'Social profile', pet: 'Product', label: 'Label', lineup: 'Range', carton: 'Carton', cooler: 'Delivery cooler', truck: 'Delivery truck', billboard: 'Billboard', apron: 'Staff apron' };
 
 // ---------------------------------------------------------------- run
 (async () => {
@@ -554,7 +780,7 @@ const LABEL = { reveal: 'Primary logo', reveal_light: 'Logo lockup', constructio
   // board + index (only on full runs)
   if (!ONLY.length) {
     const files = done.map(d => d[1]);
-    const cols = 4, tw = 540, th = 675, gap = 24, pad = 64, rows = Math.ceil(files.length / cols);
+    const cols = files.length % 4 === 0 ? 4 : files.length % 3 === 0 ? 3 : 4, tw = 540, th = 675, gap = 24, pad = 64, rows = Math.ceil(files.length / cols);
     const bw = pad * 2 + cols * tw + (cols - 1) * gap, bh = pad * 2 + 140 + rows * th + (rows - 1) * gap;
     await pg.setViewportSize({ width: bw, height: bh });
     const html = `<!doctype html><html><head><meta charset="utf-8">${fontLink()}<style>*{margin:0;box-sizing:border-box}body{background:${C.light};width:${bw}px;height:${bh}px;padding:${pad}px;font-family:${BODY}}
@@ -569,7 +795,8 @@ const LABEL = { reveal: 'Primary logo', reveal_light: 'Logo lockup', constructio
     fs.unlinkSync(path.join(OUT, '_board.html'));
 
     const idx = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(B.name)} — Brand identity</title>${fontLink()}
+<title>${esc(B.name)} — Brand identity</title>
+<meta name="claude:search" content="Brand identity presentation for ${esc(B.name)}: the story behind the logo, then slides showing the logo, colour palette, typography and mockups on products and print. A brand board and downloadable logo files close the page. Also called a brand guide, brand book or logo reveal.">${fontLink()}
 <style>*{margin:0;box-sizing:border-box}body{background:${C.light};color:${C.dark};font-family:${BODY};line-height:1.55}
 .w{max-width:1120px;margin:0 auto;padding:56px 24px}h1{font:${FD.weight} clamp(40px,7vw,84px)/1 ${DISP};letter-spacing:${LS};color:${C.primary}}
 .k{font:600 13px/1 ${BODY};letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:48px 0 14px}

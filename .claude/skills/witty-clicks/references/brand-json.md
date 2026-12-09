@@ -15,7 +15,7 @@ Only `name`, `mark` and `colors` are required; everything else has a sensible de
   "mark": "mark.svg",                     // one-colour SVG, fill="currentColor"
   "construction": "construction.svg",     // optional: guide lines drawn in the SAME viewBox as the mark
   "lockup": "horizontal",                 // default lockup: "horizontal" | "stacked" | "mark" | "word"
-  "wordmark": { "text": "kora", "case": "lower", "letterSpacing": "0.01em" }, // case: none|upper|lower
+  "wordmark": { "text": "kora", "case": "lower", "letterSpacing": "0.01em", "sub": "" }, // case: none|upper|lower; sub: small spaced line under it, e.g. "Dairy"
   "colors": { "primary": "#0F5A66", "secondary": "#BFE3DA", "accent": "#F2A541", "dark": "#0C2026", "light": "#F4F1EA" },
   "colorNames": { "primary": "Spring Teal", "secondary": "Mist", "accent": "Sunrise", "dark": "Deep Pool", "light": "Limestone" },
   "fonts": { "display": "Outfit:700", "body": "Inter:400" },  // Google Fonts "Family:weight"
@@ -48,6 +48,30 @@ Only `name`, `mark` and `colors` are required; everything else has a sensible de
 
 Scene keys: `reveal, reveal_light, construction, palette, type, bottle, tote, cap, tee, cards,
 flyer, poster, car, helmet, cup, phone`. Without `scenes`, all 16 render in that order.
+
+## Product brands (drinks, food, anything sold in a pack)
+Add a `product` block and the default slide set switches to the product reveal (21 slides):
+`reveal, reveal_light, construction, palette, type, pet, label, lineup, carton, cooler, truck,
+billboard, flyer, poster, tote, apron, cap, tee, helmet, cards, phone`.
+
+```jsonc
+"product": {
+  "name": "Fresh Vanilla Drinking Yoghurt", "kicker": "Fresh", "flavor": "Vanilla", "type": "Drinking Yoghurt",
+  "size": "35 cl", "sizes": ["35 cl", "50 cl", "1 L"],      // sizes: small -> large; the largest stands in the middle
+  "price": "₦1,000", "prices": { "1 L": "₦2,500" },          // price shows only on sizes that have one
+  "maker": "A product of …", "icon": "vanilla.svg",          // icon: flavour illustration for the label (may be multi-colour)
+  "liquid": "#F3E9D2"                                        // colour of the drink seen through the bottle
+},
+"label": { "backTitle": "…", "backText": "…", "notes": ["Shake well", "Keep refrigerated"], "maker": "…", "contacts": ["@handle"], "reg": "NAFDAC REG. NO: ____" },
+"truck": { "headline": "…", "line1": "Delivery anywhere in …", "line2": "Order: @handle" },
+"billboard": { "headline": "…", "cta": "…" }
+```
+Product scene overrides in `products`: `pet {bg, cap, liquid}`, `label {bg, band, flavor, logo}`,
+`label_flat {bg}`, `lineup {bg}`, `carton {bg, body, band, tape, count, sideText}`,
+`cooler {bg, body, lid, logo, layout}`, `truck {bg, cab, box, wave}`, `billboard {bg, board}`,
+`apron {bg, body, logo, stitch, layout}`.
+Never invent regulatory numbers, ingredients or health claims: leave blanks such as `____` for the client to fill.
+Worked example: `brands/shakira-dairy/` in the repo this skill was built in.
 
 Outputs in `outDir`:
 - `NN-<scene>.png`: the slides, 1080×1350 (or ×2 with `--scale 2`)
