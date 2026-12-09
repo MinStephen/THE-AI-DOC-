@@ -166,10 +166,14 @@ def textures():
 def billboard():
     ph = Image.open(os.path.join(SRC, "billboard.jpg")).convert("RGB")
     # remove the media owner's nameplate: clone dark panel texture over it
-    p = ph.copy()
-    patch = p.crop((430, 925, 760, 1010))
-    p.paste(patch, (800, 925))
-    ph = p
+    a = np.array(ph, float)
+    x0, x1, y0, y1 = 788, 1142, 918, 1018
+    L = a[y0:y1, x0 - 6:x0].mean(1); Rr = a[y0:y1, x1:x1 + 6].mean(1)
+    t = np.linspace(0, 1, x1 - x0)[None, :, None]
+    fill = L[:, None, :] * (1 - t) + Rr[:, None, :] * t
+    fill += np.random.default_rng(1).normal(0, 2.5, fill.shape)
+    a[y0:y1, x0:x1] = fill
+    ph = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
     quad = [(390, 249), (1474, 272), (1495, 804), (390, 812)]
     art = billboard_art()
     layer = warp(art, quad, ph.size)
