@@ -1,0 +1,60 @@
+"""Photo slots for the cookbook: Wikipedia articles whose (Commons) images are candidates,
+plus Openverse fallback queries (wikimedia source only — the only image host reachable here)."""
+DISHES = {
+ # ---- Western
+ 'w_oats':      {'articles': ['Overnight oats', 'Muesli', 'Porridge'], 'q': 'overnight oats'},
+ 'w_omelette':  {'articles': ['Omelette', 'Spanish omelette'], 'q': 'spinach omelette'},
+ 'w_pancakes':  {'articles': ['Pancake', 'Banana pancakes'], 'q': 'banana pancakes'},
+ 'w_shakshuka': {'articles': ['Shakshouka'], 'q': 'shakshuka'},
+ 'w_chknoodle': {'articles': ['Chicken soup', 'Chicken noodle soup'], 'q': 'chicken noodle soup'},
+ 'w_lentilsoup':{'articles': ['Lentil soup'], 'q': 'red lentil soup'},
+ 'w_minestrone':{'articles': ['Minestrone'], 'q': 'minestrone'},
+ 'w_salad':     {'articles': ['Garden salad', 'Salad', 'Tossed salad'], 'q': 'garden salad'},
+ 'w_roastchk':  {'articles': ['Roast chicken', 'Roasting'], 'q': 'roast chicken vegetables'},
+ 'w_bolognese': {'articles': ['Bolognese sauce', 'Spaghetti alla bolognese'], 'q': 'spaghetti bolognese'},
+ 'w_shepherd':  {'articles': ["Shepherd's pie", 'Cottage pie'], 'q': "shepherd's pie"},
+ 'w_fish':      {'articles': ['Baked fish', 'Cod as food', 'Fish as food'], 'q': 'baked fish lemon'},
+ 'w_chili':     {'articles': ['Chili con carne'], 'q': 'chili con carne'},
+ 'w_beefstew':  {'articles': ['Beef stew', 'Irish stew', 'Stew'], 'q': 'beef stew'},
+ 'w_maccheese': {'articles': ['Macaroni and cheese'], 'q': 'macaroni and cheese'},
+ 'w_peppers':   {'articles': ['Stuffed peppers'], 'q': 'stuffed peppers'},
+ 'w_pizza':     {'articles': ['Pizza Margherita', 'Pizza'], 'q': 'homemade pizza'},
+ 'w_bread':     {'articles': ['No-knead bread', 'Whole wheat bread', 'Brown bread'], 'q': 'whole wheat bread loaf'},
+ 'w_cookies':   {'articles': ['Oatmeal raisin cookie', 'Oatmeal cookie'], 'q': 'oatmeal cookies'},
+ 'w_beans':     {'articles': ['Beans on toast', 'Baked beans'], 'q': 'beans on toast'},
+ 'w_ketchup':   {'articles': ['Ketchup', 'Tomato sauce'], 'q': 'homemade ketchup'},
+ # ---- Nigerian
+ 'n_akara':     {'articles': ['Akara', 'Ogi (food)'], 'q': 'akara bean fritters'},
+ 'n_moimoi':    {'articles': ['Moi moi'], 'q': 'moi moi'},
+ 'n_yamegg':    {'articles': ['Yam (vegetable)', 'Dioscorea rotundata'], 'q': 'yam and egg sauce'},
+ 'n_plantain':  {'articles': ['Cooking banana', 'Plantain', 'Solanum aethiopicum'], 'q': 'boiled plantain garden egg'},
+ 'n_stew':      {'articles': ['Nigerian stew', 'Obe ata', 'Nigerian cuisine'], 'q': 'nigerian tomato stew'},
+ 'n_egusi':     {'articles': ['Egusi', 'Egusi soup'], 'q': 'egusi soup'},
+ 'n_eforiro':   {'articles': ['Efo riro'], 'q': 'efo riro'},
+ 'n_ogbono':    {'articles': ['Ogbono soup', 'Irvingia gabonensis'], 'q': 'ogbono soup'},
+ 'n_okra':      {'articles': ['Okra soup'], 'q': 'okra soup'},
+ 'n_edikang':   {'articles': ['Edikang ikong'], 'q': 'edikang ikong'},
+ 'n_banga':     {'articles': ['Banga soup', 'Ofe akwu'], 'q': 'banga soup'},
+ 'n_gbegiri':   {'articles': ['Gbegiri', 'Ewedu soup', 'Abula (food)', 'Amala (food)'], 'q': 'gbegiri ewedu amala'},
+ 'n_kuka':      {'articles': ['Miyar kuka', 'Adansonia digitata'], 'q': 'miyan kuka'},
+ 'n_groundnut': {'articles': ['Groundnut soup', 'Peanut soup'], 'q': 'groundnut soup'},
+ 'n_peppersoup':{'articles': ['Pepper soup'], 'q': 'catfish pepper soup'},
+ 'n_swallow':   {'articles': ['Pounded yam', 'Eba (food)', 'Tuwo shinkafa', 'Fufu', 'Amala (food)'], 'q': 'pounded yam'},
+ 'n_jollof':    {'articles': ['Jollof rice'], 'q': 'jollof rice'},
+ 'n_ofada':     {'articles': ['Ofada rice', 'Ayamase'], 'q': 'ofada rice ayamase'},
+ 'n_coconut':   {'articles': ['Coconut rice'], 'q': 'coconut rice nigeria'},
+ 'n_agoyin':    {'articles': ['Ewa agoyin'], 'q': 'ewa agoyin'},
+ 'n_porridge':  {'articles': ['Beans porridge', 'Pottage'], 'q': 'beans and plantain porridge'},
+ 'n_asaro':     {'articles': ['Asaro (food)', 'Yam porridge'], 'q': 'yam porridge asaro'},
+ 'n_suya':      {'articles': ['Suya', 'Kilishi'], 'q': 'suya'},
+ 'n_drinks':    {'articles': ['Zobo drink', 'Bissap', 'Kunu', 'Kunun aya', 'Tiger nut'], 'q': 'zobo drink'},
+ 'n_snacks':    {'articles': ['Boli (food)', 'Plantain chips', 'Kuli-kuli', 'Roasted plantain'], 'q': 'boli roasted plantain'},
+ # ---- book furniture
+ 'x_market':    {'articles': ['Balogun Market', 'Oyingbo Market', 'Nigerian cuisine', 'Farmers\' market'], 'q': 'nigerian food market vegetables'},
+ 'x_heirloom':  {'articles': ['Heirloom tomato', 'Heirloom plant', 'Seed saving'], 'q': 'heirloom tomatoes'},
+}
+
+
+# extra queries (used to top up candidates from non-Wikimedia sources)
+for _k, _qs in {'n_akara': ['akara', 'kosai', 'acaraje'], 'n_moimoi': ['moi moi', 'moin moin'], 'n_yamegg': ['yam and egg sauce', 'boiled yam egg', 'fried yam'], 'n_plantain': ['boiled plantain', 'garden egg', 'plantain sauce'], 'n_stew': ['nigerian stew', 'chicken stew nigeria', 'tomato stew'], 'n_egusi': ['egusi soup', 'egusi'], 'n_eforiro': ['efo riro', 'efo', 'nigerian vegetable soup'], 'n_ogbono': ['ogbono soup', 'ogbono', 'draw soup'], 'n_okra': ['okra soup', 'okro soup', 'okra stew'], 'n_edikang': ['edikang ikong', 'afang soup', 'calabar soup'], 'n_banga': ['banga soup', 'palm nut soup', 'ofe akwu'], 'n_gbegiri': ['gbegiri', 'ewedu', 'amala'], 'n_kuka': ['miyan kuka', 'kuka soup', 'baobab leaves'], 'n_groundnut': ['groundnut soup', 'peanut soup', 'groundnut stew'], 'n_peppersoup': ['pepper soup', 'catfish pepper soup', 'fish pepper soup'], 'n_swallow': ['pounded yam', 'fufu', 'eba', 'amala'], 'n_jollof': ['jollof rice', 'jollof'], 'n_ofada': ['ofada rice', 'ayamase', 'ofada'], 'n_coconut': ['coconut rice', 'coconut rice nigeria'], 'n_agoyin': ['ewa agoyin', 'beans nigeria', 'stewed beans'], 'n_porridge': ['beans porridge', 'beans and plantain', 'nigerian beans'], 'n_asaro': ['yam porridge', 'asaro', 'yam pottage'], 'n_suya': ['suya', 'beef suya', 'nigerian kebab'], 'n_drinks': ['zobo', 'hibiscus drink', 'bissap', 'sobolo'], 'n_snacks': ['boli', 'roasted plantain', 'roasted corn', 'plantain chips'], 'x_market': ['nigerian market', 'lagos market', 'african market vegetables'], 'x_heirloom': ['heirloom tomatoes', 'heirloom seeds', 'seed saving']}.items():
+    DISHES[_k]["qs"] = _qs
