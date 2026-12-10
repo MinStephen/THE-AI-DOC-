@@ -594,7 +594,7 @@ function sceneEnd(ctx, u, IMG) {
   fill(ctx, C.forest);
   const k = springU(u, END0, { stiffness: 140, damping: 16 });
   const cv = IMG.cover;
-  const cw = pick({ '16x9': 560, '9x16': 540 }), ch = cw * (cv ? cv.height / cv.width : 1.414);
+  const cw = pick({ '16x9': 560, '9x16': 460 }), ch = cw * (cv ? cv.height / cv.width : 1.414);
   const ccx = pick({ '16x9': 560, '9x16': W / 2 }), ccy = pick({ '16x9': H / 2 + 6, '9x16': S.y + 20 + ch / 2 });
   // ring of gold behind the cover, drawn on
   const rp = E.outCubic(prog(u, END0 + 0.2, END0 + 1.6));
@@ -638,15 +638,27 @@ function sceneEnd(ctx, u, IMG) {
       const lp = E.outCubic(prog(u, 77.6, 78.4));
       ctx.fillStyle = C.gold; ctx.fillRect(ux, uy + 16, fw * lp, 3);
     }
-    const mk = E.outCubic(prog(u, 78.2, 78.8));
+    // second store: Leaftin (full link, sized to fit the column)
+    const url2 = 'leaftin.com/book/c5fa9c9c-2fb7-4834-8c2b-7375d4d46c8b';
+    const lk = E.outCubic(prog(u, 78.2, 78.8));
+    if (lk > 0) {
+      const colW = P ? S.w : 1920 - 96 - x;
+      const lab = 'OR BUY IT ON LEAFTIN:';
+      const lsz = Math.min(pick({ '16x9': 34, '9x16': 34 }), M.fitSize(ctx, url2, 600, UI, colW, 60));
+      ctx.save(); ctx.globalAlpha = lk;
+      text(ctx, lab, x, y0 + sp[5] - lsz * 1.25, font(pick({ '16x9': 22, '9x16': 23 }), 700, UI), C.gold, align, 3);
+      text(ctx, url2, x, y0 + sp[5] + (1 - lk) * 12, font(lsz, 600, UI), C.cream, align);
+      ctx.restore();
+    }
+    const mk = E.outCubic(prog(u, 78.8, 79.4));
     if (mk > 0) {
       ctx.save(); ctx.globalAlpha = mk;
-      text(ctx, '120 PAGES  ·  42 RECIPES  ·  INSTANT PDF', x, y0 + sp[4], font(pick({ '16x9': 26, '9x16': 27 }), 700, UI), C.gold, align, 4);
+      text(ctx, '120 PAGES  ·  42 RECIPES  ·  INSTANT PDF', x, y0 + sp[6], font(pick({ '16x9': 26, '9x16': 27 }), 700, UI), C.gold, align, 4);
       ctx.restore();
     }
   };
-  if (P) block(W / 2, 'center', S.y + 20 + ch + 100, [84, 146, 240, 350, 414]);
-  else block(960, 'left', 330, [92, 160, 270, 400, 470]);
+  if (P) block(W / 2, 'center', S.y + 20 + ch + 96, [80, 138, 222, 318, 0, 408, 462]);
+  else block(960, 'left', 300, [92, 160, 262, 380, 0, 476, 540]);
 }
 
 // ------------------------------------------------------------------ film
