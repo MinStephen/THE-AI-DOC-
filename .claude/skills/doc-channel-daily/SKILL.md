@@ -1,6 +1,6 @@
 ---
 name: doc-channel-daily
-description: Run a YouTube documentary channel where every video is one captivating true story told in a hybrid of two styles, cinematic history micro-doc (history-documentary skill) and Vox-style paper explainer (vox-explainer skill), cut together in one 9:16 film of about 90–150 s with original background music under the narration. Two videos a day by default, each a different story, never one story split into two videos. The skill covers choosing viral-worthy stories (scored rubric, topic log, no repeats), research, the hybrid script and beat map, the original music bed, the hybrid Remotion build, YouTube packaging (titles, descriptions with sources and credits, hashtags, upload-ready SRT captions), an upload checklist with AI-disclosure and originality safeguards, and a weekly review. Use it whenever the user says "today's video(s)", "daily slate", "next episode", "my channel", "what should I post", "set up my YouTube workflow", or asks to plan, batch, package or review videos in these styles, even if they name only one of the styles.
+description: Run a YouTube documentary channel where every video is one captivating true story told in a hybrid of two styles, cinematic history micro-doc (history-documentary skill) and Vox-style paper explainer (vox-explainer skill), cut together in one 9:16 film of about 90–150 s with catchy background music under the narration (an original hook-driven bed, or a trending Shorts-library sound added at upload). Two videos a day by default, each a different story, never one story split into two videos. The skill covers choosing viral-worthy stories (scored rubric, topic log, no repeats), research, the hybrid script and beat map, the original music bed, the hybrid Remotion build, YouTube packaging (titles, descriptions with sources and credits, hashtags, upload-ready SRT captions), an upload checklist with AI-disclosure and originality safeguards, and a weekly review. Use it whenever the user says "today's video(s)", "daily slate", "next episode", "my channel", "what should I post", "set up my YouTube workflow", or asks to plan, batch, package or review videos in these styles, even if they name only one of the styles.
 ---
 
 # Daily Documentary Channel
@@ -108,15 +108,36 @@ time and music section comes from those word times.
   `whip` or `dip`, and use `flash` only for a shock. Put a whoosh or paper SFX on every join.
 
 ### 6. Music (required) and sound
-Make an original bed that follows the beats, with `scripts/make_music.py` (it ships with all
-three skills):
+The music must be **catchy and clearly heard**: it is half of what keeps people watching. There
+are two routes (details in `references/hybrid-format.md` §6):
+
+**A. Original catchy bed (default, always safe).** Use `scripts/make_music.py` (it ships with all
+three skills). The genre moods `phonk`, `trap`, `lofi` and `epic` carry one repeating two-bar
+**hook** for the whole film, so the ear locks onto it:
 ```
 make_music.py --duration 108 --key D \
-  --sections "0:mystery:1,8:tension:2,26:curious:2,68:tension:3,94:wonder:1,100:reflect:1" \
-  --hits 26,68 --vo vo/narration.wav -o music/bed.wav
+  --sections "0:trap:1,6:trap:2,24:lofi:2,66:trap:2,80:epic:3,92:lofi:1,100:trap:1" \
+  --hits 24,80 --vo vo/narration.wav --seed 5 -o music/bed.wav
 ```
-- **Moods by beat**: hook `mystery`; story acts `tension`; paper act `curious`; payoff `wonder`;
-  echo `reflect`. `drive` suits races and chases. Intensity rises 1 → 3 toward the reveal.
+- **Moods by beat**: hook `trap` or `phonk` (or `mystery`); story acts `trap`/`tension`; paper
+  act `lofi`/`curious`; the turn `epic`; payoff `wonder`; echo back to the hook's mood, so the
+  loop sounds seamless. `drive` suits races and chases. Intensity rises 1 → 3 toward the turn.
+- **The hook** comes from `--seed`. Try 2–3 seeds and keep the catchiest; never reuse a seed on
+  the channel, so every film has its own tune.
+
+**B. A trending sound, added at upload.** A viral song can only be used legally through
+YouTube's own **Shorts audio library** ("Add sound" in the YouTube app). Those songs are
+licensed for Shorts, but most can cover only up to 90 s of a 3-minute Short, and some only 60 or
+30 s. **Never download a song from the internet and bake it into the video.** It gets a Content
+ID claim, and a Short over 1 minute with a claim is blocked. For this route, render a
+**sound-ready master**:
+- VO + SFX at full level;
+- the original bed muted for the first *N* s (the song's allowed length; start the
+  `--sections` at *N*), so it takes over when the song ends.
+Then write in `youtube.md` which sound to add, where it starts, and the in-app volume (about
+15–25 %, so the voice stays on top). The owner picks the trending sound in the app; if vidIQ is
+connected, `vidiq_tiktok_trending_sound_search` can show what's trending (it uses credits, so ask
+first).
 - **Hits** go on the paper entry and on the reveal. The music stops just before each hit, so the
   silence lands.
 - With `--vo`, the bed is ducked and levelled automatically: about **7 LU under the voice** while
@@ -148,7 +169,9 @@ Fill `youtube.md` per `references/youtube-packaging.md`:
 - [ ] `script_timing.py --style hybrid` passes. The film runs 90–150 s and stays under 3:00.
 - [ ] The first frame is the story already moving: no logo, no title card.
 - [ ] Both looks appear. Each join has a transition and a sound.
-- [ ] The music is audible all the way through, ducked under the voice, with a stop before each hit.
+- [ ] The music is catchy and audible all the way through, ducked under the voice, with a stop
+      before each hit. It is original, or a Shorts-library sound added in the YouTube app:
+      never a downloaded song baked in.
 - [ ] `check_render.sh` shows only planned jumps, −14 LUFS ±1, and true peak ≤ −1 dBTP.
 - [ ] Each style skill's QC checklist passed for its acts.
 - [ ] Sources and credits are in the description. The disclosure decision is recorded. Real
@@ -183,7 +206,7 @@ Follow `references/channel-rules.md` §6:
 | Path | Use |
 |---|---|
 | `scripts/new_day.sh <slug> [<slug2>] [date] [root]` | Scaffold one folder per story with `youtube.md`. Creates the channel files on first run. Warns about repeats |
-| `scripts/make_music.py` | Original music bed by sections, moods and hits. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
+| `scripts/make_music.py` | Original music bed by sections, moods and hits: story moods plus catchy genre moods (`phonk`, `trap`, `lofi`, `epic`) with a repeating hook. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
 | `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |
 | `scripts/fetch_fonts.sh [dest]` | Download the ten font faces both looks use (from npm @fontsource) |
 | `scripts/make_srt.py words.json [-o out.srt] [--fix a=b,c=d]` | Upload-ready captions from `transcribe.py --json`: balanced lines, numbers kept whole |

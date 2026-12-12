@@ -119,20 +119,45 @@ question.
 
 ## 6. The music plan
 
-The bed comes from `scripts/make_music.py`. It is original, so it has no licence and no Content
-ID claim, and it follows the beat map.
+Catchy music keeps thumbs still. What makes a bed catchy is a **hook**: a short tune that
+repeats, over a beat the viewer can nod to. There are two routes.
+
+### Route A: an original hook-driven bed (default)
+`scripts/make_music.py` makes it fresh per film, so it has no licence and no Content ID claim.
+
+| Mood | Feel | Use it for |
+|---|---|---|
+| `phonk` | drift-phonk: cowbell hook, distorted 808 slides, 128 bpm | hype, shocks, chases, "the bot went rogue" |
+| `trap` | half-time trap: glassy bell hook, 808, hat rolls, 140 bpm | tension with swagger: scams, lawsuits, boardrooms |
+| `lofi` | swung drums, electric-piano hook, vinyl crackle, 82 bpm | the paper act: calm, curious explaining |
+| `epic` | string ostinato, taiko, piano hook, 92 bpm | the turn, the payoff, man vs machine |
+| `mystery`, `tension`, `curious`, `wonder`, `drive`, `reflect` | story moods without a hook | solemn stories, or a quiet bridge between hook sections |
+
+All sections share one key, and the genre moods share one hook (from `--seed`). So the tune
+returns in every section, even when the genre changes, and the echo brings back the hook's sound
+from the opening. A plan that works for most stories:
 
 | Beat or act | Mood | Intensity | Notes |
 |---|---|---|---|
-| HOOK | `mystery` | 1 | heartbeat and a low drone; sparse |
-| Story I | `tension` | 1 → 2 | the pulse arrives with the escalation |
-| QUESTION + explainer | `curious` | 2 | marimba and pizzicato bass; light and inquisitive. **Hit** on the paper entry |
-| REVEAL → TURN | `tension` | 2 → 3 | strings at the confrontation. **Hit** on the turn |
-| PAYOFF / SCOREBOARD | `wonder` | 1–2 | lydian lift: the consequence |
-| ECHO | `reflect` | 1 | resolves on the tonic so the loop restarts calmly |
+| HOOK | `trap` / `phonk` (`mystery` for a solemn story) | 1 | the hook tune arrives sparse, on the beat |
+| Story I | the hook's mood | 2 | full beat with the escalation |
+| QUESTION + explainer | `lofi` (or `curious`) | 2 | relaxed under the explaining. **Hit** on the paper entry |
+| REVEAL → TURN | the hook's mood → `epic` | 2 → 3 | **Hit** on the turn |
+| PAYOFF / SCOREBOARD | `lofi` / `wonder` | 1 | room for the consequence |
+| ECHO | the hook's mood | 1 | the loop restarts on the same sound |
 
-Alternatives: use `drive` for chases, races and countdowns. Use `mystery` for a whole act when
-the story is a hoax or a secret.
+Render 2–3 seeds and keep the catchiest hook. Use a new seed for every film.
+
+### Route B: a trending sound from YouTube's Shorts audio library
+Viral songs are licensed for Shorts only inside the YouTube app ("Add sound"). Most can cover
+up to 90 s of a 3-minute Short, and some only 60 or 30 s. Anything else is a Content ID claim,
+and a Short over 1 minute with a claim is blocked. So:
+1. Render a **sound-ready master**: VO + SFX, with the original bed silent until *N* s (the
+   song's allowed length). Start `--sections` at *N*, e.g. `"90:lofi:1,100:trap:1"`.
+2. In `youtube.md`, note the sound to add, where it starts, and the in-app volume (about 15–25 %;
+   the voice must stay on top).
+3. The owner adds it in the YouTube app when uploading.
+Never download a song, a "sped-up" edit or a TikTok sound and bake it into the file.
 
 Each `--hits` time gets a riser, a short stop, then a boom on the beat. A hit at a section
 boundary also clears that section's tail.

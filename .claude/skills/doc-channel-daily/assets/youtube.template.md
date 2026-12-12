@@ -42,6 +42,8 @@ TODO
 - Category: Education · Audience: not made for kids · Language: English
 - Altered or synthetic content: Yes / No: <reason, per channel-rules.md §2>
 - Captions: upload `film.en.srt` (make_srt.py)
+- Music: original bed (make_music.py, seed: <n>) / Shorts-library sound added in the app:
+  <title>, from <mm:ss>, in-app volume <15–25 %>, covers 0–<N> s (upload `film_sound-ready.mp4`)
 - Length: <s> (90–150 s; under 3:00)
 - Shorts: related video → <long-form link, if any>
 - End screen / pinned comment: <one question that invites answers>

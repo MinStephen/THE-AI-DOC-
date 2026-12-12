@@ -57,7 +57,9 @@ python3 scripts/synth_sfx.py batch sound_cues.json -d sfx/
       --hits 30 --vo vo/narration.wav -o music/bed.wav
   ```
   With `--vo` the bed is ducked under the narration and levelled against it, so import it at
-  volume 1.
+  volume 1. For a catchier feel, use `lofi` (swung drums, an electric-piano hook) for the paper
+  world, or `trap`/`phonk` for a punchy cold open. These genre moods repeat one hook set by
+  `--seed`.
 - Licensed music is fine too: YouTube Audio Library (check each track's license and
   attribution terms) or a paid library license. Set its level by ear to the same place, about
   `musicVolume` 0.2–0.35. A trending song is never safe on a monetized channel. Content ID will

@@ -17,7 +17,10 @@ Usage:
       --hits 30,66 --vo vo.wav -o music.wav
   make_music.py --plan music_plan.json -o music.wav     # the same fields as JSON (duration, key, sections, hits, ...)
 
-Sections take the form "start_s:mood:intensity". The intensity levels are:
+Sections take the form "start_s:mood:intensity". Story moods: tension, mystery, curious, wonder,
+drive, reflect. Catchy genre moods with a repeating hook: phonk, trap, lofi, epic. The hook is one
+two-bar motif per film (from --seed), so it comes back in every genre section: change --seed for
+a different hook. The intensity levels are:
   0  pad and drone
   1  + melody (and a light pulse for some moods)
   2  + bass pulse and percussion
@@ -44,6 +47,7 @@ SCALES = {
     "major": [0, 2, 4, 5, 7, 9, 11],
     "dorian": [0, 2, 3, 5, 7, 9, 10],
     "lydian": [0, 2, 4, 6, 7, 9, 11],
+    "phrygian": [0, 1, 3, 5, 7, 8, 10],
 }
 # prog = scale degrees (1-based); bars = bars per chord
 MOODS = {
@@ -65,7 +69,22 @@ MOODS = {
     "reflect": dict(scale="major", bpm=72, prog=[6, 4, 1, 5], bars=2, lead="sparse", bass="sustain",
                     perc="none", cut=1400, drone=False, add=9,
                     desc="warm piano for the ending, the echo and what it means today"),
+    # Catchy genre beds: one hook motif (seeded, shared by the whole film) repeats every two bars,
+    # so the ear locks on. Genres are styles, not songs: everything here is still original.
+    "phonk": dict(scale="phrygian", bpm=128, prog=[1, 1, 2, 7], bars=1, lead="cowbell", bass="808",
+                  perc="phonk", cut=900, drone=False, add=0, hook=True,
+                  desc="drift-phonk feel: cowbell hook, distorted 808 slides; hype, chases, shocks"),
+    "trap": dict(scale="minor", bpm=140, prog=[1, 6, 3, 7], bars=1, lead="bell", bass="808",
+                 perc="trap", cut=1200, drone=False, add=0, hook=True,
+                 desc="half-time trap: glassy bell hook, 808, hat rolls; tension with swagger"),
+    "lofi": dict(scale="major", bpm=82, prog=[2, 5, 1, 6], bars=1, lead="rhodes", bass="sustain",
+                 perc="lofi", cut=1300, drone=False, add=7, hook=True,
+                 desc="lo-fi: swung drums, electric piano hook, vinyl crackle; explainers, calm curiosity"),
+    "epic": dict(scale="minor", bpm=92, prog=[1, 6, 3, 7], bars=1, lead="ostinato", bass="sustain",
+                 perc="epic", cut=1800, drone=True, add=0, hook=True,
+                 desc="trailer: string ostinato, taiko, hook on top; the big turn, the payoff"),
 }
+MOTIF = []  # set in main(): [(step 0..15 on an eighth-note grid, chord-tone index, accent)]
 RNG = np.random.default_rng(1)
 
 
@@ -262,6 +281,84 @@ def tom(f0=95):
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.22)
 
 
+def square(f, n, phase0=0.0):
+    t = phase0 + np.arange(n) / SR
+    x = np.zeros(n)
+    k = 1
+    while k * f < 9000 and k < 40:
+        x += np.sin(2 * np.pi * k * f * t) / k
+        k += 2
+    return x * (4 / np.pi)
+
+
+def cowbell(f, vel=0.6):
+    """Pitched 808-style cowbell: two squares a fifth-ish apart, band-passed, fast body + short ring."""
+    n = int(0.45 * SR)
+    t = np.arange(n) / SR
+    x = square(f, n) + 0.8 * square(f * 1.48, n)
+    x = fft_filter(x, bp(f * 0.9, f * 5))
+    e = 0.65 * np.exp(-t / 0.035) + 0.35 * np.exp(-t / 0.2)
+    return x * e * np.minimum(1.0, t / 0.001) * vel / 2.2
+
+
+def glass_bell(f, vel=0.6):
+    n = int(1.4 * SR)
+    t = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * f * t) * np.exp(-t / 0.7) + 0.45 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t / 0.25)
+         + 0.2 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t / 0.08))
+    return x * np.minimum(1.0, t / 0.002) * vel
+
+
+def rhodes(f, hold, vel=0.5):
+    n = int((hold + 0.5) * SR)
+    t = np.arange(n) / SR
+    idx = 1.6 * np.exp(-t / 0.25) + 0.25
+    x = np.sin(2 * np.pi * f * t + idx * np.sin(2 * np.pi * f * t))
+    x += 0.18 * np.sin(2 * np.pi * f * 14 * t) * np.exp(-t / 0.02)  # tine
+    e = np.minimum(1.0, t / 0.003) * np.exp(-t / 1.6) * np.where(t > hold, np.exp(-(t - hold) / 0.12), 1.0)
+    return x * e * vel
+
+
+def bass808(f, length, glide_from=None, vel=0.8):
+    n = int(length * SR)
+    t = np.arange(n) / SR
+    ff = np.full(n, f)
+    if glide_from:
+        ff = f + (glide_from - f) * np.exp(-t / 0.06)
+    ff = ff * (1 + 0.6 * np.exp(-t / 0.015))
+    x = np.sin(2 * np.pi * np.cumsum(ff) / SR)
+    x = np.tanh(2.6 * x) / np.tanh(2.6)
+    e = np.minimum(1.0, t / 0.003) * np.exp(-t / 0.9) * np.clip((length - t) / 0.04, 0, 1)
+    return x * e * vel
+
+
+def snare(vel=1.0):
+    n = int(0.3 * SR)
+    t = np.arange(n) / SR
+    body = np.sin(2 * np.pi * 190 * t) * np.exp(-t / 0.05)
+    return (0.5 * body + noise_hit(0.3, bp(1500, 9000), 0.11)) * vel
+
+
+def crackle(n_s, rng):
+    n = int(n_s * SR)
+    x = fft_filter(rng.standard_normal(n), bp(800, 6000)) * 0.03
+    for i in rng.integers(0, n, int(n_s * 9)):
+        x[i:i + 40] += rng.uniform(-1, 1) * np.exp(-np.arange(min(40, n - i)) / 6)
+    return x
+
+
+def make_motif(seed):
+    """A two-bar hook on an eighth-note grid: always starts on beat 1, mostly stepwise, ends open."""
+    r = np.random.default_rng(seed * 7 + 3)
+    weights = [1, .35, .75, .5, .85, .35, .75, .55, .9, .35, .75, .5, .8, .45, .55, .2]
+    steps = [k for k in range(16) if k == 0 or r.random() < weights[k] * 0.8]
+    idx, out = int(r.integers(0, 3)), []
+    for k in steps:
+        idx = int(np.clip(idx + r.choice([-2, -1, -1, 0, 1, 1, 2]), 0, 5))
+        out.append((k, idx, k % 4 == 0))
+    return out
+
+
 def boom():
     n = int(3.2 * SR)
     t = np.arange(n) / SR
@@ -310,6 +407,8 @@ def chord_pcs(scale, deg, add):
     pcs = [scale[(idx + 2 * k) % 7] + 12 * ((idx + 2 * k) // 7) for k in range(3)]
     if add == 9:
         pcs.append(scale[(idx + 8) % 7] + 12 * ((idx + 8) // 7))
+    elif add == 7:
+        pcs.append(scale[(idx + 6) % 7] + 12 * ((idx + 6) // 7))
     return pcs
 
 
@@ -349,6 +448,7 @@ def render_section(sec, length, tonic, is_last, hits_rel):
     kk = kick()
     hb = heartbeat()
 
+    chords = []
     for ci in range(n_chords):
         t0 = ci * chord_len
         deg = prog[ci % len(prog)]
@@ -358,6 +458,7 @@ def render_section(sec, length, tonic, is_last, hits_rel):
         notes = voice(pcs, base + 7)
         root_pc = (scale[(deg - 1) % 7]) + base
         dur = min(chord_len, length - t0)
+        chords.append((t0, notes + [notes[0] + 12, notes[1] + 12]))
         # pad: two detuned saws per note, overlapping release into the next chord
         plen = dur + 0.6
         pn = int(plen * SR)
@@ -379,7 +480,20 @@ def render_section(sec, length, tonic, is_last, hits_rel):
             add_st(strg, strings([mtof(m + 12) for m in notes], dur + 0.8, 0.9), t0)
         # bass
         bf = mtof(root_pc - 12)
-        if lvl == 1 or (lvl >= 2 and M["bass"] == "sustain"):
+        if M["bass"] == "808":
+            if lvl >= 1:
+                pat = [0, 3, 6] if M["perc"] == "phonk" else [0, 3.5, 7]  # eighth-note positions per bar
+                pts = [b * 8 + p for b in range(M["bars"]) for p in pat] if lvl >= 2 else [b * 8 for b in range(M["bars"])]
+                prev = None
+                for j, p in enumerate(pts):
+                    tt = p * beat / 2
+                    if tt >= dur - 1e-6:
+                        break
+                    nxt = pts[j + 1] * beat / 2 if j + 1 < len(pts) else dur
+                    f8 = bf * (2 if (lvl >= 3 and j % 3 == 2) else 1)
+                    add_at(bass, bass808(f8, min(nxt, dur) - tt + 0.05, glide_from=prev if lvl >= 2 else None), t0 + tt)
+                    prev = f8
+        elif lvl == 1 or (lvl >= 2 and M["bass"] == "sustain"):
             add_at(bass, bass_note(bf, dur + 0.2, sustain=True, vel=0.55), t0)
         elif lvl >= 2:
             step = beat / 2 if M["bass"] == "pulse8" else beat
@@ -430,6 +544,21 @@ def render_section(sec, length, tonic, is_last, hits_rel):
                         m = tones[order[k % 8] % len(tones)] + 12
                         add_at(lead, marimba(mtof(m), 0.6 if k % 4 == 0 else 0.45), t0 + k * beat / 2, 1.0, 0.35 * math.sin(m * 1.7))
                     k += 1
+            elif L == "rhodes":
+                for b in range(M["bars"]):
+                    for s_, v in ((0.0, 0.42), (1.5, 0.32)):
+                        tt = t0 + b * bar + s_ * beat
+                        if tt - t0 < dur:
+                            for m in notes:
+                                add_at(lead, rhodes(mtof(m), beat * 1.2, v / len(notes) * 2.2), tt, 0.7, 0.15)
+            elif L == "ostinato":
+                step = beat / 4 if lvl >= 2 else beat / 2
+                order = [0, 2, 1, 2, 0, 3, 1, 2]
+                k = 0
+                while k * step < dur - 1e-6:
+                    m = tones[order[k % 8] % len(tones)]
+                    add_at(lead, pluck(mtof(m), 0.5 if k % 4 == 0 else 0.36, tau=0.09), t0 + k * step, 0.8, 0.35 * math.sin(k))
+                    k += 1
             elif L in ("arp", "arp16"):
                 step = beat if lvl == 1 else (beat / 2 if L == "arp" else beat / 4)
                 order = [0, 1, 2, 3, 4, 3, 2, 1]
@@ -442,6 +571,7 @@ def render_section(sec, length, tonic, is_last, hits_rel):
                     k += 1
         # percussion
         P = M["perc"]
+        swing = 0.12 * beat if P == "lofi" else 0.0
         beats_in = int(round(dur / beat))
         for bi in range(beats_in):
             tt = t0 + bi * beat
@@ -474,6 +604,53 @@ def render_section(sec, length, tonic, is_last, hits_rel):
                         add_at(perc, kk, tt, 0.40)
                 if lvl >= 3 and pos in (1, 3):
                     add_at(perc, clap, tt, 0.13)
+            elif P == "phonk":
+                add_at(perc, hat, tt, 0.12, 0.2)
+                if lvl >= 1:
+                    add_at(perc, hat, tt + beat / 2, 0.09, -0.2)
+                if lvl >= 3:
+                    add_at(perc, hat, tt + beat / 4, 0.06, 0.3)
+                    add_at(perc, hat, tt + 3 * beat / 4, 0.06, -0.3)
+                if lvl >= 2 and pos in (0,) or (lvl >= 2 and pos == 2 and bar_i % 2 == 1):
+                    add_at(perc, kk, tt, 0.6)
+                if lvl >= 2 and pos in (1, 3):
+                    add_at(perc, clap, tt, 0.24)
+                    add_at(perc, snare(), tt, 0.16)
+            elif P == "trap":
+                if lvl >= 1:
+                    add_at(perc, hat, tt, 0.10, 0.2)
+                    add_at(perc, hat, tt + beat / 2, 0.08, 0.2)
+                if lvl >= 2 and pos == 3 and bar_i % 2 == 1:  # triplet roll into the next bar
+                    for r_ in range(6):
+                        add_at(perc, hat, tt + r_ * beat / 6, 0.07 + 0.01 * r_, 0.25)
+                if lvl >= 3:
+                    add_at(perc, hat, tt + beat / 4, 0.05, -0.2)
+                    add_at(perc, hat, tt + 3 * beat / 4, 0.05, -0.2)
+                if lvl >= 2 and pos == 0:
+                    add_at(perc, kk, tt, 0.6)
+                if lvl >= 2 and pos == 2:
+                    add_at(perc, clap, tt, 0.26)
+                    add_at(perc, snare(), tt, 0.14)
+                if lvl >= 2 and pos == 3 and bar_i % 2 == 0:
+                    add_at(perc, kk, tt - beat / 4, 0.45)
+            elif P == "lofi":
+                if lvl >= 1:
+                    add_at(perc, hat, tt, 0.07, 0.2)
+                    add_at(perc, hat, tt + beat / 2 + swing, 0.05, 0.2)
+                if lvl >= 2 and pos in (0,):
+                    add_at(perc, kk, tt, 0.45)
+                if lvl >= 2 and pos == 2:
+                    add_at(perc, kk, tt + beat / 2 + swing, 0.32)
+                if lvl >= 2 and pos in (1, 3):
+                    add_at(perc, snare(0.7), tt, 0.14)
+            elif P == "epic":
+                if lvl >= 1 and pos in (0, 2):
+                    add_at(perc, tom(62), tt, 0.7)
+                    add_at(perc, kk, tt, 0.3)
+                if lvl >= 2 and pos in (1, 3):
+                    add_at(perc, tom(95), tt + beat / 2, 0.35, 0.3)
+                if lvl >= 3:
+                    add_at(perc, snare(0.6), tt + beat / 2, 0.08, -0.2)
             elif P == "four":
                 if lvl >= 1:
                     add_at(perc, hat, tt + beat / 2, 0.10, 0.2)
@@ -485,6 +662,36 @@ def render_section(sec, length, tonic, is_last, hits_rel):
                 add_at(perc, tom(110), tt, 0.25, -0.3)
                 add_at(perc, tom(85), tt + beat / 2, 0.25, 0.3)
 
+    # the hook: the film's motif every two bars over the current chord's tones
+    if M.get("hook") and lvl >= 1 and MOTIF:
+        cyc = 8 * beat  # two bars
+        c0 = 0.0
+        while c0 < length - 1e-6:
+            for k, idx, acc in MOTIF:
+                if lvl == 1 and k % 2:
+                    continue
+                tt = c0 + k * beat / 2
+                if tt >= length - 1e-6:
+                    break
+                tones_now = chords[max(0, min(len(chords) - 1, int(tt // chord_len)))][1]
+                m = tones_now[idx % len(tones_now)] + 12
+                v = 0.62 if acc else 0.48
+                L = M["lead"]
+                if L == "cowbell":
+                    add_at(lead, cowbell(mtof(m + 12), v), tt, 1.0, 0.15)
+                    if lvl >= 3:
+                        add_at(lead, cowbell(mtof(m), v * 0.6), tt, 1.0, -0.15)
+                elif L == "rhodes":
+                    add_at(lead, rhodes(mtof(m + 12), beat * 0.45, v * 0.8), tt + swing * (k % 2), 1.0, 0.25)
+                elif L == "ostinato":
+                    if lvl >= 2:
+                        add_at(lead, piano(mtof(m + 12), beat * 0.45, v), tt, 1.0, 0.2)
+                else:
+                    add_at(lead, glass_bell(mtof(m + 12), v), tt, 1.0, 0.2)
+            c0 += cyc
+    if P == "lofi" and lvl >= 1:
+        add_at(perc, crackle(length + 0.5, rng), 0.0, 0.5)
+
     # filters: pad moves between dark and bright; strings soft; lead felt
     cut = M["cut"]
     dark = fft_filter(pad, lp(cut))
@@ -493,12 +700,14 @@ def render_section(sec, length, tonic, is_last, hits_rel):
     mix = (0.5 + 0.5 * np.sin(2 * np.pi * 0.06 * tt - 1.5)) * (0.3 + 0.2 * lvl)
     pad = dark * (1 - mix) + bright * mix
     strg = fft_filter(strg, lp(2600))
-    if M["lead"] in ("arp", "arp16"):
+    if M["lead"] in ("arp", "arp16", "ostinato"):
         lead = fft_filter(lead, lp(2400 if lvl < 3 else 3400))
-    bass = fft_filter(bass, lp(900))
+    bass = fft_filter(bass, lp(900 if M["bass"] != "808" else 2400))
     # crescendo inside busy sections
     swell = 1.0 + (0.35 * np.clip(tt / max(length, 1e-3), 0, 1) if lvl >= 2 else 0.0)
     g = {0: (0.32, 0.0, 0.0, 0.0), 1: (0.26, 0.42, 0.28, 0.6), 2: (0.22, 0.42, 0.40, 0.8), 3: (0.22, 0.48, 0.42, 0.9)}[lvl]
+    if M.get("hook"):
+        lead = lead * 1.3  # the hook is the point of these moods: keep it on top of the beat
     dry = (pad * g[0] + lead * g[1] + bass * g[2] + perc * g[3] + strg * 0.35 + drone * 0.12) * swell
     send = pad * g[0] * 0.45 + lead * g[1] * 0.5 + perc * g[3] * 0.15 + strg * 0.45
     # stops before hits inside this section: fade out 0.15 s, silent 0.3 s before the hit
@@ -638,6 +847,8 @@ def main(argv=None):
     global RNG
     seed = int(plan.get("seed", a.seed))
     RNG = np.random.default_rng(seed)
+    global MOTIF
+    MOTIF = make_motif(seed)
     key = str(plan.get("key", a.key)).upper()
     if key not in NOTE:
         raise SystemExit(f"unknown key {key!r}")

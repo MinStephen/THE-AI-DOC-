@@ -66,6 +66,10 @@ When in doubt, disclose: it costs nothing and protects trust. Record the decisio
   songs on a monetized channel. Content ID claims divert revenue, and **Shorts longer than 1
   minute with a Content ID claim are blocked**, which matters now that the films run about 2
   minutes.
+- **Trending sounds** are fine only from YouTube's **Shorts audio library**, added in the
+  YouTube app at upload. Those songs are licensed for Shorts. Most can cover up to 90 s of a
+  3-minute Short, and some only 60 or 30 s. Never download a viral song or TikTok sound and
+  bake it into the file: it is someone else's recording, and it will be claimed.
 - Keep `assets.md` for every video. If a claim arrives, the receipt is already on file.
 
 ## 4. Sensitive history

@@ -59,7 +59,10 @@ python3 scripts/make_music.py --duration 65 \
   --hits 40 --vo vo/narration.wav -o music/bed.wav
 ```
 Every bed is original (a new plan and seed per film), so it carries no licence or Content ID
-risk. Run `make_music.py list` for the moods. For more presence use `--under 6`, for less
+risk. For a catchier, more viral feel, use the genre moods `phonk`, `trap`, `lofi` or `epic`.
+They repeat one two-bar hook (set by `--seed`) through the film. A trending song may only be
+added in the YouTube app from the Shorts audio library, never baked into the file (see
+`doc-channel-daily/references/hybrid-format.md` §6). Run `make_music.py list` for the moods. For more presence use `--under 6`, for less
 `--under 9`.
 
 **Drone** (optional, under the music):

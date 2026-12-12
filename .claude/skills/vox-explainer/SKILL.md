@@ -235,7 +235,7 @@ Paths are relative to this skill's directory.
 | `scripts/study_reference.sh <video-or-url> <outdir> [names]` | Decode a reference clip: frames, timestamped contact sheets, scene cuts, spectrogram, loudness, transcript. |
 | `scripts/transcribe.py <media> [--prompt "Names…"] [--json out.json]` | Word-timed transcript (faster-whisper) for timing and for setting `at` times on words. |
 | `scripts/script_timing.py <script.md> [--style vox\|hybrid] [--json]` | Beat timing and narrative checks. `# Style: vox` selects the explainer rules (question line, 2.9 w/s). `# Style: hybrid` checks the channel's mixed format. |
-| `scripts/make_music.py` | Original background music by section (moods, intensity, hits). With `--vo` it ducks and levels the bed under the narration. `list` shows the moods. |
+| `scripts/make_music.py` | Original background music by section (story moods, plus catchy hook-driven genres `phonk`/`trap`/`lofi`/`epic`; intensity; hits). With `--vo` it ducks and levels the bed under the narration. `list` shows the moods. |
 | `scripts/synth_sfx.py` | Physics-based SFX, numpy only: paper slide, sheet reveal, marker strokes, typewriter, tape rip, pin tap, rubber stamp, whoosh, impacts, drones. |
 | `scripts/check_render.sh <film.mp4> [outdir]` | Render QC: format, loudness, and every abrupt frame jump, with a contact sheet to eyeball glitches. |
 | `assets/remotion/` | Remotion paper world: `World` + camera keys, window light, sheet wipes, and 18 piece types (titles, strips, cut-outs, highlighter, numerals, polaroids, pins, yarn, labels, markers, stamps, routes, charts). 16:9 + 9:16 compositions. Tested with Remotion 4.0.548. |

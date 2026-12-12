@@ -26,15 +26,18 @@
   - 2026-12-12 used the fallback (ElevenLabs had 27 credits left; about 1,430 were needed).
     Regenerate with Octavius after a top-up.
 
-## Music
-- **Every video has an audible background music bed**, original, from `make_music.py --vo`:
-  - about 7 LU under the voice while it speaks, swelling in the pauses;
-  - a stop and a hit on the paper entry and on the turn;
-  - moods by beat: `mystery` hook, `tension` story, `curious` paper act, `wonder` payoff,
-    `reflect` echo.
-- Default key D. Vary the plan and `--seed` per video, so no two films share a bed.
-- Credit line: "Original music made for this channel". Nothing to license, and no Content ID
-  risk, which matters because Shorts over 1 minute with a claim are blocked.
+## Music (updated 2026-12-12: catchy, viral-feeling music)
+- **Every video has catchy background music that is clearly heard.** It sits about 7 LU under
+  the voice while it speaks, swells in the pauses, and stops before each hit.
+- **Default: an original hook-driven bed** from `make_music.py --vo`. Genre moods `phonk`,
+  `trap`, `lofi` and `epic` repeat one two-bar hook through the film. Typical plan: hook
+  `trap`/`phonk` → paper act `lofi` → turn `epic` → echo back to the hook's mood. Try 2–3
+  `--seed`s, keep the catchiest, and never reuse a seed. Credit line: "Original music made for
+  this channel".
+- **Trending/viral songs**: only from YouTube's Shorts audio library, added in the YouTube app at
+  upload (usually up to 90 s of a Short; some 60 or 30 s). We deliver a sound-ready master and a
+  note of which sound to add. **Never** bake a downloaded song or TikTok sound into the file:
+  it would be claimed, and Shorts over 1 minute with a claim are blocked.
 - SFX are synthesized with `synth_sfx.py`.
 
 ## Series
