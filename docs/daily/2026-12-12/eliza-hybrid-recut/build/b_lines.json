@@ -1,0 +1,66 @@
+[
+ {
+  "i": 0,
+  "text": "So how did it get people to open up?",
+  "b_start": 16.09,
+  "b_end": 17.931,
+  "gen": 2.009,
+  "tempo": 1.091
+ },
+ {
+  "i": 1,
+  "text": "The answer is in his own printout, kept in his papers at MIT.",
+  "b_start": 18.531,
+  "b_end": 22.368,
+  "gen": 4.022,
+  "tempo": 1.048
+ },
+ {
+  "i": 2,
+  "text": "ELIZA scanned each sentence for a keyword.",
+  "b_start": 22.968,
+  "b_end": 25.275,
+  "gen": 2.441,
+  "tempo": 1.058
+ },
+ {
+  "i": 3,
+  "text": "Then it cut the sentence apart and turned it around.",
+  "b_start": 25.525,
+  "b_end": 28.057,
+  "gen": 2.705,
+  "tempo": 1.068
+ },
+ {
+  "i": 4,
+  "text": "My became your.",
+  "b_start": 28.307,
+  "b_end": 29.269,
+  "gen": 1.016,
+  "tempo": 1.056
+ },
+ {
+  "i": 5,
+  "text": "Me became you.",
+  "b_start": 29.519,
+  "b_end": 30.477,
+  "gen": 1.035,
+  "tempo": 1.08
+ },
+ {
+  "i": 6,
+  "text": "If it found nothing, it had stock lines, like please go on.",
+  "b_start": 30.727,
+  "b_end": 33.9,
+  "gen": 3.438,
+  "tempo": 1.084
+ },
+ {
+  "i": 7,
+  "text": "And it played a therapist, where answering a question with a question sounds normal.",
+  "b_start": 34.15,
+  "b_end": 38.699,
+  "gen": 4.548,
+  "tempo": 1.0
+ }
+]

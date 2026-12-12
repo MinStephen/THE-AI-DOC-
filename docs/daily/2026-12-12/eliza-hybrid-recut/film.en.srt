@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:02,000
+She had watched him build it for months.
+
+2
+00:00:02,520 --> 00:00:04,420
+Then she asked him to leave the room.
+
+3
+00:00:05,360 --> 00:00:07,160
+The program was called ELIZA.
+
+4
+00:00:07,500 --> 00:00:09,620
+It played a therapist by turning your
+
+5
+00:00:09,640 --> 00:00:11,240
+own words back into questions.
+
+6
+00:00:12,140 --> 00:00:13,620
+But it understood nothing.
+
+7
+00:00:14,180 --> 00:00:15,520
+Just keywords and a script.
+
+8
+00:00:16,380 --> 00:00:18,100
+So how did it get people to open up?
+
+9
+00:00:18,680 --> 00:00:20,440
+The answer is in his own printout,
+
+10
+00:00:20,840 --> 00:00:22,300
+kept in his papers at MIT.
+
+11
+00:00:23,260 --> 00:00:25,340
+ELIZA scanned each sentence for a keyword.
+
+12
+00:00:25,720 --> 00:00:26,640
+Then it cut the sentence
+
+13
+00:00:26,660 --> 00:00:28,060
+apart and turned it around.
+
+14
+00:00:28,080 --> 00:00:29,480
+My became your.
+
+15
+00:00:29,820 --> 00:00:30,640
+Me became you.
+
+16
+00:00:30,980 --> 00:00:32,580
+If it found nothing, it had stock
+
+17
+00:00:32,600 --> 00:00:34,100
+lines like please go on.
+
+18
+00:00:34,440 --> 00:00:35,540
+And it played a therapist,
+
+19
+00:00:36,080 --> 00:00:37,380
+where answering a question with
+
+20
+00:00:37,400 --> 00:00:38,840
+a question sounds normal.
+
+21
+00:00:39,580 --> 00:00:40,820
+Its creator, Joseph
+
+22
+00:00:40,840 --> 00:00:42,600
+Weizenbaum, tells the rest.
+
+23
+00:00:43,660 --> 00:00:45,920
+His secretary knew it was only a program.
+
+24
+00:00:46,400 --> 00:00:47,520
+After a few exchanges,
+
+25
+00:00:48,120 --> 00:00:49,740
+she wanted to be alone with it.
+
+26
+00:00:50,500 --> 00:00:52,520
+Then psychiatrists wrote that a
+
+27
+00:00:52,540 --> 00:00:54,600
+system like it could handle several
+
+28
+00:00:54,620 --> 00:00:56,220
+hundred patients an hour.
+
+29
+00:00:57,000 --> 00:00:58,400
+That's when the man who built
+
+30
+00:00:58,420 --> 00:00:59,720
+it turned against it.
+
+31
+00:01:00,420 --> 00:01:01,500
+In 1976,
+
+32
+00:01:02,340 --> 00:01:03,380
+he published a book.
+
+33
+00:01:03,840 --> 00:01:05,760
+Some human jobs, he argued,
+
+34
+00:01:06,140 --> 00:01:07,980
+should never be handed to a computer.
+
+35
+00:01:09,040 --> 00:01:10,800
+Today, the illusion he caught has
+
+36
+00:01:10,820 --> 00:01:12,640
+a name, the ELIZA effect.
+
+37
+00:01:13,680 --> 00:01:15,680
+She only asked him to leave the room.
+
+38
+00:01:16,120 --> 00:01:17,120
+He spent the rest of his
+
+39
+00:01:17,140 --> 00:01:18,720
+life warning us why.
