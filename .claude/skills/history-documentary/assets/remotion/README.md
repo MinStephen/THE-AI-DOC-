@@ -6,7 +6,8 @@ A data-driven Remotion composition for the history-documentary skill. 1080×1920
 npm install
 bash make_placeholders.sh        # demo images in public/demo/
 npx tsc --noEmit
-npx remotion render src/index.ts HistoryDoc out/film.mp4 [--props=props.json]
+npx remotion render src/index.ts HistoryDoc out/film.mp4 --concurrency=1 [--props=props.json]
+bash $SKILL/scripts/check_render.sh out/film.mp4   # SKILL=.claude/skills/history-documentary; only planned cuts may jump
 ```
 
 | File | What |

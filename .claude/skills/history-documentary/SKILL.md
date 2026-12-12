@@ -16,6 +16,12 @@ plugin directing a documentary about Ferruccio Lamborghini's Ferrari clutch. The
 with timestamps, transcript, shot families and audio analysis, is in
 `references/reference-breakdown.md`. Read it once before your first film. It is the quality bar.
 
+**Companion skills.** `vox-explainer` makes the other house style: Vox-like paper-collage
+explainers that answer a question with evidence. `doc-channel-daily` runs a channel that
+publishes one of each every day, covering topic choice, YouTube packaging and the upload
+checklist. Shared scripts (`synth_sfx.py`, `script_timing.py`, `transcribe.py`,
+`study_reference.sh`, `check_render.sh`) are identical copies in both style skills.
+
 > "A single SKILL.md won't replace After Effects." The reference author is right. This skill is
 > the **director's brain** (story, shots, sound, truth). The **hands** are Remotion for
 > picture (`assets/remotion/`), ElevenLabs or another TTS for voice, and `scripts/synth_sfx.py`
@@ -187,6 +193,8 @@ stop at the package and say exactly what is missing.
 - [ ] The accent color appears only on the things that matter. There are no full subtitles, only key phrases.
 - [ ] No shot holds still for more than ~4 s. The last frame matches the first frame.
 - [ ] VO is intelligible on phone speakers. Peaks are ≤ −1 dBTP, and the mix is around −14 LUFS.
+- [ ] `scripts/check_render.sh film.mp4` lists only the planned cuts and whips. Any other jump is
+      a render glitch, so re-render that part with `--concurrency=1`.
 
 ## Truth and rights (read before sourcing)
 `references/archives-and-ethics.md` lists public-domain and open archives, explains how to read
@@ -227,8 +235,9 @@ Paths are relative to this skill's directory.
 |---|---|
 | `scripts/study_reference.sh <video-or-url> <outdir> [names]` | Decode any reference film: frames every second, timestamped contact sheets, scene cuts, spectrogram, loudness and transcript. Use it when the user hands over a new style reference. |
 | `scripts/transcribe.py <media> [--prompt "Names…"]` | Word-timed transcript with pauses and words-per-second (faster-whisper). Name hints fix proper nouns. |
-| `scripts/script_timing.py <script.md> [--json]` | Beat and sentence timing, a cue table for the edit, and warnings against the engine rules. |
-| `scripts/synth_sfx.py` | Physics-based SFX generator, numpy only: impact/coin (modal), friction (stick-slip), engine (firing harmonics), whoosh, riser, boom, drone, tick, paper. |
+| `scripts/script_timing.py <script.md> [--style cinematic\|vox] [--json]` | Beat and sentence timing, a cue table for the edit, and warnings against the engine rules. `# Style:` in the script picks the rule set (cinematic is the default). |
+| `scripts/synth_sfx.py` | Physics-based SFX generator, numpy only: impact/coin (modal), friction (stick-slip), engine (firing harmonics), whoosh, riser, boom, drone, tick, paper, plus paper foley (slide, sheet reveal, marker, typewriter, tape, pin, stamp). `list` shows every preset. |
+| `scripts/check_render.sh <film.mp4> [outdir]` | Render QC: format, loudness, and every abrupt frame jump, with a contact sheet so glitches can be spotted before upload. |
 | `assets/remotion/` | Remotion project: components for every shot family and type voice, plus a data-driven `HistoryDoc` composition. `make_placeholders.sh` creates stand-in images so it renders right away. Tested with Remotion 4.0.548. |
 | `assets/examples/leave-the-room.script.md` | A sample THE AI DOC episode script (ELIZA, 1966) in checker format. It passes `script_timing.py`. |
 

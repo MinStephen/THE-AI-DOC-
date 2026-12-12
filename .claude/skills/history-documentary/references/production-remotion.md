@@ -127,12 +127,19 @@ Rules of thumb:
 
 ## 6. Render, master, verify
 ```bash
-npx remotion render src/index.ts HistoryDoc out/film_raw.mp4 --props=props.json
+npx remotion render src/index.ts HistoryDoc out/film_raw.mp4 --props=props.json --concurrency=1
 # in a cloud container with preinstalled Chromium, add: --browser-executable=/opt/pw-browsers/chromium
 ffmpeg -i out/film_raw.mp4 -af loudnorm=I=-14:TP=-1:LRA=4 -c:v copy -c:a aac -b:a 192k out/film.mp4
 ffmpeg -i out/film.mp4 -af ebur128 -f null - 2>&1 | grep -A8 Summary      # expect I ≈ -14 LUFS
+bash $SKILL/scripts/check_render.sh out/film.mp4 out/qc                  # format, loudness, frame jumps
 bash $SKILL/scripts/study_reference.sh out/film.mp4 out/qc               # contact sheets of YOUR film
 ```
+**Use one render tab for masters.** With several tabs in parallel, headless Chromium can drop
+compositor tiles on filter-heavy frames, so a frame comes out tiled 3×3. This template's glows
+(rim light, rack focus, accent ring) are filters. In testing, the 16 s sample at default
+concurrency had 3 tiled frames. `check_render.sh` lists every abrupt jump and draws them in
+`jumps.png`. Every jump should be a planned cut, whip or dip. Draft fast with
+`npm run render:draft`, and render the master with `--concurrency=1`.
 Read `out/qc/sheets/*.jpg` and compare them with `reference-breakdown.md`. Check that:
 - the picture changes every 2–4 s
 - the accent appears only where it should
@@ -150,4 +157,5 @@ about 45 s in a cloud container.
 | Captions in a plain font | Load the fonts (§1) |
 | Cut-out edges halo | Feather the mask 2–3 px, and darken the background plate (`dim`) |
 | Audio drifts from picture | Re-measure beat starts from the assembled `narration.wav`, not from the script estimate |
-| Render too slow | Render at `--scale=0.5` for drafts, and use `--concurrency` to match CPU cores |
+| Render too slow | Render at `--scale=0.5` for drafts. Parallel tabs (`--concurrency`) are faster but can glitch, so keep masters at `--concurrency=1` |
+| A frame is tiled 3×3 or striped | Parallel-render glitch: re-render with `--concurrency=1`, and confirm with `check_render.sh` |

@@ -5,9 +5,10 @@
   "description": "Remotion project for history micro-documentaries (history-documentary skill)",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts HistoryDoc out/film.mp4",
+    "render": "remotion render src/index.ts HistoryDoc out/film.mp4 --concurrency=1",
     "still": "remotion still src/index.ts HistoryDoc out/still.png",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "render:draft": "remotion render src/index.ts HistoryDoc out/draft.mp4 --scale=0.5"
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",

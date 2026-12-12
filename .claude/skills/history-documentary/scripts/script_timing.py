@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Time a history-documentary narration script and check it against the Narrative Engine.
+"""Time a narration script and check it against the style's narrative rules.
 
-Script format (see references/narrative-engine.md):
+Two styles share this checker (the same file ships in both skills):
+  cinematic  history-documentary: 11 beats, HOOK ... ECHO (references/narrative-engine.md)
+  vox        vox-explainer: TITLE/STAKES ... QUESTION (cold open) ... BUTTON (references/narrative-vox.md)
+
+Script format:
     # Title: One Bad Clutch
-    # Target: 65            (seconds, optional; default 65)
-    # WPS: 3.3              (articulation rate: words/s while speaking, optional)
+    # Style: cinematic      (or vox; default cinematic, or pass --style)
+    # Target: 65            (seconds, optional; default 65 cinematic / 30 vox)
+    # WPS: 3.3              (articulation rate: words/s while speaking; default 3.3 / 2.9)
     [HOOK]
     This tractor maker bought a Ferrari. Its clutch would cost Enzo Ferrari far more than a repair.
     > BOUGHT A FERRARI | ENZO FERRARI
@@ -14,20 +19,39 @@ Script format (see references/narrative-engine.md):
 Usage:
     script_timing.py script.md            # cue table + warnings
     script_timing.py script.md --json     # machine-readable timeline (beats, sentences, captions)
-Exit code 1 if there are errors (missing hook/echo, way off target), else 0.
+Exit code 1 if there are errors (missing required beats, way off target), else 0.
+Beats with no spoken text (e.g. a [TITLE] card) take no time and add no pause.
 """
 import argparse
 import json
 import re
 import sys
 
-BEATS = ["HOOK", "PROBLEM", "ESCALATION", "INVESTIGATION", "WITNESS", "REVEAL",
-         "CONFRONTATION", "TURN", "PAYOFF", "SCOREBOARD", "ECHO"]
-REQUIRED = {"HOOK", "REVEAL", "ECHO"}
-FILLER = ["did you know", "in this video", "let me tell you", "little did", "fast forward",
-          "here's the thing", "and then", "additionally", "legendary", "iconic", "incredible",
-          "amazing", "the most"]
-CONNECTIVES = ("so ", "but ", "that's when", "that is when", "then ", "years later", "in 1", "in 2")
+FILLER_BASE = ["did you know", "in this video", "let me tell you", "little did", "fast forward",
+               "legendary", "iconic", "incredible", "amazing"]
+STYLES = {
+    "cinematic": {
+        "beats": ["HOOK", "PROBLEM", "ESCALATION", "INVESTIGATION", "WITNESS", "REVEAL",
+                  "CONFRONTATION", "TURN", "PAYOFF", "SCOREBOARD", "ECHO"],
+        "required": {"HOOK", "REVEAL", "ECHO"}, "first": ["HOOK"], "last": ["ECHO"],
+        "wps": 3.3, "target": 65.0, "avg_max": 11, "long": 16, "hook_max": 6.5,
+        "date_first_warn": True, "echo": True, "question": False, "connective_min": 2,
+        "filler": FILLER_BASE + ["here's the thing", "and then", "additionally", "the most"],
+        "caption_max": 2, "caption_words": 5,
+    },
+    "vox": {
+        "beats": ["TITLE", "STAKES", "FACTS", "RECORD", "QUESTION", "CONTEXT", "MECHANISM",
+                  "EVIDENCE", "COMPLICATION", "ANSWER", "IMPLICATION", "BUTTON"],
+        "required": {"QUESTION"}, "first": ["TITLE", "STAKES"], "last": ["BUTTON", "QUESTION"],
+        "wps": 2.9, "target": 30.0, "avg_max": 20, "long": 26, "hook_max": 8.0,
+        "date_first_warn": False, "echo": False, "question": True, "connective_min": 1,
+        "filler": FILLER_BASE + ["and then", "additionally"],
+        "caption_max": 3, "caption_words": 6,
+    },
+}
+CONNECTIVES = ("so ", "but ", "yet ", "that's when", "that is when", "then ", "years later", "in 1", "in 2",
+               "to understand", "here's why", "the answer")
+QUESTION_WORDS = ("why", "how", "what", "who", "mystery", "no one knows", "nobody knows", "remains", "?")
 STOP = set("the a an and of to in on at for with his her its their was were is are be been it "
            "that this from by as but so out into made make one".split())
 
@@ -52,7 +76,7 @@ def split_sentences(text: str):
 
 
 def parse(path):
-    meta = {"title": None, "target": 65.0, "wps": 3.3}
+    meta = {"title": None, "target": None, "wps": None, "style": None}
     beats = []
     cur = None
     with open(path, encoding="utf-8") as fh:
@@ -60,10 +84,10 @@ def parse(path):
             line = raw.rstrip("\n").strip()
             if not line:
                 continue
-            m = re.match(r"#\s*(Title|Target|WPS)\s*:\s*(.+)", line, re.I)
+            m = re.match(r"#\s*(Title|Target|WPS|Style)\s*:\s*(.+)", line, re.I)
             if m:
                 k, v = m.group(1).lower(), m.group(2).strip()
-                meta["title" if k == "title" else k] = v if k == "title" else float(v)
+                meta[k] = v.lower() if k == "style" else (v if k == "title" else float(v))
                 continue
             if line.startswith("#"):
                 continue
@@ -90,19 +114,29 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("script")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--style", choices=list(STYLES), default=None, help="overrides '# Style:'")
     ap.add_argument("--sentence-pause", type=float, default=0.25)
     ap.add_argument("--beat-pause", type=float, default=0.7)
     a = ap.parse_args()
 
     meta, beats = parse(a.script)
-    wps, target = float(meta["wps"]), float(meta["target"])
+    style = a.style or meta["style"] or "cinematic"
+    if style not in STYLES:
+        print(f"unknown style {style!r}; use one of {list(STYLES)}", file=sys.stderr)
+        return 2
+    S = STYLES[style]
+    wps = float(meta["wps"] or S["wps"])
+    target = float(meta["target"] or S["target"])
     warnings, errors = [], []
     t = 0.0
     timeline = []
     all_sentences = []
-    for bi, b in enumerate(beats):
-        if bi > 0:
+    spoken_before = False
+    for b in beats:
+        has_speech = bool(split_sentences(b["text"]))
+        if has_speech and spoken_before:
             t += a.beat_pause
+        spoken_before = spoken_before or has_speech
         b_start = t
         sents = []
         for si, s in enumerate(split_sentences(b["text"])):
@@ -120,17 +154,18 @@ def main():
 
     # ---- checks
     names = [b["beat"] for b in beats]
-    unknown = [n for n in names if n not in BEATS]
+    unknown = [n for n in names if n not in S["beats"]]
     if unknown:
-        warnings.append(f"unknown beat labels {unknown} (expected some of {BEATS})")
-    for r in REQUIRED - set(names):
+        warnings.append(f"unknown beat labels {unknown} (expected some of {S['beats']})")
+    for r in S["required"] - set(names):
         errors.append(f"missing required beat [{r}]")
-    if names and names[0] != "HOOK":
-        warnings.append("first beat should be [HOOK]")
-    if names and names[-1] != "ECHO":
-        warnings.append("last beat should be [ECHO] (the loop-closing line)")
+    if names and names[0] not in S["first"]:
+        warnings.append(f"first beat should be {' or '.join('[' + x + ']' for x in S['first'])}")
+    if names and names[-1] not in S["last"]:
+        warnings.append(f"last beat should be {' or '.join('[' + x + ']' for x in S['last'])}")
     n_sent = len(all_sentences)
-    pause_time = a.beat_pause * max(0, len(beats) - 1) + a.sentence_pause * max(0, n_sent - len(beats))
+    n_spoken_beats = sum(1 for x in timeline if x["sentences"])
+    pause_time = a.beat_pause * max(0, n_spoken_beats - 1) + a.sentence_pause * max(0, n_sent - n_spoken_beats)
     aim = int(max(0.0, target - pause_time) * wps)
     if abs(total - target) > 0.15 * target:
         errors.append(f"runtime {total:.1f}s is >15% off target {target:.0f}s "
@@ -138,48 +173,58 @@ def main():
     elif abs(total - target) > 0.07 * target:
         warnings.append(f"runtime {total:.1f}s is {total - target:+.1f}s from target {target:.0f}s "
                         f"(aim for ~{aim} spoken words; now {int(words_total)})")
-    hook = next((x for x in timeline if x["beat"] == "HOOK"), None)
-    if hook and hook["end"] - hook["start"] > 6.5:
-        warnings.append(f"hook runs {hook['end'] - hook['start']:.1f}s; keep it <= 6s")
-    if hook and hook["sentences"] and re.search(r"\b1\d{3}\b|\b20\d{2}\b", hook["sentences"][0]["text"]):
+    hook = next((x for x in timeline if x["sentences"]), None)  # first spoken beat
+    if hook and hook["end"] - hook["start"] > S["hook_max"]:
+        warnings.append(f"opening beat [{hook['beat']}] runs {hook['end'] - hook['start']:.1f}s; "
+                        f"keep it <= {S['hook_max']:.0f}s")
+    if S["date_first_warn"] and hook and re.search(r"\b1\d{3}\b|\b20\d{2}\b", hook["sentences"][0]["text"]):
         warnings.append("first sentence contains a date; save dates for the payoff")
     lens = [w for _, _, w in all_sentences]
     if lens:
         avg = sum(lens) / len(lens)
-        if avg > 11:
-            warnings.append(f"average sentence is {avg:.1f} spoken words; aim for ~9")
-    for beat, s, w in all_sentences:
-        if w > 16 and not s.lstrip().startswith(('"', '“', "'")):  # verbatim quotes are exempt
-            warnings.append(f"[{beat}] long sentence ({int(w)} words): \"{s[:70]}...\"")
-        low = s.lower()
-        for f in FILLER:
+        if avg > S["avg_max"]:
+            warnings.append(f"average sentence is {avg:.1f} spoken words; aim for <= {S['avg_max']}")
+    for beat, s_, w in all_sentences:
+        if w > S["long"] and not s_.lstrip().startswith(('"', '“', "'")):  # verbatim quotes are exempt
+            warnings.append(f"[{beat}] long sentence ({int(w)} words): \"{s_[:70]}...\"")
+        low = s_.lower()
+        for f in S["filler"]:
             if re.search(r"\b" + re.escape(f) + r"\b", low):
-                warnings.append(f"[{beat}] filler/superlative \"{f}\": \"{s[:60]}\"")
-    for x in timeline[1:]:
+                warnings.append(f"[{beat}] filler/superlative \"{f}\": \"{s_[:60]}\"")
+    for x in timeline:
         caps = x["captions"]
         # caption voice only: bracketed callouts and bare numbers/years are props, not captions
         voice = [c for c in caps if not c.startswith("[") and not re.fullmatch(r"[\d.,' ]+", c)]
-        if len(voice) > 2:
-            warnings.append(f"[{x['beat']}] {len(voice)} captions; 1-2 per beat reads better")
+        if x is not timeline[0] and len(voice) > S["caption_max"]:
+            warnings.append(f"[{x['beat']}] {len(voice)} captions; 1-{S['caption_max']} per beat reads better")
         for c in caps:
-            if not c.startswith("[") and len(c.split()) > 5:
-                warnings.append(f"[{x['beat']}] caption \"{c}\" > 5 words; captions are key phrases, not subtitles")
-    if hook and timeline[-1]["beat"] == "ECHO" and hook["sentences"] and timeline[-1]["sentences"]:
-        h = content_words(" ".join(s["text"] for s in hook["sentences"]))
-        e = content_words(" ".join(s["text"] for s in timeline[-1]["sentences"]))
+            if not c.startswith("[") and len(c.split()) > S["caption_words"]:
+                warnings.append(f"[{x['beat']}] caption \"{c}\" > {S['caption_words']} words; "
+                                "captions are key phrases, not subtitles")
+    if S["echo"] and hook and timeline[-1]["beat"] == "ECHO" and timeline[-1]["sentences"]:
+        h = content_words(" ".join(x["text"] for x in hook["sentences"]))
+        e = content_words(" ".join(x["text"] for x in timeline[-1]["sentences"]))
         shared = h & e
         if len(shared) < 2:
             warnings.append(f"echo shares only {sorted(shared)} with the hook; reuse 2+ key nouns so it loops")
+    if S["question"]:
+        q = next((x for x in timeline if x["beat"] == "QUESTION"), None)
+        if q:
+            qt = " ".join(x["text"] for x in q["sentences"]).lower()
+            if not any(w in qt for w in QUESTION_WORDS):
+                warnings.append("[QUESTION] doesn't pose an open question (why / how / what / mystery / ?)")
+            if q["sentences"] and not q["sentences"][0]["text"].lower().startswith(("but", "yet", "so", "and yet", "still")):
+                warnings.append("[QUESTION] should pivot from what we know: start it with But / Yet / Still")
     connected = sum(1 for x in timeline[1:] if x["sentences"] and x["sentences"][0]["text"].lower().startswith(CONNECTIVES))
-    if len(timeline) > 4 and connected < 2:
+    if len(timeline) > 4 and connected < S["connective_min"]:
         warnings.append("few beats start with So / But / That's when / N years later; make the causal chain audible")
 
     if a.json:
-        print(json.dumps({"title": meta["title"], "target_s": target, "wps": wps,
+        print(json.dumps({"title": meta["title"], "style": style, "target_s": target, "wps": wps,
                           "runtime_s": round(total, 2), "spoken_words": int(words_total),
                           "beats": timeline, "warnings": warnings, "errors": errors}, indent=1))
     else:
-        print(f"{meta['title'] or a.script}: {int(words_total)} spoken words @ {wps} w/s while speaking "
+        print(f"{meta['title'] or a.script} [{style}]: {int(words_total)} spoken words @ {wps} w/s while speaking "
               f"-> {total:.1f}s (target {target:.0f}s)\n")
         print(f"{'beat':14s} {'start':>6s} {'end':>6s}  text")
         for x in timeline:
@@ -195,7 +240,7 @@ def main():
         for w in warnings:
             print("warn: ", w)
         if not errors and not warnings:
-            print("\nOK: script passes the Narrative Engine checks.")
+            print(f"\nOK: script passes the {style} narrative checks.")
     return 1 if errors else 0
 
 

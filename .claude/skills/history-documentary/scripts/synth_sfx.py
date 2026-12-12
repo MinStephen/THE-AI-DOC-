@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Physics-based procedural sound effects for history micro-documentaries.
+"""Physics-based procedural sound effects for history documentaries and paper-collage explainers.
 
 Only needs numpy. Writes 48 kHz 16-bit WAV files, peak-normalised to -1 dBFS.
 
@@ -14,6 +14,10 @@ Generators (each is a small physical model):
   drone     detuned partial stack with slow breathing + optional tension tone
   tick      tiny hard modal hit (typewriter callouts, pins, counters)
   paper     Poisson crackle through a band-pass (prints, maps, tags)
+  slide     paper sliding over paper: surface-friction noise with micro stick-slip grain
+  marker    felt-tip marker stroke: high stick-slip squeal riding the stroke speed
+  typewriter key strikes (type-bar hit + carriage thump), optional end-of-line bell
+  tape      masking-tape tear: accelerating adhesive crackle
 
 Examples:
   synth_sfx.py list
@@ -223,7 +227,7 @@ def gen_friction(a, rng):
     t = t_axis(a.dur)
     jud = 1 + 0.35 * np.sin(2 * np.pi * a.judder * t) + 0.15 * rng.normal(0, 1, n).cumsum() / np.sqrt(n)
     N = np.clip(jud, 0.2, 2.0)                      # normal force (pedal / clamp load)
-    vb = 0.35 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.7 * t + 1.0))  # surface speed
+    vb = 0.35 * getattr(a, "speed", 1.0) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.7 * t + 1.0))  # surface speed
     scale = k * 1e-3  # friction force units (keeps displacements ~1e-3)
     x = v = 0.0
     stuck = True
@@ -360,10 +364,86 @@ def gen_paper(a, rng):
     return fade(normalize(x), 0.005, 0.05)
 
 
+
+def gen_slide(a, rng):
+    """Paper sliding over paper: band-limited friction noise. The texture is a fast random
+    stick-slip grain (40-90 events/s) on top of a smooth swell, ending in a soft settle."""
+    n = int(a.dur * SR)
+    t = t_axis(a.dur)
+    u = t / a.dur
+    swell = np.sin(np.pi * np.clip(u * 1.1, 0, 1)) ** 1.3
+    grain_rate = rng.uniform(40, 90)
+    grain = 0.75 + 0.25 * np.sin(2 * np.pi * grain_rate * t + rng.uniform(0, 6.28)) * rng.uniform(0.6, 1, n)
+    x = rng.normal(0, 1, n) * swell * grain
+    x = spectral_filter(x, lambda f: resonance(f, 2200, 0.45) * highpass_gain(f, 250) * lowpass_gain(f, 7000))
+    settle = modal_hit("wood", "box", 0.6, 0.15, 0.25, rng)
+    y = normalize(x)
+    k = max(0, n - len(settle))
+    y[k:k + len(settle)] += 0.35 * settle[: n - k]
+    return fade(y, 0.01, 0.04)
+
+
+def gen_marker(a, rng):
+    """Felt-tip marker: a stiff, light stick-slip squeal whose loudness follows stroke speed
+    (a circle is drawn in roughly a.strokes accelerating/decelerating passes)."""
+    b = argparse.Namespace(dur=a.dur, squeal=a.squeal if a.squeal != DEFAULTS["squeal"] else 2600.0,
+                           judder=rng.uniform(5, 8), speed=6.0)  # fast, light contact -> high squeak
+    sq = spectral_filter(gen_friction(b, rng), lambda f: highpass_gain(f, 900))
+    n = len(sq)
+    t = t_axis(n / SR)
+    speed = np.abs(np.sin(np.pi * a.strokes * t / a.dur)) ** 0.7
+    felt = spectral_filter(rng.normal(0, 1, n), lambda f: resonance(f, 4500, 0.7) * highpass_gain(f, 1200))
+    y = normalize(sq) * 0.45 + normalize(felt) * 0.55
+    return fade(y * speed, 0.01, 0.05)
+
+
+def gen_typewriter(a, rng):
+    """Mechanical typewriter: each key is a hard type-bar hit (small steel bar), a platen/
+    carriage thump (wood box) and a short rattle; optional bell at the end."""
+    gap = 1.0 / max(1.0, a.rate)
+    times = np.cumsum(rng.uniform(0.6, 1.4, a.keys) * gap) - gap * 0.6
+    dur = float(times[-1] + 0.35 + (0.9 if a.bell else 0))
+    n = int(dur * SR)
+    y = np.zeros(n)
+    for ti in times:
+        i = int(ti * SR)
+        hit = modal_hit("steel", "bar", rng.uniform(0.03, 0.045), 1.0, 0.12, rng) * rng.uniform(0.7, 1.0)
+        thump = modal_hit("wood", "box", 0.35, 0.5, 0.12, rng) * 0.8
+        k = min(len(hit), len(thump), n - i)
+        if k > 0:
+            y[i:i + k] += hit[:k] * 0.5 + thump[:k]
+    if a.bell:
+        i = int((times[-1] + 0.2) * SR)
+        bell = modal_hit("brass", "shell", 0.045, 0.9, 0.9, rng)
+        k = min(len(bell), n - i)
+        y[i:i + k] += 0.6 * bell[:k]
+    return fade(y, 0.0, 0.05)
+
+
+def gen_tape(a, rng):
+    """Masking tape peeled/torn: adhesive release is a dense crackle whose event rate
+    accelerates through the tear, high-passed, with a final snap."""
+    n = int(a.dur * SR)
+    t = t_axis(a.dur)
+    u = t / a.dur
+    rate = 300 + 5000 * u ** 1.5
+    events = rng.random(n) < rate / SR
+    x = events * rng.normal(0, 1, n)
+    kern = np.exp(-np.arange(int(0.0015 * SR)) / (0.0002 * SR))
+    x = np.convolve(x, kern)[:n] * (0.3 + 0.7 * u)
+    x = spectral_filter(x, lambda f: highpass_gain(f, 1500) * resonance(f, 5200, 0.6))
+    snap = modal_hit("wood", "box", 0.08, 1.0, 0.05, rng)
+    y = normalize(x)
+    k = max(0, n - len(snap))
+    y[k:] += 0.5 * snap[: n - k]
+    return fade(y, 0.005, 0.01)
+
+
 GENERATORS = {
     "impact": gen_impact, "coin": gen_coin, "tick": gen_tick, "friction": gen_friction,
     "engine": gen_engine, "whoosh": gen_whoosh, "riser": gen_riser, "boom": gen_boom,
-    "drone": gen_drone, "paper": gen_paper,
+    "drone": gen_drone, "paper": gen_paper, "slide": gen_slide, "marker": gen_marker,
+    "typewriter": gen_typewriter, "tape": gen_tape,
 }
 
 # Story presets: name -> (generator, overrides)
@@ -383,15 +463,28 @@ PRESETS = {
     "photo-drop": ("paper", {"dur": 0.35}),
     "map-unfold": ("paper", {"dur": 1.2}),
     "doc-bed": ("drone", {"dur": 70, "root": 55, "tone": 1100}),
+    # paper-collage / explainer foley (vox-explainer)
+    "paper-slide": ("slide", {"dur": 0.7}),
+    "sheet-reveal": ("slide", {"dur": 1.1}),
+    "marker-circle": ("marker", {"dur": 0.9, "strokes": 2}),
+    "marker-underline": ("marker", {"dur": 0.45, "strokes": 1}),
+    "typewriter-label": ("typewriter", {"keys": 12, "rate": 11}),
+    "typewriter-line": ("typewriter", {"keys": 28, "rate": 12, "bell": True}),
+    "tape-rip": ("tape", {"dur": 0.35}),
+    "pin-tap": ("impact", {"material": "steel", "shape": "bar", "size": 0.05, "hardness": 0.9, "dur": 0.15}),
+    "rubber-stamp": ("impact", {"material": "wood", "shape": "box", "size": 0.45, "hardness": 0.25}),
+    "explainer-bed": ("drone", {"dur": 70, "root": 73.4, "tone": 0}),
 }
 
 DEFAULTS = {
     "dur": None, "material": "steel", "shape": "plate", "size": 0.3, "hardness": 0.7,
     "squeal": 850.0, "judder": 12.0, "cylinders": 12, "rpm": 2000.0, "rpm_end": None,
     "f_lo": 180.0, "f_hi": 3200.0, "pan_sweep": False, "root": 55.0, "tone": 0.0,
+    "strokes": 2, "keys": 12, "rate": 11.0, "bell": False,
 }
 DUR_DEFAULTS = {"friction": 2.0, "engine": 3.0, "whoosh": 0.6, "riser": 1.5, "boom": 2.0,
-                "drone": 30.0, "paper": 0.5, "tick": 0.15, "coin": None, "impact": None}
+                "drone": 30.0, "paper": 0.5, "tick": 0.15, "coin": None, "impact": None,
+                "slide": 0.7, "marker": 0.9, "typewriter": None, "tape": 0.35}
 
 
 def render(kind: str, args: dict, seed: int | None = None) -> np.ndarray:
@@ -458,6 +551,19 @@ def main(argv=None):
     p.add_argument("--tone", type=float, default=0.0, help="optional tension tone Hz, e.g. 1100")
 
     p = sub.add_parser("paper", help="paper / photo / map handling"); add_common(p)
+
+    p = sub.add_parser("slide", help="paper sliding over paper (sheet reveals)"); add_common(p)
+
+    p = sub.add_parser("marker", help="felt-tip marker stroke (circles, underlines)"); add_common(p)
+    p.add_argument("--strokes", type=int, default=2, help="speed passes in the stroke")
+    p.add_argument("--squeal", type=float, default=850.0, help="squeal Hz (default 2600 for markers)")
+
+    p = sub.add_parser("typewriter", help="typewriter keys"); add_common(p)
+    p.add_argument("--keys", type=int, default=12)
+    p.add_argument("--rate", type=float, default=11.0, help="keys per second")
+    p.add_argument("--bell", action="store_true", help="end-of-line bell")
+
+    p = sub.add_parser("tape", help="masking tape tear"); add_common(p)
 
     p = sub.add_parser("preset", help="render a named story preset")
     p.add_argument("preset", choices=list(PRESETS)); add_common(p)
