@@ -1,0 +1,34 @@
+# Dossier: ELIZA (paired day, 2026-12-12)
+Shared by `A-eliza-leave-the-room` (cinematic) and `B-eliza-how-it-fooled-us` (Vox).
+Confidence: **documented** (primary record or ≥2 independent sources) · **reported** (one
+source or a memoir) · **legend** (contested).
+
+## Facts used on screen or in narration
+
+| # | Fact | Used in | Confidence | Sources |
+|---|---|---|---|---|
+| 1 | ELIZA was written by Joseph Weizenbaum at MIT (1964–66) and described in "ELIZA — A Computer Program For the Study of Natural Language Communication Between Man and Machine", *Communications of the ACM* 9(1), January 1966. | A, B | documented | [ACM DOI 10.1145/365153.365168](https://doi.org/10.1145/365153.365168); [MIT News obituary, 2008](https://news.mit.edu/2008/obit-weizenbaum-0310); [Wikipedia: ELIZA](https://en.wikipedia.org/wiki/ELIZA) |
+| 2 | It ran under CTSS on MIT's IBM 7094 and was written in MAD-SLIP. | B (context) | documented | [Lane et al., "ELIZA Reanimated", arXiv:2501.06707](https://arxiv.org/abs/2501.06707); [Wikipedia: ELIZA](https://en.wikipedia.org/wiki/ELIZA) |
+| 3 | Mechanism: the input is scanned for keywords. A keyword's decomposition rule cuts the sentence into pieces, and a reassembly rule rebuilds a reply from them. If no keyword matches, a default reply is used. The keywords and rules form the "script", which is data, not part of the program. | A ("keywords, and a script"), B (answer) | documented | Weizenbaum 1966 (CACM, above), as summarized in [Wikipedia](https://en.wikipedia.org/wiki/ELIZA); primary: the 1965 printout (fact 5) |
+| 4 | The famous DOCTOR script imitates a Rogerian psychotherapist. That role let the program sidestep needing knowledge of the real world. | A, B | documented | Weizenbaum 1966; [IEEE Spectrum, "Why people demanded privacy to confide in the world's first chatbot"](https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot); [Wikipedia](https://en.wikipedia.org/wiki/ELIZA). *Not verified verbatim:* the phrase "pose of knowing almost nothing of the real world", so the script paraphrases. |
+| 5 | **Primary source on screen**: a 1965 printout of ELIZA's source and an early DOCTOR script, from Weizenbaum's personal archives (MIT Libraries Distinctive Collections, MC-0383, box 8, folder "COMPUTER CONVERSATIONS (1965)"). Page 2 opens with `(HOW DO YOU DO. I AM THE DOCTOR. PLEASE SIT DOWN AT THE TYPEWRITER AND TELL ME YOUR PROBLEM.)`. It also shows the substitutions `(ME = YOU)`, `(I'M = YOU'RE)`, `(MYSELF = YOURSELF)`, a `MEMORY MY` rule, and the `NONE` list: `(I AM NOT SURE I UNDERSTAND YOU FULLY) (PLEASE GO ON) (WHAT DOES THAT SUGGEST TO YOU) …`. | A (printout shot), B (evidence) | documented (read directly from the scan) | [Commons: ORIGINAL ELIZA IN MAD SLIP.pdf](https://commons.wikimedia.org/wiki/File:ORIGINAL_ELIZA_IN_MAD_SLIP.pdf); [MIT Dome record 1721.3/201699](https://dome.mit.edu/handle/1721.3/201699); [Internet Archive scan, 2021](https://archive.org/details/eliza_1966_mad_slip_src); [Lane et al. 2025](https://arxiv.org/abs/2501.06707) |
+| 6 | The 1966 paper's sample conversation includes: "Men are all alike." / IN WHAT WAY / … / "Well, my boyfriend made me come here." / YOUR BOYFRIEND MADE YOU COME HERE / "He says I'm depressed much of the time." / I AM SORRY TO HEAR YOU ARE DEPRESSED. | B (my → your example) | documented | Weizenbaum 1966; reproduced in [U. Minnesota lecture slides](https://www.d.umn.edu/~tcolburn/cs1581/lectures/chapter07/intelligence/slide017.html), [Fermat's Library](https://fermatslibrary.com/s/a-computer-program-for-the-study-of-natural-language-communication-between-man-and-machine), [Wikipedia](https://en.wikipedia.org/wiki/ELIZA). One slide deck says "most of the time"; the paper reads "much of the time". |
+| 7 | **The secretary**: "My secretary, who had watched me work on the program for many months and therefore surely knew it to be merely a computer program, started conversing with it. After only a few interchanges with it, she asked me to leave the room." She is not named. | A (hook, reveal, echo) | reported (Weizenbaum's own account, 1976) → **attributed** in narration ("Joseph Weizenbaum tells the rest") | Weizenbaum, *Computer Power and Human Reason* (W. H. Freeman, 1976), Introduction; quoted in [IEEE Spectrum](https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot), [ELIZA Archaeology: "Weizenbaum's Secretary"](https://sites.google.com/view/elizaarchaeology/blog/weizenbaums-secretary) |
+| 8 | Psychiatrists (Colby, Watt & Gilbert) wrote that "several hundred patients an hour could be handled by a computer system designed for this purpose". | A (confrontation) | documented (published paper; quoted by Weizenbaum) | Colby, Watt & Gilbert, "A Computer Method of Psychotherapy: Preliminary Communication", *J. Nerv. Ment. Dis.* 142(2):148–152, Feb 1966 ([PubMed 5936301](https://pubmed.ncbi.nlm.nih.gov/5936301/)); quoted in Weizenbaum 1976 |
+| 9 | Weizenbaum became one of AI's best-known critics. In *Computer Power and Human Reason: From Judgment to Calculation* (1976), he argued that there are some human functions computers ought not to replace. | A (turn, payoff) | documented | [MIT News obituary](https://news.mit.edu/2008/obit-weizenbaum-0310); [Smithsonian Magazine](https://www.smithsonianmag.com/history/why-the-computer-scientist-behind-the-worlds-first-chatbot-dedicated-his-life-to-publicizing-the-threat-posed-by-ai-180987971/); the book itself |
+| 10 | "ELIZA effect" is the established name for people attributing understanding to a program's output. | A (scoreboard) | documented (the term's usage). The coinage is **not** claimed on screen. | [Wikipedia: ELIZA effect](https://en.wikipedia.org/wiki/ELIZA_effect); [Grand Text Auto, "EP 2.2: The ELIZA effect"](https://grandtextauto.soe.ucsc.edu/2008/01/31/ep-22-the-eliza-effect) |
+| 11 | Weizenbaum died on 5 March 2008 in Berlin, aged 85. | A (context only; not on screen) | documented | [MIT News obituary](https://news.mit.edu/2008/obit-weizenbaum-0310) |
+
+## What we deliberately do **not** say
+- That ELIZA had "no memory". The 1965 script has a `MEMORY MY` rule, so the sample script's
+  "No memory" line was cut.
+- Who coined "ELIZA effect" (sources vary).
+- The secretary's name or likeness. She is unnamed in every source, so she is never depicted:
+  slot A shows her through a door, a chair and typed text only.
+- That the 1966 paper's dialogue is the secretary's session. It is a different, also unnamed user.
+
+## Research notes
+- Primary texts behind blocked hosts (ACM DL, Stanford/UMBC/Purdue mirrors, Smithsonian,
+  Internet Archive, Wikiquote, LOC) could not be fetched from this environment. The facts above
+  were cross-checked through search summaries of several independent copies, and the printout
+  was read directly from the CC0 scan on Wikimedia Commons.
