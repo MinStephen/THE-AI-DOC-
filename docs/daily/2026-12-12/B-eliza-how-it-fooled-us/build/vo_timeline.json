@@ -1,0 +1,142 @@
+{
+ "voice": "af_heart",
+ "speed": 1.0,
+ "duration": 44.016,
+ "beats": [
+  {
+   "beat": "TITLE",
+   "start": 0.15,
+   "end": 0.15,
+   "sentences": [],
+   "captions": [
+    "Please go on"
+   ]
+  },
+  {
+   "beat": "STAKES",
+   "start": 0.15,
+   "end": 5.181,
+   "sentences": [
+    {
+     "text": "In 1966, people confided in a program that understood nothing at all.",
+     "start": 0.15,
+     "end": 5.181
+    }
+   ],
+   "captions": []
+  },
+  {
+   "beat": "FACTS",
+   "start": 5.781,
+   "end": 13.121,
+   "sentences": [
+    {
+     "text": "It was called ELIZA.",
+     "start": 5.781,
+     "end": 6.992
+    },
+    {
+     "text": "Joseph Weizenbaum wrote it at MIT, and published it in January 1966.",
+     "start": 7.242,
+     "end": 13.121
+    }
+   ],
+   "captions": [
+    "January 1966",
+    "[ MIT ]"
+   ]
+  },
+  {
+   "beat": "QUESTION",
+   "start": 13.721,
+   "end": 17.931,
+   "sentences": [
+    {
+     "text": "But it had no idea what anyone meant.",
+     "start": 13.721,
+     "end": 15.84
+    },
+    {
+     "text": "So how did it get people to open up?",
+     "start": 16.09,
+     "end": 17.931
+    }
+   ],
+   "captions": []
+  },
+  {
+   "beat": "CONTEXT",
+   "start": 18.531,
+   "end": 22.368,
+   "sentences": [
+    {
+     "text": "The answer is in his own printout, kept in his papers at MIT.",
+     "start": 18.531,
+     "end": 22.368
+    }
+   ],
+   "captions": [
+    "[ WEIZENBAUM PAPERS \u00b7 1965 ]"
+   ]
+  },
+  {
+   "beat": "ANSWER",
+   "start": 22.968,
+   "end": 38.699,
+   "sentences": [
+    {
+     "text": "ELIZA scanned each sentence for a keyword.",
+     "start": 22.968,
+     "end": 25.275
+    },
+    {
+     "text": "Then it cut the sentence apart and turned it around.",
+     "start": 25.525,
+     "end": 28.057
+    },
+    {
+     "text": "My became your.",
+     "start": 28.307,
+     "end": 29.269
+    },
+    {
+     "text": "Me became you.",
+     "start": 29.519,
+     "end": 30.477
+    },
+    {
+     "text": "If it found nothing, it had stock lines, like please go on.",
+     "start": 30.727,
+     "end": 33.9
+    },
+    {
+     "text": "And it played a therapist, where answering a question with a question sounds normal.",
+     "start": 34.15,
+     "end": 38.699
+    }
+   ],
+   "captions": [
+    "MY \u2192 YOUR",
+    "PLEASE GO ON"
+   ]
+  },
+  {
+   "beat": "BUTTON",
+   "start": 39.299,
+   "end": 43.416,
+   "sentences": [
+    {
+     "text": "The understanding was never in the machine.",
+     "start": 39.299,
+     "end": 41.51
+    },
+    {
+     "text": "It was on our side of the typewriter.",
+     "start": 41.76,
+     "end": 43.416
+    }
+   ],
+   "captions": []
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:01,120
+In 1966,
+
+2
+00:00:02,100 --> 00:00:03,840
+people confided in a program that
+
+3
+00:00:03,860 --> 00:00:05,120
+understood nothing at all.
+
+4
+00:00:05,780 --> 00:00:06,780
+It was called ELIZA.
+
+5
+00:00:07,320 --> 00:00:10,300
+Joseph Weizenbaum wrote it at MIT and
+
+6
+00:00:10,320 --> 00:00:12,500
+published it in January 1966.
+
+7
+00:00:13,620 --> 00:00:15,700
+But it had no idea what anyone meant.
+
+8
+00:00:16,160 --> 00:00:17,840
+So how did it get people to open up?
+
+9
+00:00:18,400 --> 00:00:20,220
+The answer is in his own printout,
+
+10
+00:00:20,600 --> 00:00:22,080
+kept in his papers at MIT.
+
+11
+00:00:23,140 --> 00:00:25,060
+ELIZA scanned each sentence for a keyword.
+
+12
+00:00:25,480 --> 00:00:26,360
+Then it cut the sentence
+
+13
+00:00:26,380 --> 00:00:27,840
+apart and turned it around.
+
+14
+00:00:27,860 --> 00:00:29,140
+My became your.
+
+15
+00:00:29,540 --> 00:00:30,340
+Me became you.
+
+16
+00:00:30,720 --> 00:00:32,240
+If it found nothing, it had stock
+
+17
+00:00:32,260 --> 00:00:33,800
+lines like please go on.
+
+18
+00:00:34,120 --> 00:00:35,200
+And it played a therapist,
+
+19
+00:00:35,700 --> 00:00:36,980
+where answering a question with
+
+20
+00:00:37,000 --> 00:00:38,480
+a question sounds normal.
+
+21
+00:00:39,260 --> 00:00:40,440
+The understanding was
+
+22
+00:00:40,460 --> 00:00:41,360
+never in the machine.
+
+23
+00:00:41,760 --> 00:00:43,240
+It was on our side of the typewriter.

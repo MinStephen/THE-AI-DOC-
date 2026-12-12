@@ -20,6 +20,9 @@
 ## Publishing
 - **Times** (channel time zone): TODO. Suggested: A in the morning, B in the evening, the same times every day.
 - **Category**: Education. **Audience**: not made for kids.
+- **Voice fallback**: when ElevenLabs credits run out, use local Kokoro TTS (Apache-2.0): `am_michael` at 0.94× for A and `af_heart` at 1.0× for B.
+  Pronunciations: ELIZA→Eliza, Weizenbaum→Wyzenbaum, MIT→M-I-T.
+  2026-12-12 used the fallback (ElevenLabs had 27 credits left; about 1,430 were needed). Regenerate with Octavius/Zuko after a top-up and keep one voice per slot from then on.
 - **Default disclosure**: synthetic narration voice, archival stills and drawn graphics, with no realistic synthetic people or events. Decide per video in youtube.md (channel-rules.md §2).
 - **Music sources**: original. Beds and SFX are synthesized with synth_sfx.py, so there is nothing to license.
 

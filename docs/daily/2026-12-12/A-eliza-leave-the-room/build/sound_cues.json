@@ -1,0 +1,17 @@
+[
+ {"name": "bed", "kind": "preset", "preset": "doc-bed", "args": {"dur": 58}},
+ {"name": "whip", "kind": "preset", "preset": "whip"},
+ {"name": "door", "kind": "impact", "args": {"material": "wood", "shape": "box", "size": 0.9, "hardness": 0.35}},
+ {"name": "latch", "kind": "preset", "preset": "pin-tap"},
+ {"name": "drop", "kind": "preset", "preset": "photo-drop"},
+ {"name": "tick", "kind": "preset", "preset": "callout-tick"},
+ {"name": "type_short", "kind": "typewriter", "args": {"keys": 9, "rate": 14}},
+ {"name": "type_line", "kind": "typewriter", "args": {"keys": 22, "rate": 18}},
+ {"name": "type_soft", "kind": "typewriter", "args": {"keys": 18, "rate": 9}},
+ {"name": "clank", "kind": "preset", "preset": "metal-clank"},
+ {"name": "hum", "kind": "preset", "preset": "factory-motor"},
+ {"name": "marker", "kind": "preset", "preset": "marker-underline"},
+ {"name": "riser", "kind": "preset", "preset": "act-break-riser"},
+ {"name": "boom", "kind": "preset", "preset": "year-stamp"},
+ {"name": "thud", "kind": "preset", "preset": "desk-thud"}
+]

@@ -1,0 +1,188 @@
+{
+ "voice": "am_michael",
+ "speed": 0.94,
+ "duration": 56.445,
+ "beats": [
+  {
+   "beat": "HOOK",
+   "start": 0.15,
+   "end": 4.547,
+   "sentences": [
+    {
+     "text": "She had watched him build it for months.",
+     "start": 0.15,
+     "end": 2.194
+    },
+    {
+     "text": "Then she asked him to leave the room.",
+     "start": 2.494,
+     "end": 4.547
+    }
+   ],
+   "captions": [
+    "ASKED HIM TO LEAVE"
+   ]
+  },
+  {
+   "beat": "PROBLEM",
+   "start": 5.347,
+   "end": 11.502,
+   "sentences": [
+    {
+     "text": "The program was called ELIZA.",
+     "start": 5.347,
+     "end": 7.202
+    },
+    {
+     "text": "It played a therapist by turning your own words back into questions.",
+     "start": 7.502,
+     "end": 11.502
+    }
+   ],
+   "captions": [
+    "[ ELIZA \u00b7 MIT ]"
+   ]
+  },
+  {
+   "beat": "ESCALATION",
+   "start": 12.302,
+   "end": 15.761,
+   "sentences": [
+    {
+     "text": "But it understood nothing.",
+     "start": 12.302,
+     "end": 13.783
+    },
+    {
+     "text": "Just keywords, and a script.",
+     "start": 14.083,
+     "end": 15.761
+    }
+   ],
+   "captions": [
+    "IT UNDERSTOOD NOTHING"
+   ]
+  },
+  {
+   "beat": "WITNESS",
+   "start": 16.561,
+   "end": 19.84,
+   "sentences": [
+    {
+     "text": "Its creator, Joseph Weizenbaum, tells the rest.",
+     "start": 16.561,
+     "end": 19.84
+    }
+   ],
+   "captions": [
+    "JOSEPH WEIZENBAUM, MIT"
+   ]
+  },
+  {
+   "beat": "REVEAL",
+   "start": 20.64,
+   "end": 26.712,
+   "sentences": [
+    {
+     "text": "His secretary knew it was only a program.",
+     "start": 20.64,
+     "end": 23.081
+    },
+    {
+     "text": "After a few exchanges, she wanted to be alone with it.",
+     "start": 23.381,
+     "end": 26.712
+    }
+   ],
+   "captions": [
+    "ALONE WITH IT"
+   ]
+  },
+  {
+   "beat": "CONFRONTATION",
+   "start": 27.512,
+   "end": 33.277,
+   "sentences": [
+    {
+     "text": "Then psychiatrists wrote that a system like it could handle several hundred patients an hour.",
+     "start": 27.512,
+     "end": 33.277
+    }
+   ],
+   "captions": [
+    "SEVERAL HUNDRED PATIENTS AN HOUR"
+   ]
+  },
+  {
+   "beat": "TURN",
+   "start": 34.077,
+   "end": 36.583,
+   "sentences": [
+    {
+     "text": "That's when the man who built it turned against it.",
+     "start": 34.077,
+     "end": 36.583
+    }
+   ],
+   "captions": []
+  },
+  {
+   "beat": "PAYOFF",
+   "start": 37.383,
+   "end": 45.229,
+   "sentences": [
+    {
+     "text": "In 1976, he published a book.",
+     "start": 37.383,
+     "end": 40.545
+    },
+    {
+     "text": "Some human jobs, he argued, should never be handed to a computer.",
+     "start": 40.845,
+     "end": 45.229
+    }
+   ],
+   "captions": [
+    "1976"
+   ]
+  },
+  {
+   "beat": "SCOREBOARD",
+   "start": 46.029,
+   "end": 49.911,
+   "sentences": [
+    {
+     "text": "Today, the illusion he caught has a name.",
+     "start": 46.029,
+     "end": 48.351
+    },
+    {
+     "text": "The ELIZA effect.",
+     "start": 48.651,
+     "end": 49.911
+    }
+   ],
+   "captions": [
+    "THE ELIZA EFFECT"
+   ]
+  },
+  {
+   "beat": "ECHO",
+   "start": 50.711,
+   "end": 55.845,
+   "sentences": [
+    {
+     "text": "She only asked him to leave the room.",
+     "start": 50.711,
+     "end": 52.825
+    },
+    {
+     "text": "He spent the rest of his life warning us why.",
+     "start": 53.125,
+     "end": 55.845
+    }
+   ],
+   "captions": []
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+[
+ {"name": "bed", "kind": "preset", "preset": "explainer-bed", "args": {"dur": 46}},
+ {"name": "slide", "kind": "preset", "preset": "paper-slide"},
+ {"name": "sheet", "kind": "preset", "preset": "sheet-reveal"},
+ {"name": "tape", "kind": "preset", "preset": "tape-rip"},
+ {"name": "type_short", "kind": "typewriter", "args": {"keys": 10, "rate": 14}},
+ {"name": "type_line", "kind": "typewriter", "args": {"keys": 18, "rate": 22}},
+ {"name": "marker_u", "kind": "preset", "preset": "marker-underline"},
+ {"name": "marker_c", "kind": "marker", "args": {"dur": 0.55, "strokes": 2}},
+ {"name": "drop", "kind": "preset", "preset": "photo-drop"},
+ {"name": "stamp", "kind": "preset", "preset": "rubber-stamp"},
+ {"name": "whip", "kind": "preset", "preset": "whip"}
+]
