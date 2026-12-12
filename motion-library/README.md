@@ -33,4 +33,15 @@ description. If a reference hasn't been studied frame by frame, its status stays
 
 ## Entries
 
-None yet. See `references/README.md` for each reference's status.
+The live library is the artifact "Motion graphics library" in the MOTION GRAPHICS
+LIBRARY folder on claude.ai. Its source is `site/` (open `site/index.html`).
+
+| id | name | source | status |
+|---|---|---|---|
+| MG-001 | Floating screen + facecam | Nick Saraev, AI Video Editing 1 Hour Course (~50%) | layout measured, motion not seen yet |
+| MG-002 | Screen punch-in | Mikey No Code, The ONLY Vibe Coding Tutorial (~25%, ~50%) | framing measured, zoom estimated ~2x, motion not seen yet |
+| MG-003 | Hand-drawn agenda | Nick Saraev, AI Video Editing 1 Hour Course (~50%) | layout, colours and font (Excalifont) matched by overlay, motion not seen yet |
+| MG-004 | Spotlight vignette (look) | Nick Saraev, Surviving the AI Economy (~25%, ~50%) | colours sampled from frames |
+
+Each entry in the page has a "Source frame" view and, where the layout allows,
+an "Overlay both" view to check the rebuild against the original.
