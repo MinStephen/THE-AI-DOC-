@@ -153,6 +153,10 @@ Then add SFX per the style skills (`sound-design.md`, `sound-vox.md`).
    every join and every caption, then render with `--concurrency=1`.
 3. Master to −14 LUFS and true peak ≤ −1 dBTP, then run `check_render.sh` (it ships with both
    style skills).
+4. Make the **upload copy** with `scripts/make_upload.sh film.mp4` and deliver that file. It is
+   a phone-safe H.264 (High@4.1, BT.709, no B-frames, no ICC data, index at the front). Mobile
+   editors such as the YouTube app's Shorts editor can reject unusual masters with "Your video
+   needs to be at least 1 second long". Test the upload copy in the app before publishing.
 
 ### 8. Package for YouTube
 Fill `youtube.md` per `references/youtube-packaging.md`:
@@ -173,6 +177,7 @@ Fill `youtube.md` per `references/youtube-packaging.md`:
       before each hit. It is original, or a Shorts-library sound added in the YouTube app:
       never a downloaded song baked in.
 - [ ] `check_render.sh` shows only planned jumps, −14 LUFS ±1, and true peak ≤ −1 dBTP.
+- [ ] The file delivered is the `make_upload.sh` copy, and it opens in the YouTube app's editor.
 - [ ] Each style skill's QC checklist passed for its acts.
 - [ ] Sources and credits are in the description. The disclosure decision is recorded. Real
       people are not shown in generated imagery.
@@ -207,6 +212,7 @@ Follow `references/channel-rules.md` §6:
 |---|---|
 | `scripts/new_day.sh <slug> [<slug2>] [date] [root]` | Scaffold one folder per story with `youtube.md`. Creates the channel files on first run. Warns about repeats |
 | `scripts/make_music.py` | Original music bed by sections, moods and hits: story moods plus catchy genre moods (`phonk`, `trap`, `lofi`, `epic`) with a repeating hook. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
+| `scripts/make_upload.sh <film.mp4> [out.mp4]` | Phone-safe upload copy (H.264 High@4.1, yuv420p, BT.709, constant 30 fps, no B-frames or ICC data, faststart) that mobile editors accept |
 | `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |
 | `scripts/fetch_fonts.sh [dest]` | Download the ten font faces both looks use (from npm @fontsource) |
 | `scripts/make_srt.py words.json [-o out.srt] [--fix a=b,c=d]` | Upload-ready captions from `transcribe.py --json`: balanced lines, numbers kept whole |
