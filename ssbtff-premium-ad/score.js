@@ -88,6 +88,7 @@
     pills: T(23),
     cta: T(24),
     phone: T(24, 2),
+    phone2: T(24, 3),
     tagline: T(25),
     end: T(26),
   };

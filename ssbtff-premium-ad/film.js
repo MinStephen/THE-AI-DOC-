@@ -621,20 +621,23 @@
     ctx.restore();
     const b = fadeIn(t, ev.cta + 0.2, 0.25);
     G.text(ctx, 'Call / WhatsApp', CX, 620, { size: 60, fam: 'Inter', weight: 800, color: WHITE, align: 'center', boil: 0, alpha: b });
-    const k = pop(t, ev.phone, 0.3, 3);
-    if (k > 0) {
-      ctx.save(); ctx.translate(CX, 760); ctx.scale(k, k);
+    const numberCard = (num, cy, t0) => {
+      const k = pop(t, t0, 0.3, 3);
+      if (k <= 0) return;
+      ctx.save(); ctx.translate(CX, cy); ctx.scale(k, k);
       UI.card(ctx, -SAFE.w / 2, -90, SAFE.w, 170, 30, { fill: WHITE, shadow: true });
       ctx.save(); ctx.strokeStyle = GOLD; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-SAFE.w / 2, -90, SAFE.w, 170, 30); ctx.stroke(); ctx.restore();
-      fitText(ctx, '0907 406 7168', 0, 30, SAFE.w - 60, 104, { fam: 'Inter', weight: 800, color: '#0B1230' });
+      fitText(ctx, num, 0, 30, SAFE.w - 60, 104, { fam: 'Inter', weight: 800, color: '#0B1230' });
       ctx.restore();
-    }
-    const c = fadeIn(t, ev.phone + 0.3, 0.3);
-    G.text(ctx, '₦6,000 / month  •  ₦10,000 / 2 months', CX, 950, { size: 44, fam: 'Inter', weight: 800, color: GOLD2, align: 'center', boil: 0, alpha: c });
+    };
+    numberCard('0808 321 2348', 760, ev.phone);
+    numberCard('0915 582 8059', 960, ev.phone2);
+    const c = fadeIn(t, ev.phone2 + 0.3, 0.3);
+    G.text(ctx, '₦6,000 / month  •  ₦10,000 / 2 months', CX, 1125, { size: 44, fam: 'Inter', weight: 800, color: GOLD2, align: 'center', boil: 0, alpha: c });
     const d = fadeIn(t, ev.tagline, 0.3);
-    fitText(ctx, 'THINK • LEARN • TEACH • GROW', CX, 1060, SAFE.w, 46, { fam: 'Bungee', weight: 400, color: BLUE, alpha: d });
-    G.text(ctx, 'Knowledge today, excellence tomorrow.', CX, 1130, { size: 42, fam: 'Inter', weight: 700, color: '#CFE8FF', align: 'center', boil: 0, alpha: d });
-    emblem(ctx, CX, 1320, 130, t, ev.tagline + 0.2);
+    fitText(ctx, 'THINK • LEARN • TEACH • GROW', CX, 1215, SAFE.w, 46, { fam: 'Bungee', weight: 400, color: BLUE, alpha: d });
+    G.text(ctx, 'Knowledge today, excellence tomorrow.', CX, 1280, { size: 42, fam: 'Inter', weight: 700, color: '#CFE8FF', align: 'center', boil: 0, alpha: d });
+    emblem(ctx, CX, 1400, 95, t, ev.tagline + 0.2);
     const f = 0.7 * Math.exp(-(t - ev.cta) * 9);
     if (f > 0.01) { ctx.fillStyle = `rgba(255,245,220,${f})`; ctx.fillRect(0, 0, W, H); }
   }

@@ -94,6 +94,7 @@ fx.addMono(I.paperFwip(1.1, 9), ev.pills, 0.3);
 fx.addMono(I.noiseSweep(0.5, 500, 6000, { q: 1, pink: true, shape: (x) => x * x }), ev.cta - 0.5, 0.25);
 drums.addMono(I.crash(40), ev.cta, 0.35); fx.addMono(I.thud(70, 0.1), ev.cta, 0.6);
 fx.addMono(I.thwack(), ev.phone, 0.4);
+fx.addMono(I.thwack(), ev.phone2, 0.4);
 for (const n of sc.brass) {
   const a = I.brassNote(n.midi, n.dur * 0.9), b = I.brassNote(n.midi - 12, n.dur * 0.9, { bright: 0.8, seed: 99 });
   brass.addStereo(a.L, a.R, n.t, 0.26); brass.addStereo(b.L, b.R, n.t, 0.14);
