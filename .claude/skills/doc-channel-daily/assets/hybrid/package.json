@@ -1,0 +1,23 @@
+{
+  "name": "hybrid-doc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion project for hybrid documentary Shorts: cinematic story + Vox paper-world explainer in one film (doc-channel-daily skill)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts Hybrid out/still.png --frame=60",
+    "render": "remotion render src/index.ts Hybrid out/film.mp4 --concurrency=1",
+    "render:draft": "remotion render src/index.ts Hybrid out/draft.mp4 --scale=0.5 --concurrency=1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

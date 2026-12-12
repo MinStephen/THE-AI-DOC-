@@ -49,7 +49,7 @@ export type VoxDocProps = {
   duration?: number;
   vo?: string; // narration in public/
   music?: string; // music bed in public/
-  musicVolume?: number;
+  musicVolume?: number; // default 1 for a make_music.py --vo bed; about 0.2-0.35 for an unlevelled library track
   sfx?: {src: string; at: number; volume?: number}[];
 };
 
@@ -104,7 +104,7 @@ export const VoxDoc: React.FC<VoxDocProps> = (props) => {
         <SheetWipe key={i} wipe={w} palette={palette} />
       ))}
       {props.vo ? <Audio src={src(props.vo)} /> : null}
-      {props.music ? <Audio src={src(props.music)} volume={props.musicVolume ?? 0.12} /> : null}
+      {props.music ? <Audio src={src(props.music)} volume={props.musicVolume ?? 1} /> : null}
       {(props.sfx ?? []).map((s, i) => (
         <Sequence key={i} from={Math.round(s.at * fps)} layout="none">
           <Audio src={src(s.src)} volume={s.volume ?? 0.6} />

@@ -1,133 +1,202 @@
 ---
 name: doc-channel-daily
-description: Run a YouTube channel that publishes two documentary videos a day, one cinematic history micro-doc (history-documentary skill) and one Vox-style paper explainer (vox-explainer skill). The skill covers picking today's two topics without repeats (topic log + scored backlog), shared or separate research, both scripts and builds, YouTube packaging (titles, thumbnails, descriptions with sources and credits, chapters, hashtags, upload-ready SRT captions), an upload checklist with AI-disclosure and originality safeguards, and a weekly review. Use it whenever the user says "today's videos", "daily slate", "two videos a day", "my channel", "next episode(s)", "what should I post", "set up my YouTube workflow", or asks to plan, batch, package or review videos in these two styles, even if they name only one of the styles.
+description: Run a YouTube documentary channel where every video is one captivating true story told in a hybrid of two styles, cinematic history micro-doc (history-documentary skill) and Vox-style paper explainer (vox-explainer skill), cut together in one 9:16 film of about 90–150 s with original background music under the narration. Two videos a day by default, each a different story, never one story split into two videos. The skill covers choosing viral-worthy stories (scored rubric, topic log, no repeats), research, the hybrid script and beat map, the original music bed, the hybrid Remotion build, YouTube packaging (titles, descriptions with sources and credits, hashtags, upload-ready SRT captions), an upload checklist with AI-disclosure and originality safeguards, and a weekly review. Use it whenever the user says "today's video(s)", "daily slate", "next episode", "my channel", "what should I post", "set up my YouTube workflow", or asks to plan, batch, package or review videos in these styles, even if they name only one of the styles.
 ---
 
 # Daily Documentary Channel
 
-You run the daily production line for a channel with two slots:
+Every video is **one story, told in both styles**:
+- **Cinematic acts** (history-documentary) carry the story: the hook, the people, the stakes, the
+  turn, the echo.
+- **A paper-world act** (vox-explainer) opens when the story raises a question. It answers the
+  question with the evidence, then hands back to the story.
 
-| Slot | Style | Skill | Default delivery |
-|---|---|---|---|
-| **A** | Cinematic story: one small thing that changed history, told hook-to-echo | `history-documentary` | Short, 9:16, 45–70 s |
-| **B** | Vox explainer: a question answered with evidence in a paper world | `vox-explainer` | Short, 9:16, 30–60 s daily, plus a 16:9 long-form (4–10 min) weekly from the best B question |
+| Item | Default |
+|---|---|
+| Format | One **hybrid** film per story: 9:16 Short, 1080×1920, 30 fps |
+| Length | **90–150 s** (sweet spot about 2 min). Hard cap under 3:00, YouTube's Shorts limit |
+| Cadence | **2 videos a day, each a different story.** Never split one story into two videos. If quality slips, publish 1 |
+| Sound | Narration + **original music bed, clearly audible** (`make_music.py`) + SFX, mastered to −14 LUFS |
+| Story bar | Passes the viral rubric below: hook, emotion, twist, relevance, proof |
 
-The style skills hold the craft. This skill holds **the channel**: choosing topics, avoiding
-repeats, packaging, publishing rules and the feedback loop. Read the style skill's SKILL.md
-before working on its slot.
+The style skills hold the craft of each look. This skill holds **the channel**: choosing stories,
+avoiding repeats, the hybrid format, music, packaging, publishing rules and the feedback loop.
+Read `references/hybrid-format.md` before scripting. Read each style skill's SKILL.md before
+designing its acts.
 
 ## Files this skill keeps (in the user's repo)
 ```
-channel/profile.md      channel name, niche, audience, voices per slot, palettes, publish times
-channel/topics.md       published log (newest first) + scored backlog
-docs/daily/<date>/A-<slug>/   slot A package + build (history-documentary deliverables + youtube.md)
-docs/daily/<date>/B-<slug>/   slot B package + build (vox-explainer deliverables + youtube.md)
+channel/profile.md               channel name, niche, audience, voice, palettes, music, publish times
+channel/topics.md                published log (newest first) + scored backlog
+docs/daily/<date>/<slug>/        one folder per video: dossier, script, shotlist + world, sound,
+                                 assets, youtube.md, film.en.srt, build/
 ```
-Run `scripts/new_day.sh <slug-A> <slug-B> [date]` to scaffold a day. On first run it creates
-`channel/profile.md` and `channel/topics.md` from the templates in `assets/`. It also warns when
-a slug word matches an earlier production or a logged topic.
+To scaffold a day, run `scripts/new_day.sh <slug> [<slug2>] [date]`: one slug per story, one
+folder each. On first run it creates `channel/profile.md` and `channel/topics.md` from the
+templates in `assets/`. It also warns when a slug word matches an earlier production or a logged
+topic.
 
 ## Daily workflow
 
 ### 0. Load the channel (first run: set it up)
 Read `channel/profile.md` and `channel/topics.md`. On the first run, fill the profile from what
-the user has said (channel name, niche, audience) and leave the rest as TODOs. Don't stall on
-it: defaults are in the template.
+the user has said, and leave the rest as TODOs. Don't stall on it: defaults are in the template.
+Keep **one narrator voice** for the channel, and record its id in the profile. With ElevenLabs,
+pick it from `creative_list_voices` and say which one you picked. If ElevenLabs can't be used,
+fall back to Kokoro with `channel/tools/make_vo.py` and note it.
 
-Pick one narrator voice per slot, keep it, and record its id in the profile. With ElevenLabs,
-choose it from `creative_list_voices` and say which one you chose.
-
-### 1. Choose today's two topics
+### 1. Choose today's stories
 1. Draw from the backlog, or generate candidates. If vidIQ is connected, use
-   `vidiq_keyword_research`, `vidiq_outliers` and `vidiq_youtube_video_idea` as *signals*, not
-   scripts.
-2. Score each candidate in the backlog table (H hinge/question, A archives, D demand,
-   N novelty: each 1–5).
-3. Choose a **paired day** or a **split day**:
-   - **Paired day**: same subject or era, different job. A tells the hinge story ("One bad
-     clutch…"). B asks the question behind it ("Why did Ferrari refuse to sell parts?"). One
-     dossier, two original scripts, two original worlds. Cheaper research, and the two videos
-     cross-promote.
-   - **Split day**: two unrelated topics. More variety, more research.
-4. Check the log. Don't repeat a hinge, question or main subject within 90 days unless it's a
-   deliberate sequel.
-5. Each topic must pass its style's test before you continue:
-   - A: *"One ___ and ___ made ___."*
-   - B: *"Everyone knows ___. But ___?"*
+   `vidiq_outliers`, `vidiq_keyword_research` and `vidiq_youtube_video_idea` as *signals* of
+   demand, never as scripts.
+2. Score every candidate on the **viral rubric** (each 1–5):
 
-Announce the pick in one line per slot, then go.
+   | | Criterion | A 5 looks like |
+   |---|---|---|
+   | **K** | Hook: the first line stops a thumb | a person, a strange act, a stake, in ≤ 12 words ("She asked its creator to leave the room") |
+   | **E** | Emotion: a human at the centre, and a feeling | fear, awe, outrage, empathy, absurdity |
+   | **T** | Twist: a reversal the viewer won't see coming | the machine wins, the expert is fooled, the joke becomes a lawsuit |
+   | **R** | Relevance: it touches the viewer's life today | chatbots, deepfakes, jobs, money, trust |
+   | **P** | Proof: real material to show | documents, filings, photos, transcripts the paper world can hold up |
+   | **D** | Demand: people already look for it | search or outlier signals, or a famous name |
+
+   Make stories that total **≥ 22/30 with K ≥ 4 and T ≥ 4**. Novelty is a gate, not a score:
+   don't repeat a story, hinge or main subject within 90 days unless it's a deliberate sequel.
+3. Each story must also pass both style tests:
+   - Cinematic: *"One ___ and ___ made ___."*
+   - Explainer: *"Everyone knows ___. But ___?"* That question becomes the film's `[QUESTION]`.
+4. On a two-video day, pick two **different** stories. Vary the era, the kind of twist, and the
+   emotion.
+
+Announce the pick in one line per story (the hook line plus its rubric total), then go.
 
 ### 2. Research
-Run each style's research step (its `dossier.md`). On a paired day, write one dossier and
-link it from both folders. Every on-screen fact needs a source, and the answer or payoff needs
-two.
+Write `dossier.md` as in history-documentary step 2: each fact with a source URL and a confidence
+level (documented, reported, legend). Every on-screen fact needs a source, and the answer and the
+twist need two. Collect the documents the paper act will show
+(pages, filings, transcripts, printouts) with their licences.
 
-### 3. Script, design, sound, build
-Follow each style skill end to end:
-- **Slot A**: `history-documentary` steps 3–7. The script checker uses `# Style: cinematic`
-  (the default).
-- **Slot B**: `vox-explainer` steps 3–7, with `# Style: vox`.
-  - Daily B ships as a **9:16 Short**. Add `cameraVertical` keys and stack each region's pieces
-    for a tall frame.
-  - The weekly B long-form uses the full-explainer beat spine.
+### 3. Script the hybrid
+Follow `references/hybrid-format.md`. The script has `# Style: hybrid` and `# Target: 110`. Each
+beat is tagged with its look: `[QUESTION:vox]`, `[TURN]` (untagged beats take their usual look).
+The spine:
 
-Render final masters with `--concurrency=1` (the Vox template), then run
-`scripts/check_render.sh` on both films (it ships with both style skills).
+| # | Beats | Look | Job |
+|---|---|---|---|
+| 1 | HOOK | cine | The strangest true moment, cold. It opens a loop the film closes later |
+| 2 | PROBLEM, ESCALATION | cine | Who, where, when, what is at stake |
+| 3 | QUESTION | **vox** | The question the story raises. The film crosses into paper here, at 15–45 % of the runtime |
+| 4 | EVIDENCE, MECHANISM, ANSWER | **vox** | Show the record and the trick, then answer in one clear line |
+| 5 | REVEAL, CONFRONTATION, TURN, PAYOFF | cine | Back in the story. The hook's loop closes; the consequence lands |
+| 6 | SCOREBOARD | cine or vox | What it changed, with the name or number |
+| 7 | ECHO | cine | The hook's words return, so the Short loops |
 
-### 4. Package for YouTube
-For each video, fill `youtube.md` (see `references/youtube-packaging.md`):
-- **Titles**: 3 options, then the chosen one with a reason.
-  - Slot A titles pose the paradox.
-  - Slot B titles are the question.
-- **Thumbnail concept** (long-form): one subject, ≤ 4 words, one accent mark. For Shorts,
-  pick a frame instead.
-- **Description**: a hook line, a summary, **every source**, **every credit**, chapters for
-  long-form, and 2–3 hashtags.
-- **Captions**: run `python3 scripts/make_srt.py words.json -o film.en.srt`, where `words.json`
-  comes from `transcribe.py --json` run on the final narration. Fix names with
-  `--fix "wrong=right"`.
-- **Disclosure**: decide yes/no for altered or synthetic content per
-  `references/channel-rules.md` §2, and write down the reason.
+Run `scripts/script_timing.py script.md --style hybrid` (it ships with both style skills) until it
+passes. Keep any stretch without a turn under about 20 s: switch look, show new evidence, or
+drop a number.
 
-### 5. Pre-publish checklist (both videos)
-- [ ] The topic passed its test, and it isn't a repeat (`new_day.sh` notes cleared).
-- [ ] Each style skill's own QC checklist passed.
+### 4. Voice, then timings
+Record the narration as one file, then get word times with `transcribe.py --json`. Every visual
+time and music section comes from those word times.
+
+### 5. Design both looks
+- **Cinematic acts**: a shotlist in the history-documentary way (plate families, captions, years,
+  witnesses), per its `visual-grammar.md`.
+- **Paper act**: a world in the vox-explainer way (one world, `cameraVertical` keys, pieces stacked
+  for a tall frame).
+- **Joins**: enter the paper world with `paper` (a sheet wipes across), return to the story with
+  `whip` or `dip`, and use `flash` only for a shock. Put a whoosh or paper SFX on every join.
+
+### 6. Music (required) and sound
+Make an original bed that follows the beats, with `scripts/make_music.py` (it ships with all
+three skills):
+```
+make_music.py --duration 108 --key D \
+  --sections "0:mystery:1,8:tension:2,26:curious:2,68:tension:3,94:wonder:1,100:reflect:1" \
+  --hits 26,68 --vo vo/narration.wav -o music/bed.wav
+```
+- **Moods by beat**: hook `mystery`; story acts `tension`; paper act `curious`; payoff `wonder`;
+  echo `reflect`. `drive` suits races and chases. Intensity rises 1 → 3 toward the reveal.
+- **Hits** go on the paper entry and on the reveal. The music stops just before each hit, so the
+  silence lands.
+- With `--vo`, the bed is ducked and levelled automatically: about **7 LU under the voice** while
+  it speaks, and swelling in the pauses. Import it at volume 1. Don't drop it to "background"
+  levels: viewers must hear it.
+
+Then add SFX per the style skills (`sound-design.md`, `sound-vox.md`).
+
+### 7. Build, render, check
+1. `scripts/new_hybrid_build.sh docs/daily/<date>/<slug>/build` scaffolds a Remotion project.
+   It holds both style components and the `Hybrid` composition.
+2. Write the segments (times are film time, taken straight from the word times). Check stills at
+   every join and every caption, then render with `--concurrency=1`.
+3. Master to −14 LUFS and true peak ≤ −1 dBTP, then run `check_render.sh` (it ships with both
+   style skills).
+
+### 8. Package for YouTube
+Fill `youtube.md` per `references/youtube-packaging.md`:
+- **Titles**: 3 options, then the chosen one with a reason. Pose the story's paradox and keep the
+  twist back.
+- **Description**: a hook line, a summary, **every source**, **every credit**, the music credit
+  ("Original music made for this channel"), and 2–3 hashtags.
+- **Captions**: `python3 scripts/make_srt.py words.json -o film.en.srt`, with
+  `--fix "wrong=right,…"` for names.
+- **Disclosure**: decide yes or no per `references/channel-rules.md` §2, and write down why.
+
+### 9. Pre-publish checklist (every video)
+- [ ] The story scored ≥ 22 with K ≥ 4 and T ≥ 4, and it isn't a repeat (`new_day.sh` notes cleared).
+- [ ] `script_timing.py --style hybrid` passes. The film runs 90–150 s and stays under 3:00.
+- [ ] The first frame is the story already moving: no logo, no title card.
+- [ ] Both looks appear. Each join has a transition and a sound.
+- [ ] The music is audible all the way through, ducked under the voice, with a stop before each hit.
 - [ ] `check_render.sh` shows only planned jumps, −14 LUFS ±1, and true peak ≤ −1 dBTP.
-- [ ] The title and first frame promise what the first 30 s deliver.
-- [ ] Sources and credits are in the description. The music license is on file.
-- [ ] The disclosure decision is recorded. Real people are not shown in generated imagery.
-- [ ] Today's two videos don't share a script, a board layout or a title pattern.
+- [ ] Each style skill's QC checklist passed for its acts.
+- [ ] Sources and credits are in the description. The disclosure decision is recorded. Real
+      people are not shown in generated imagery.
+- [ ] On a two-video day: different stories, different openings, different title patterns.
 
-### 6. Log
-Once published, prepend both videos to `channel/topics.md` (date, slot, title, hinge/question,
-era·subject, sources, URL). Move the used backlog rows out of the backlog.
+### 10. Log
+Once published, prepend each video to `channel/topics.md` (date, title, hook, question, era and
+subject, rubric score, sources, URL). Move the used backlog rows out of the backlog.
 
 ## Weekly review (once a week)
 Follow `references/channel-rules.md` §6:
-1. Look at retention, click-through rate, and viewed-vs-swiped for each video.
-2. Find which hinges and questions held viewers past 30 s, and which titles earned clicks.
-3. Pick the week's long-form question from the best slot-B Short.
-4. Refill the backlog to at least 10 scored topics.
+1. Check viewed-vs-swiped, average view duration, and where retention drops (often at a join or
+   a long beat).
+2. Note which hooks, twists and emotions held viewers. Feed that back into the rubric scores.
+3. Optionally, turn the best story of the week into a 16:9 long-form (6–12 min), using the
+   vox-explainer full spine with cinematic acts.
+4. Refill the backlog to at least 10 scored stories.
 5. Write the findings into the top of `channel/topics.md` as a dated note.
 
 ## Rules that protect the channel
 `references/channel-rules.md` covers these:
 - **Originality**: YouTube's "inauthentic content" policy targets mass-produced or templated
-  videos. The templates are mechanics. Every video needs its own research, script and visuals.
-  If the quality slips, publish fewer.
+  videos. Every video needs its own research, script, visuals and music.
 - **Disclosure** of realistic synthetic content.
-- **Copyright**: licensed archives, licensed music only, credits for everything.
+- **Copyright**: licensed archives, credits for everything. Use original or licensed music only.
+  YouTube blocks Shorts longer than 1 minute that carry a Content ID claim, and the generated
+  music avoids that.
 - **Sensitive history**: respect, sourced tolls, no invented quotes.
 
 ## Bundled tools
 | Path | Use |
 |---|---|
-| `scripts/new_day.sh <slug-A> <slug-B> [date] [root]` | Scaffold a day's two folders with `youtube.md`. Creates the channel files on first run. Warns about repeats. |
-| `scripts/make_srt.py words.json [-o out.srt] [--fix a=b]` | Upload-ready captions from `transcribe.py --json`: balanced lines, numbers kept whole. |
-| `assets/channel-profile.template.md` | Channel profile to fill once. |
-| `assets/topics.template.md` | Published log + scored backlog. |
-| `assets/youtube.template.md` | Per-video packaging sheet: titles, thumbnail, description, tags, settings, checks. |
+| `scripts/new_day.sh <slug> [<slug2>] [date] [root]` | Scaffold one folder per story with `youtube.md`. Creates the channel files on first run. Warns about repeats |
+| `scripts/make_music.py` | Original music bed by sections, moods and hits. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
+| `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |
+| `scripts/fetch_fonts.sh [dest]` | Download the ten font faces both looks use (from npm @fontsource) |
+| `scripts/make_srt.py words.json [-o out.srt] [--fix a=b,c=d]` | Upload-ready captions from `transcribe.py --json`: balanced lines, numbers kept whole |
+| `assets/hybrid/` | The `Hybrid` composition (segments, joins, one VO, one music bed) and a 24 s sample |
+| `assets/examples/eliza.hybrid.md` | A hybrid script that passes the checker: cine → paper → cine → paper → cine |
+| `assets/channel-profile.template.md` | Channel profile to fill once |
+| `assets/topics.template.md` | Published log + scored backlog (viral rubric) |
+| `assets/youtube.template.md` | Per-video packaging sheet: titles, description, tags, settings, checks |
+
+The style skills supply the rest: `script_timing.py`, `transcribe.py`, `check_render.sh`,
+`synth_sfx.py`, the placeholder makers, and each look's reference files.
 
 ## Reference files
-- `references/youtube-packaging.md`: Shorts vs long-form per slot, titles, thumbnails, descriptions, chapters, captions, limits.
-- `references/channel-rules.md`: originality, AI disclosure, copyright, sensitive history, cadence, weekly review.
+- `references/hybrid-format.md`: the hybrid beat map, joins, retention techniques, the music plan, and a worked example.
+- `references/youtube-packaging.md`: titles, the first frame, descriptions, captions, limits.
+- `references/channel-rules.md`: originality, AI disclosure, copyright and music, sensitive history, cadence, weekly review.

@@ -60,7 +60,8 @@ public/archive/   genuine documents and photos (licensed, listed in assets.md)
 public/cutouts/   transparent PNG objects (ships, cars, bubbles, icons)
 public/maps/      base maps (public domain or OSM with credit)
 public/vo/        narration
-public/sfx/       foley + music bed
+public/sfx/       foley
+public/music/     music bed from make_music.py
 ```
 - Pre-grade photos (black and white, contrast) with ffmpeg or an editor, so the template does
   less filtering per frame: `ffmpeg -i in.jpg -vf "hue=s=0,eq=contrast=1.1" out.jpg`.
@@ -84,7 +85,7 @@ complete 31 s example. The shape is:
 ```json
 {
   "palette": "paper", "aspect": "16:9", "world": {"w": 6400, "h": 3600}, "duration": 31,
-  "vo": "vo/narration.wav", "music": "sfx/bed.wav", "musicVolume": 0.12,
+  "vo": "vo/narration.wav", "music": "music/bed.wav", "musicVolume": 1,
   "wipes": [{"at": 4.3, "dur": 0.9, "from": "right"}],
   "camera": [
     {"t": 0, "x": 860, "y": 620, "zoom": 1.2},
@@ -153,7 +154,8 @@ Then list each cue in `sfx` with its `at` time:
 | Stamp | `at` |
 | Whip | 0.1 s before the whip key's start |
 
-Set volumes (linear) to: VO 1.0, music 0.10–0.15, foley 0.4–0.6.
+Set volumes (linear) to: VO 1.0, a `make_music.py --vo` bed 1.0 (already ducked and levelled),
+an unlevelled library track about 0.2–0.35, and foley 0.4–0.6.
 
 ## 7. Render, master, QC
 ```bash

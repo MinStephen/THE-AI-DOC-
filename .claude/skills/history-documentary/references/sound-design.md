@@ -1,13 +1,14 @@
 # Sound Design
 
-"Sound on" is half the film. The reference has no melodic score fighting the narration. It
-layers a tense drone bed, close dry narration and **physically modelled** sound effects that
-make every prop feel heavy and real.
+"Sound on" is half the film. The reference layers a tense drone bed, close dry narration and
+**physically modelled** sound effects that make every prop feel heavy and real. This channel
+adds an **audible original music bed** (`scripts/make_music.py`). The audience should hear it,
+but it is ducked so it never fights the narration.
 
 ## Contents
 1. The layer stack
 2. Voice-over
-3. Bed (drone)
+3. Music bed and drone
 4. SFX from physics: what each generator models
 5. Cue sheet format (`sound.md` / `sound_cues.json`)
 6. Mix and master targets
@@ -23,9 +24,11 @@ make every prop feel heavy and real.
 | Hero SFX | −6 to −10 dB | Impacts, friction, engine, coin rings on key props |
 | Transitions | −10 to −14 dB | Whooshes on whips, risers into act breaks, sub-boom on stamps |
 | Foley ticks | −16 to −20 dB | Typewriter ticks on callouts, paper, pins |
-| Bed | −22 to −28 dB | Drone + optional high tension tone, continuous |
+| Music bed | about 7 LU under the VO while it speaks; up to about 2 LU under in pauses | Original bed from `make_music.py --vo`, which ducks and levels it for you |
+| Drone (optional) | −26 to −30 dB | Low drone + optional high tension tone, under the music |
 
-Duck the bed 3–4 dB under VO, either with sidechain or with keyframes on VO regions.
+`make_music.py --vo` ducks the music under the narration (50 ms attack, 450 ms release) and
+levels it against the voice. Import it at volume 1.
 
 ## 2. Voice-over
 - **Character**: mature, low-mid register, measured, unhurried. Authority without drama. No
@@ -46,7 +49,20 @@ Duck the bed 3–4 dB under VO, either with sidechain or with keyframes on VO re
 - **Clean-up**: high-pass at 80 Hz, de-ess lightly, compress 3:1 to keep loudness range
   narrow, and use no reverb (dry = intimate).
 
-## 3. Bed (drone)
+## 3. Music bed and drone
+**Music** (required). Plan it by beat: `mystery` under the hook, `tension` through the stakes
+with intensity rising toward the turn, `wonder` or `reflect` for the payoff and echo. Put a hit
+(stop, riser, boom) on the reveal or the turn:
+```bash
+python3 scripts/make_music.py --duration 65 \
+  --sections "0:mystery:1,6:tension:1,20:tension:2,40:tension:3,52:wonder:1,58:reflect:1" \
+  --hits 40 --vo vo/narration.wav -o music/bed.wav
+```
+Every bed is original (a new plan and seed per film), so it carries no licence or Content ID
+risk. Run `make_music.py list` for the moods. For more presence use `--under 6`, for less
+`--under 9`.
+
+**Drone** (optional, under the music):
 - A low sustained chord: root plus fifth, with slow beating from a ±0.3 Hz detune and
   very slow amplitude breathing (0.05–0.1 Hz).
 - Optional **tension tone**: a quiet steady sine near 1–1.2 kHz. The reference keeps a narrow
@@ -88,7 +104,8 @@ In `sound.md`, keep a human-readable table:
 ```
 | Time | Cue | Generator / source | Notes |
 |------|-----|--------------------|-------|
-| 0:00 | Bed in | drone --root 55 --tone 1100 | under everything, −26 dB |
+| 0:00 | Music in | make_music.py (plan in sound.md) | ducked under VO, volume 1 |
+| 0:00 | Drone in | drone --root 55 --tone 1100 | under the music, −28 dB |
 | 0:02.6 | Whip to Enzo | whoosh --dur 0.5 --pan-sweep | |
 | 0:07.0 | Clutch slipping | preset clutch-slip | hero, −8 dB |
 ```
@@ -132,4 +149,6 @@ python3 scripts/synth_sfx.py engine --cylinders 12 --rpm 1500 --rpm-end 7000 --d
 python3 scripts/synth_sfx.py whoosh --dur 0.6 --pan-sweep -o whip.wav
 python3 scripts/synth_sfx.py drone --dur 70 --root 55 --tone 1100 -o bed.wav
 python3 scripts/synth_sfx.py batch sound_cues.json -d sfx/
+python3 scripts/make_music.py list
+python3 scripts/make_music.py --duration 70 --sections "0:mystery:1,8:tension:2,45:tension:3,60:reflect:1" --hits 45 --vo vo.wav -o music.wav
 ```

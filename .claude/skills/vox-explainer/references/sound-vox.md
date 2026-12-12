@@ -8,7 +8,7 @@ world should *sound* like paper, and a light musical bed keeps a 30 s to 10 min 
 | Layer | Level | Content |
 |---|---|---|
 | VO | 0 dB (reference) | Calm, conversational, close. Light compression |
-| Music bed | −22 to −26 dB under VO, −14 in gaps | Soft rhythmic pulse: plucked strings, muted piano, light percussion, about 80–100 BPM. Licensed or original |
+| Music bed | about 7 LU under the VO while it speaks, swelling in gaps | Soft rhythmic pulse: marimba, plucked bass, light percussion. Original from `make_music.py --vo` (it ducks and levels), or licensed |
 | Paper foley | −12 to −18 dB | Sheet slides, prints settling, map unfolding, tape, pins |
 | Annotation foley | −14 to −18 dB | Marker strokes, typewriter labels, rubber stamps |
 | Accents | −10 to −14 dB | One hit for each fact reveal (year typed, number rises), a soft whoosh on whip pans |
@@ -49,9 +49,19 @@ python3 scripts/synth_sfx.py batch sound_cues.json -d sfx/
 ```
 
 ## Music
-- Use music you have rights to: YouTube Audio Library (check each track's license and
-  attribution terms), a paid library license, or original music. A trending song is never
-  safe on a monetized channel. Content ID will claim it.
+- **The music must be audible.** Make an original bed with `scripts/make_music.py`. The
+  `curious` mood (dorian marimba and pizzicato bass) fits the paper world, and `wonder` fits a
+  big answer:
+  ```bash
+  python3 scripts/make_music.py --duration 45 --sections "0:curious:1,8:curious:2,30:wonder:1" \
+      --hits 30 --vo vo/narration.wav -o music/bed.wav
+  ```
+  With `--vo` the bed is ducked under the narration and levelled against it, so import it at
+  volume 1.
+- Licensed music is fine too: YouTube Audio Library (check each track's license and
+  attribution terms) or a paid library license. Set its level by ear to the same place, about
+  `musicVolume` 0.2–0.35. A trending song is never safe on a monetized channel. Content ID will
+  claim it, and a Short over 1 minute with a claim is blocked.
 - Change the music at act boundaries (QUESTION → CONTEXT, COMPLICATION → ANSWER), not
   mid-sentence. Drop to near-silence for the key reveal.
 

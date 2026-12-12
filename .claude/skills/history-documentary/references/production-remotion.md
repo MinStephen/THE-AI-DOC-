@@ -46,7 +46,8 @@ public/archive/   genuine photos (licensed, listed in assets.md)
 public/cutouts/   transparent PNG subjects cut from archive photos (family A/E)
 public/props/     objects, sets, diagrams (photographed, rendered, or AI-generated and labelled)
 public/vo/        narration
-public/sfx/       synthesized SFX + bed
+public/sfx/       synthesized SFX (+ optional drone bed)
+public/music/     music bed from make_music.py
 ```
 - **Cut-outs for 2.5D parallax.** Remove the background from the archival photo and keep the
   original as the background plate. Inpaint or blur the hole where the subject was. Options:
@@ -87,11 +88,13 @@ public/sfx/       synthesized SFX + bed
 Write `sound_cues.json` from the cue sheet, then render it:
 ```bash
 python3 $SKILL/scripts/synth_sfx.py batch sound_cues.json -d public/sfx/
-python3 $SKILL/scripts/synth_sfx.py drone --dur <film seconds + 2> --root 55 --tone 1100 -o public/sfx/bed.wav
+python3 $SKILL/scripts/make_music.py --duration <film seconds> --sections "<start:mood:intensity,…>" \
+    --hits <reveal s> --vo public/vo/narration.wav -o public/music/bed.wav
+python3 $SKILL/scripts/synth_sfx.py drone --dur <film seconds + 2> --root 55 --tone 1100 -o public/sfx/bed.wav   # optional
 ```
 Place each cue in the `sfx` array with its `at` time (seconds), usually aligned to a shot's
-`from` or a transition. Volumes are linear 0–1, with VO at 1.0, the bed at about 0.1 and hero SFX
-at 0.4–0.6.
+`from` or a transition. Volumes are linear 0–1: VO 1.0, the music bed 1.0 (it is already ducked
+and levelled), the drone 0.12 (fixed), hero SFX 0.4–0.6.
 
 ## 5. Encode the shot list
 `props.json` matches `HistoryDocProps` in `src/HistoryDoc.tsx`:
@@ -99,6 +102,7 @@ at 0.4–0.6.
 {
   "palette": "rosso",
   "vo": "vo/narration.wav",
+  "music": "music/bed.wav",
   "bed": "sfx/bed.wav",
   "shots": [
     {"from": 0, "dur": 1.6, "family": "A", "image": "archive/lamb_room.jpg", "subject": "cutouts/lamb.png", "out": "whip"},

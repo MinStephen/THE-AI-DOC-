@@ -1,6 +1,6 @@
 ---
 name: history-documentary
-description: Direct a cinematic, archive-driven history micro-documentary (vertical 9:16, 45–90 s, "sound on") from just a topic. It covers research with sources, a hook-to-echo narration script, a shot list in a fixed visual grammar (2.5D parallax archival portraits, tabletop evidence dioramas, exploded 3D hero objects, bracketed typewriter callouts, giant accent-colored years), physics-synthesized sound design, and an optional Remotion build to MP4. Use this whenever the user wants a history video, documentary short, origin story ("how X started", "why Y exists", "the rivalry that…"), a "that's how it happened" explainer, an episode for THE AI DOC / "Documenting the AI Revolution", a Reels/TikTok/Shorts history piece, or says "make it look like that $10,000/min documentary". Also use it when they hand over a reference documentary clip to copy the style of, even if they never say "documentary".
+description: Direct a cinematic, archive-driven history micro-documentary (vertical 9:16, 45–90 s, "sound on") from just a topic. It covers research with sources, a hook-to-echo narration script, a shot list in a fixed visual grammar (2.5D parallax archival portraits, tabletop evidence dioramas, exploded 3D hero objects, bracketed typewriter callouts, giant accent-colored years), physics-synthesized sound design with an audible original music bed, and an optional Remotion build to MP4. Use this whenever the user wants a history video, documentary short, origin story ("how X started", "why Y exists", "the rivalry that…"), a "that's how it happened" explainer, an episode for THE AI DOC / "Documenting the AI Revolution", a Reels/TikTok/Shorts history piece, or says "make it look like that $10,000/min documentary". Also use it when they hand over a reference documentary clip to copy the style of, even if they never say "documentary". For the daily channel episode (one story mixing this look with the Vox paper look in one 90–150 s film), start with doc-channel-daily, which uses this skill for the cinematic acts.
 ---
 
 # History Documentary Director
@@ -17,10 +17,12 @@ with timestamps, transcript, shot families and audio analysis, is in
 `references/reference-breakdown.md`. Read it once before your first film. It is the quality bar.
 
 **Companion skills.** `vox-explainer` makes the other house style: Vox-like paper-collage
-explainers that answer a question with evidence. `doc-channel-daily` runs a channel that
-publishes one of each every day, covering topic choice, YouTube packaging and the upload
-checklist. Shared scripts (`synth_sfx.py`, `script_timing.py`, `transcribe.py`,
-`study_reference.sh`, `check_render.sh`) are identical copies in both style skills.
+explainers that answer a question with evidence. `doc-channel-daily` runs the channel: every
+video there is **one story in a hybrid of both styles** (90–150 s, 9:16). This skill's acts carry
+the story (hook, stakes, turn, echo), and a paper-world act answers the question it raises. It
+also covers story choice, music, YouTube packaging and the upload checklist. Shared scripts
+(`synth_sfx.py`, `script_timing.py`, `transcribe.py`, `study_reference.sh`, `check_render.sh`,
+`make_music.py`) are identical copies in both style skills.
 
 > "A single SKILL.md won't replace After Effects." The reference author is right. This skill is
 > the **director's brain** (story, shots, sound, truth). The **hands** are Remotion for
@@ -156,7 +158,9 @@ Ask: "what physical object or place can stand in for this sentence?"
 
 ### 5. Design the sound
 Full spec: `references/sound-design.md`. In short:
-- VO is dry and close, with a constant low drone bed.
+- VO is dry and close, over an **audible original music bed** from `scripts/make_music.py`
+  (ducked under the voice, about 7 LU below it while it speaks, swelling in the pauses). A low
+  drone can sit underneath. Viewers must hear the music: never bury it.
 - SFX come from physics, rendered with `scripts/synth_sfx.py`:
   - modal metal for impacts, coins and parts
   - stick-slip friction for anything grinding, slipping or straining
@@ -170,6 +174,8 @@ python3 scripts/synth_sfx.py list                       # all generators + prese
 python3 scripts/synth_sfx.py preset clutch-slip -o sfx/clutch_slip.wav
 python3 scripts/synth_sfx.py engine --cylinders 12 --rpm 1800 --rpm-end 6500 --dur 3 -o sfx/v12_rev.wav
 python3 scripts/synth_sfx.py batch sound_cues.json -d sfx/   # render the whole cue sheet
+python3 scripts/make_music.py --duration 65 --sections "0:mystery:1,6:tension:2,40:tension:3,56:reflect:1" \
+    --hits 40 --vo vo/narration.wav -o music/bed.wav       # original bed that follows the beats
 ```
 
 ### 6. Build the film (when asked and possible)
@@ -235,8 +241,9 @@ Paths are relative to this skill's directory.
 |---|---|
 | `scripts/study_reference.sh <video-or-url> <outdir> [names]` | Decode any reference film: frames every second, timestamped contact sheets, scene cuts, spectrogram, loudness and transcript. Use it when the user hands over a new style reference. |
 | `scripts/transcribe.py <media> [--prompt "Names…"]` | Word-timed transcript with pauses and words-per-second (faster-whisper). Name hints fix proper nouns. |
-| `scripts/script_timing.py <script.md> [--style cinematic\|vox] [--json]` | Beat and sentence timing, a cue table for the edit, and warnings against the engine rules. `# Style:` in the script picks the rule set (cinematic is the default). |
+| `scripts/script_timing.py <script.md> [--style cinematic\|vox\|hybrid] [--json]` | Beat and sentence timing, a cue table for the edit, and warnings against the engine rules. `# Style:` in the script picks the rule set (cinematic is the default; hybrid is the channel's mixed format). |
 | `scripts/synth_sfx.py` | Physics-based SFX generator, numpy only: impact/coin (modal), friction (stick-slip), engine (firing harmonics), whoosh, riser, boom, drone, tick, paper, plus paper foley (slide, sheet reveal, marker, typewriter, tape, pin, stamp). `list` shows every preset. |
+| `scripts/make_music.py` | Original background music, numpy only: moods (`tension`, `mystery`, `curious`, `wonder`, `drive`, `reflect`) by section, intensity 0–3, hits with a stop and a riser. With `--vo` it ducks and levels the bed under the narration. `list` shows the moods. |
 | `scripts/check_render.sh <film.mp4> [outdir]` | Render QC: format, loudness, and every abrupt frame jump, with a contact sheet so glitches can be spotted before upload. |
 | `assets/remotion/` | Remotion project: components for every shot family and type voice, plus a data-driven `HistoryDoc` composition. `make_placeholders.sh` creates stand-in images so it renders right away. Tested with Remotion 4.0.548. |
 | `assets/examples/leave-the-room.script.md` | A sample THE AI DOC episode script (ELIZA, 1966) in checker format. It passes `script_timing.py`. |
@@ -245,6 +252,6 @@ Paths are relative to this skill's directory.
 - `references/reference-breakdown.md`: the source film decoded shot by shot (load first time / when calibrating quality).
 - `references/narrative-engine.md`: hook formulas, beat rules, line craft, attribution phrases, timing math.
 - `references/visual-grammar.md`: shot families, palette, type system, camera, transitions, motif design.
-- `references/sound-design.md`: VO spec, drone, SFX physics, cue sheet format, mix targets.
+- `references/sound-design.md`: VO spec, music bed and drone, SFX physics, cue sheet format, mix targets.
 - `references/archives-and-ethics.md`: where to find real archives, licenses, credits, AI-reconstruction rules.
 - `references/production-remotion.md`: building and rendering the film from the package.

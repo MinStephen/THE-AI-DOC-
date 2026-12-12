@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
 """Time a narration script and check it against the style's narrative rules.
 
-Two styles share this checker (the same file ships in both skills):
+Three styles share this checker (the same file ships in both style skills):
   cinematic  history-documentary: 11 beats, HOOK ... ECHO (references/narrative-engine.md)
   vox        vox-explainer: TITLE/STAKES ... QUESTION (cold open) ... BUTTON (references/narrative-vox.md)
+  hybrid     doc-channel-daily: one story, both styles. Cinematic acts around a paper-world
+             explainer: HOOK ... QUESTION:vox ... ANSWER:vox ... TURN ... ECHO
+             (doc-channel-daily/references/hybrid-format.md)
 
 Script format:
     # Title: One Bad Clutch
-    # Style: cinematic      (or vox; default cinematic, or pass --style)
-    # Target: 65            (seconds, optional; default 65 cinematic / 30 vox)
-    # WPS: 3.3              (articulation rate: words/s while speaking; default 3.3 / 2.9)
+    # Style: cinematic      (or vox / hybrid; default cinematic, or pass --style)
+    # Target: 65            (seconds, optional; default 65 cinematic / 30 vox / 105 hybrid)
+    # WPS: 3.3              (articulation rate: words/s while speaking; default 3.3 / 2.9; hybrid: per beat)
     [HOOK]
     This tractor maker bought a Ferrari. Its clutch would cost Enzo Ferrari far more than a repair.
     > BOUGHT A FERRARI | ENZO FERRARI
     [PROBLEM]
     ...
+
+In a hybrid script each beat runs in one style. Tag it in the header: [QUESTION:vox],
+[TURN:cine]. Untagged beats take their usual style: TITLE, FACTS, RECORD, QUESTION, CONTEXT,
+MECHANISM, EVIDENCE, COMPLICATION, ANSWER, IMPLICATION and BUTTON are vox; the rest are cinematic.
 
 Usage:
     script_timing.py script.md            # cue table + warnings
@@ -48,7 +55,21 @@ STYLES = {
         "filler": FILLER_BASE + ["and then", "additionally"],
         "caption_max": 3, "caption_words": 6,
     },
+    "hybrid": {
+        "beats": ["HOOK", "PROBLEM", "STAKES", "ESCALATION", "INVESTIGATION", "WITNESS", "REVEAL",
+                  "CONFRONTATION", "TURN", "PAYOFF", "SCOREBOARD", "ECHO",
+                  "TITLE", "FACTS", "RECORD", "QUESTION", "CONTEXT", "MECHANISM", "EVIDENCE",
+                  "COMPLICATION", "ANSWER", "IMPLICATION", "BUTTON"],
+        "required": {"HOOK", "QUESTION", "ECHO"}, "first": ["HOOK"], "last": ["ECHO"],
+        "wps": None, "target": 105.0, "avg_max": 13, "long": 20, "hook_max": 6.5,
+        "date_first_warn": True, "echo": True, "question": True, "connective_min": 3,
+        "filler": FILLER_BASE + ["here's the thing", "additionally", "the most"],
+        "caption_max": 3, "caption_words": 6,
+    },
 }
+VOX_BEATS = {"TITLE", "FACTS", "RECORD", "QUESTION", "CONTEXT", "MECHANISM", "EVIDENCE", "COMPLICATION",
+             "ANSWER", "IMPLICATION", "BUTTON"}
+WPS_BY_STYLE = {"cine": 3.3, "vox": 2.9}
 CONNECTIVES = ("so ", "but ", "yet ", "that's when", "that is when", "then ", "years later", "in 1", "in 2",
                "to understand", "here's why", "the answer")
 QUESTION_WORDS = ("why", "how", "what", "who", "mystery", "no one knows", "nobody knows", "remains", "?")
@@ -91,13 +112,16 @@ def parse(path):
                 continue
             if line.startswith("#"):
                 continue
-            m = re.match(r"\[([A-Za-z _-]+)\]$", line)
+            m = re.match(r"\[([A-Za-z _-]+?)\s*(?:[:|]\s*(cine|cinematic|vox))?\]$", line, re.I)
             if m:
-                cur = {"beat": m.group(1).strip().upper(), "text": "", "captions": []}
+                beat = m.group(1).strip().upper()
+                tag = (m.group(2) or "").lower()
+                look = "vox" if tag == "vox" else ("cine" if tag else ("vox" if beat in VOX_BEATS else "cine"))
+                cur = {"beat": beat, "look": look, "text": "", "captions": []}
                 beats.append(cur)
                 continue
             if cur is None:
-                cur = {"beat": "UNLABELLED", "text": "", "captions": []}
+                cur = {"beat": "UNLABELLED", "look": "cine", "text": "", "captions": []}
                 beats.append(cur)
             if line.startswith(">"):
                 cur["captions"] += [c.strip() for c in line[1:].split("|") if c.strip()]
@@ -125,7 +149,8 @@ def main():
         print(f"unknown style {style!r}; use one of {list(STYLES)}", file=sys.stderr)
         return 2
     S = STYLES[style]
-    wps = float(meta["wps"] or S["wps"])
+    hybrid = style == "hybrid"
+    wps = float(meta["wps"] or S["wps"] or 3.1)
     target = float(meta["target"] or S["target"])
     warnings, errors = [], []
     t = 0.0
@@ -143,12 +168,16 @@ def main():
             if si > 0:
                 t += a.sentence_pause
             w = spoken_words(s)
-            d = w / wps
+            rate = float(meta["wps"]) if meta["wps"] else (WPS_BY_STYLE[b["look"]] if hybrid else wps)
+            d = w / rate
             sents.append({"text": s, "start": round(t, 2), "end": round(t + d, 2), "words": w})
             all_sentences.append((b["beat"], s, w))
             t += d
-        timeline.append({"beat": b["beat"], "start": round(b_start, 2), "end": round(t, 2),
-                         "sentences": sents, "captions": b["captions"]})
+        entry = {"beat": b["beat"], "start": round(b_start, 2), "end": round(t, 2),
+                 "sentences": sents, "captions": b["captions"]}
+        if hybrid:
+            entry["style"] = b["look"]
+        timeline.append(entry)
     total = t
     words_total = sum(w for _, _, w in all_sentences)
 
@@ -166,7 +195,7 @@ def main():
     n_sent = len(all_sentences)
     n_spoken_beats = sum(1 for x in timeline if x["sentences"])
     pause_time = a.beat_pause * max(0, n_spoken_beats - 1) + a.sentence_pause * max(0, n_sent - n_spoken_beats)
-    aim = int(max(0.0, target - pause_time) * wps)
+    aim = int(max(0.0, target - pause_time) * (words_total / max(1e-6, total - pause_time) if hybrid and total > pause_time else wps))
     if abs(total - target) > 0.15 * target:
         errors.append(f"runtime {total:.1f}s is >15% off target {target:.0f}s "
                       f"(aim for ~{aim} spoken words; now {int(words_total)})")
@@ -215,6 +244,28 @@ def main():
                 warnings.append("[QUESTION] doesn't pose an open question (why / how / what / mystery / ?)")
             if q["sentences"] and not q["sentences"][0]["text"].lower().startswith(("but", "yet", "so", "and yet", "still")):
                 warnings.append("[QUESTION] should pivot from what we know: start it with But / Yet / Still")
+    if hybrid:
+        spoken = [x for x in timeline if x["sentences"]]
+        looks = [x["style"] for x in spoken]
+        switches = sum(1 for i in range(1, len(looks)) if looks[i] != looks[i - 1])
+        if "vox" not in looks:
+            errors.append("hybrid script has no vox (paper-world) beat; tag the explainer beats [BEAT:vox]")
+        elif switches < 2:
+            warnings.append("the film should leave the story for the paper world and come back (cine -> vox -> cine)")
+        if looks and looks[0] != "cine":
+            warnings.append("open on a cinematic beat: the hook is the story, not the explainer")
+        if looks and looks[-1] != "cine":
+            warnings.append("end on a cinematic beat so the echo can loop back to the hook")
+        q = next((x for x in timeline if x["beat"] == "QUESTION"), None)
+        if q and total > 0 and not (0.12 * total <= q["start"] <= 0.5 * total):
+            warnings.append(f"[QUESTION] starts at {q['start']:.1f}s ({100 * q['start'] / total:.0f}%); "
+                            "pose it between 12% and 50% of the film so the explainer pays off a question already open")
+        vox_time = sum(x["end"] - x["start"] for x in spoken if x["style"] == "vox")
+        if total > 0 and vox_time > 0.5 * total:
+            warnings.append(f"vox beats take {100 * vox_time / total:.0f}% of the film; keep the explainer under half so the story leads")
+        for x in spoken:
+            if x["end"] - x["start"] > 22:
+                warnings.append(f"[{x['beat']}] runs {x['end'] - x['start']:.0f}s; split it or re-hook: no stretch over ~20s without a turn")
     connected = sum(1 for x in timeline[1:] if x["sentences"] and x["sentences"][0]["text"].lower().startswith(CONNECTIVES))
     if len(timeline) > 4 and connected < S["connective_min"]:
         warnings.append("few beats start with So / But / That's when / N years later; make the causal chain audible")
@@ -230,7 +281,7 @@ def main():
         for x in timeline:
             first = True
             for s in x["sentences"]:
-                label = x["beat"] if first else ""
+                label = (x["beat"] + (":" + x["style"] if hybrid else "")) if first else ""
                 print(f"{label:14s} {s['start']:6.2f} {s['end']:6.2f}  {s['text']}")
                 first = False
             for c in x["captions"]:

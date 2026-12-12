@@ -1,4 +1,4 @@
-# Channel rules: staying monetizable, honest and sustainable at two videos a day
+# Channel rules: staying monetizable, honest and sustainable at two stories a day
 
 These rules summarize YouTube policies as of late 2026. Policies change, so check the YouTube
 Help Center before relying on any detail here, and tell the user when a decision depends on
@@ -19,16 +19,16 @@ The YouTube Partner Program doesn't monetize **mass-produced or repetitive** con
 made from a template with only small changes, or that look made to farm views. In 2025 YouTube
 renamed this policy "inauthentic content", and it is aimed squarely at high-volume automated
 channels. Two videos a day is safe only if each one is clearly its own work.
-- **New research every video.** Each video gets its own dossier with its own sources. Never
-  re-voice the same script in the other style.
-- **New visuals every video.** Use its own documents, photos and world layout. The Remotion
-  templates are *mechanics*. If two videos share a board layout and the same pieces, that's
-  repetition.
+- **New research every video.** Each video gets its own dossier with its own sources. One story
+  makes one video: never split it into two, or re-voice the same script in another style.
+- **New visuals and music every video.** Use its own documents, photos, world layout and music
+  plan (moods, key, hits, seed). The Remotion templates and the music generator are *mechanics*.
+  If two videos share a board layout, the same pieces or the same bed, that's repetition.
 - **A human editorial voice.** The question or hinge, the selection of facts, and the
   attribution are judgment calls. Make them deliberately and visibly, for example with a line
   of context or analysis that only this channel would write.
-- **Vary the formats within the brand.** Mix hinge types (object, price, decision, mistake),
-  eras and subjects. The topic log (`channel/topics.md`) is the guard. Check it before choosing.
+- **Vary the stories within the brand.** Mix story shapes (fooled, off-script, money, court,
+  duel, hero), eras, subjects and emotions. The topic log (`channel/topics.md`) is the guard. Check it before choosing.
 - If quality drops, **publish fewer**. One strong video beats two thin ones, for the audience
   and for monetization review.
 
@@ -60,9 +60,12 @@ When in doubt, disclose: it costs nothing and protects trust. Record the decisio
   government works.
 - "Fair use" is a legal defense, not a license. Don't build a monetized channel on someone
   else's footage.
-- **Music**: use licensed libraries, the YouTube Audio Library (check each track's
-  attribution terms) or original music. Never use trending songs on a monetized channel.
-  Content ID claims divert revenue or block videos.
+- **Music**: every video has an audible music bed. The default is original music from
+  `make_music.py`, which is made fresh per video and needs no licence. Licensed libraries and the
+  YouTube Audio Library (check each track's attribution terms) are fine too. Never use trending
+  songs on a monetized channel. Content ID claims divert revenue, and **Shorts longer than 1
+  minute with a Content ID claim are blocked**, which matters now that the films run about 2
+  minutes.
 - Keep `assets.md` for every video. If a claim arrives, the receipt is already on file.
 
 ## 4. Sensitive history
@@ -76,14 +79,16 @@ Tragedies, wars and disasters involve real victims.
   material accordingly.
 
 ## 5. A sustainable cadence
-Two finished videos a day is a lot. Make the rhythm work for you:
+Two finished stories a day is a lot. The default is two hybrid films a day, each a different
+story. If quality slips, drop to one a day. Make the rhythm work for you:
 - **Batch.** Research and script 3–5 days ahead, and build and render in sessions.
-- **Share research across slots** (a "paired day", see SKILL.md). One dossier can feed both
-  styles if each tells a different story from it.
+- **Reuse the pipeline, not the story.** Voice, music, the build scaffold and the checks are
+  the same each day. The story, the research and the visuals never are.
 - **Keep a buffer** of 3+ finished videos for sick days and re-renders.
 - **Expect render time.**
-  - Vox: about 3 min per 30 s of film at full quality, with one render tab, on 4 vCPUs.
-  - Cinematic: about 1–3 min per 60 s at half scale for drafts.
+  - Hybrid: about 6–10 min per 2-minute film at full quality, with one render tab, on 4 vCPUs.
+    The paper segments are the slow part.
+  - Music: about 10 s per 100 s of bed.
   - Long-form: plan renders overnight or by chapter.
 
 ## 6. Weekly review
@@ -91,11 +96,13 @@ Look at it once a week, not daily. Daily numbers are noise.
 - **Per video**: impressions click-through rate (long-form), viewed-vs-swiped-away (Shorts),
   average view duration and retention curve, subscribers gained.
 - **Questions to answer**:
-  - Which hinges or questions held attention past 30 s?
+  - Which hooks held viewers past 3 s, and which stories held past 60 s?
+  - Does retention drop at a change of look? If so, tighten the crossing line or the join.
   - Which titles earned clicks?
   - Where does retention dip (a slow beat, an unclear fact)?
-- **Act on it.** Turn the best daily question into the weekly long-form. Retire formats that
-  repeatedly lose viewers in the first 3 s.
+- **Act on it.** Raise or lower the rubric scores of story shapes by what held viewers. Turn
+  the best story of the week into the optional long-form. Retire hooks that repeatedly lose
+  viewers in the first 3 s.
 - If vidIQ is connected:
   - `vidiq_channel_analytics` / `vidiq_channel_performance_trends` for trends
   - `vidiq_outliers` and `vidiq_youtube_video_idea` for new topics (as inspiration only:

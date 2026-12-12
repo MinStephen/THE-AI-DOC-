@@ -35,7 +35,9 @@ export type HistoryDocProps = {
   palette: PaletteName;
   shots: Shot[];
   vo?: string; // narration file in public/
-  bed?: string; // drone bed in public/
+  bed?: string; // drone bed in public/ (synth_sfx.py drone), played low under everything
+  music?: string; // music bed in public/ from make_music.py --vo (already ducked and levelled)
+  musicVolume?: number; // default 1: the level make_music.py set. Lower it for an unlevelled library track
   sfx?: {src: string; at: number; volume?: number}[];
 };
 
@@ -80,7 +82,7 @@ const ShotView: React.FC<{shot: Shot; palette: (typeof PALETTES)[PaletteName]}> 
   }
 };
 
-export const HistoryDoc: React.FC<HistoryDocProps> = ({palette: paletteName, shots, vo, bed, sfx = []}) => {
+export const HistoryDoc: React.FC<HistoryDocProps> = ({palette: paletteName, shots, vo, bed, music, musicVolume = 1, sfx = []}) => {
   const {fps} = useVideoConfig();
   const palette = PALETTES[paletteName];
   const f = (sec: number) => Math.round(sec * fps);
@@ -100,6 +102,7 @@ export const HistoryDoc: React.FC<HistoryDocProps> = ({palette: paletteName, sho
       ))}
       <FilmFinish />
       {bed ? <Audio src={staticFile(bed)} volume={0.12} /> : null}
+      {music ? <Audio src={staticFile(music)} volume={musicVolume} /> : null}
       {vo ? <Audio src={staticFile(vo)} /> : null}
       {sfx.map((x, i) => (
         <Sequence key={`sfx${i}`} from={f(x.at)} layout="none">

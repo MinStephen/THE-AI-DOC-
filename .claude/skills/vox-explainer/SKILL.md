@@ -1,6 +1,6 @@
 ---
 name: vox-explainer
-description: Direct a Vox-style explainer video (16:9 for YouTube, or 9:16 for Shorts) in the paper-collage look. One continuous camera glides across a single paper world with no hard cuts. The world holds torn-paper strips, cut-out sprites, highlighter dates, giant typed numerals, real documents on a desk, and an evidence board with polaroids, push pins, red yarn, typewriter labels, label-maker tape and hand-drawn marker circles. The skill takes a topic through a question-driven script (stakes → facts → record → "But why…?"), sourced research, a world layout and camera path, paper foley, and an optional Remotion build to MP4. Use it whenever the user asks for a Vox-style, explainer, "why did…" or "how does…" video, a paper/collage/evidence-board/map animation, a YouTube explainer or cold open, a daily explainer for their channel, or an AI-history explainer for THE AI DOC. Also use it when they share an explainer clip and want that look, even if they never say "Vox".
+description: Direct a Vox-style explainer video (16:9 for YouTube, or 9:16 for Shorts) in the paper-collage look. One continuous camera glides across a single paper world with no hard cuts. The world holds torn-paper strips, cut-out sprites, highlighter dates, giant typed numerals, real documents on a desk, and an evidence board with polaroids, push pins, red yarn, typewriter labels, label-maker tape and hand-drawn marker circles. The skill takes a topic through a question-driven script (stakes → facts → record → "But why…?"), sourced research, a world layout and camera path, paper foley with an audible music bed, and an optional Remotion build to MP4. Use it whenever the user asks for a Vox-style, explainer, "why did…" or "how does…" video, a paper/collage/evidence-board/map animation, a YouTube explainer or cold open, a daily explainer for their channel, or an AI-history explainer for THE AI DOC. Also use it when they share an explainer clip and want that look, even if they never say "Vox". For the daily channel episode (one story mixing this look with the cinematic look in one 90–150 s film), start with doc-channel-daily, which uses this skill for the paper-world act.
 ---
 
 # Vox-Style Explainer Director
@@ -144,7 +144,9 @@ Use the paper-world grammar in `references/visual-grammar-vox.md`:
 
 ### 5. Design the sound
 The full spec is in `references/sound-vox.md`. In short:
-- VO is calm and close, under a soft music bed (licensed or original).
+- VO is calm and close, over an **audible music bed**: original from `scripts/make_music.py`
+  (the `curious` mood suits the paper world), ducked and levelled under the voice with `--vo`.
+  Use it at volume 1. Viewers must hear the music.
 - The paper sounds like paper: sheet slides, photo drops, tape rips, pin taps, marker strokes,
   typewriter keys and rubber stamps. They're synthesized with `scripts/synth_sfx.py`, which is
   numpy only.
@@ -184,18 +186,17 @@ animation). If no renderer is available, stop at the package and say exactly wha
       understandable without picture.
 
 ## Two styles, one channel
-For a channel that publishes **both** styles (e.g. one Vox explainer + one cinematic doc a day),
-use the **doc-channel-daily** skill. It runs topic choice, the topic log, packaging and the
-upload checklist. The essentials:
-- **Split the jobs.**
-  - The cinematic doc (history-documentary, 9:16) is a story Short.
-  - The daily Vox is a **9:16 Short**: the cold open plus a one-line answer, built with
-    `VoxDocVertical` and `cameraVertical`. A 16:9 clip of 30 s is neither a Short nor a good
-    long-form video.
-  - Once a week, the best daily question becomes a **16:9 long-form** explainer (4–10 min).
-- **Share research, not scripts.** One dossier can feed both: the doc tells the hinge story,
-  and the explainer asks the question behind it. Never publish the same script twice in two
-  looks.
+For the channel, use the **doc-channel-daily** skill. There, every video is **one story told in
+a hybrid of both styles**: cinematic acts carry the story, and this skill's paper world answers
+the question the story raises, inside the same 90–150 s, 9:16 film. One story never becomes two
+videos. The essentials:
+- **The paper act's job.** Pose the question, show the record, explain the mechanism, and land
+  the answer in one line. Then hand back to the story. Build it with `cameraVertical` and pieces
+  stacked for a tall frame. The hybrid build (`doc-channel-daily/scripts/new_hybrid_build.sh`)
+  puts it in film time beside the cinematic acts.
+- **Script it as hybrid.** Use `# Style: hybrid` and tag the paper beats (`[QUESTION:vox]`,
+  `[ANSWER:vox]`). See `doc-channel-daily/references/hybrid-format.md`.
+- **Long-form.** A 16:9 explainer (4–10 min) is optional, made from the week's best story.
 - **Keep a topic log** (`channel/topics.md`: date, style, topic, question/hinge, sources) so the
   channel never repeats itself.
 - **YouTube's "inauthentic content" monetization policy** targets mass-produced, repetitive or
@@ -233,7 +234,8 @@ Paths are relative to this skill's directory.
 |---|---|
 | `scripts/study_reference.sh <video-or-url> <outdir> [names]` | Decode a reference clip: frames, timestamped contact sheets, scene cuts, spectrogram, loudness, transcript. |
 | `scripts/transcribe.py <media> [--prompt "Names…"] [--json out.json]` | Word-timed transcript (faster-whisper) for timing and for setting `at` times on words. |
-| `scripts/script_timing.py <script.md> [--style vox] [--json]` | Beat timing and narrative checks. `# Style: vox` selects the explainer rules (question line, 2.9 w/s). |
+| `scripts/script_timing.py <script.md> [--style vox\|hybrid] [--json]` | Beat timing and narrative checks. `# Style: vox` selects the explainer rules (question line, 2.9 w/s). `# Style: hybrid` checks the channel's mixed format. |
+| `scripts/make_music.py` | Original background music by section (moods, intensity, hits). With `--vo` it ducks and levels the bed under the narration. `list` shows the moods. |
 | `scripts/synth_sfx.py` | Physics-based SFX, numpy only: paper slide, sheet reveal, marker strokes, typewriter, tape rip, pin tap, rubber stamp, whoosh, impacts, drones. |
 | `scripts/check_render.sh <film.mp4> [outdir]` | Render QC: format, loudness, and every abrupt frame jump, with a contact sheet to eyeball glitches. |
 | `assets/remotion/` | Remotion paper world: `World` + camera keys, window light, sheet wipes, and 18 piece types (titles, strips, cut-outs, highlighter, numerals, polaroids, pins, yarn, labels, markers, stamps, routes, charts). 16:9 + 9:16 compositions. Tested with Remotion 4.0.548. |
