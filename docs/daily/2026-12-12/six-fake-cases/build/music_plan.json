@@ -1,0 +1,101 @@
+{
+ "duration": 109.6,
+ "vo": "public/vo/vo.wav",
+ "under": 6.5,
+ "duck": 4,
+ "carve": 4,
+ "pieces": [
+  {
+   "file": "music_src/trap_tension.mp3",
+   "start": 0,
+   "end": 29.0,
+   "src": 0,
+   "loop": true,
+   "fade_in": 0.02,
+   "fade_out": 0.08,
+   "sweep_lp": [
+    4.9,
+    5.35,
+    900,
+    18000
+   ]
+  },
+  {
+   "file": "music_src/detective_loop.mp3",
+   "start": 30.35,
+   "end": 52.2,
+   "src": 0,
+   "loop": true,
+   "loop_len": 16.04,
+   "fade_in": 0.02,
+   "fade_out": 0.6,
+   "gain_db": 7
+  },
+  {
+   "file": "music_src/suspense_hiphop.mp3",
+   "start": 51.7,
+   "end": 70.25,
+   "src": 0,
+   "loop": true,
+   "fade_in": 0.5,
+   "fade_out": 0.15,
+   "gain_db": -1.5
+  },
+  {
+   "file": "music_src/dark_orchestra.mp3",
+   "start": 70.1,
+   "end": 84.25,
+   "src": 23.95,
+   "fade_in": 0.02,
+   "fade_out": 0.08,
+   "gain_db": 0
+  },
+  {
+   "file": "music_src/dark_orchestra.mp3",
+   "start": 87.45,
+   "end": 94.6,
+   "src": 74.0,
+   "fade_in": 0.05,
+   "fade_out": 0.4,
+   "gain_db": 0
+  },
+  {
+   "file": "music_src/detective_loop.mp3",
+   "start": 94.3,
+   "end": 103.1,
+   "src": 0,
+   "loop": true,
+   "loop_len": 16.04,
+   "fade_in": 0.05,
+   "fade_out": 0.3,
+   "gain_db": 7
+  },
+  {
+   "file": "music_src/trap_tension.mp3",
+   "start": 103.0,
+   "end": 109.6,
+   "src": 0,
+   "loop": true,
+   "fade_in": 0.05,
+   "fade_out": 0.02,
+   "lp": 900
+  }
+ ],
+ "stops": [
+  [
+   84.25,
+   87.45
+  ]
+ ],
+ "hits": [
+  30.35,
+  70.1,
+  85.95
+ ],
+ "credits": [
+  "\"Suspense/Tension trap loop\" by User391915396 (Freesound 396765, CC0)",
+  "\"Detective Loop/ Mysterious Background Music\" by Lilfoxeone (Freesound 745414, CC0)",
+  "\"{Suspense Hip-Hop Loop}\" by PaynesBeats (Freesound 249730, CC0)",
+  "\"Dark Myst Orchestra Strings Winds Organ Drums\" by szegvari (Freesound 639662, CC0)"
+ ]
+}

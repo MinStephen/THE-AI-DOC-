@@ -1,56 +1,56 @@
-# YouTube package: six-fake-cases
-<!-- One per video. Paste fields into YouTube Studio at upload. -->
+# YouTube package: six-fake-cases (109.6 s Short)
+<!-- Paste the fields into YouTube Studio at upload. -->
 
-## Title (pick one, ≤ 70 chars visible; hard limit 100)
-1. TODO
-2. TODO
-3. TODO
-**Chosen**: TODO (why: curiosity gap it opens + the payoff the video delivers)
+## Title (≤ 70 characters visible)
+1. A Lawyer Gave a Judge 6 Court Cases. None of Them Existed.
+2. ChatGPT Invented 6 Court Cases. Then It Swore They Were Real.
+3. The Lawyer Who Asked ChatGPT If Its Cases Were Real
+**Chosen**: 1. It states the paradox the first 5 seconds deliver, word for word, and it doesn't
+give away the ChatGPT twist, which lands at 0:38.
 
 ## Thumbnail
-- Short: the chosen frame (time: TODO), a cinematic frame with its caption or the best paper document
-- Long-form: one object or face + ≤ 4 words + one accent mark (red circle / cyan glow)
-- File: `thumb.jpg` 1280×720, < 2 MB, readable at 160×90
-- Text on thumbnail does not repeat the title; it adds to it
+- Short: the frame at 0:01, six court opinions on the dark desk under "SIX CASES. NONE REAL."
 
 ## Description
 ```
-<Line 1: the question or the hinge, rewritten as a hook; this shows in search.>
+A lawyer gave a federal judge six court cases. None of them existed.
 
-<2–3 sentences: what the video shows and what the viewer will learn.>
-
-Chapters (long-form only, ≥ 3, first at 00:00, each ≥ 10 s)
-00:00 <cold open>
-00:30 <...>
+In 2023, a brief in Mata v. Avianca cited cases that ChatGPT had made up. When the lawyer asked ChatGPT whether they were real, it said yes. Every page you see is from the real court record.
 
 Sources
-- <Author, title, publisher, year: URL>
-- <...>
+- Mata v. Avianca, Inc., No. 1:22-cv-01461 (PKC) (S.D.N.Y.), court record via CourtListener RECAP (files at https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/)
+- Affirmation in Opposition, ECF 21 (Mar 1, 2023)
+- Avianca's reply memorandum, ECF 24 (Mar 15, 2023)
+- Order to Show Cause, ECF 31 (May 4, 2023)
+- Affidavit of Steven A. Schwartz with ChatGPT screenshots, ECF 32-1 (May 25, 2023)
+- Opinion and Order on Sanctions, ECF 54 (Jun 22, 2023), 678 F. Supp. 3d 443
+- Opinion and Order dismissing the case, ECF 55 (Jun 22, 2023)
 
 Credits
-- <Image/clip: creator, archive, license: URL>
-- Music: Original music made for this channel
-- <Labelled reconstructions: "Images marked RECONSTRUCTION are illustrations, not photographs.">
+- Court documents: U.S. District Court, S.D.N.Y. (public domain, U.S. government works)
+- Music (CC0, Freesound): "Suspense/Tension trap loop" by User391915396; "Detective Loop/ Mysterious Background Music" by Lilfoxeone; "{Suspense Hip-Hop Loop}" by PaynesBeats; "Dark Myst Orchestra Strings Winds Organ Drums" by szegvari
+- Narration: synthetic voice
 
-<#hashtag1 #hashtag2 #hashtag3>   (first three show above the title; ≤ 15 total)
+#AI #ChatGPT #law
 ```
 
-## Tags (≤ 500 chars total; minor signal, spellings and names)
-TODO
+## Tags
+Mata v. Avianca, ChatGPT lawyer, fake court cases, AI hallucination, ChatGPT fake cases, Steven Schwartz, Avianca lawsuit, AI history, lawyer sanctioned ChatGPT
 
 ## Upload settings
 - Category: Education · Audience: not made for kids · Language: English
-- Altered or synthetic content: Yes / No: <reason, per channel-rules.md §2>
-- Captions: upload `film.en.srt` (make_srt.py)
-- Music: original bed (make_music.py, seed: <n>) / Shorts-library sound added in the app:
-  <title>, from <mm:ss>, in-app volume <15–25 %>, covers 0–<N> s (upload `film_sound-ready.mp4`)
-- Length: <s> (90–150 s; under 3:00)
-- Shorts: related video → <long-form link, if any>
-- End screen / pinned comment: <one question that invites answers>
+- Altered or synthetic content: No. The voice is synthetic narration of documented facts. Every
+  picture is a real court page, and nothing shows realistic synthetic people or events
+  (channel-rules.md §2).
+- Captions: upload `film.en.srt` (64 captions, matched to the script word for word)
+- Music: real recorded CC0 tracks from Freesound, fitted to the beats with `fit_music.py`
+  (plan: `build/music_plan.json`). They are mixed in, so don't add an app sound.
+- Length: 109.6 s
+- Pinned comment: "Would you have checked the cases, or trusted the machine?"
 
 ## Check before publishing
-- [ ] Title and thumbnail promise exactly what the video delivers in the first 30 s
-- [ ] Every source in the dossier is in the description; every asset is credited
-- [ ] `check_render.sh`: only planned jumps; −14 LUFS ±1; TP ≤ −1 dBTP
-- [ ] Music audible throughout, ducked under the voice; every join has a sound
-- [ ] Nothing in this video repeats an earlier one's script or visuals (topic log checked)
+- [x] The title and first frame promise exactly what the first 30 s deliver
+- [x] Every source in the dossier is in the description; every asset is credited
+- [x] `check_render.sh`: only planned jumps (21 cuts), −14.1 LUFS, peak −1.6 dBFS
+- [x] Music audible throughout, ducked under the voice; every join has a sound
+- [x] Nothing repeats an earlier video's script or visuals

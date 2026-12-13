@@ -109,7 +109,7 @@ time and music section comes from those word times.
 
 ### 6. Music (required) and sound
 The music must be **catchy and clearly heard**: it is half of what keeps people watching. There
-are two routes (details in `references/hybrid-format.md` §6):
+are three routes (details in `references/hybrid-format.md` §6):
 
 **A. Original catchy bed (default, always safe).** Use `scripts/make_music.py` (it ships with all
 three skills). The genre moods `phonk`, `trap`, `lofi` and `epic` carry one repeating two-bar
@@ -138,6 +138,22 @@ Then write in `youtube.md` which sound to add, where it starts, and the in-app v
 15–25 %, so the voice stays on top). The owner picks the trending sound in the app; if vidIQ is
 connected, `vidiq_tiktok_trending_sound_search` can show what's trending (it uses credits, so ask
 first).
+**C. Real recorded music under a free licence.** When the owner wants real music in the file,
+fit CC0 or CC BY recordings to the beats with `scripts/fit_music.py plan.json -o music/bed.wav`.
+Each piece loops or plays a stretch of one track over a section. The plan also sets stops, hits
+and a voice carve, and the result is ducked and levelled like route A. Sources that work from
+this environment:
+- **Freesound** (filter: CC0): search pages on freesound.org; previews on cdn.freesound.org.
+- **Kevin MacLeod** (CC BY) via Wikimedia Commons / Openverse. Wikimedia often rate-limits this
+  connection (HTTP 429): retry once later, don't hammer it.
+Rules for this route:
+- Confirm the licence on each track's own page.
+- Skip "type beats" a producer also sells on YouTube, because they are often in Content ID.
+- Run `transcribe.py` on each track to catch vocal tags; "Thanks for watching!" on pure music is
+  Whisper's usual false reading.
+- Credit every track in the description, even CC0.
+Worked example: `docs/daily/2026-12-12/six-fake-cases/build/music_plan.json`.
+
 - **Hits** go on the paper entry and on the reveal. The music stops just before each hit, so the
   silence lands.
 - With `--vo`, the bed is ducked and levelled automatically: about **7 LU under the voice** while
@@ -211,6 +227,7 @@ Follow `references/channel-rules.md` §6:
 | Path | Use |
 |---|---|
 | `scripts/new_day.sh <slug> [<slug2>] [date] [root]` | Scaffold one folder per story with `youtube.md`. Creates the channel files on first run. Warns about repeats |
+| `scripts/fit_music.py plan.json -o bed.wav` | Fit real licensed recordings (CC0/CC BY) to the beat map. It handles loops, crossfades, stops, hits, a low-pass "drop" and a voice carve, then ducks and levels the result under the narration like `make_music.py` |
 | `scripts/make_music.py` | Original music bed by sections, moods and hits: story moods plus catchy genre moods (`phonk`, `trap`, `lofi`, `epic`) with a repeating hook. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
 | `scripts/make_upload.sh <film.mp4> [out.mp4]` | Phone-safe upload copy (H.264 High@4.1, yuv420p, BT.709, constant 30 fps, no B-frames or ICC data, faststart) that mobile editors accept |
 | `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |

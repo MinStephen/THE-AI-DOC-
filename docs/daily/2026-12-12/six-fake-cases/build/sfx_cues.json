@@ -1,0 +1,16 @@
+[
+ {"name": "desk_thud", "kind": "impact", "args": {"material": "wood", "shape": "box", "size": 0.5, "hardness": 0.3}},
+ {"name": "papers_drop", "kind": "paper", "args": {"dur": 0.6}},
+ {"name": "whip", "kind": "whoosh", "args": {"dur": 0.45, "pan_sweep": true}},
+ {"name": "sheet_reveal", "kind": "slide", "args": {"dur": 1.1}},
+ {"name": "paper_slide", "kind": "slide", "args": {"dur": 0.7}},
+ {"name": "marker_circle", "kind": "marker", "args": {"dur": 0.9, "strokes": 2}},
+ {"name": "marker_underline", "kind": "marker", "args": {"dur": 0.45, "strokes": 1}},
+ {"name": "type_label", "kind": "typewriter", "args": {"keys": 12, "rate": 11}},
+ {"name": "type_line", "kind": "typewriter", "args": {"keys": 28, "rate": 14}},
+ {"name": "stamp", "kind": "impact", "args": {"material": "wood", "shape": "box", "size": 0.45, "hardness": 0.25}},
+ {"name": "tick", "kind": "tick", "args": {"dur": 0.12}},
+ {"name": "tape", "kind": "tape", "args": {"dur": 0.35}},
+ {"name": "year_stamp", "kind": "boom", "args": {"dur": 2.2}},
+ {"name": "cart_clank", "kind": "impact", "args": {"material": "steel", "shape": "plate", "size": 0.25, "hardness": 0.8}}
+]

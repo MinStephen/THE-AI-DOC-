@@ -1,6 +1,6 @@
 # Storyboard: Six Fake Cases (THE AI DOC · hybrid Short)
 
-**Status: for approval.** Nothing is built yet. Visual board: `storyboard.png`. Script: `script.md`
+**Status: built and delivered** (see `dossier.md`, `youtube.md`, `build/`). The approval notes below are kept as written. Visual board: `storyboard.png`. Script: `script.md`
 (passes `script_timing.py --style hybrid`, 108.5 s). The panel table is at the end.
 
 - **Story**: *Mata v. Avianca* (S.D.N.Y. 2023). A lawyer filed a brief citing six court cases that
@@ -16,8 +16,7 @@
   otherwise Kokoro `am_michael`).
 
 ## Facts and quotes to verify before production
-Verify each one word for word against the court PDFs. Those sites are blocked from this session, so
-the facts below come from secondary reports that agree with each other:
+All of these were later verified word for word against the court PDFs (see `dossier.md`):
 - **Order to show cause, 4 May 2023**: "The Court is presented with an unprecedented circumstance."
   It also describes six cases that "appear to be bogus judicial decisions with bogus quotes and bogus
   internal citations".

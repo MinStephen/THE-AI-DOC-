@@ -120,7 +120,7 @@ question.
 ## 6. The music plan
 
 Catchy music keeps thumbs still. What makes a bed catchy is a **hook**: a short tune that
-repeats, over a beat the viewer can nod to. There are two routes.
+repeats, over a beat the viewer can nod to. There are three routes.
 
 ### Route A: an original hook-driven bed (default)
 `scripts/make_music.py` makes it fresh per film, so it has no licence and no Content ID claim.
@@ -158,6 +158,22 @@ and a Short over 1 minute with a claim is blocked. So:
    the voice must stay on top).
 3. The owner adds it in the YouTube app when uploading.
 Never download a song, a "sped-up" edit or a TikTok sound and bake it into the file.
+
+### Route C: real recordings under a free licence (`fit_music.py`)
+Use this when the owner wants real music baked in. Pick 3–4 CC0 or CC BY tracks, one per act:
+- a dense beat for the cinematic acts;
+- a sparse loop for the paper act, so the words stay clear;
+- something bigger for the turn.
+Write a plan with these parts:
+- `pieces`: file, film start/end, `src` second, `loop`/`loop_len`, `gain_db`, `lp`, and
+  `sweep_lp` for a muffled hook that drops open;
+- `stops` for a line that must land alone;
+- `hits`;
+- `carve` (dB taken out of 250 Hz–4 kHz while the narrator speaks).
+
+Pieces are loudness-matched before `gain_db`. A sparse loop measures quiet, so give it about +6 dB.
+Then measure each section against the voice: it should sit about 4–7 LU under. Put the
+music credits in the description. The six-fake-cases build is the worked example.
 
 Each `--hits` time gets a riser, a short stop, then a boom on the beat. A hit at a section
 boundary also clears that section's tail.

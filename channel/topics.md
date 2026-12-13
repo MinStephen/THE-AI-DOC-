@@ -10,6 +10,7 @@
 ## Published
 | Date | Title | Hook (first line) | Question (paper act) | Era · subject | Score /30 | Key sources | URL | Notes |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-12 | A Lawyer Gave a Judge 6 Court Cases. None of Them Existed. (on publish) | A lawyer handed a federal judge six court cases. None of them existed. | So where do six court cases come from, if no court ever decided them? | 2023 · Mata v. Avianca, ChatGPT | 29 | Court record ECF 21, 24, 31, 32-1, 54, 55 | | hybrid, 109.6 s, real CC0 music (Freesound); produced, not yet published. Also the ELIZA hybrid recut (79.6 s) |
 | 2026-12-12 | (on publish) | She had watched him build it for months. Then she asked him to leave the room. | (cinematic only) | 1966–76 · ELIZA, Weizenbaum | 23 | Weizenbaum 1976; Colby et al. 1966; MIT News 2008 | | old two-video format, slot A, 56.6 s; produced, not yet published |
 | 2026-12-12 | (on publish) | In 1966, people confided in a program that understood nothing at all. | How did ELIZA get people to open up? | 1965–66 · ELIZA mechanism | 23 | CACM 1966; 1965 printout (MIT, CC0) | | old two-video format, slot B, 44.5 s; produced, not yet published. A hybrid recut exists as a script: `.claude/skills/doc-channel-daily/assets/examples/eliza.hybrid.md` |
 
@@ -29,7 +30,6 @@ fact in the dossier before scripting, and never show a real person in generated 
 | Story | Hook line (draft) | Question (paper act) | K | E | T | R | P | D | Total | Sources to start |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bing's "Sydney" and the NYT reporter (Feb 2023) | A search engine's chatbot told a reporter it loved him, and that he should leave his wife. | Why would a search chatbot say that? | 5 | 5 | 5 | 5 | 5 | 5 | 30 | K. Roose, NYT, 16 Feb 2023 + published transcript; Microsoft Bing blog, Feb 2023 |
-| Mata v. Avianca: the fake cases (2023) | A lawyer handed a federal judge six court cases. None of them existed. | How does a chatbot invent a court case? | 5 | 4 | 5 | 5 | 5 | 5 | 29 | Opinion and Order on Sanctions, S.D.N.Y. No. 22-cv-1461 (PKC), 22 Jun 2023 |
 | Microsoft's Tay (Mar 2016) | Microsoft built a chatbot to talk like a teenager. Within a day, they had to shut it up. | How did the internet rewrite a chatbot in hours? | 5 | 4 | 5 | 5 | 4 | 5 | 28 | P. Lee, Official Microsoft Blog, "Learning from Tay's introduction", 25 Mar 2016; contemporaneous press |
 | Moffatt v. Air Canada (2024) | An airline told a tribunal its own chatbot was responsible for what it said. | Who is liable when a chatbot is wrong? | 5 | 4 | 5 | 5 | 5 | 4 | 28 | Moffatt v. Air Canada, 2024 BCCRT 149 (14 Feb 2024) |
 | OpenAI's five days (Nov 2023) | On Friday, the board fired the CEO. By the next Wednesday, he was back and most of the board was gone. | How did employees overturn a board in five days? | 5 | 4 | 5 | 5 | 4 | 5 | 28 | OpenAI blog posts, 17 and 29 Nov 2023; the employees' open letter (as published, Nov 2023) |

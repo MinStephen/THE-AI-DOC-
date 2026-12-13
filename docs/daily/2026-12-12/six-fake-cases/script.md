@@ -1,10 +1,8 @@
 # Title: Six Fake Cases (THE AI DOC · hybrid)
 # Style: hybrid
 # Target: 110
-# Sources: dossier.md. Court record: Mata v. Avianca, Inc., No. 22-cv-1461 (PKC) (S.D.N.Y.): order to show
-#   cause, 4 May 2023; Opinion and Order on Sanctions, 22 Jun 2023, 678 F. Supp. 3d 443; Schwartz affidavit
-#   with ChatGPT screenshots, 25 May 2023. Quotes marked VERIFY are confirmed by 2+ reports but must be
-#   matched word for word against the court PDFs before production.
+# Sources: dossier.md. Every fact and quote was checked word for word against the court record
+#   (ECF 21, 24, 31, 32-1, 54, 55) before production.
 [HOOK]
 A lawyer handed a federal judge six court cases. None of them existed.
 > SIX CASES. NONE REAL.

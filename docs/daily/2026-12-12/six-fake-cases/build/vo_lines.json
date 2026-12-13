@@ -1,0 +1,254 @@
+[
+ {
+  "beat": "HOOK",
+  "text": "A lawyer handed a federal judge six court cases.",
+  "start": 0.25,
+  "end": 3.24
+ },
+ {
+  "beat": "HOOK",
+  "text": "None of them existed.",
+  "start": 3.48,
+  "end": 4.631
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "New York, 2023.",
+  "start": 5.211,
+  "end": 6.893
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "A man named Roberto Mata was suing the airline Avianca.",
+  "start": 7.133,
+  "end": 10.928
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "He said a metal serving cart hit his knee on a flight.",
+  "start": 11.168,
+  "end": 14.085
+ },
+ {
+  "beat": "STAKES",
+  "text": "The airline wanted the case thrown out.",
+  "start": 14.465,
+  "end": 16.377
+ },
+ {
+  "beat": "STAKES",
+  "text": "His lawyers fired back with a brief full of precedents.",
+  "start": 16.616,
+  "end": 19.517
+ },
+ {
+  "beat": "STAKES",
+  "text": "Varghese.",
+  "start": 19.757,
+  "end": 20.681
+ },
+ {
+  "beat": "STAKES",
+  "text": "Shaboon.",
+  "start": 20.821,
+  "end": 21.554
+ },
+ {
+  "beat": "STAKES",
+  "text": "Martinez.",
+  "start": 21.694,
+  "end": 22.661
+ },
+ {
+  "beat": "STAKES",
+  "text": "Durden.",
+  "start": 22.801,
+  "end": 23.401
+ },
+ {
+  "beat": "ESCALATION",
+  "text": "Then the airline's lawyers told the judge something strange.",
+  "start": 23.781,
+  "end": 26.995
+ },
+ {
+  "beat": "ESCALATION",
+  "text": "They couldn't find those cases.",
+  "start": 27.235,
+  "end": 28.792
+ },
+ {
+  "beat": "ESCALATION",
+  "text": "Anywhere.",
+  "start": 29.032,
+  "end": 29.665
+ },
+ {
+  "beat": "QUESTION",
+  "text": "So where do six court cases come from, if no court ever decided them?",
+  "start": 30.515,
+  "end": 34.939
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "The answer is in the lawyer's own affidavit.",
+  "start": 35.489,
+  "end": 37.969
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "He had used ChatGPT.",
+  "start": 38.209,
+  "end": 39.815
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "And to check its work, he asked ChatGPT again.",
+  "start": 40.055,
+  "end": 43.078
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Is Varghese a real case?",
+  "start": 43.318,
+  "end": 45.046
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Yes, it said.",
+  "start": 45.286,
+  "end": 46.2
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Are the others fake?",
+  "start": 46.34,
+  "end": 47.449
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "No.",
+  "start": 47.689,
+  "end": 48.192
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "They can be found in reputable legal databases.",
+  "start": 48.332,
+  "end": 51.488
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Here's the catch.",
+  "start": 51.868,
+  "end": 52.851
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "A chatbot like this doesn't look anything up.",
+  "start": 53.351,
+  "end": 55.814
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "It predicts the words most likely to come next.",
+  "start": 56.054,
+  "end": 58.776
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Ask it for a case, and it writes something shaped like a case.",
+  "start": 59.016,
+  "end": 62.375
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "A name, a court, a citation.",
+  "start": 62.615,
+  "end": 64.443
+ },
+ {
+  "beat": "ANSWER",
+  "text": "The cases sounded real, because sounding real is exactly what it's built to do.",
+  "start": 64.823,
+  "end": 69.634
+ },
+ {
+  "beat": "REVEAL",
+  "text": "And then, the lawyers doubled down.",
+  "start": 70.134,
+  "end": 72.007
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Asked for copies, they handed the court the fake opinions themselves.",
+  "start": 72.247,
+  "end": 76.343
+ },
+ {
+  "beat": "CONFRONTATION",
+  "text": "The judge called it an unprecedented circumstance.",
+  "start": 76.723,
+  "end": 79.693
+ },
+ {
+  "beat": "CONFRONTATION",
+  "text": "One fake opinion's legal analysis, he wrote, was gibberish.",
+  "start": 79.933,
+  "end": 83.826
+ },
+ {
+  "beat": "TURN",
+  "text": "In June 2023, he sanctioned them.",
+  "start": 84.376,
+  "end": 87.064
+ },
+ {
+  "beat": "PAYOFF",
+  "text": "A five thousand dollar fine.",
+  "start": 87.644,
+  "end": 89.27
+ },
+ {
+  "beat": "PAYOFF",
+  "text": "And a letter to every real judge whose name was attached to a fake opinion.",
+  "start": 89.51,
+  "end": 93.96
+ },
+ {
+  "beat": "SCOREBOARD",
+  "text": "Mister Mata's case was thrown out anyway.",
+  "start": 94.34,
+  "end": 96.863
+ },
+ {
+  "beat": "SCOREBOARD",
+  "text": "It was filed too late.",
+  "start": 97.103,
+  "end": 98.375
+ },
+ {
+  "beat": "SCOREBOARD",
+  "text": "But his name is now on the case that taught lawyers to check the machine.",
+  "start": 98.615,
+  "end": 102.594
+ },
+ {
+  "beat": "ECHO",
+  "text": "Six court cases.",
+  "start": 103.194,
+  "end": 104.421
+ },
+ {
+  "beat": "ECHO",
+  "text": "None of them existed.",
+  "start": 104.661,
+  "end": 105.813
+ },
+ {
+  "beat": "ECHO",
+  "text": "And the machine swore they did.",
+  "start": 106.313,
+  "end": 107.928
+ }
+]
