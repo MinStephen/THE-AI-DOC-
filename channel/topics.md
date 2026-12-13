@@ -7,6 +7,14 @@
   2026-12-13: hybrid films of 90–150 s, two different stories a day, an original music bed,
   and the viral rubric below.
 
+- **2026-12-13, owner feedback.**
+  - The channel is now history and documentary in general: ancient secrets and viral "how did
+    they do that" stories (Giza, the longest river and similar).
+  - Make it investigative and Vox-style.
+  - Pictures are drawn paper cut-outs that move all the time. No static document slides.
+  - The pitch slate is in `pitches-ancient-secrets.md`, and its eight stories are scored in the
+    backlog below.
+
 ## Published
 | Date | Title | Hook (first line) | Question (paper act) | Era · subject | Score /30 | Key sources | URL | Notes |
 |---|---|---|---|---|---|---|---|---|
@@ -29,6 +37,14 @@ fact in the dossier before scripting, and never show a real person in generated 
 
 | Story | Hook line (draft) | Question (paper act) | K | E | T | R | P | D | Total | Sources to start |
 |---|---|---|---|---|---|---|---|---|---|---|
+| The river that built the pyramids (Ahramat branch + Diary of Merer) | The Great Pyramid stands in the desert. When it was built, it stood on a river. | How did they move the stone? | 5 | 3 | 5 | 3 | 5 | 5 | 26 | Ghoneim et al., Commun. Earth Environ. 5, 233 (2024); Tallet, Wadi al-Jarf papyri |
+| The Antikythera mechanism | Sponge divers pulled a lump of bronze from a shipwreck. It was a computer. | What is it, and how did it work? | 5 | 3 | 5 | 4 | 4 | 5 | 26 | Freeth et al., Nature (2006); Sci. Rep. (2021) |
+| The first emperor's unopened tomb | There is a tomb in China that has never been opened. The ground above it is full of mercury. | Is the legend of mercury rivers true? | 5 | 4 | 4 | 3 | 4 | 5 | 25 | Sci. Rep. (2020) atmospheric mercury; Chemistry World |
+| The moai that walked | The islanders said the statues walked. Scientists laughed. Then they tried it. | How did 962 moai cross the island? | 5 | 4 | 5 | 2 | 4 | 5 | 25 | Lipo & Hunt, J. Archaeol. Sci. (2025) |
+| Nazca: 303 drawings an AI found | Archaeologists searched for a century. An AI found 303 new drawings in six months. | How do you find a drawing you can't see? | 5 | 2 | 4 | 5 | 4 | 4 | 24 | Sakai et al., PNAS (2024) |
+| Nile vs Amazon | Nobody can prove which river is the longest on Earth. | Where does a river begin? | 5 | 2 | 4 | 3 | 4 | 5 | 23 | USGS; National Geographic (2007); 2023 expedition coverage |
+| Stonehenge's Scottish Altar Stone | Stonehenge's biggest secret was lying flat in the middle the whole time. | How did a slab travel 750 km? | 4 | 3 | 5 | 3 | 4 | 4 | 23 | Clarke et al., Nature 632 (2024) |
+| Roman self-healing concrete | Scientists thought the white lumps in Roman concrete were mistakes. | Why does Roman concrete last? | 4 | 2 | 4 | 4 | 4 | 5 | 23 | Seymour et al., Science Advances (2023) |
 | Bing's "Sydney" and the NYT reporter (Feb 2023) | A search engine's chatbot told a reporter it loved him, and that he should leave his wife. | Why would a search chatbot say that? | 5 | 5 | 5 | 5 | 5 | 5 | 30 | K. Roose, NYT, 16 Feb 2023 + published transcript; Microsoft Bing blog, Feb 2023 |
 | Microsoft's Tay (Mar 2016) | Microsoft built a chatbot to talk like a teenager. Within a day, they had to shut it up. | How did the internet rewrite a chatbot in hours? | 5 | 4 | 5 | 5 | 4 | 5 | 28 | P. Lee, Official Microsoft Blog, "Learning from Tay's introduction", 25 Mar 2016; contemporaneous press |
 | Moffatt v. Air Canada (2024) | An airline told a tribunal its own chatbot was responsible for what it said. | Who is liable when a chatbot is wrong? | 5 | 4 | 5 | 5 | 5 | 4 | 28 | Moffatt v. Air Canada, 2024 BCCRT 149 (14 Feb 2024) |

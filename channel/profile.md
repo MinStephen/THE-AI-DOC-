@@ -3,9 +3,11 @@
 
 - **Channel name**: THE AI DOC (working name, from this repo's brand; change it if your channel is named differently)
 - **Handle / URL**: TODO (add once the channel is created)
-- **Niche (one line)**: documenting the AI revolution: the true stories of the people and machines behind today's AI
-- **Audience**: curious viewers who use chatbots every day but don't know the history; no technical background assumed
-- **Promise (channel tagline)**: Documenting the AI revolution, one true story at a time.
+- **Niche (one line)** (updated 2026-12-13, owner's direction): a history and documentary channel. It investigates history's biggest secrets: ancient wonders, lost worlds, and "how did they do that?". Modern tech stories like Six Fake Cases stay as an occasional strand.
+- **Style**: the Vox paper style plus investigation. The film opens a case file, pins clues on a board, tests theories on screen and reveals the answer. The pictures are drawn cut-outs that always move. See `channel/pitches-ancient-secrets.md`, section "Motion plan".
+- **Audience**: curious viewers who love mysteries and "I never knew that" facts; no background assumed
+- **Promise (channel tagline)**: History's secrets, investigated. One case at a time.
+- **Channel name**: the old working name "THE AI DOC" no longer fits the niche. Choose a new name; TODO for the owner.
 - **Language**: English
 
 ## Format (updated 2026-12-12, from the owner's feedback)

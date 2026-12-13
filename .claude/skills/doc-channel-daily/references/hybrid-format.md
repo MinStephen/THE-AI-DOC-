@@ -14,6 +14,19 @@ The default picture is the **illustrated paper world**:
 - Real court pages, screenshots and archive scans are **evidence taped into the scene**, not the scene itself.
 - Every film burns in karaoke captions (the `captions` prop).
 
+Motion is the rule. Every scene uses at least two of the devices in the motion plan in
+`channel/pitches-ancient-secrets.md`: orbit dive, scan reveal, time-lapse world, cutaway,
+theory board, living diorama, route race, scale check, document unroll, guide character, clue
+cards and loop ending. A frame where nothing moves except a slow push is a retention leak.
+
+The channel's niche (2026-12-13) is history's secrets, investigated: ancient wonders, lost
+worlds, "how did they do that". Tell each story as a case:
+- the hook is the mystery;
+- clues arrive every 15–20 s;
+- theories are tested on screen;
+- the evidence decides;
+- if scholars still disagree, the film says so.
+
 A film built only from dark document plates was rejected as one "only two people will watch".
 Cinematic segments are still available, but give each one a drawn subject.
 
