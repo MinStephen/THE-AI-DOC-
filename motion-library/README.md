@@ -34,14 +34,31 @@ description. If a reference hasn't been studied frame by frame, its status stays
 ## Entries
 
 The live library is the artifact "Motion graphics library" in the MOTION GRAPHICS
-LIBRARY folder on claude.ai. Its source is `site/` (open `site/index.html`).
+LIBRARY folder on claude.ai. Its source is `site/`: `index.html` (cards),
+`motion.js` (every graphic as a canvas function drawn at time t, 1920x1080),
+`clips/` (the matching source clips, played in sync for comparison).
 
-| id | name | source | status |
-|---|---|---|---|
-| MG-001 | Floating screen + facecam | Nick Saraev, AI Video Editing 1 Hour Course (~50%) | layout measured, motion not seen yet |
-| MG-002 | Screen punch-in | Mikey No Code, The ONLY Vibe Coding Tutorial (~25%, ~50%) | framing measured, zoom estimated ~2x, motion not seen yet |
-| MG-003 | Hand-drawn agenda | Nick Saraev, AI Video Editing 1 Hour Course (~50%) | layout, colours and font (Excalifont) matched by overlay, motion not seen yet |
-| MG-004 | Spotlight vignette (look) | Nick Saraev, Surviving the AI Economy (~25%, ~50%) | colours sampled from frames |
+| id | name | type |
+|---|---|---|
+| MG-01 | Word-by-word headline | kinetic type |
+| MG-02 | Numbered section title | chapter card over B-roll |
+| MG-03 | Racing counter + live chart | stat counter |
+| MG-04 | Answer-sheet scan | checklist reveal |
+| MG-05 | Feedback loop ring | process diagram |
+| MG-06 | Balance-beam comparison | number vs number |
+| MG-07 | Racing bar charts | comparison chart |
+| MG-08 | Price collapse + split | counter with split screen |
 
-Each entry in the page has a "Source frame" view and, where the layout allows,
-an "Overlay both" view to check the rebuild against the original.
+All eight come from Nick Saraev, "The World's Shortest Course on Surviving the
+AI Economy" (X post 2130854878608339240, 432K views), studied at 10 to 30 fps
+and checked frame against frame. Font: Unbounded 800 stands in for the
+source's display font; Inter for small labels.
+
+Layouts and a colour look taken from single frames (not motion graphics) are in
+`site/layouts.html`.
+
+## Getting full videos
+
+YouTube blocks downloads from the cloud session. What works:
+- X posts: api.fxtwitter.com gives the MP4 link on video.twimg.com.
+- Google Drive share links.

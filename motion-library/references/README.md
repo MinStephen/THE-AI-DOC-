@@ -2,7 +2,7 @@
 
 | # | Channel | Video | URL | Status |
 |---|---|---|---|---|
-| 1 | Nick Saraev | The World's Shortest Course on Surviving the AI Economy | https://youtu.be/-CpzxgwgSQg | 3 frames seen → MG-004 |
+| 1 | Nick Saraev | The World's Shortest Course on Surviving the AI Economy | https://youtu.be/-CpzxgwgSQg | full video studied (from X) → MG-01 to MG-08, about 10 more graphics left in it |
 | 2 | Nick Saraev | AI Video Editing 1 Hour Course (+ how to make money with it) | https://youtu.be/5C_l4yBFeq8 | 3 frames seen → MG-001, MG-003 |
 | 3 | Mikey No Code | The BEST Affordable AI Website Builder for Beginners (Full Tutorial) | https://youtu.be/ulIcosz4Kpk | 3 frames seen, all talking head, no graphic |
 | 4 | Mikey No Code | How to Build an App Using Base44 in 13 Minutes | https://youtu.be/PwfNQQBnJe0 | 3 frames seen, all talking head, no graphic |
