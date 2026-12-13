@@ -116,6 +116,12 @@ python3 scripts/script_timing.py script.md          # --json for beat times
 
 ### 4. Design the world
 Use the paper-world grammar in `references/visual-grammar-vox.md`:
+- **Draw what the narration names.** When the line names a person, a plane, a cart or a machine,
+  show it as a coloured paper cut-out drawn in code (`fig` pieces, `src/illo.tsx`), on the word.
+  Real documents appear as taped evidence, never as the whole picture. A film made only of document
+  pages loses viewers. People are generic cartoons labelled by role, never likenesses.
+- **Investigation stories get a home base**: a cork `board` with case cards, pins and red yarn.
+  Return to it at the question and at the echo, so the viewer sees the case build.
 - **One world, one camera.** Lay the beats out as regions on a single canvas, so that right =
   next, down = deeper, and a whip = a change of subject. Hidden cuts go under a sliding paper
   sheet.

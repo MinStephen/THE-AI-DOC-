@@ -138,6 +138,43 @@ Every region needs a `linear` key at its end, so the frame never freezes.
 
 Pieces render in array order, so later pieces sit on top. A polaroid is about `1.22·w` tall.
 
+**Drawn cut-outs (`src/illo.tsx`).** These are the default way to show a person, a vehicle or an object
+the narration names. Each one is flat colour shapes under one cut-paper filter: a rough edge, a cream
+border, grain and a drop shadow.
+
+| Kind | Key props |
+|---|---|
+| `fig` | `fig` (below), `x`, `y` (centre), `w`, `at`, `enter` (`pop`/`drop`/`left`/`right`/`bottom`/`none`), `path` (timed keys), `walk`, `sway`, `shake` `[from, to, px]`, `flip`, `edge`, `outAt`, `until`, `z`, `opts` |
+| `board` | A cork board with a wooden frame: `x`, `y`, `w`, `h`. Use it as the home base of an investigation story |
+| `panel` | A coloured paper backdrop for a region: `fill` or `gradient`, `torn` |
+| `chat` | A chat bubble with HTML text: `side` (`user`/`bot`), `text`, `w`, `size`, `hl` and `hlAt` (yellow marker on a substring). Use it for chatbot exchanges, verbatim from the record |
+
+The `fig` names and their `opts`:
+- `person`: generic, role-labelled cartoon people. `role` (`lawyer`/`judge`/`passenger`), `skin`, `hair`
+  (`short`/`side`/`grey`/`bun`/`curly`), `hairColor`, `suit`, `tie`, `pants`, `glasses`, `seated`.
+  - `hold` and `holdL` (`briefcase`/`papers`/`gavel`/`magnifier`/`phone`).
+  - `armL` and `armR` take `[t, degrees]` keys; 0 is hanging down, 90 is pointing sideways.
+  - `talk` takes `[from, to]` pairs and flaps the mouth.
+  - `mood` and `moods` take `[t, mood]` keys (`neutral`/`smile`/`frown`/`shock`).
+  - A person 300 wide stands about 630 tall.
+- Places and vehicles: `plane`, `cabin`, `seat`, `cart`, `skyline`, `courthouse`, `bench`.
+- Evidence:
+  - `card` (`title`, `sub`, `xAt` draws a red X)
+  - `book` (`lines`, `sub`)
+  - `frame` (a polaroid of another fig: `inner: {fig, opts}`, `caption`)
+  - `envelope`, `money` (`text`), `hourglass` (`from`, `to`), `shelf`, `bin`
+- Machines: `laptop` (`msgs` that type themselves), `phone`, `machine` (a generic robot; `look` keys),
+  `tile` (`word`, `bar` 0–1, `hot`). Bars are schematic: never print numbers you didn't source.
+- Graphic: `gavel` (`strikes` seconds), `burst` (`text`), `bubble` (`lines`, `tail`, `font`), `question`.
+
+People stay generic and are labelled by role (`THE LAWYER`, `THE JUDGE`), or by name on a label tape.
+Never draw a likeness of a real person, a real logo or a real livery. A new object is a new `Draw` entry in
+`FIGS` with a `viewBox` size and an SVG `draw({t, o})`: flat fills, three or four colours, no outlines.
+
+**Karaoke captions** (the `Hybrid` composition's `captions` prop) burn in 1–3 words at a time, with the
+spoken word in yellow. Pass the narration's word times from `transcribe.py --json` (each word as
+`{w, s, e}`), at `y` about 1500 for 9:16. Keep the main subject of every frame above y ≈ 1380.
+
 ## 6. Sound
 See `sound-vox.md`. Generate the cue sheet as `sound_cues.json` and render it:
 ```bash

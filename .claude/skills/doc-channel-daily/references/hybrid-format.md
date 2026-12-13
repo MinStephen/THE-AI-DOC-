@@ -6,6 +6,22 @@ Each look covers the other's weakness. Cinematic acts give emotion but little ex
 paper world explains well but has no heartbeat. Cut together, they give the viewer a new picture
 world about every 20 seconds, which holds attention for two minutes.
 
+## The look that competes (user rule)
+The default picture is the **illustrated paper world**:
+- The people, places and objects the narration names are drawn as coloured cut-outs (`fig` pieces).
+- Each region of the world has a coloured paper backdrop.
+- An investigation story has a cork board for home base.
+- Real court pages, screenshots and archive scans are **evidence taped into the scene**, not the scene itself.
+- Every film burns in karaoke captions (the `captions` prop).
+
+A film built only from dark document plates was rejected as one "only two people will watch".
+Cinematic segments are still available, but give each one a drawn subject.
+
+The worked example is `docs/daily/2026-12-12/six-fake-cases/build/props.ts`:
+- 16 scenes on a 3 × 7 grid of regions;
+- one camera that whips between them;
+- a person, plane, cart, gavel or machine on every line.
+
 ## Contents
 1. The beat map and time budget
 2. Writing the crossings

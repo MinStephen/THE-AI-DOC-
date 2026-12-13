@@ -536,9 +536,10 @@ const stampMask = `url("data:image/svg+xml;utf8,${encodeURIComponent(
 
 /** Rubber stamp (text in a box, or an icon) that slams on with overshoot. */
 export const Stamp: React.FC<{
-  x: number; y: number; text?: string; icon?: 'skull' | 'x' | 'question'; size?: number; rot?: number; at?: number; palette: Palette;
-}> = ({x, y, text, icon, size = 120, rot = -12, at = 0, palette}) => {
+  x: number; y: number; text?: string; icon?: 'skull' | 'x' | 'question'; size?: number; rot?: number; at?: number; palette: Palette; until?: number;
+}> = ({x, y, text, icon, size = 120, rot = -12, at = 0, palette, until}) => {
   const {t} = useT();
+  if (until != null && t > until) return null;
   const k = clamp01((t - at) / 0.16);
   const scale = t < at ? 0 : 1.5 - 0.5 * Easing.out(Easing.back(2))(k);
   const mask = {maskImage: stampMask, WebkitMaskImage: stampMask, maskSize: '400px', WebkitMaskSize: '400px'} as React.CSSProperties;

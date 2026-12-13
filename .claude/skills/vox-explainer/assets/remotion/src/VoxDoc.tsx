@@ -7,6 +7,7 @@ import {
 } from './pieces';
 import {Aspect, PALETTES, PaletteName} from './theme';
 import {CamKey, Grain, SheetWipe, Wipe, WindowLight, World} from './world';
+import {Board, ChatBubble, Fig, Panel} from './illo';
 
 type NoPalette<C extends React.FC<any>> = Omit<React.ComponentProps<C>, 'palette' | 'children'>;
 
@@ -29,7 +30,11 @@ export type Piece =
   | ({kind: 'stamp'} & NoPalette<typeof Stamp>)
   | ({kind: 'splatter'} & NoPalette<typeof Splatter>)
   | ({kind: 'route'} & NoPalette<typeof Route>)
-  | ({kind: 'chart'} & NoPalette<typeof PaperChart>);
+  | ({kind: 'chart'} & NoPalette<typeof PaperChart>)
+  | ({kind: 'fig'} & React.ComponentProps<typeof Fig>)
+  | ({kind: 'board'} & React.ComponentProps<typeof Board>)
+  | ({kind: 'panel'} & React.ComponentProps<typeof Panel>)
+  | ({kind: 'chat'} & React.ComponentProps<typeof ChatBubble>);
 
 export type VoxDocProps = {
   palette: PaletteName;
@@ -82,6 +87,10 @@ const PieceView: React.FC<{p: Piece; palette: (typeof PALETTES)[PaletteName]}> =
     case 'splatter': return <Splatter {...p} palette={palette} />;
     case 'route': return <Route {...p} palette={palette} />;
     case 'chart': return <PaperChart {...p} palette={palette} />;
+    case 'fig': return <Fig {...p} />;
+    case 'board': return <Board {...p} />;
+    case 'panel': return <Panel {...p} />;
+    case 'chat': return <ChatBubble {...p} />;
     default: return null;
   }
 };

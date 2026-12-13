@@ -165,8 +165,11 @@ Then add SFX per the style skills (`sound-design.md`, `sound-vox.md`).
 ### 7. Build, render, check
 1. `scripts/new_hybrid_build.sh docs/daily/<date>/<slug>/build` scaffolds a Remotion project.
    It holds both style components and the `Hybrid` composition.
-2. Write the segments (times are film time, taken straight from the word times). Check stills at
-   every join and every caption, then render with `--concurrency=1`.
+2. Write the segments (times are film time, taken straight from the word times). Draw every
+   person, vehicle and object the narration names as a paper cut-out (`fig` pieces). Tape real
+   documents in as evidence. Burn in karaoke captions with the `captions` prop. See "The look that
+   competes" in `references/hybrid-format.md`. Check stills at every join and every caption,
+   then render with `--concurrency=1`.
 3. Master to −14 LUFS and true peak ≤ −1 dBTP, then run `check_render.sh` (it ships with both
    style skills).
 4. Make the **upload copy** with `scripts/make_upload.sh film.mp4` and deliver that file. It is

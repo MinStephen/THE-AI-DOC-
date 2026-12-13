@@ -1,5 +1,11 @@
 # Storyboard: Six Fake Cases (THE AI DOC · hybrid Short)
 
+**Version 2 (2026-12-13):** the user rejected the document-plate look. Every scene was rebuilt as an
+illustrated paper world, with role-labelled cartoon people, the plane, the cart, the gavel and "the machine"
+drawn in code. A cork board is home base, real court pages are taped in as evidence, and karaoke captions
+are burned in. The narration and music are unchanged, apart from the sanction hit moving to 86.28 s.
+See `build/props.ts`.
+
 **Status: built and delivered** (see `dossier.md`, `youtube.md`, `build/`). The approval notes below are kept as written. Visual board: `storyboard.png`. Script: `script.md`
 (passes `script_timing.py --style hybrid`, 108.5 s). The panel table is at the end.
 
