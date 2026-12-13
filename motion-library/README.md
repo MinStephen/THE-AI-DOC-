@@ -47,7 +47,18 @@ LIBRARY folder on claude.ai. Its source is `site/`: `index.html` (cards),
 | MG-05 | Feedback loop ring | process diagram |
 | MG-06 | Balance-beam comparison | number vs number |
 | MG-07 | Racing bar charts | comparison chart |
-| MG-08 | Price collapse + split | counter with split screen |
+| MG-08 | Price collapse + split | stat counter |
+| MG-09 | Pass-mark pictogram chart | data chart |
+| MG-10 | Scrambling scoreboard | stat counter |
+| MG-11 | Quiz card with hunting cursor | UI card |
+| MG-12 | Racing progress bars | progress bars |
+| MG-13 | Title with typed subline | kinetic type |
+| MG-14 | Two-stage filter funnel | data chart |
+| MG-15 | Dotted world map takeover | map |
+| MG-16 | Running clock | stat counter |
+| MG-17 | Timeline ruler with highlighted span | timeline |
+
+MG-01 to MG-08 are in `site/motion.js`, MG-09 on in `site/motion2.js` (it uses the helpers in motion.js).
 
 All eight come from Nick Saraev, "The World's Shortest Course on Surviving the
 AI Economy" (X post 2130854878608339240, 432K views), studied at 10 to 30 fps

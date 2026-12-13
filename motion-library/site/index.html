@@ -9,6 +9,8 @@
 @font-face{font-family:Unbounded;font-weight:800;src:url(fonts/unbounded-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:600;src:url(fonts/jetbrains-mono-latin-600-normal.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--grey:light-dark(#666,#a3a3a3);--rule:light-dark(#111,#f2f2f2);--line:light-dark(#ddd,#2a2a2a);--red:#e4002b;--chip:light-dark(#f4f4f4,#1a1a1a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -23,6 +25,10 @@ p{margin:0 0 12px;max-width:70ch}
 a{color:inherit;text-underline-offset:3px}
 .lead{font-size:18px;margin-top:16px}
 .lead b{color:var(--red)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+.filters button{min-height:40px;padding:0 12px;font-size:14px}
+.filters input{font:15px Inter,Arial,sans-serif;min-height:40px;padding:0 12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);width:min(100%,260px)}
+.count{color:var(--grey);font-size:14px;margin-left:4px}
 .nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-weight:600;font-size:15px}
 .entry{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:clamp(16px,3vw,40px);border-top:4px solid var(--rule);padding-block:24px 44px}
 .id{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1;color:var(--red);white-space:nowrap}
@@ -58,11 +64,12 @@ th{border-bottom:2px solid var(--rule)}
 <h1>Motion graphics library</h1>
 <p class="lead">Motion graphics rebuilt from real high-view videos, to drop into A-roll edits. <b>Each card plays my rebuild next to the original clip, on the same clock</b>, so you can check that every move lands on the same frame.</p>
 <div class="facts">
-<div><b>8</b>motion graphics rebuilt</div>
+<div><b id="nfx">17</b>motion graphics rebuilt</div>
 <div><b>432K</b>views on the source post on X</div>
 <div><b>10–30 fps</b>frame study for timing</div>
 </div>
-<div class="nav" id="nav"></div>
+<div class="filters" id="filters" role="group" aria-label="Filter by kind"></div>
+<div class="filters"><label for="q" class="note">Search</label><input id="q" type="search" placeholder="counter, map, quiz…"><span class="count" id="cnt"></span></div>
 </div></header>
 
 <main class="band" style="padding-top:0"><div class="wrap" id="entries"></div></main>
@@ -70,8 +77,8 @@ th{border-bottom:2px solid var(--rule)}
 <section class="band" id="sources"><div class="wrap">
 <h2>Sources</h2>
 <table class="stack"><thead><tr><th>Video</th><th>Channel</th><th>Status</th></tr></thead><tbody>
-<tr><td><a href="https://x.com/nicksaraev/status/2130854878608339240">The World's Shortest Course on Surviving the AI Economy</a> (<a href="https://youtu.be/-CpzxgwgSQg">YouTube</a>)</td><td>Nick Saraev</td><td>Full video studied (downloaded from X). 8 graphics rebuilt; about 10 more in it still to do.</td></tr>
-<tr><td><a href="https://youtu.be/5C_l4yBFeq8">AI Video Editing 1 Hour Course</a></td><td>Nick Saraev</td><td>Waiting for the full video. Its screen + facecam layout is on the layouts page.</td></tr>
+<tr><td><a href="https://x.com/nicksaraev/status/2130854878608339240">The World's Shortest Course on Surviving the AI Economy</a> (<a href="https://youtu.be/-CpzxgwgSQg">YouTube</a>)</td><td>Nick Saraev</td><td>Full video studied (downloaded from X). 17 graphics rebuilt; about 20 more in it still to do.</td></tr>
+<tr><td><a href="https://x.com/nicksaraev/status/2129345178993647820">AI Video Editing with Claude: Full 1hr Course</a> (<a href="https://youtu.be/5C_l4yBFeq8">YouTube</a>)</td><td>Nick Saraev</td><td>Full 57-minute video downloaded from X (348K views). Graphics from it are next. Its screen + facecam layout is on the layouts page.</td></tr>
 <tr><td><a href="https://youtu.be/ulIcosz4Kpk">The BEST Affordable AI Website Builder for Beginners</a></td><td>Mikey No Code</td><td>Waiting for the full video</td></tr>
 <tr><td><a href="https://youtu.be/PwfNQQBnJe0">How to Build an App Using Base44 in 13 Minutes</a></td><td>Mikey No Code</td><td>Waiting for the full video</td></tr>
 <tr><td><a href="https://youtu.be/KokwuPBmP44">The ONLY Vibe Coding Tutorial Beginners Need in 2026</a></td><td>Mikey No Code</td><td>Waiting for the full video. Its screen punch-in is on the layouts page.</td></tr>
@@ -80,13 +87,14 @@ th{border-bottom:2px solid var(--rule)}
 </div></section>
 
 <script src="motion.js"></script>
+<script src="motion2.js"></script>
 <script>
 {
 const E=[
 {k:'headline',id:'MG-01',name:'Word-by-word headline',kind:'Kinetic type',dur:2.4,
  use:'Your opening line, or any line you want burned in. Each word lands on the beat you say it.',
  specs:[['Font','Unbounded 800 (free stand-in for the source font), 3 lines, left edge x 150'],['Line centres','y 355, 485, 615'],['Word entrance','pops in at 104% and settles to 100% in 0.12 s, ease-out, no fade'],['Word timing','each word on its spoken syllable'],['Underline','blue #3D66F4, 4 px, draws left to right under the key word in 0.25 s'],['Colour','silver #B4B4B4 → #EFEFEF left to right on #040404'],['Exit','hard cut']]},
-{k:'section',id:'MG-02',name:'Numbered section title',kind:'Chapter card over B-roll',dur:2.2,
+{k:'section',id:'MG-02',name:'Numbered section title',kind:'Chapter card',dur:2.2,
  use:'Chapter breaks: "1. …", "2. …". Put it over slow, dark B-roll.',
  specs:[['Hairline','2 px, white 38%, y 610, x 96 → 1824, draws in 0.4 s ease-out, 0.1 s after the cut'],['Title','Unbounded 800, left x 96, centre y 790'],['Title entrance','rises about one line height out of a mask in 0.28 s, ease-out, 1.2 s after the line'],['Background','B&W B-roll with a black gradient over the bottom half'],['Exit','hard cut']]},
 {k:'counter',id:'MG-03',name:'Racing counter + live chart',kind:'Stat counter',dur:5,
@@ -98,17 +106,48 @@ const E=[
 {k:'loop',id:'MG-05',name:'Feedback loop ring',kind:'Process diagram',dur:8.8,
  use:'Explaining any cycle or process: steps of a method, a habit loop, a sales funnel.',
  specs:[['Title','"The feedback loop." with the key words in blue, centre y 315, fades out over 0.3 s'],['Ring','dotted tilted ellipse, rx 760 → 820 → 960, ry 138 → 165'],['Steps','4 labels on the ring; the ring turns 90° in about 0.4 s, eased, to bring each step to the front'],['Front step','blue dot + white label under the ring'],['Clip','circle mask r 245 → 280 above the ring, border white then blue'],['Progress','blue arc traces the loop from the first step to the front one'],['Zoom','ring and circle scale up about 15% for the last steps']]},
-{k:'balance',id:'MG-06',name:'Balance-beam comparison',kind:'Number vs number',dur:6.2,
+{k:'balance',id:'MG-06',name:'Balance-beam comparison',kind:'Comparison chart',dur:6.2,
  use:'Two numbers that are far apart: before vs after, you vs competitors, humans vs AI.',
  specs:[['Header','"Today", centre top, y 150'],['Beam','2 px white 55%, tilted about 5°, grows out from the centre in 0.35 s, small triangle pivot'],['Left number','Unbounded 800 with metal fill, counts 0 → 8.3B in 0.9 s ease-out'],['Right number','blue-tinted metal, counts 0 → 300K about 3 s later'],['Labels','small, above each number; right one in blue']]},
 {k:'bars',id:'MG-07',name:'Racing bar charts',kind:'Comparison chart',dur:5.2,
  use:'Showing that one path stalls and another compounds: salary vs investing, linear vs exponential.',
  specs:[['Top series','21 white bars, 9 px wide, 22.5 px apart, added one by one over 1.5 s; value counts beside it, then turns grey'],['Playhead','grey vertical line riding the newest bar, carries on past the end, fades'],['Bottom series','22 blue bars growing exponentially in height, added over 2.7 s'],['Values','right-aligned at x 1775, blue for the winning series'],['Panel','faint shaded box under the top chart once it stops']]},
-{k:'price',id:'MG-08',name:'Price collapse + split',kind:'Counter with split screen',dur:5.4,
+{k:'price',id:'MG-08',name:'Price collapse + split',kind:'Stat counter',dur:5.4,
  use:'Showing value going to zero on one side and up on the other: commodity vs one-of-a-kind.',
- specs:[['Number','Unbounded 800, centre (960, 410)'],['Drop','$100 holds 1 s, then falls to $1.00 in 1.7 s, two decimals under $10'],['Mini chart','white S-curve under the number draws in step with the drop'],['Split','new panel wipes in from the right in 0.35 s, eased; left side slides to x 480'],['Rise','right number counts $100 → $9,973 on a log scale with a blue rising curve']]}
+ specs:[['Number','Unbounded 800, centre (960, 410)'],['Drop','$100 holds 1 s, then falls to $1.00 in 1.7 s, two decimals under $10'],['Mini chart','white S-curve under the number draws in step with the drop'],['Split','new panel wipes in from the right in 0.35 s, eased; left side slides to x 480'],['Rise','right number counts $100 → $9,973 on a log scale with a blue rising curve']]},
+{k:'passmark',id:'MG-09',name:'Pass-mark pictogram chart',kind:'Data chart',dur:3.6,
+ use:'Two groups compared against a threshold: "AI vs humans", "us vs them", "before vs after". The pass rate counts itself from the icons.',
+ specs:[['Grid','pictograms 21 × 28 px on a 44.25 × 37 px grid; axis y 610, x 177 → 1743'],['Humans','grey #7D7D7D, 13 columns 1-1-2-4-6-8-8-8-6-4-2-1-1 hanging below the axis, rows appear every 0.035 s'],['AI','blue #3E6CFF, 10 columns 1-2-4-6-8-8-6-4-2-1 stacked up, rows every 0.033 s'],['Pass mark','white dashed line at x 1092 drops in 0.15 s at 0.7 s; icons left of it dim to #203277'],['Slide','AI group slides 9 columns right in 0.53 s, ease-out'],['Rates','JetBrains Mono 35 px: blue "93% pass", grey "0% pass", fade in over 0.35 s'],['Headline','"statistical" pops at 2.23 s, blue "superiority." at 2.7 s; whole frame pushes in to 106% over 0.3 s']]},
+{k:'scoreboard',id:'MG-10',name:'Scrambling scoreboard',kind:'Stat counter',dur:2.03,
+ use:'"There is no score", "nobody is keeping track", any line about missing feedback or randomness.',
+ specs:[['Boxes','two 444 × 333 px boxes at x 432 and 1042, y 250, 2 px #373737 outline; grey colon dots at x 960'],['Blank state','two white dashes 100 × 26 px per box'],['Scramble','JetBrains Mono 600, 256 px, grey #A3A3A3; new random pair every 0.067 s from 0.63 s to 1.63 s, then back to dashes'],['Caption','Unbounded, baseline y 789, x 342; words pop in on the beat, "score" in blue']]},
+{k:'quiz',id:'MG-11',name:'Quiz card with hunting cursor',kind:'UI card',dur:2.8,
+ use:'Showing a decision with no right answer: "which business?", "who to hire?". Swap the question and options.',
+ specs:[['Card','796 × 745 px at (1010, 168), #080808 at 88%, 2 px #262626 outline, over B-roll'],['Header','Inter 27 px #8C8C8C: "Your answer" left, "Answer key" right'],['Question','Unbounded silver, 2 lines, first line 603 px wide, baseline y 317'],['Options','4 rows 112.5 px apart from y 450, Inter 34 px; letter rings r 26; dashed ring on the right'],['Build','rows fade in 0.07 s apart'],['Cursor','the white ring hops between options every 0.07–0.33 s'],['Answer key','blue "?" pops at 130% → 100% in 0.12 s'],['Second question','swaps at 1.73 s, same build']]},
+{k:'race',id:'MG-12',name:'Racing progress bars',kind:'Progress bars',dur:7.86,
+ use:'Fast feedback vs slow feedback: millions of tries against one slow real-world result.',
+ specs:[['Labels','Unbounded silver, "Answer key" 415 px wide baseline y 298; "Real world" 365 px baseline y 678; left x 140'],['Bars','13 px blue #3D67FF over a 2 px white 14% track, x 140 → 1783, centres y 399 and 774.5'],['Fast bar','fills once in 0.14 s, then refills ~7.5 times a second'],['Counter','JetBrains Mono 44 px blue, right-aligned at x 1779: "0.001 s", then tries climbing to 201,024,537'],['Slow bar','crawls over 3 s under a row of day names (Mon…Sun ×2, mono 21 px)'],['Slow label','"waiting" → "6 h" → "12 h" → "18 h" → "1 week" → "2 weeks" → "3 weeks"'],['Camera','slow push-in to 101.2% over 6 s']]},
+{k:'typeline',id:'MG-13',name:'Title with typed subline',kind:'Kinetic type',dur:3.57,
+ use:'A short title, then the explanation typed out under it, like a terminal. Good for definitions.',
+ specs:[['Title','Unbounded white, 1041 px wide, centred x 966, baseline y 410'],['Subline','Inter 600 41 px, centred on x 961, baseline y 540, types at 27 characters a second from 1.23 s'],['Cursor','white block 21 × 41 px, always on'],['Background','B-roll shown as a halftone: dots on a 24 px grid, sized by brightness']]},
+{k:'funnel',id:'MG-14',name:'Two-stage filter funnel',kind:'Data chart',dur:6.35,
+ use:'Narrowing down: 10,000 applicants → 312 → 12. Any "most fail the first test, few pass the second".',
+ specs:[['Cloud','1,400 dots (3 px, white 80%) in a box x 540–1383, y 60–320; a handful of 9 px blue dots'],['Grids','two perspective planes, top edge x 553–1366, bottom x 451–1468, 71 px deep, at y 433 and 687'],['Fall','dots drop with gravity from 1.2 s; white ones stick on the first grid, blue ones pass to the second'],['Winners','12 white squares 11 px drop into a row at y 900, x 641 → 1267'],['Numbers','Unbounded silver on the right at x 1510: 10,000 (0.2 s), 312 (1.93 s), 12 (5.33 s)'],['Labels','Inter 38 px "Trust", "Taste" at x 240']]},
+{k:'dotmap',id:'MG-15',name:'Dotted world map takeover',kind:'Map',dur:1.53,
+ use:'Scale on a world level: "people everywhere", "AI agents will outnumber you". Markers can be cities or customers.',
+ specs:[['Map','land mask sampled from the source: 13.05 × 13 px dot grid, 5.4 px grey squares #5A5A5A, fades in over 0.35 s'],['Markers','9 white rings r 12 with an 8 px centre, pop in 0.03 s apart'],['Takeover','dots turn blue one by one, slowly at first, nearly all by 1.45 s'],['Caption','Unbounded, x 374, baseline y 937, words on the beat, "outnumber" blue']]},
+{k:'clock',id:'MG-16',name:'Running clock',kind:'Stat counter',dur:2.76,
+ use:'Precision and time: "machines keep better time", countdowns, deadlines.',
+ specs:[['Clock','JetBrains Mono 252 px white with a soft glow, baseline y 793, from x 222; dim blurred "88" ghosts behind'],['Hundredths','JetBrains Mono 155 px blue #4169E1 at x 1432, ticks in real time'],['Headline','Unbounded silver, 958 px wide, x 112, baselines y 194 and 320; each line wipes in left to right in 0.3–0.35 s; "time." blue']]},
+{k:'timeline',id:'MG-17',name:'Timeline ruler with highlighted span',kind:'Timeline',dur:4.6,
+ use:'Years, eras, a window of opportunity: "the next 12 years", "2027 to 2039".',
+ specs:[['Ruler','2 px #7B7B7B line at y 620; years in JetBrains Mono 29 px every 111.4 px, baseline y 668; minor ticks every 27.85 px'],['Glide','the ruler slides 300 px left with ease-in-out from 0.45 s to 3.95 s'],['Headline','Unbounded 1242 px wide, x 340, baseline y 378, linear wipe in 0.37 s, "valuable" blue'],['Highlight','years in the span turn white and bold at 3.53 s; blue 4 px bar with glow grows from x 290 to 1599 in 1.14 s, ease-in-out']]}
 ];
-const nav=document.getElementById('nav');nav.innerHTML=E.map(e=>`<a href="#${e.k}">${e.id} ${e.name}</a>`).join('')+'<a href="#sources">Sources</a>';
+const kinds=['All',...[...new Set(E.map(e=>e.kind))].sort()],fl=document.getElementById('filters'),qi=document.getElementById('q'),cnt=document.getElementById('cnt');let kind='All';
+document.getElementById('nfx').textContent=E.length;
+fl.innerHTML=kinds.map(k=>`<button data-k="${k}" aria-pressed="${k==='All'}">${k} <span class="count">${k==='All'?E.length:E.filter(e=>e.kind===k).length}</span></button>`).join('');
+const applyF=()=>{const q=qi.value.trim().toLowerCase();let n=0;E.forEach(e=>{const el=document.getElementById(e.k),ok=(kind==='All'||e.kind===kind)&&(!q||(e.name+' '+e.kind+' '+e.use).toLowerCase().includes(q));el.hidden=!ok;if(ok)n++});cnt.textContent=n+' shown'};
+fl.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;kind=b.dataset.k;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));applyF()});qi.addEventListener('input',applyF);
 document.getElementById('entries').innerHTML=E.map((e,i)=>`<article class="entry" id="${e.k}">
 <div><div class="id">${e.id}</div><div class="kind">${e.kind}</div></div>
 <div><h3>${e.name}</h3>
@@ -122,7 +161,7 @@ document.getElementById('entries').innerHTML=E.map((e,i)=>`<article class="entry
 </div></article>`).join('');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const S=E.map((e,i)=>({e,cv:document.getElementById('cv'+i),ctx:document.getElementById('cv'+i).getContext('2d'),v:document.getElementById('vd'+i),out:document.getElementById('tm'+i),play:!reduce,vis:false,clock:0,last:0}));
-S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers at the top of motion.js\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
+S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (and motion2.js for MG-09 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
 const draw=(s,t)=>{s.ctx.setTransform(s.cv.width/MG.W,0,0,s.cv.height/MG.H,0,0);s.ctx.globalAlpha=1;s.ctx.shadowBlur=0;MG.G[s.e.k](s.ctx,t);s.out.textContent=t.toFixed(2)+' s'};
 const vidOk=s=>s.v.readyState>=2&&!s.v.error;
 const loop=now=>{for(const s of S){if(!s.vis)continue;let t;
@@ -130,7 +169,7 @@ const loop=now=>{for(const s of S){if(!s.vis)continue;let t;
  s.last=now;draw(s,Math.min(t,s.e.dur))}requestAnimationFrame(loop)};
 const io=new IntersectionObserver(es=>{for(const en of es){const s=S.find(x=>x.cv===en.target);s.vis=en.isIntersecting;s.last=0;if(s.vis&&s.play)s.v.play().catch(()=>{});else s.v.pause()}},{threshold:.15});
 S.forEach(s=>{io.observe(s.cv);s.v.addEventListener('loadeddata',()=>draw(s,s.v.currentTime))});
-document.fonts.ready.then(()=>{S.forEach(s=>draw(s,reduce?s.e.dur-.05:0));requestAnimationFrame(loop)});
+applyF();document.fonts.ready.then(()=>{S.forEach(s=>draw(s,reduce?s.e.dur-.05:0));requestAnimationFrame(loop)});
 document.getElementById('entries').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const s=S[b.dataset.i],a=b.dataset.a;
  if(a==='play'){s.play=!s.play;b.textContent=s.play?'Pause':'Play';s.play?s.v.play().catch(()=>{}):s.v.pause()}
  if(a==='slow'){const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);s.v.playbackRate=on?.25:1}

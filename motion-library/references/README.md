@@ -2,8 +2,8 @@
 
 | # | Channel | Video | URL | Status |
 |---|---|---|---|---|
-| 1 | Nick Saraev | The World's Shortest Course on Surviving the AI Economy | https://youtu.be/-CpzxgwgSQg | full video studied (from X) → MG-01 to MG-08, about 10 more graphics left in it |
-| 2 | Nick Saraev | AI Video Editing 1 Hour Course (+ how to make money with it) | https://youtu.be/5C_l4yBFeq8 | 3 frames seen → MG-001, MG-003 |
+| 1 | Nick Saraev | The World's Shortest Course on Surviving the AI Economy | https://youtu.be/-CpzxgwgSQg | full video studied (from X) → MG-01 to MG-17, about 20 more graphics left in it |
+| 2 | Nick Saraev | AI Video Editing 1 Hour Course (+ how to make money with it) | https://youtu.be/5C_l4yBFeq8 · on X: https://x.com/nicksaraev/status/2129345178993647820 (57 min, 348K views) | full video downloaded from X; graphics not rebuilt yet. 3 frames → MG-001, MG-003 |
 | 3 | Mikey No Code | The BEST Affordable AI Website Builder for Beginners (Full Tutorial) | https://youtu.be/ulIcosz4Kpk | 3 frames seen, all talking head, no graphic |
 | 4 | Mikey No Code | How to Build an App Using Base44 in 13 Minutes | https://youtu.be/PwfNQQBnJe0 | 3 frames seen, all talking head, no graphic |
 | 5 | Mikey No Code | The ONLY Vibe Coding Tutorial Beginners Need in 2026 | https://youtu.be/KokwuPBmP44 | 3 frames seen → MG-002 |
@@ -20,3 +20,12 @@ free plan with 0 credits) and YouTube's player API (answered LOGIN_REQUIRED).
 
 Routes that work from the session: Google Drive share links (drive.google.com
 is allowed) and X/Twitter videos (api.fxtwitter.com, video.twimg.com allowed).
+
+## Finding more sources on X
+
+X profiles can't be browsed from the session without a login, and the fxtwitter
+profile endpoints return 404. What works: a web search limited to x.com for the
+creator or topic (for example `nicksaraev status video`), then
+`https://api.fxtwitter.com/<user>/status/<id>` for each post to see whether it
+has a video, its length and its views, and to get the MP4 links on
+video.twimg.com.
