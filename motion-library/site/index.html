@@ -9,6 +9,7 @@
 @font-face{font-family:Unbounded;font-weight:800;src:url(fonts/unbounded-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"JetBrains Mono";font-weight:400;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"JetBrains Mono";font-weight:600;src:url(fonts/jetbrains-mono-latin-600-normal.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--grey:light-dark(#666,#a3a3a3);--rule:light-dark(#111,#f2f2f2);--line:light-dark(#ddd,#2a2a2a);--red:#e4002b;--chip:light-dark(#f4f4f4,#1a1a1a)}
@@ -82,14 +83,18 @@ th{border-bottom:2px solid var(--rule)}
 <tr><td><a href="https://youtu.be/ulIcosz4Kpk">The BEST Affordable AI Website Builder for Beginners</a></td><td>Mikey No Code</td><td>Waiting for the full video</td></tr>
 <tr><td><a href="https://youtu.be/PwfNQQBnJe0">How to Build an App Using Base44 in 13 Minutes</a></td><td>Mikey No Code</td><td>Waiting for the full video</td></tr>
 <tr><td><a href="https://youtu.be/KokwuPBmP44">The ONLY Vibe Coding Tutorial Beginners Need in 2026</a></td><td>Mikey No Code</td><td>Waiting for the full video. Its screen punch-in is on the layouts page.</td></tr>
+<tr><td><a href="https://x.com/EHuanglu/status/2132165087683371222">30-second ad made by AI as code</a></td><td>EHuanglu</td><td>Studied at 60 fps. 8 moves rebuilt (MG-18 to MG-25) with its brand, icons and product shots left out. AI-made and 36K views, so lower proof than the others.</td></tr>
 </tbody></table>
 <p class="note" style="margin-top:14px">Layouts and a colour look taken from single frames are kept apart, because they don't move: <a href="layouts.html">Layouts and looks</a>.</p>
 </div></section>
 
 <script src="motion.js"></script>
 <script src="motion2.js"></script>
+<script src="motion3.js"></script>
 <script>
 {
+const SRC={nick:`Nick Saraev, <a href="https://x.com/nicksaraev/status/2130854878608339240">The World's Shortest Course on Surviving the AI Economy</a>.`,
+eh:`EHuanglu on X, <a href="https://x.com/EHuanglu/status/2132165087683371222">a 30-second AI-made ad written as code</a> (36K views). Motion only: its brand, icons and product shots are left out.`};
 const E=[
 {k:'headline',id:'MG-01',name:'Word-by-word headline',kind:'Kinetic type',dur:2.4,
  use:'Your opening line, or any line you want burned in. Each word lands on the beat you say it.',
@@ -141,7 +146,31 @@ const E=[
  specs:[['Clock','JetBrains Mono 252 px white with a soft glow, baseline y 793, from x 222; dim blurred "88" ghosts behind'],['Hundredths','JetBrains Mono 155 px blue #4169E1 at x 1432, ticks in real time'],['Headline','Unbounded silver, 958 px wide, x 112, baselines y 194 and 320; each line wipes in left to right in 0.3–0.35 s; "time." blue']]},
 {k:'timeline',id:'MG-17',name:'Timeline ruler with highlighted span',kind:'Timeline',dur:4.6,
  use:'Years, eras, a window of opportunity: "the next 12 years", "2027 to 2039".',
- specs:[['Ruler','2 px #7B7B7B line at y 620; years in JetBrains Mono 29 px every 111.4 px, baseline y 668; minor ticks every 27.85 px'],['Glide','the ruler slides 300 px left with ease-in-out from 0.45 s to 3.95 s'],['Headline','Unbounded 1242 px wide, x 340, baseline y 378, linear wipe in 0.37 s, "valuable" blue'],['Highlight','years in the span turn white and bold at 3.53 s; blue 4 px bar with glow grows from x 290 to 1599 in 1.14 s, ease-in-out']]}
+ specs:[['Ruler','2 px #7B7B7B line at y 620; years in JetBrains Mono 29 px every 111.4 px, baseline y 668; minor ticks every 27.85 px'],['Glide','the ruler slides 300 px left with ease-in-out from 0.45 s to 3.95 s'],['Headline','Unbounded 1242 px wide, x 340, baseline y 378, linear wipe in 0.37 s, "valuable" blue'],['Highlight','years in the span turn white and bold at 3.53 s; blue 4 px bar with glow grows from x 290 to 1599 in 1.14 s, ease-in-out']]},
+{k:'dothop',id:'MG-18',src:'eh',name:'Full stop that hops away',kind:'Kinetic type',dur:1.0,
+ use:'Short punchy line at the end of a thought. The red full stop jumps off and leads the eye into your next shot.',
+ specs:[['Text','Inter 700, cap height 171 px (235 px), x 445 to 1420, baseline y 625, white on black'],['Letter entrance','each letter rises 38 px and sharpens from a 9 px blur in 0.2 s, ease-out, staggered over 0.1 s'],['Full stop','red #FF365A, 36 px, pops on at 0.33 s right after the last letter'],['Hop','from 0.47 s it arcs up and left to x 1159, y 268, then drops to the centre, growing to 68 px, with a faint trail'],['Exit','text fades out from 0.75 s to 0.92 s']]},
+{k:'tapplay',id:'MG-19',src:'eh',name:'Tap to play, flood to white',kind:'Transition',dur:1.75,
+ use:'Into a demo or a clip: "hit play", "watch this". Swap the tiles for your own app or product icons.',
+ specs:[['Tile row','7 tiles of 212 px, radius 48, centres x 272 to 1648 every 228 px, y 588, on a #1C1C1E bar 1680 × 270, radius 62'],['Entrance','row scales from 50% to 104.5% in 0.15 s, settles to 100% by 0.4 s; tile 2 bounces up 50 px at 0.5 s'],['Dot','red 44 px dot floats over the row, then drops onto tile 4 at 0.97 s and squashes'],['Play button','tile 4 morphs into a 248 px red circle with a white play triangle in 0.16 s; three 4 px red ripples grow from 130 to 650 px, 0.12 s apart'],['Flood','circle grows to fill the screen by 1.61 s, then a white circle opens from the centre in 0.12 s']]},
+{k:'ringword',id:'MG-20',src:'eh',name:'Progress rings that become a letter',kind:'Kinetic type',dur:1.95,
+ use:'Goals, habits, streaks: "Move.", "Grow.", "Done." The rings fill, then drop in as the o of the word.',
+ specs:[['Rings','3 rings, 62 px thick, radii 290, 220 and 150 px, centred on the frame; colours red #FF365A, amber #FFB21F, blue #3D66F4 on 22% tracks'],['Fill','round caps from 12 o\'clock: outer full by 0.6 s, middle to 85%, inner to 76%'],['Bars','red 17 px bars every 32 px either side, up to 380 px tall, open outwards from 0.08 s and fold flat from 0.62 s to 0.8 s'],['Into the word','rings ease to 79%, then fly to x 864, y 576 at 36% (1.05 s to 1.3 s)'],['Word','Inter 700, cap height 302 px, "M" at x 396 and "ve" at x 982, baseline y 688; scales in from 110%; red 66 px full stop slides in from the right']]},
+{k:'zoomword',id:'MG-21',src:'eh',name:'Fly into a letter, zoom-level pill',kind:'Transition',dur:2.18,
+ use:'Getting closer to something: a detail, a close-up, "let\'s zoom in". Put your own photo or B-roll in the letter.',
+ specs:[['Text','Inter 700, cap height 197 px, x 436 to 1425, baseline y 639; the second o is a 143 px photo circle'],['Push','camera zooms 16 times into the o from 0.38 s to 0.64 s on a log curve, with two faint motion-blur copies'],['Viewfinder','white 4 px corner marks 80 px long at x 124 / 1796, y 108 / 968; yellow #FFD60A 3 px focus square on the subject'],['Pill','460 × 95 px at x 730, y 885, 62% dark; labels Inter 600 34 px at x 792, 903, 1015, 1126; dark 92 px circle and yellow text mark the level'],['Steps','1×, 2× at 1.15 s, 4× at 1.5 s, 8× at 1.85 s; each step eases the photo in over 0.2 s'],['Photo','placeholder drawing: replace it with your footage']]},
+{k:'scribble',id:'MG-22',src:'eh',name:'Scribble annotations on a photo',kind:'Annotation',dur:1.0,
+ use:'Making a point about a person or a picture: circle it, underline it, star it. Works on any still or paused frame.',
+ specs:[['Frame','dark device frame 1440 × 1036, radius 64; photo inset at x 280, y 100, 1360 × 880, radius 28'],['Word','Inter 700 165 px, 335 px wide, x 405, baseline y 581, turned -6°; goes from grey to black in 0.2 s, red dot at 0.2 s'],['Underlines','two white 7 to 8 px hand strokes, drawn 0.14 s to 0.3 s'],['Star glasses','two 62 px white stars over the eyes and a bridge line, drawn 0 s to 0.26 s'],['Rays and loop','8 yellow #FFD60A rays round the head from 0.38 s, 0.03 s apart; a white loop round the shoulders, 0.38 s to 0.64 s; three small stars pop on at 0.58 to 0.66 s'],['Exit','pushes in 5% over the last 0.15 s']]},
+{k:'vortex',id:'MG-23',src:'eh',name:'Card vortex',kind:'Transition',dur:1.5,
+ use:'"All of it", "every clip", "your whole library": many images swirl together and vanish into one point. Put your own thumbnails on the cards.',
+ specs:[['Cards','150 cards 110 × 150 px in greys, red and violet, on a dark navy radial background'],['Motion','cards stream in from the left over 0.45 s, then spin round a tilted spiral (squashed to 48% high), speeding up'],['Collapse','spiral shrinks from 1100 px to a point between 0.8 s and 1.45 s, ease-in-out, then fades'],['Note','a style rebuild: it copies the feel, not each card\'s path']]},
+{k:'transport',id:'MG-24',src:'eh',name:'Pause, question, rewind',kind:'Kinetic type',dur:1.62,
+ use:'A rhetorical beat before a replay or a recap: "Again?", "Wait.", "Rewind." The question\'s dot hops into the rewind icon.',
+ specs:[['Pause','two white bars 50 × 230 px, radius 12, gap 47 px; shrinks from 125% to 86%, fades from 0.38 s'],['Question','Inter 700, cap height 164 px, 678 px wide from x 621, baseline y 604; pops from 45% to 106% and settles to 100% by 0.72 s'],['Dot','the dot of the ? turns red at 0.66 s, hops up and over to the centre growing to 100 px, 0.85 s to 1.12 s; text fades 1.0 s to 1.05 s'],['Rewind','two white triangles 412 × 235 px, rounded corners, scale from 62% to 100% in 0.17 s'],['Rings','teal, violet and red 8 px rings grow from 420 to 1060 px radius and fade, 0.08 s apart']]},
+{k:'dotburst',id:'MG-25',src:'eh',name:'Colour arcs into a full stop',kind:'Kinetic type',dur:2.45,
+ use:'Closing line or call to action. A burst of colour shrinks into one red dot, which becomes the full stop, then hops off.',
+ specs:[['Arcs','9 arcs 64 px thick, radii 110 to 782 px, coral, violet, blue, green, yellow, orange; spin in and shrink to nothing by 0.33 s'],['Orbit','six 60 px coloured dots spiral in from 380 px radius, 0.42 s to 0.85 s, with short trails'],['Dot','red 103 px dot squashes, hops 154 px up and back with stretch and squash, 0.9 s to 1.38 s'],['Line','Inter 700, cap height 190 px, 1034 px wide from x 414, baseline y 612; letters rise in over 0.08 s from 1.38 s; the dot slides to x 1486 and shrinks to 37 px as the full stop'],['Exit','the dot hops up and left from 2.12 s while the line fades, 2.25 s to 2.38 s']]}
 ];
 const kinds=['All',...[...new Set(E.map(e=>e.kind))].sort()],fl=document.getElementById('filters'),qi=document.getElementById('q'),cnt=document.getElementById('cnt');let kind='All';
 document.getElementById('nfx').textContent=E.length;
@@ -155,13 +184,13 @@ document.getElementById('entries').innerHTML=E.map((e,i)=>`<article class="entry
 <figure><figcaption>Original</figcaption><video id="vd${i}" src="clips/${e.k}.mp4" muted loop playsinline preload="metadata"></video></figure></div>
 <div class="ctl"><button id="pl${i}" data-a="play" data-i="${i}">Pause</button><button id="sl${i}" data-a="slow" data-i="${i}" aria-pressed="false">Slow motion</button><button id="rs${i}" data-a="restart" data-i="${i}">Restart</button><output id="tm${i}">0.00 s</output></div>
 <div class="cols"><div><div class="k">Specs at 1920 × 1080</div><dl>${e.specs.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('')}<dt>Length</dt><dd>${e.dur} s</dd></dl></div>
-<div><div class="k">When to use it</div><p>${e.use}</p><div class="k">Source</div><p>Nick Saraev, <a href="https://x.com/nicksaraev/status/2130854878608339240">The World's Shortest Course on Surviving the AI Economy</a>.</p>
+<div><div class="k">When to use it</div><p>${e.use}</p><div class="k">Source</div><p>${SRC[e.src||'nick']}</p>
 <button id="cp${i}" data-a="copy" data-i="${i}">Copy code</button> <span class="note" id="nt${i}"></span></div></div>
 <pre><code id="cd${i}"></code></pre>
 </div></article>`).join('');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const S=E.map((e,i)=>({e,cv:document.getElementById('cv'+i),ctx:document.getElementById('cv'+i).getContext('2d'),v:document.getElementById('vd'+i),out:document.getElementById('tm'+i),play:!reduce,vis:false,clock:0,last:0}));
-S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (and motion2.js for MG-09 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
+S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (plus motion2.js for MG-09 to MG-17, motion3.js for MG-18 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
 const draw=(s,t)=>{s.ctx.setTransform(s.cv.width/MG.W,0,0,s.cv.height/MG.H,0,0);s.ctx.globalAlpha=1;s.ctx.shadowBlur=0;MG.G[s.e.k](s.ctx,t);s.out.textContent=t.toFixed(2)+' s'};
 const vidOk=s=>s.v.readyState>=2&&!s.v.error;
 const loop=now=>{for(const s of S){if(!s.vis)continue;let t;

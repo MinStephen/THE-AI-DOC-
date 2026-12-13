@@ -57,8 +57,16 @@ LIBRARY folder on claude.ai. Its source is `site/`: `index.html` (cards),
 | MG-15 | Dotted world map takeover | map |
 | MG-16 | Running clock | stat counter |
 | MG-17 | Timeline ruler with highlighted span | timeline |
+| MG-18 | Full stop that hops away | kinetic type |
+| MG-19 | Tap to play, flood to white | transition |
+| MG-20 | Progress rings that become a letter | kinetic type |
+| MG-21 | Fly into a letter, zoom-level pill | transition |
+| MG-22 | Scribble annotations on a photo | annotation |
+| MG-23 | Card vortex | transition |
+| MG-24 | Pause, question, rewind | kinetic type |
+| MG-25 | Colour arcs into a full stop | kinetic type |
 
-MG-01 to MG-08 are in `site/motion.js`, MG-09 on in `site/motion2.js` (it uses the helpers in motion.js).
+MG-01 to MG-08 are in `site/motion.js`, MG-09 to MG-17 in `site/motion2.js`, MG-18 to MG-25 in `site/motion3.js` (each uses the helpers in the files before it). MG-18 to MG-25 come from an AI-made ad by EHuanglu on X; only the motion was copied, with its brand, icons and product shots replaced by neutral shapes and a placeholder photo.
 
 All eight come from Nick Saraev, "The World's Shortest Course on Surviving the
 AI Economy" (X post 2130854878608339240, 432K views), studied at 10 to 30 fps

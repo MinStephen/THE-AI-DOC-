@@ -21,6 +21,12 @@ free plan with 0 credits) and YouTube's player API (answered LOGIN_REQUIRED).
 Routes that work from the session: Google Drive share links (drive.google.com
 is allowed) and X/Twitter videos (api.fxtwitter.com, video.twimg.com allowed).
 
+## Other sources
+
+| Video | Who | Views | Status |
+|---|---|---|---|
+| [30-second ad made by AI as code](https://x.com/EHuanglu/status/2132165087683371222) | EHuanglu (X) | 36K | Studied at 60 fps; MG-18 to MG-25 rebuilt. It is AI-made and styled after a big tech brand, so only the motion is copied: no brand name, logo, icons or product shots. |
+
 ## Finding more sources on X
 
 X profiles can't be browsed from the session without a login, and the fxtwitter
