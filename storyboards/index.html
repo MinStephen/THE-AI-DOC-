@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten B2B film storyboards</title>
+<meta name="claude:search" content="Storyboards for ten 60-second homepage films and 15-second LinkedIn cuts, one for each of ten venture-funded B2B software companies whose homepages carry no video. Each board has eight drawn frames with timecodes, voiceover, on-screen text and production notes. Looks like a film studio's storyboard sheets, one brand colour per board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#16181b,#ecebe7);--mute:light-dark(#5d636b,#a3a8ae);--line:light-dark(#e3e1dc,#2a2d31);--card:light-dark(#f6f5f2,#1a1d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:19px;line-height:1.2}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.lede{font-size:18px;color:var(--mute);max-width:60ch;margin-top:16px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
+.facts b{display:block;font-size:30px;font-stretch:112%;line-height:1}
+.facts span{font-size:14px;color:var(--mute)}
+.sheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;background:#1b1d20;padding:12px;border-radius:6px}
+.sheet a{text-decoration:none;color:#d9d6cf;font-size:13px}
+.sheet svg{display:block;width:100%;border-radius:2px}
+.sheet a span{display:block;padding:4px 2px 0}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+.scroll{overflow-x:auto;display:flex;gap:6px;padding:10px max(5vw,16px);scrollbar-width:none}
+.scroll a{flex:none;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px;border:1px solid var(--line);min-height:40px;display:flex;align-items:center;gap:8px}
+.scroll a:hover,.scroll a:focus-visible{border-color:var(--ink)}
+.scroll i{width:10px;height:10px;border-radius:50%;background:var(--a)}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:4px solid var(--ink);padding-top:20px}
+.how p{color:var(--mute);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff;white-space:nowrap}
+.t-ai{background:#3b3f46}.t-mg{background:#6b54c9}.t-ui{background:#0b7a64}
+.co{border-top:1px solid var(--line)}
+.co .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,4vw,56px);margin-bottom:28px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:10px 0 18px}
+.meta a{color:var(--a);font-weight:700;text-decoration:none}
+.concept{font-size:clamp(22px,2.6vw,28px);font-weight:800;font-stretch:108%;line-height:1.15;color:var(--a);margin-bottom:10px}
+.side{background:var(--card);border-radius:8px;padding:18px 20px;align-self:start}
+.side h3{font-size:15px;margin:0 0 4px}
+.side p{font-size:15px;color:var(--mute);margin-bottom:14px}
+.side p:last-child{margin:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px 18px;counter-reset:s}
+.shot svg{display:block;width:100%;aspect-ratio:16/9;border-radius:3px;outline:1px solid #0000001f;--a:inherit}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0 4px;font-size:13px;color:var(--mute)}
+.cap b{color:var(--ink);font-variant-numeric:tabular-nums}
+.vo{font-size:15px;line-height:1.45;margin-bottom:6px}
+.vo:before{content:"VO  ";font-weight:800;color:var(--a);font-size:12px}
+.ost{font-size:14px;font-weight:700;margin-bottom:4px}
+.ost:before{content:"On screen  ";font-weight:800;color:var(--a);font-size:12px}
+.note{font-size:14px;color:var(--mute);margin:0}
+.lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:34px}
+.cut{display:grid;gap:8px}
+.beat{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:start}
+.beat b{font-variant-numeric:tabular-nums;font-size:14px}
+.bar{height:6px;border-radius:3px;background:var(--a);margin-top:6px}
+.beat p{font-size:15px;margin:0}
+ul.src{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}
+ul.src li{margin:3px 0}
+.lower h3{margin-bottom:12px}
+.foot{border-top:4px solid var(--ink)}
+.foot .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.foot p{color:var(--mute);font-size:15px}
+@media(max-width:900px){.hero .in,.co .top,.lower,.foot .in{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.how{grid-template-columns:minmax(0,1fr)}.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<div>
+<h1>Ten funded B2B companies. No film on their homepage. Here is the one each is missing.</h1>
+<p class="lede">One storyboard per company: a 60-second homepage film (16:9) and a 15-second LinkedIn cut (4:5). Every number on screen comes from the company's own homepage, read on 14 December 2026.</p>
+<div class="facts">
+<div><b>10</b><span>boards</span></div>
+<div><b>80</b><span>drawn frames</span></div>
+<div><b>$500M+</b><span>raised between them</span></div>
+</div>
+</div>
+<div class="sheet" id="sheet"></div>
+</div></header>
+
+<nav class="nav"><div class="scroll" id="links"></div></nav>
+
+<section class="band"><div class="in">
+<div class="how">
+<div><h3>One film, two cuts</h3><p>60 s hero film for the homepage, 16:9. A 15 s LinkedIn cut, 4:5, captions burned in because feeds play muted.</p></div>
+<div><h3>Story first, product second</h3><p>Each film opens on the customer's worst moment, not the logo. The product arrives as the way out, around the 20-second mark.</p></div>
+<div><h3>Three kinds of shot</h3><p><span class="tag t-ai">AI live action</span> for people and places, <span class="tag t-mg">Motion graphics</span> for ideas and numbers, <span class="tag t-ui">Their product UI</span> for screens the client supplies after they say yes.</p></div>
+<div><h3>The pitch teaser</h3><p>Shots 1 to 3 of any board run about 15 seconds. That is the spec teaser to send with the pitch, before anyone pays for the full film.</p></div>
+</div>
+</div></section>
+
+<main id="boards"></main>
+
+<footer class="band foot"><div class="in">
+<div><h3>Before anything is made</h3><p>Product screens, logos and customer quotes belong to each company. The UI shots are drawn as stand-ins here and get replaced with real screens, and quotes are used only with written permission.</p></div>
+<div><h3>Claims are theirs</h3><p>Every figure is lifted from the company's homepage with its own wording, including "up to". Lines marked as our tagline are proposals, not their copy.</p></div>
+<div><h3>Brand colours</h3><p>Each board takes its colour from the company's site. Confirm against their brand kit before production.</p></div>
+</div></footer>
+
+<script>
+{
+let N=0;
+const T=(t,x,y,s=8,o={})=>`<text x="${x}" y="${y}" font-size="${s}" font-weight="${o.w||800}" text-anchor="${o.a||'middle'}" fill="${o.c||'#1d1f22'}" font-family="Archivo,Arial,sans-serif"${o.o?` opacity="${o.o}"`:''}>${t}</text>`;
+const F={
+sky(k){const c={dawn:['#f1c79c','#cdd9e5'],day:['#cfdeea','#eef0ec'],grey:['#aeb6bd','#dcdedd'],night:['#121822','#283244'],dusk:['#34385a','#e0956a'],room:['#e6e2da','#d4cfc4'],dark:['#1c2026','#2b3038'],arch:['#d3c8b1','#b5a88e'],paper:['#f5f3ee','#ebe8e1']}[k];const id='g'+(++N);return `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><rect width="160" height="90" fill="url(#${id})"/>`},
+ground(y=62,c='#a39b8f'){return `<path d="M0 ${y}H160V90H0Z" fill="${c}"/><path d="M0 ${y}H160" stroke="#00000022"/>`},
+floor(y=66,c='#b9b2a6'){return `<path d="M0 ${y}H160V90H0Z" fill="${c}"/><path d="M0 ${y}H160" stroke="#0000002a"/>`},
+road(){return `<path d="M62 62H98L160 90H0Z" fill="#4a4d52"/><path d="M80 64V67M80 71V76M80 81V90" stroke="#e9e3c9" stroke-width="1.2"/>`},
+truck(x,y,s=1,c='var(--a)'){const w=[6,18,33];return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="20" cy="0" rx="22" ry="2" fill="#00000033"/><path d="M0 -15L3 -5H27V-15Z" fill="#878c93"/><path d="M0 -15H27" stroke="#ffffff66"/><rect x="27" y="-16" width="13" height="12" rx="1.5" fill="${c}"/><path d="M27 -16H40" stroke="#ffffff55"/><rect x="33" y="-14" width="5" height="4" fill="#cfe3f2"/><rect x="0" y="-5" width="40" height="2" fill="#3a3d42"/>${w.map(v=>`<circle cx="${v}" cy="-2" r="3.6" fill="#26282c"/><circle cx="${v}" cy="-2" r="1.3" fill="#9aa0a6"/>`).join('')}</g>`},
+person(x,y,s=1,o={}){const t=o.c||'#5a626c';return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse rx="7" ry="1.6" fill="#00000033"/><rect x="-3.4" y="-12" width="3" height="12" rx="1" fill="#3a3f46"/><rect x=".4" y="-12" width="3" height="12" rx="1" fill="#2f3339"/><path d="M-5 -12V-22Q-5 -26 0 -26Q5 -26 5 -22V-12Z" fill="${t}"/><path d="M1 -26Q5 -26 5 -22V-12H1Z" fill="#00000026"/>${o.vest?`<path d="M-5 -23H5V-15H-5Z" fill="#f0bf2c"/>`:''}<circle cy="-30" r="3.6" fill="#c49a80"/><path d="M0 -33.6A3.6 3.6 0 0 1 3.6 -30H0Z" fill="#00000018"/>${o.hat?`<path d="M-4.3 -31Q0 -37.5 4.3 -31Z" fill="var(--a)"/><rect x="-5.2" y="-31.6" width="10.4" height="1.3" rx=".6" fill="var(--a)"/>`:''}</g>`},
+screen(x,y,w,h,o={}){const r=o.rows||[60,80,45,70,55];const rh=Math.min(7,(h-12)/r.length);return `<g>${o.stand?`<rect x="${x+w/2-2}" y="${y+h}" width="4" height="5" fill="#2b2f36"/><rect x="${x+w/2-9}" y="${y+h+5}" width="18" height="1.6" rx=".8" fill="#2b2f36"/>`:''}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="#23272e"/><rect x="${x+1.4}" y="${y+1.4}" width="${w-2.8}" height="${h-2.8}" rx="1" fill="${o.bg||'#fbfbf9'}"/><rect x="${x+1.4}" y="${y+1.4}" width="${w-2.8}" height="6" fill="var(--a)"/>${o.t?T(o.t,x+4,y+5.9,3.6,{a:'start',c:'#fff'}):''}${r.map((v,i)=>typeof v==='string'?T(v,x+5,y+13+i*rh,Math.min(3.8,rh*.62),{a:'start',w:600,c:'#33363b'}):`<rect x="${x+5}" y="${y+10+i*rh}" width="${(w-10)*v/100}" height="${rh*.45}" rx=".8" fill="${i===o.hi?'var(--a)':'#d6d4cf'}"/>`).join('')}</g>`},
+phone(x,y,h,t,b,o={}){const w=h*.5;return `<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w*.14}" fill="#202328"/><rect x="${x+1.6}" y="${y+1.6}" width="${w-3.2}" height="${h-3.2}" rx="${w*.1}" fill="${o.bg||'#eef0f2'}"/>${(o.cards||[[t,b]]).map((c,i)=>`<rect x="${x+3}" y="${y+h*.2+i*12}" width="${w-6}" height="10" rx="1.6" fill="#fff"/><rect x="${x+3}" y="${y+h*.2+i*12}" width="1.6" height="10" fill="${c[2]||'var(--a)'}"/>${T(c[0],x+6,y+h*.2+i*12+4,3.1,{a:'start'})}${T(c[1]||'',x+6,y+h*.2+i*12+8,2.7,{a:'start',w:500,c:'#555'})}`).join('')}</g>`},
+paper(x,y,w,h,r=0,t=''){return `<g transform="rotate(${r} ${x+w/2} ${y+h/2})"><rect x="${x+1}" y="${y+1.5}" width="${w}" height="${h}" fill="#00000026"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fbf9f2" stroke="#bdb6a6" stroke-width=".4"/>${t?T(t,x+3,y+5.5,3.6,{a:'start'}):''}${[0,1,2,3].map(i=>`<rect x="${x+3}" y="${y+9+i*(h-12)/4}" width="${(w-6)*(i%2?.55:.8)}" height="1" fill="#c9c2b2"/>`).join('')}</g>`},
+stack(x,y,n=5){return Array.from({length:n},(_,i)=>F.paper(x+(i%2?1.5:-1.5),y-i*2.4,22,8,(i%3-1)*5)).join('')},
+chat(x,y,w,t,o={}){return `<g><rect x="${x}" y="${y}" width="${w}" height="9" rx="3" fill="${o.me?'var(--a)':'#ffffff'}" stroke="#00000018" stroke-width=".4"/>${T(t,x+3,y+5.9,3.5,{a:'start',w:600,c:o.me?'#fff':'#26282c'})}</g>`},
+chip(x,y,t,o={}){const w=t.length*2.1+8;return `<g><rect x="${x}" y="${y}" width="${w}" height="8" rx="4" fill="${o.bg||'var(--a)'}"/>${T(t,x+w/2,y+5.4,3.6,{c:o.c||'#fff'})}</g>`},
+nodes(cx,cy,r,n,lit=0,hub='',labels=[]){let s='';for(let i=0;i<n;i++){const a=i/n*Math.PI*2-Math.PI/2,px=cx+Math.cos(a)*r,py=cy+Math.sin(a)*r*.82;s+=`<path d="M${cx} ${cy}L${px.toFixed(1)} ${py.toFixed(1)}" stroke="${i<lit?'var(--a)':'#00000030'}" stroke-width="${i<lit?.9:.5}"/><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="3" fill="${i<lit?'var(--a)':'#9aa0a6'}"/>`;if(labels[i])s+=T(labels[i],px,py+(py>cy?7.5:-4.5),3.3,{w:700,c:'#2a2c30'})}return s+`<circle cx="${cx}" cy="${cy}" r="8" fill="var(--a)"/><circle cx="${cx}" cy="${cy}" r="8" fill="none" stroke="#ffffff88" stroke-width=".6"/>${hub?T(hub,cx,cy+1.3,3.3,{c:'#fff'}):''}`},
+bars(x,y,w,h,v,hi=-1){const bw=w/v.length;return v.map((p,i)=>`<rect x="${x+i*bw+bw*.15}" y="${y+h-h*p/100}" width="${bw*.7}" height="${h*p/100}" rx=".6" fill="${i===hi?'var(--a)':'#b8b6b0'}"/>`).join('')},
+clock(x,y,r,hh,mm,c='#fbfbf9'){const ah=(hh%12+mm/60)/12*Math.PI*2-Math.PI/2,am=mm/60*Math.PI*2-Math.PI/2;return `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="#2a2d31" stroke-width="1"/><path d="M${x} ${y}L${(x+Math.cos(ah)*r*.5).toFixed(1)} ${(y+Math.sin(ah)*r*.5).toFixed(1)}M${x} ${y}L${(x+Math.cos(am)*r*.8).toFixed(1)} ${(y+Math.sin(am)*r*.8).toFixed(1)}" stroke="#2a2d31" stroke-width="1" stroke-linecap="round"/>`},
+tower(x,y,w,h){let s=`<rect x="${x}" y="${y-h}" width="${w}" height="${h}" fill="#8d949c"/><rect x="${x+w*.62}" y="${y-h}" width="${w*.38}" height="${h}" fill="#00000022"/>`;for(let r=0;r<h/6-1;r++)for(let c=0;c<3;c++)s+=`<rect x="${x+3+c*(w-6)/3}" y="${y-h+3+r*6}" width="${(w-6)/3-2}" height="3" fill="${r<2?'#00000000':'#c9d5df'}" stroke="${r<2?'#5d646c':'none'}" stroke-width=".4"/>`;return s+`<path d="M${x+w+6} ${y}V${y-h-14}M${x-18} ${y-h-12}H${x+w+16}M${x+w+6} ${y-h-14}L${x-18} ${y-h-12}" stroke="var(--a)" stroke-width="1.2" fill="none"/><path d="M${x-10} ${y-h-12}V${y-h+6}" stroke="#2a2d31" stroke-width=".5"/>`},
+cnc(x,y,s=1){return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="16" rx="20" ry="2" fill="#00000033"/><rect y="-30" width="32" height="30" rx="2" fill="#c6c9cc"/><rect x="22" y="-30" width="10" height="30" fill="#00000018"/><rect x="3" y="-26" width="18" height="16" rx="1" fill="#2c343c"/><rect x="11" y="-26" width="2" height="9" fill="#9aa3ab"/><path d="M8 -12L18 -12" stroke="#f0a83a" stroke-width="1.4"/><rect x="24" y="-26" width="6" height="8" rx=".8" fill="var(--a)"/><rect y="-3" width="32" height="3" fill="#6f747a"/></g>`},
+cal(x,y,w,h,top,big,o={}){return `<g><rect x="${x+1}" y="${y+1.5}" width="${w}" height="${h}" rx="1.5" fill="#00000022"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h*.26}" rx="1.5" fill="${o.c||'var(--a)'}"/>${T(top,x+w/2,y+h*.19,h*.13,{c:'#fff'})}${T(big,x+w/2,y+h*.78,h*.4,{c:o.bc||'#1d1f22'})}</g>`},
+check(x,y,items,s=4){return items.map((t,i)=>`<rect x="${x}" y="${y+i*s*1.9}" width="${s}" height="${s}" rx=".8" fill="var(--a)"/><path d="M${x+s*.22} ${y+i*s*1.9+s*.52}L${x+s*.43} ${y+i*s*1.9+s*.75}L${x+s*.8} ${y+i*s*1.9+s*.28}" stroke="#fff" stroke-width=".8" fill="none"/>${T(t,x+s+3,y+i*s*1.9+s*.8,s*.85,{a:'start',w:600,c:'#26282c'})}`).join('')},
+wave(x,y,w,h){let s='';for(let i=0;i<w/2.4;i++){const a=(Math.sin(i*.9)*.5+Math.sin(i*.37)*.5+1)/2*h*.9+h*.1;s+=`<rect x="${x+i*2.4}" y="${(y-a/2).toFixed(1)}" width="1.4" height="${a.toFixed(1)}" rx=".7" fill="var(--a)"/>`}return s},
+aerial(){return `<rect width="160" height="90" fill="#9fae8c"/><path d="M0 0H52L30 90H0Z" fill="#8f9f7c"/><path d="M118 0H160V90H96Z" fill="#b2b98f"/><path d="M58 0H84L72 90H34Z" fill="#4b4f55"/><path d="M71 0L53 90" stroke="#e9e3c9" stroke-width=".8" stroke-dasharray="4 4"/><path d="M60 18H83L78 58H52Z" fill="var(--a)" opacity=".35"/><path d="M60 18H83L78 58H52Z" fill="none" stroke="var(--a)" stroke-width="1"/>${[[71,18],[65,58]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.2" fill="var(--a)"/><circle cx="${p[0]}" cy="${p[1]}" r="6" fill="none" stroke="var(--a)" stroke-width=".7"/>`).join('')}${[[46,30],[58,70]].map(p=>`<rect x="${p[0]}" y="${p[1]}" width="5" height="9" rx="1" fill="#e6e2d6"/>`).join('')}`},
+arrow(x1,y1,x2,y2,c='var(--a)'){const a=Math.atan2(y2-y1,x2-x1),l=4;return `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="1.3"/><path d="M${x2} ${y2}L${(x2-l*Math.cos(a-.5)).toFixed(1)} ${(y2-l*Math.sin(a-.5)).toFixed(1)}L${(x2-l*Math.cos(a+.5)).toFixed(1)} ${(y2-l*Math.sin(a+.5)).toFixed(1)}Z" fill="${c}"/>`},
+rain(){let s='';for(let i=0;i<46;i++){const x=(i*37)%170,y=(i*53)%80;s+=`<path d="M${x} ${y}l-2 6" stroke="#ffffff88" stroke-width=".5"/>`}return s},
+grain(){const id='n'+(++N);return `<defs><radialGradient id="${id}"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#2a2014" stop-opacity=".55"/></radialGradient></defs>${Array.from({length:90},(_,i)=>`<circle cx="${(i*71)%160}" cy="${(i*29)%90}" r=".35" fill="#2a2014" opacity=".5"/>`).join('')}<rect width="160" height="90" fill="url(#${id})"/>`},
+desk(x,y,w){return `<rect x="${x}" y="${y}" width="${w}" height="3" fill="#7a6a58"/><rect x="${x}" y="${y+3}" width="${w}" height="1" fill="#00000033"/><rect x="${x+3}" y="${y+3}" width="2" height="${90-y}" fill="#5e5245"/><rect x="${x+w-5}" y="${y+3}" width="2" height="${90-y}" fill="#5e5245"/>`},
+win(x,y,w,h,night){let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${night?'#0c1018':'#cfe0ec'}" stroke="#3a3f46" stroke-width="1.2"/>`;if(night)for(let i=0;i<18;i++)s+=`<rect x="${x+3+(i*13)%(w-6)}" y="${y+h-4-(i*7)%(h*.6)}" width="1.6" height="1.6" fill="#f1d38a" opacity=".8"/>`;return s},
+big(t,x,y,s,c){return T(t,x,y,s,{c:c||'var(--a)'})},
+end(name,line,o={}){return `<rect width="160" height="90" fill="${o.bg||'var(--a)'}"/>${T(name,80,46,o.s||17,{c:'#fff'})}${T(line,80,58,4.6,{w:600,c:'#ffffffd9'})}${o.url?T(o.url,80,78,3.6,{w:600,c:'#ffffffa6'}):''}`},
+dim(o=.55){return `<rect width="160" height="90" fill="#0b0d10" opacity="${o}"/>`},
+glow(x,y,r){const id='r'+(++N);return `<defs><radialGradient id="${id}"><stop offset="0" stop-color="var(--a)" stop-opacity=".55"/><stop offset="1" stop-color="var(--a)" stop-opacity="0"/></radialGradient></defs><circle cx="${x}" cy="${y}" r="${r}" fill="url(#${id})"/>`},
+cad(x,y,s=1){return `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke-width=".9"><path d="M0 10L14 2L30 10L16 18Z" fill="#e4e8ec" stroke="#5b6670"/><path d="M0 10V22L16 30V18M16 30L30 22V10" fill="#cdd3d9" stroke="#5b6670"/><path d="M16 18V30L30 22V10Z" fill="#b8c0c8" stroke="#5b6670"/><ellipse cx="15" cy="10" rx="4" ry="2" stroke="var(--a)" stroke-width="1.2"/><path d="M5 16L11 19M20 24L26 21" stroke="var(--a)" stroke-width="1.2"/></g>`},
+pin(x,y,t){return `<circle cx="${x}" cy="${y}" r="2.2" fill="var(--a)"/>${T(t,x+4,y+1.3,3.4,{a:'start',w:700,c:'#1d1f22'})}`}
+};
+const D=(f)=>`<svg viewBox="0 0 160 90" role="img" xmlns="http://www.w3.org/2000/svg">${f}</svg>`;
+const S=(tc,type,make,draw,vo,ost,note)=>({tc,type,make,draw,vo,ost,note});
+const MK={ai:['t-ai','AI live action'],mg:['t-mg','Motion graphics'],ui:['t-ui','Their product UI']};
+
+const B=[
+{id:'haulhub',name:'HaulHub',site:'haulhub.com',a:'#4d65ff',raised:'$35M raised (Series B $30M, T. Rowe Price and Durable Capital)',
+gap:'No video on the homepage. Their last 10 LinkedIn posts are all photos from conferences they attend, so they show up to events and film none of it.',
+aud:'State DOT engineers and inspectors, heavy-civil contractors, material suppliers.',tone:'Grounded, documentary. Diesel, dawn light, real roads. No stock-photo smiles.',
+concept:'The last paper ticket',log:'Follow one paper load ticket on a highway job, from the windshield to the bottom of a soggy stack, then watch HaulHub turn every load into a record that outlives the road crew.',
+shots:[
+S('0:00–0:06','Extreme close-up','ai',F.sky('dawn')+F.ground(64)+F.truck(76,72,2.1)+F.paper(46,18,40,24,-8,'LOAD TICKET'),'For decades, every truckload on a highway job came with a slip of paper.','','Wind tugs the ticket under the wiper. Idling diesel, birds, a low drone underneath.'),
+S('0:06–0:13','Medium shot','ai',F.sky('grey')+F.ground(58,'#8c877e')+F.road()+F.person(56,80,1.35,{hat:1,vest:1})+F.stack(88,74,6)+F.rain(),'Tickets got wet. Got lost. Got re-keyed by hand. Inspectors chased paper instead of quality.','','Drizzle at the paver. The inspector peels two stuck tickets apart. Hold one beat too long.'),
+S('0:13–0:19','Match cut','mg',F.sky('day')+F.ground(64)+F.truck(10,74,1.45)+F.arrow(74,48,98,48)+F.phone(104,10,70,'','',{cards:[['e-Ticket','Load 0417 · scale house'],['Delivered','Paver 2 · 06:42']]}),'HaulHub makes every load digital, from the scale house to the paver.','e-Ticketing','The paper ticket folds into the phone card on the cut. First appearance of the brand blue.'),
+S('0:19–0:27','Insert, tablet','ui',F.sky('room')+F.screen(14,10,132,70,{t:'E-DOT Inspector',rows:['Daily work report · Route 9, Stage 2','Inspection record · Lift 3 compaction','Tickets today: 146',90,60]})+F.cad(104,40,1.1),'Inspectors log daily work reports and inspection records on site, tied to the project\'s CAD files.','Daily work reports · Inspection records · CAD integration','Real E-DOT screens replace this stand-in.'),
+S('0:27–0:37','Aerial, drone','ai',F.aerial()+F.chip(96,8,'Work zone ahead'),'The same project activity becomes a live work-zone feed, published to mapping providers so drivers, and autonomous vehicles, know what\'s ahead.','Work Zone Data Exchange','Drone pulls up from the paver. The zone start and end pins pulse once each.'),
+S('0:37–0:45','Three-way split','mg',F.sky('paper')+F.screen(6,18,46,34,{t:'DOT',rows:[70,50,80]})+F.screen(57,18,46,34,{t:'Contractor',rows:[70,50,80]})+F.screen(108,18,46,34,{t:'Supplier',rows:[70,50,80]})+T('One record',80,70,7),'DOTs, contractors and suppliers. One login. One record.','One login for all EDOT applications','The same row highlights in all three screens at once.'),
+S('0:45–0:53','Time-lapse','ai',F.sky('dusk')+F.ground(62,'#5e5a55')+F.road()+F.stack(130,60,0)+[0,1,2,3,4].map(i=>`<rect x="124" y="${54-i*7}" width="28" height="5" rx="1" fill="var(--a)" opacity="${.45+i*.12}"/>`).join(''),'A verifiable digital record that becomes part of the long-term roadway record.','','Paving crew time-lapse at dusk. Each new layer of road adds a record to the stack.'),
+S('0:53–1:00','End card','mg',F.end('HaulHub','The roadway record, built as the road is built.',{url:'haulhub.com'}),'HaulHub. The roadway record, built as the road is built.','Logo · haulhub.com','Tagline is our proposal.')],
+cut:[[20,'0–3 s','Close-up of the ticket under the wiper. Caption: "This slip of paper ran America\'s highway jobs for decades."'],[53,'3–11 s','It folds into the e-ticket, then the drone reveal of the live work zone.'],[27,'11–15 s','Logo. "The roadway record, built as the road is built."']],
+claims:['e-Ticketing, digital daily work reports and inspection records; CAD file integration (E-DOT Inspector)','Live work-zone feeds published to mapping providers for real-time driver and AV awareness (Work Zone Data Exchange)','"One login for all EDOT applications"','Records that become "part of the long-term roadway record"'],
+need:'E-DOT, JobSlip and Transport app screens; logo files; one DOT project they can name.'},
+
+{id:'parade',name:'Parade',site:'parade.ai',a:'#024eff',raised:'$36M+ raised (Series A $12.7M led by Menlo; $17M in 2023)',
+gap:'No video on the homepage, and 0 of their last 10 LinkedIn posts (going back nine months) are video. They sell an AI that talks on the phone, and nobody can hear it.',
+aud:'Freight brokerage owners, VPs of carrier sales, carrier sales reps.',tone:'Night-shift tension that turns into a calm morning. Sound design leads: phone buzz, then voice.',
+concept:'2:14 a.m.',log:'A carrier calls at 2:14 a.m. with a truck for your load. At most brokerages nobody answers. With Parade, CoDriver does, and the booking is waiting when the team walks in.',
+shots:[
+S('0:00–0:05','Wide shot','ai',F.sky('night')+F.win(14,8,132,34,1)+F.floor(62,'#1f2530')+F.desk(20,58,52)+F.desk(90,58,52)+F.screen(30,42,22,15,{bg:'#2a303a',rows:[]})+F.screen(104,42,22,15,{bg:'#2a303a',rows:[]})+F.glow(66,54,14)+`<rect x="62" y="51" width="8" height="5" rx="1" fill="var(--a)"/>`+T('2:14 AM',148,20,6,{a:'end',c:'#e9ecf2'}),'2:14 a.m. A carrier has an empty truck in Dallas, and wants your Atlanta load.','2:14 AM','Empty brokerage. One desk phone lights up the room.'),
+S('0:05–0:11','Close-up, phone','mg',F.sky('dark')+F.phone(58,6,82,'','',{bg:'#e9ebee',cards:[['Missed call','Carrier · DAL → ATL','#c0392b'],['Missed call','Carrier · DAL → ATL','#c0392b'],['Voicemail','0:42','#c0392b']]}),'At most brokerages, that call goes to voicemail. And the truck books with someone else.','','Notifications stack and slide off the bottom.'),
+S('0:11–0:20','Graphic, voice','ui',F.sky('dark')+F.wave(14,30,132,22)+F.chat(14,52,70,'Carrier: I\'ve got a 53\' in Dallas…')+F.chat(76,63,70,'CoDriver: Great, what\'s your rate?',{me:1})+F.chip(56,76,'Quote captured · $2,150 · DAL → ATL'),'With Parade, CoDriver picks up. Every call, every email. It qualifies the carrier, captures the quote and syncs it into Parade.','CoDriver','Let the audience hear six seconds of a real CoDriver call, not a voice actor.'),
+S('0:20–0:28','Medium shot','ai',F.sky('room')+F.win(98,6,54,30)+F.floor(64)+F.desk(12,56,92)+F.screen(28,24,58,31,{t:'Parade',stand:1,rows:['Booked overnight: 3 loads','Estimated Carrier Bid · DAL→ATL',80,55],hi:3})+F.person(118,82,1.4),'By the time your team logs in, the work is waiting, with what carriers are asking for every lane, live.','Estimated Carrier Bid','Morning light, coffee, a rep reading the overnight bookings.'),
+S('0:28–0:36','Network graphic','mg',F.sky('paper')+F.nodes(80,45,34,12,7,'Parade'),'Cascade and AutoAssign keep your core lanes covered by carriers you already trust.','Cascade · AutoAssign','Carriers that come back glow in brand blue, lane by lane.'),
+S('0:36–0:43','Integration ring','mg',F.sky('paper')+F.nodes(80,45,30,5,5,'Parade',['TMS','Load boards','Compliance','Rate tools','Carrier onboarding']),'It plugs into your TMS, load boards and compliance tools. Fits your stack. Doesn\'t fight it.','Fits your tech stack. Doesn\'t fight it.','Their own line from the homepage.'),
+S('0:43–0:52','Numbers','mg',F.sky('paper')+F.big('12M+',44,46,22)+T('AI conversations a year',44,58,4.4,{w:600})+F.big('$40B',116,46,22)+T('transacted',116,58,4.4,{w:600}),'Over twelve million AI conversations a year. Forty billion dollars transacted.','12M+ AI conversations annually · $40B transacted','Numbers count up, then hold for a full second.'),
+S('0:52–1:00','End card','mg',F.end('Parade','Every carrier call working, even when your team isn\'t.',{url:'parade.ai'}),'Parade. Every carrier call working, even when your team isn\'t.','Logo · parade.ai','Callback: the same phone lights at 2:14, and this time it is answered.')],
+cut:[[20,'0–3 s','Dark office, phone lights. Caption: "2:14 a.m. Who\'s answering your carrier calls?"'],[53,'3–11 s','CoDriver answers; the quote chip lands in Parade.'],[27,'11–15 s','"12M+ AI conversations a year." Logo.']],
+claims:['CoDriver answers inbound calls and emails, qualifies, captures quotes and syncs into Parade','Estimated Carrier Bid: what carriers ask for a lane in real time','Cascade and AutoAssign for recurring lanes','12M+ AI conversations annually; $40B transacted','"Fits your tech stack. Doesn\'t fight it."'],
+need:'A recorded CoDriver call they can clear for use; Parade and CoDriver UI. The site also says "Book 4x more freight": use it only once they confirm the basis.'},
+
+{id:'billd',name:'Billd',site:'billd.com',a:'#0f8a6a',raised:'$55M+ in equity (Series B $30M, $17.5M in 2024, $7.3M in 2025), plus debt facilities',
+gap:'No video on the homepage, and none in their last 10 LinkedIn posts. Their footer links a YouTube channel, so they make video but keep it away from where buyers decide.',
+aud:'Owners and CFOs of specialty subcontractors: electrical, concrete, fire protection, plumbing.',tone:'Proud trade work, the weight of the cash-flow gap, then relief. Warm, unpolished light.',
+concept:'The gap between 30 and 90',log:'A subcontractor wins the biggest job of their life, then realises their supplier wants paying in 30 days and the GC pays in 90. Billd closes that gap.',
+shots:[
+S('0:00–0:06','Wide, low angle','ai',F.sky('dawn')+F.ground(66)+F.tower(64,66,34,46)+F.person(36,82,1.6,{hat:1,vest:1}),'You won the bid. The biggest job your company has ever landed.','','Owner looks up at the steel. Crane swings into frame.'),
+S('0:06–0:13','Graphic','mg',F.sky('paper')+F.cal(16,18,42,46,'SUPPLIER','30',{c:'#3b3f46'})+F.cal(102,18,42,46,'GC PAYS','90',{c:'#3b3f46'})+`<path d="M62 41H98" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="3 2"/>`+T('the gap',80,37,4.4,{c:'#c0392b'}),'But your supplier wants paying in 30 days. The GC pays in 60. Maybe 90.','Supplier: 30 days · GC: 60–90 days','The dashed gap stretches as the GC page flips from 60 to 90.'),
+S('0:13–0:19','Medium, night','ai',F.sky('night')+F.floor(60,'#2a2520')+F.desk(20,56,120)+F.screen(56,32,48,24,{bg:'#e9e6df',rows:['Balance: low',40,65]})+F.glow(80,44,30)+F.paper(30,48,18,7,-6)+F.paper(112,47,18,7,8),'That gap is where good subcontractors get stuck.','','Kitchen table, invoices, the laptop as the only light.'),
+S('0:19–0:28','Wide, jobsite','ai',F.sky('day')+F.ground(64)+F.truck(16,78,1.7,'#3b3f46')+F.chip(92,20,'Paid by Billd')+F.chip(92,32,'Up to 120-day terms',{bg:'#ffffff',c:'#1d1f22'}),'Billd pays your supplier upfront. You get materials now and pay over time, up to 120 days, from any supplier you want.','Material Financing · up to 120-day terms · any supplier','Supplier truck unloads rebar. The chip stamps onto the delivery ticket.'),
+S('0:28–0:36','Close-up, phone','mg',F.sky('room')+F.phone(58,6,82,'','',{cards:[['Pay app approved','Stage 3 · Tower B'],['Funds sent','In as little as 24 hours']]}),'When a pay app is approved, don\'t wait on the GC. Get paid, in as little as 24 hours.','Pay App Advance · funds in as little as 24 hours','Second card lands with a soft confirmation tone.'),
+S('0:36–0:42','Two-shot','ai',F.sky('day')+F.ground(66)+F.person(66,84,1.5,{hat:1,vest:1})+F.person(94,84,1.5,{hat:1,c:'#2f3b4a'}),'No impact on your GC relationship. No traditional financial statements required to apply.','No impact on your GC relationship','Easy handshake on site. Nothing has changed between them.'),
+S('0:42–0:52','Montage','ai',F.sky('day')+F.ground(66)+F.tower(110,66,30,40)+F.person(30,84,1.2,{hat:1,vest:1})+F.person(50,84,1.2,{hat:1,vest:1})+F.person(70,84,1.2,{hat:1,vest:1})+`<rect x="8" y="10" width="92" height="20" rx="2" fill="#ffffffe8"/>`+T('"…all of our projects on schedule with no delay."',12,19,3.7,{a:'start',w:700})+T('Mark Frederick, CEO, CitiGreen',12,26,3.3,{a:'start',w:500,c:'#555'}),'"We\'ve been able to keep all of our projects on schedule with no delay."','Mark Frederick, CEO, CitiGreen','Customer quote from billd.com. Needs written permission before use.'),
+S('0:52–1:00','End card','mg',F.end('Billd','Construction financing built for subcontractors.',{url:'billd.com'}),'Billd. Construction financing built for subcontractors.','Logo · billd.com','Their own positioning line.')],
+cut:[[20,'0–3 s','The two calendar pages. Caption: "Supplier wants paying in 30 days. The GC pays in 90."'],[53,'3–11 s','Billd pays the supplier; the phone shows funds in 24 hours.'],[27,'11–15 s','Crew at work. Logo.']],
+claims:['Billd pays your supplier upfront; up to 120-day payment terms; any supplier (Material Financing)','Get paid on approved pay apps; funds in as little as 24 hours; no impact on GC relationship (Pay App Advance)','Traditional financial statements are not required to apply','Testimonial: Mark Frederick, CEO, CitiGreen','"Construction Financing Built for Subcontractors"'],
+need:'Permission for the CitiGreen quote; a customer jobsite we could film or reference; product screens.'},
+
+{id:'subscript',name:'Subscript',site:'subscript.com',a:'#14ae65',raised:'$21M raised ($15M Series A led by Pelion)',
+gap:'No video on the homepage, and their LinkedIn is nearly silent (the latest visible item is a year-old repost). Of the ten, they have the most open ground.',
+aud:'CFOs, VPs of Finance and controllers at B2B SaaS companies from Series A to C.',tone:'Dry humour for finance people. One villain: the spreadsheet.',
+concept:'Billing_FINAL_v7',log:'Every SaaS company has one spreadsheet holding the business together. This film retires it, with a nod to finance people who have lived through month-end at midnight.',
+shots:[
+S('0:00–0:06','Extreme close-up','mg',F.sky('paper')+F.screen(8,8,144,74,{t:'Billing_FINAL_v7_REAL.xlsx',rows:[90,90,90,90,90,90,90],hi:4})+F.chip(22,70,'RevRec_606_USE_THIS',{bg:'#3b3f46'})+F.chip(98,70,'11:48 PM',{bg:'#3b3f46'}),'Every B2B SaaS company has one. The spreadsheet holding the whole business together.','','Cursor blinks in one cell. Tabs scroll past with worse and worse names.'),
+S('0:06–0:13','Close-up','mg',F.sky('paper')+F.screen(8,8,144,74,{t:'Billing_FINAL_v7_REAL.xlsx',rows:[90,90,90,90,90,90,90]})+[0,1,2,3].map(i=>`<rect x="${30+i*26}" y="${24+i*9}" width="22" height="5" fill="#e0533d"/>`).join('')+F.chip(100,66,'#REF!',{bg:'#e0533d'}),'Hybrid plans. Custom payment terms. Usage that changed mid-quarter.','','Cells flip red one by one as each line lands.'),
+S('0:13–0:19','Medium, boardroom','ai',F.sky('room')+F.floor(62)+F.desk(14,58,132)+F.person(40,58,1.25,{c:'#2f3b4a'})+F.person(80,58,1.25)+F.person(120,58,1.25,{c:'#4b3f5c'})+F.chat(84,14,66,'"What\'s our NRR?"'),'Quick one. What\'s our net revenue retention?','','The CEO says it on camera. The finance lead\'s pause is the joke.'),
+S('0:19–0:27','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Subscript · Billing',rows:['Flat-rate · invoice sent','Usage-based · invoice sent','Hybrid + custom terms · invoice sent',70,50],hi:3}),'Subscript handles billing for any monetization model, from flat-rate to hybrid, on your terms.','Billing for any monetization model','Each invoice ticks to "sent" on the beat.'),
+S('0:27–0:35','Metrics wall','ui',F.sky('paper')+['ARR','CARR','LTV','CAC','NRR','GRR'].map((m,i)=>`<rect x="${10+(i%3)*48}" y="${10+Math.floor(i/3)*30}" width="44" height="26" rx="2" fill="#fff" stroke="#00000018"/>`+T(m,32+(i%3)*48,22+Math.floor(i/3)*30,5,{c:'#555',w:700})+`<rect x="${18+(i%3)*48}" y="${26+Math.floor(i/3)*30}" width="${14+i*3}" height="3" rx="1" fill="var(--a)"/>`).join('')+T('+ 54 more',80,80,6),'ARR, NRR, GRR and fifty-four other SaaS metrics, in real time.','ARR · CARR · LTV · CAC · NRR · GRR + 54 more','Answer to the boardroom question appears first: NRR.'),
+S('0:35–0:43','Graphic','mg',F.sky('paper')+F.screen(10,10,88,62,{t:'Revenue schedule',rows:['ASC 606 ✓','IFRS 15 ✓',80,60,70]})+F.arrow(104,40,126,58,'#3b3f46')+`<rect x="122" y="58" width="24" height="22" rx="2" fill="#3b3f46"/><rect x="126" y="54" width="16" height="4" rx="1" fill="#3b3f46"/>`+F.paper(110,22,22,14,14,'v7'),'Revenue schedules under ASC 606 and IFRS 15, so you can finally retire the spreadsheet.','Revenue recognition · ASC 606 · IFRS 15','The spreadsheet tumbles into the bin. Small, satisfying sound.'),
+S('0:43–0:52','Graphic','mg',F.sky('paper')+F.nodes(80,40,30,5,5,'Subscript',['QuickBooks','NetSuite','Xero','HubSpot','Salesforce'])+T('Live in weeks, not months',80,86,4.6,{w:700}),'Connects to QuickBooks, NetSuite, Xero, HubSpot and Salesforce. Live in weeks. Priced fairly: never a percentage of your ARR.','Onboarding in weeks · never a % of your ARR','Their pricing stance is the differentiator; give it a full second on screen.'),
+S('0:52–1:00','End card','mg',F.end('Subscript','Modern billing and analytics. Because it\'s 2026.',{url:'subscript.com'}),'Subscript. Because it\'s 2026.','Logo · subscript.com','Cold open callback: the finance lead closes the laptop at 6 p.m. before the card.')],
+cut:[[20,'0–3 s','The tab name fills the screen. Caption: "Name a more dangerous file."'],[53,'3–11 s','Red cells, then the metrics wall and the spreadsheet in the bin.'],[27,'11–15 s','"Save 20+ hours a month." Logo.']],
+claims:['Billing for any monetization model, flat-rate to hybrid with custom terms','ARR, CARR, LTV, CAC, NRR, GRR and 54 other SaaS metrics in real time','Save 20+ hours/month and reduce DSO','Revenue schedules under ASC 606 and IFRS 15','Integrations: QuickBooks, NetSuite, Xero, HubSpot, Salesforce; onboarding in weeks; not priced as a % of ARR','"Because it\'s 2026"'],
+need:'Product screens; a finance lead customer willing to cameo; agreement on the light humour.'},
+
+{id:'procuros',name:'Procuros',site:'procuros.io',a:'#2b7f95',raised:'€20M Series A, October 2026 (led by XAnge)',
+gap:'No video on the homepage. Their only recent LinkedIn video is the funding announcement. With new money two months old, this is the best-timed pitch on the list.',
+aud:'Heads of supply chain, e-commerce and IT at suppliers and retailers, mostly in German-speaking Europe.',tone:'Archive film that snaps into crisp modern colour. Precise, a little dramatic.',
+concept:'Running on 1974',log:'B2B trade still runs on the infrastructure of the 1970s and 80s. We show it on grainy archive film, then cut to one connection that brings the whole partner network online.',
+shots:[
+S('0:00–0:06','Archive close-up','ai',F.sky('arch')+`<rect x="40" y="36" width="80" height="34" rx="3" fill="#7d7464"/><rect x="40" y="36" width="80" height="8" rx="3" fill="#6a6254"/>`+F.paper(56,10,48,34,0,'PURCHASE ORDER')+F.grain()+T('1974',148,82,7,{a:'end',c:'#2a2014'}),'The world is moving to AI.','1974','Fax machine pushes out a purchase order. Film grain, a projector flicker.'),
+S('0:06–0:12','Archive timeline','mg',F.sky('arch')+`<path d="M10 52H150" stroke="#2a2014" stroke-width="1"/>`+['1971','1974','1978','1979','1990','1993'].map((d,i)=>`<circle cx="${18+i*25}" cy="52" r="2.4" fill="#2a2014"/>`+T(d,18+i*25,44,5.4,{c:'#2a2014'})).join('')+F.grain(),'B2B trade still runs on infrastructure from the 1980s.','1971 · 1974 · 1978 · 1979 · 1990 · 1993','The years from their homepage timeline, typed like an archive caption. Match each year to its technology with their team.'),
+S('0:12–0:20','Medium shot','ai',F.sky('room')+F.floor(64)+F.desk(14,58,132)+F.screen(44,26,52,32,{stand:1,rows:[60,80,50,70]})+F.person(124,82,1.3)+['EDIFACT','PDF','Excel','SFTP','Portal'].map((t,i)=>F.chip(6+(i%3)*33,6+Math.floor(i/3)*10,t,{bg:'#3b3f46'})).join(''),'Every trade partner, a different format. Months of mapping and testing. Manual by design.','EDI · EDIFACT · Excel · JSON · APIs · SFTP · Portals','Format labels pile up around an ops manager until they cover the window.'),
+S('0:20–0:26','Domino graphic','mg',F.sky('paper')+['Wrong unit','Failed delivery','Invoice dispute','Chargeback'].map((t,i)=>`<g transform="rotate(${i*9} ${24+i*36} 60)"><rect x="${16+i*36}" y="30" width="16" height="30" rx="1.5" fill="${i===3?'#c0392b':'#3b3f46'}"/></g>`+T(t,24+i*36,76,4,{w:700})).join(''),'One wrong unit in the ERP. The delivery fails, the invoice is disputed, the chargeback lands.','','Dominoes fall in time with the four beats of the line.'),
+S('0:26–0:35','Network snap','mg',F.sky('paper')+F.nodes(80,45,34,14,14,'Procuros'),'Procuros connects you to your entire trade partner network through one connection. Live from day one.','Connect once.','Colour floods back in. Every partner node lights at the same instant.'),
+S('0:35–0:43','Checklist','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Order 88213 · validated',rows:[]})+F.check(18,20,['GTINs matched','Buyer and supplier IDs matched','Tax and totals reconciled','Delivery dates checked','Quantities and prices verified'],5.2),'Every transaction is checked line by line against your master data, contracts and order history, and corrected before it reaches your ERP.','Checked on every single line.','Ticks land in rhythm, one per word group.'),
+S('0:43–0:52','Context graphic','mg',F.sky('paper')+['Who is trading?','What was agreed?','What happens next?'].map((t,i)=>F.chat(10+i*8,14+i*16,92,t,{me:i===2})).join('')+`<circle cx="132" cy="58" r="14" fill="var(--a)"/>`+T('AI',132,61,8,{c:'#fff'}),'With full context, automation and AI agents can finally act safely.','Beyond OCR: Procuros understands the transaction.','Three questions from their site answer themselves.'),
+S('0:52–1:00','End card','mg',F.end('Procuros','The infrastructure for autonomous trade.',{url:'procuros.io'}),'Procuros. The foundation for autonomous trade.','Logo · procuros.io','Deliver English and German versions; they post in both.')],
+cut:[[20,'0–3 s','Grainy fax. Caption: "B2B trade still runs on 1974."'],[53,'3–11 s','Formats pile up, then the snap to colour and one connection.'],[27,'11–15 s','"Connect once." Logo. German and English versions.']],
+claims:['"B2B trade is still running on infrastructure from the 1980s"; timeline 1971, 1974, 1978, 1979, 1990, 1993','Any format: EDI/EDIFACT, Excel, JSON, APIs, SFTP, portals','Connect once; new partners connect without mapping, testing or integration projects','Every transaction validated and auto-corrected: GTINs, IDs, tax and totals, dates, quantities and prices','"The Infrastructure for Autonomous Trade"'],
+need:'Product screens; a German voice for the DE cut; one supplier and one retailer customer to name.'},
+
+{id:'emerge',name:'Emerge',site:'emergemarket.com',a:'#e8572e',raised:'$150M+ raised ($130M Series B led by 9Yards, Tiger Global, Spruce House)',
+gap:'No video on the homepage. One video in their last 10 LinkedIn posts (a Black Friday post), so they have only just started.',
+aud:'Directors of transportation and freight procurement managers at shippers.',tone:'Fast, rhythmic, slightly overwhelming, then a clean exhale.',
+concept:'RFP season',log:'Annual freight RFP season, run on email and spreadsheets, is the opening chaos. Emerge brings contract and spot procurement into one place.',
+shots:[
+S('0:00–0:06','Medium shot','ai',F.sky('room')+F.floor(64)+F.desk(10,58,140)+F.screen(18,22,56,34,{stand:1,t:'Lanes_RFP_2027.xlsx',rows:[90,90,90,90]})+F.screen(84,22,56,34,{stand:1,t:'Inbox · 1,240',rows:[90,70,80,60]})+F.person(80,90,1.2),'Annual freight RFP season. Hundreds of lanes. Dozens of carriers. One spreadsheet.','','Over-the-shoulder; two monitors fill the frame.'),
+S('0:06–0:13','Close-up','mg',F.sky('paper')+[0,1,2,3,4].map(i=>`<rect x="${20+i*6}" y="${12+i*10}" width="100" height="12" rx="2" fill="#fff" stroke="#00000020"/>`+T(['RE: RE: Lane 114 rates','FW: updated bid v3','RE: Lane 114 rates (final)','Bid sheet_corrected','RE: please resend'][i],26+i*6,20+i*10,4,{a:'start',w:600})).join(''),'Bids arrive by email. Rates get copied, cell by cell.','','Threads stack faster than they can be read.'),
+S('0:13–0:19','Graphic','mg',F.sky('paper')+`<path d="M10 60L40 56L70 58L90 40L120 30L150 22" stroke="var(--a)" stroke-width="1.6" fill="none"/><path d="M70 10V80" stroke="#3b3f46" stroke-dasharray="2 2"/>`+T('Contract signed',72,14,4,{a:'start',w:700}),'And by the time it\'s awarded, the market has already moved.','','The line keeps climbing past the "signed" marker. Illustrative only, no data.'),
+S('0:19–0:28','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Emerge · ProcureOS',rows:['Annual RFP · 412 lanes','Mini bid · Midwest reefer','Spot · today',70,50]}),'Emerge brings contract and spot procurement into one platform, from complex annual events to quick mini bids.','ProcureOS','One platform replaces both monitors from shot 1.'),
+S('0:28–0:35','Map graphic','mg',F.sky('paper')+Array.from({length:70},(_,i)=>`<circle cx="${12+(i*47)%136}" cy="${12+(i*31)%62}" r="1.6" fill="var(--a)" opacity="${.4+(i%5)*.12}"/>`).join('')+F.big('45,000+',80,82,10),'Instantly reach more than 45,000 marketplace carriers.','45,000+ marketplace carriers','Dots fill in region by region.'),
+S('0:35–0:43','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Emerge AI',rows:['Lane DAL → CHI · benchmark',80,62,'Contract vs spot benchmark'],hi:2})+F.bars(96,40,46,30,[40,55,48,70,62,80],5),'Emerge AI adds predictive analytics and decision support, so you know a rate is right before you book it.','Emerge AI · contract and spot benchmarking',''),
+S('0:43–0:52','Quote card','mg',F.sky('paper')+`<rect x="12" y="16" width="136" height="50" rx="3" fill="#fff" stroke="#00000018"/>`+T('"…a staple within the supply chain',20,32,5.4,{a:'start'})+T('at Del Monte Foods."',20,42,5.4,{a:'start'})+T('Randy Cooper, Director of Transportation',20,56,4,{a:'start',w:600,c:'#555'}),'"…a staple within the supply chain at Del Monte Foods."','Randy Cooper, Director of Transportation, Del Monte Foods','Quote from their homepage. Needs permission.'),
+S('0:52–1:00','End card','mg',F.end('Emerge','Stop quoting freight in spreadsheets and emails.',{url:'emergemarket.com'}),'Emerge. Reinventing freight procurement.','Logo · emergemarket.com','Both lines are theirs.')],
+cut:[[20,'0–3 s','The inbox counter. Caption: "RFP season, run on email."'],[53,'3–11 s','ProcureOS, then the 45,000-carrier map fill.'],[27,'11–15 s','"Stop quoting freight in spreadsheets and emails." Logo.']],
+claims:['ProcureOS: contract procurement from annual events to mini bids; spot procurement','Over 45,000 marketplace carriers','Emerge AI: predictive analytics and automated decision support; contract and spot benchmarking','Testimonial: Randy Cooper, Del Monte Foods','"Stop quoting freight in spreadsheets and emails"; "Reinventing Freight Procurement"'],
+need:'Product screens; permission for the Del Monte quote.'},
+
+{id:'vooma',name:'Vooma',site:'vooma.com',a:'#ff5f02',raised:'$16.6M raised ($13M Series A led by Craft, seed led by Index)',
+gap:'No video on the homepage, even though they produce a show (The Freight Show) on YouTube. One video in their last 10 LinkedIn posts.',
+aud:'Freight brokerage and carrier operations leaders.',tone:'Kinetic, warm, a little funny. Their homepage lines already work as voiceover.',
+concept:'Drowning in the least valuable work',log:'A great rep is buried under calls, texts and copy-paste. Vee, Vooma\'s AI worker, takes the tedious work so the rep can do what wins freight.',
+shots:[
+S('0:00–0:05','Close-up','ai',F.sky('room')+F.floor(66)+F.desk(10,58,140)+F.screen(40,20,64,36,{stand:1,t:'Inbox · 487',rows:[90,80,90,70,85]})+F.person(124,84,1.3)+F.chip(108,10,'312 → 487',{bg:'#3b3f46'}),'Your best people are drowning in the least valuable work.','','The unread count races up. Phone buzzes, headset beeps.'),
+S('0:05–0:12','Graphic','mg',F.sky('paper')+F.screen(8,14,64,50,{t:'Email',rows:[70,50,80]})+F.screen(88,14,64,50,{t:'TMS',rows:[60,80,40]})+F.arrow(72,34,88,34,'#3b3f46')+F.arrow(88,46,72,46,'#3b3f46')+T('copy · paste · repeat',80,78,5),'Copying, pasting, chasing info between tools that don\'t talk.','','Whip pans between two windows, faster each time.'),
+S('0:12–0:20','Character reveal','mg',F.sky('paper')+`<circle cx="44" cy="45" r="22" fill="var(--a)"/>`+T('Vee',44,49,10,{c:'#fff'})+['Emails','Calls','Texts','Logs into systems'].map((t,i)=>F.chip(84,16+i*14,t,{bg:'#3b3f46'})).join(''),'Meet Vee. AI workers that email, call, text and log into your systems, 24/7.','Quote · Build · Schedule · Cover · Track','Vee is Vooma\'s own AI operator. Design the character with them.'),
+S('0:20–0:28','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Inbox · Quote request',rows:['Shipper: need a rate CHI → DEN Fri','Vee drafted a quote · $1,840',80,60],hi:3})+F.chip(98,64,'20 min faster response'),'Quotes go out in minutes, straight from the inbox.','20 min faster response time',''),
+S('0:28–0:35','Graphic','mg',F.sky('paper')+F.phone(18,8,74,'','',{cards:[['Inbound call','Handled by Vee'],['Appointment set','Thu 09:30 · Dock 4']]})+F.big('65%+',112,46,18)+T('inbound calls deflected',112,58,4.2,{w:600}),'Inbound calls handled. Appointments booked. Loads built without manual entry.','65%+ inbound calls deflected',''),
+S('0:35–0:43','Numbers','mg',F.sky('paper')+F.big('90%+',44,46,20)+T('fewer data errors',44,58,4.4,{w:600})+F.big('2+ hrs',116,46,20)+T('saved per rep, per day',116,58,4.4,{w:600}),'Ninety percent fewer data errors. Two-plus hours back for every rep, every day.','90%+ reduction in data errors · 2+ hrs saved per rep per day',''),
+S('0:43–0:52','Medium shot','ai',F.sky('day')+F.floor(66)+F.desk(10,58,140)+F.person(64,58,1.3)+F.chat(78,18,62,'"Of course, we\'ll cover it."',{me:1}),'So your team gets back to what wins freight: your customers.','','The same rep from shot 1, on a real call now, laughing.'),
+S('0:52–1:00','End card','mg',F.end('Vooma','Win and move more freight.',{url:'vooma.com'}),'Vooma. AI agents for brokers and carriers.','Logo · vooma.com','Their homepage headline as the closing line.')],
+cut:[[20,'0–3 s','Inbox counter racing. Caption: "Your best rep, drowning."'],[53,'3–11 s','Vee takes the email, the call, the appointment.'],[27,'11–15 s','"2+ hours back per rep, per day." Logo.']],
+claims:['"Your best people are drowning in the least valuable work"','AI workers that email, call, text and log into systems, 24/7','20 min faster response time; 2+ hrs saved per day per rep; 65%+ inbound calls deflected; 90%+ reduction in data errors','"Win and move more freight"; "AI agents for brokers and carriers"'],
+need:'Vee character assets; inbox and TMS screens; the "Improvement in email quote win rate" figure, whose number did not show in the page text.'},
+
+{id:'pactum',name:'Pactum',site:'pactum.com',a:'#0e5b73',raised:'$100M+ raised (Series A ~$20M with Maersk; ~$50M Series C 2025 led by Insight)',
+gap:'No video on the homepage, though their footer links a Videos page and a YouTube channel. One video in their last 10 LinkedIn posts. Their homepage already has a live counter: it is a film waiting to happen.',
+aud:'CPOs and heads of indirect procurement at Global 2000 companies.',tone:'Calm, precise, a single request told in real time. Counters on screen the whole way.',
+concept:'One request, zero touches',log:'A designer asks for monitors in Teams. We follow that one request through six digital workers to a negotiated purchase order, with Pactum\'s own counters running in the corner.',
+shots:[
+S('0:00–0:06','Close-up','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Teams',rows:[]})+F.chat(18,24,92,'Maya Klein: Need 12 monitors for design.')+T('Time 0 min · Buyer touches 0 · Saved $0',146,78,3.6,{a:'end',w:700,c:'var(--a)'}),'It starts with a message.','Time 0 min · Buyer touches 0 · Saved $0','The counter bar from their homepage stays on screen through shot 6.'),
+S('0:06–0:12','Graphic','mg',F.sky('paper')+F.cal(16,18,36,44,'WEEK','1',{c:'#3b3f46'})+F.cal(62,18,36,44,'WEEK','2',{c:'#3b3f46'})+F.cal(108,18,36,44,'WEEK','3',{c:'#3b3f46'})+T('List price',80,78,5,{c:'#c0392b'}),'Usually it waits in a queue, or gets bought at list price, because nobody had time to negotiate.','','Calendar pages flip; the request turns grey.'),
+S('0:12–0:20','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Pactum · Intake',rows:[]})+F.check(18,22,['Request understood','Policy check passed','Budget owner confirmed'],5.4),'With Pactum, digital workers take it from intake, check it against your policies…','Policy check','Counter: digital worker actions tick up.'),
+S('0:20–0:28','Product','ui',F.sky('paper')+F.nodes(80,45,32,6,3,'Sourcing'),'…source it…','Sourcing','Three suppliers light up as qualified.'),
+S('0:28–0:38','Negotiation','ui',F.sky('paper')+F.chat(12,12,94,'Pactum: Can you do 8% for 12 units?',{me:1})+F.chat(52,26,96,'Supplier: 5%, with free delivery.')+F.chat(12,40,94,'Pactum: 6.5% and 60-day terms.',{me:1})+F.chat(52,54,96,'Supplier: Agreed.')+T('Saved $ ↑',146,82,4.6,{a:'end',c:'var(--a)'}),'…negotiate it with the supplier…','Negotiation','Stand-in lines; use a real, cleared transcript from Pactum.'),
+S('0:38–0:45','Product','ui',F.sky('paper')+F.paper(50,8,60,70,0,'PURCHASE ORDER')+F.chip(40,70,'Request to PO in under a day')+T('Buyer touches 0',150,18,5,{a:'end',c:'var(--a)'}),'…and place the order. In under a day. With zero buyer touches.','<1 day from request to purchase order','Counters freeze on the final values.'),
+S('0:45–0:53','Numbers','mg',F.sky('paper')+F.big('$55B',30,42,14)+T('spend under management',30,52,3.6,{w:600})+F.big('122,000+',80,42,12)+T('requisitions a year',80,52,3.6,{w:600})+F.big('50+',130,42,14)+T('global enterprises',130,52,3.6,{w:600})+T('Runs in Coupa, SAP Ariba, or on its own',80,74,4.4,{w:700}),'Pactum runs in Coupa, SAP Ariba, or on its own, for more than fifty global enterprises.','$55B of spend under management · 122,000+ requisitions a year, no added headcount','Customer logos (Ahold Delhaize, Cleveland Clinic, Skyworks) only with permission.'),
+S('0:53–1:00','End card','mg',F.end('Pactum','Indirect procurement. Run autonomously.',{url:'pactum.com',bg:'#092330'}),'Pactum. Indirect procurement, run autonomously.','Logo · pactum.com','Their headline.')],
+cut:[[20,'0–3 s','The Teams message. Caption: "How long does this take at your company?"'],[53,'3–11 s','Counters race through policy, sourcing, negotiation, PO.'],[27,'11–15 s','"<1 day. Zero buyer touches." Logo.']],
+claims:['Digital workers take requests from intake to purchase order: policy check, sourcing, negotiation, PO','<1 day from request to purchase order','$55B of spend under management; trusted by 50+ global enterprises','122,000+ requisitions a year absorbed with no added headcount','Runs in Coupa, SAP Ariba, your own API, or on its own','"Indirect procurement, Run autonomously"; persona "Maya Klein, Design lead" from their homepage demo'],
+need:'A cleared negotiation transcript; UI and counter widget assets; logo permissions.'},
+
+{id:'paperless',name:'Paperless Parts',site:'paperlessparts.com',a:'#f26d0f',raised:'$30M Series B led by OpenView (about $37M total)',
+gap:'No video on the homepage, though they keep a Demo Library elsewhere on the site. Two videos in their last 10 LinkedIn posts, both events or launches.',
+aud:'Owners, estimators and engineers at job shops and contract manufacturers.',tone:'Shop-floor real: coolant, chips, a race against the clock.',
+concept:'Two hours or fifteen minutes',log:'The same RFQ lands in two identical job shops. Split screen, two stopwatches: one quotes the old way, one with Paperless Parts.',
+shots:[
+S('0:00–0:05','Wide, shop floor','ai',F.sky('grey')+F.floor(60,'#8f8a82')+F.cnc(14,80,1.4)+F.cnc(64,80,1.4)+F.person(130,84,1.4,{c:'#3a4654'})+F.chip(108,12,'RFQ received'),'An RFQ just landed. The clock is running.','','Machines running. The estimator walks to the desk, coffee in hand.'),
+S('0:05–0:12','Split screen','mg',F.sky('paper')+`<rect x="0" y="0" width="79" height="90" fill="#e6e3dd"/><path d="M80 0V90" stroke="#1d1f22" stroke-width="1.4"/>`+T('Without',40,14,6)+T('With',120,14,6,{c:'var(--a)'})+F.cad(25,30,1)+F.cad(105,30,1)+F.clock(40,74,8,0,0)+F.clock(120,74,8,0,0),'Same part. Same shop. Two ways to quote it.','Without Paperless Parts | With Paperless Parts','The split stays for shots 2 to 4.'),
+S('0:12–0:22','Split screen','ui',`<rect width="80" height="90" fill="#e6e3dd"/><rect x="80" width="80" height="90" fill="#f5f3ee"/><path d="M80 0V90" stroke="#1d1f22" stroke-width="1.4"/>`+F.paper(10,12,28,34,-6)+F.paper(36,16,30,30,5)+T('2:00:00',40,72,9)+F.cad(98,14,1.4)+T('0:15:00',120,72,9,{c:'var(--a)'}),'Quoting a single component: up to two hours. With Paperless Parts: fifteen minutes.','Up to 2 hours → 15 minutes','Left: calipers, spreadsheet, calculator. Right: the 3D part analysed automatically, holes and bends highlighted.'),
+S('0:22–0:30','Split screen','mg',`<rect width="80" height="90" fill="#e6e3dd"/><rect x="80" width="80" height="90" fill="#f5f3ee"/><path d="M80 0V90" stroke="#1d1f22" stroke-width="1.4"/>`+F.cal(20,16,40,46,'ASSEMBLY','4 days',{c:'#3b3f46'})+F.cal(100,16,40,46,'ASSEMBLY','4 hrs'),'A complex assembly: up to four days. Or four hours.','Up to 4 days → 4 hours','Left calendar flips four times. Right never moves.'),
+S('0:30–0:38','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Quote Q-2291 · sent',rows:['Buyer viewed quote','Purchase order received',70,50],hi:2})+F.chip(104,64,'Won'),'Faster, more consistent quotes win more work.','Win more business with faster, more consistent quotes','The right-hand shop gets the PO before the left has finished.'),
+S('0:38–0:46','Graphic','mg',F.sky('paper')+`<path d="M30 16L50 10L70 16V36Q70 52 50 60Q30 52 30 36Z" fill="var(--a)"/>`+T('ITAR',50,40,6,{c:'#fff'})+F.check(86,18,['ITAR registered','AWS US GovCloud','100% US-based support','Built for CMMC Level 2'],5.6),'Built for defense work: ITAR registered, hosted on AWS GovCloud, designed for CMMC Level 2.','ITAR registered · AWS US GovCloud · CMMC Level 2',''),
+S('0:46–0:53','Montage','ai',F.sky('grey')+F.floor(60,'#8f8a82')+F.cnc(10,80,1.1)+F.cnc(58,80,1.1)+F.cnc(106,80,1.1)+F.big('850+',80,22,14,'#1d1f22')+T('manufacturers',80,32,5,{w:600}),'Trusted by more than 850 manufacturers.','850+ manufacturers','CNC, sheet metal, additive, Swiss: one second each.'),
+S('0:53–1:00','End card','mg',F.end('Paperless Parts','Quote faster. Quote smarter.',{url:'paperlessparts.com',s:13}),'Paperless Parts. Quote faster. Quote smarter.','Logo · paperlessparts.com','Their headline.')],
+cut:[[20,'0–3 s','Two stopwatches start. Caption: "Same part. 2 hours or 15 minutes?"'],[53,'3–11 s','Split-screen race; the right side wins.'],[27,'11–15 s','"Trusted by 850+ manufacturers." Logo.']],
+claims:['Single components: up to 2 hours without vs 15 minutes with; complex assemblies: up to 4 days vs 4 hours','Up to 95% less time to set up quotes, based on their case studies','Trusted by 850+ manufacturers','ITAR registered; AWS US GovCloud; 100% US-based admins and support; designed for CMMC Level 2','"Quote Faster. Quote Smarter."'],
+need:'Product screens; a customer shop to film (they publish Jax Precision, SPM and KMM Group stories).'},
+
+{id:'keelvar',name:'Keelvar',site:'keelvar.com',a:'#6a6af2',raised:'$43M raised ($18M Series A, $24M Series B led by 83North)',
+gap:'No video on the homepage, though their footer links a Videos page. Two videos in their last 10 LinkedIn posts.',
+aud:'CPOs and category managers at large manufacturers, retailers and pharma companies.',tone:'One sentence becomes a whole sourcing event. Clean, typographic, confident.',
+concept:'One sentence',log:'A category manager types one plain sentence. Kai, Keelvar\'s AI orchestrator, turns it into a full sourcing event, from rates to RFI to an optimised award.',
+shots:[
+S('0:00–0:06','Close-up','ui',F.sky('paper')+`<rect x="10" y="30" width="140" height="22" rx="4" fill="#fff" stroke="#00000020"/>`+T('I want to source maintenance for 50 vehicles',16,40,4.4,{a:'start',w:600})+T('across 10 factories in Europe.',16,47,4.4,{a:'start',w:600})+`<rect x="80" y="43" width=".8" height="6" fill="var(--a)"/>`,'(Only typing, no voiceover.)','','Their own example prompt from the homepage, typed in real time.'),
+S('0:06–0:12','Graphic','mg',F.sky('paper')+F.cal(16,16,36,44,'WEEK','1',{c:'#3b3f46'})+F.cal(62,16,36,44,'WEEK','4',{c:'#3b3f46'})+F.cal(108,16,36,44,'WEEK','6',{c:'#3b3f46'})+T('spreadsheets · supplier emails',80,76,4.6,{w:600}),'A sourcing event like this used to mean weeks of spreadsheets and supplier emails.','','Framing only; no figure claimed.'),
+S('0:12–0:20','Product','ui',F.sky('paper')+F.chat(10,10,100,'Kai: I recommend the Vehicle Maintenance Agent.',{me:1})+F.check(14,30,['Existing rates pulled','Supplier list recommended','RFI created from attachment'],5.4),'Kai turns that one sentence into a sourcing event: existing rates, a supplier list, an RFI, ready to send.','Kai, your AI orchestrator','Steps from their homepage demo, animated in order.'),
+S('0:20–0:30','Graphic','mg',F.sky('paper')+['Price','Risk','Sustainability'].map((t,i)=>T(t,20,24+i*20,5,{a:'start'})+`<rect x="62" y="${19+i*20}" width="${[70,52,60][i]}" height="6" rx="1.5" fill="${i===0?'var(--a)':'#b8b6b0'}"/>`).join('')+F.chip(62,76,'Optimal award · scenario 3'),'Then it optimises the award across every variable that matters, all at once.','Scenario analysis across every variable','Bars rebalance as scenarios switch.'),
+S('0:30–0:37','Numbers','mg',F.sky('paper')+F.big('3–25%',80,48,26)+T('incremental savings per event',80,62,5,{w:600}),'Customers see three to twenty-five percent incremental savings per event.','3–25% incremental savings per event',''),
+S('0:37–0:45','Product','ui',F.sky('paper')+F.screen(10,8,140,74,{t:'Rate Manager',rows:['Fleet maintenance DE · expires in 14 days','Logistics NL · 6% above benchmark','New event triggered automatically'],hi:-1})+F.chip(98,66,'Event triggered'),'When rates expire or drift from benchmark, a new event triggers itself.','Rate Manager','The trigger chip pops in.'),
+S('0:45–0:53','Medium shot','ai',F.sky('room')+F.floor(64)+F.desk(10,58,140)+F.screen(54,28,52,30,{stand:1,t:'Savings report',rows:[80,60,70]})+F.person(30,58,1.3,{c:'#2f3b4a'})+F.person(128,58,1.3),'Spend reduction your CFO can audit. Most customers see full ROI after their first sourcing event.','Full ROI after the first event, for most customers','CFO and category manager look at the same report.'),
+S('0:53–1:00','End card','mg',F.end('Keelvar','Agentic sourcing, fine-tuned for you.',{url:'keelvar.com'}),'Keelvar. Agentic sourcing, fine-tuned for you.','Logo · keelvar.com','Their headline.')],
+cut:[[20,'0–3 s','The sentence types itself. Caption: "One sentence. One sourcing event."'],[53,'3–11 s','Kai builds the event; bars optimise.'],[27,'11–15 s','"3–25% incremental savings per event." Logo.']],
+claims:['Kai: describe what you need in plain language; example prompt and steps from their homepage','Scenario analysis across price, risk and sustainability','Customers see 3–25% incremental savings per event','Rates expire or drift from benchmarks, events trigger automatically (Rate Manager)','"Spend reduction your CFO can audit"; most customers see a full ROI after their first sourcing event'],
+need:'Kai and Rate Manager screens. Their stat strip (+85%, 200x, +80%) did not say which figure is which in the page text, so confirm it before use.'}
+];
+
+const esc=s=>String(s);
+document.getElementById('sheet').innerHTML=B.map(b=>`<a href="#${b.id}" style="--a:${b.a}">${D(b.shots[0].draw)}<span>${b.name}</span></a>`).join('');
+document.getElementById('links').innerHTML=B.map(b=>`<a href="#${b.id}" style="--a:${b.a}"><i></i>${b.name}</a>`).join('');
+document.getElementById('boards').innerHTML=B.map(b=>`<section class="band co" id="${b.id}" style="--a:${b.a}"><div class="in">
+<div class="top"><div><h2>${b.name}</h2><div class="meta"><a href="https://${b.site}">${b.site}</a><span>${b.raised}</span></div>
+<div class="concept">${b.concept}</div><p>${b.log}</p></div>
+<div class="side"><h3>The gap</h3><p>${b.gap}</p><h3>Who it is for</h3><p>${b.aud}</p><h3>Tone</h3><p>${b.tone}</p></div></div>
+<div class="shots">${b.shots.map(s=>`<div class="shot">${D(s.draw)}<div class="cap"><span><b>${s.tc}</b> · ${s.type}</span><span class="tag ${MK[s.make][0]}">${MK[s.make][1]}</span></div><p class="vo">${s.vo}</p>${s.ost?`<p class="ost">${s.ost}</p>`:''}${s.note?`<p class="note">${s.note}</p>`:''}</div>`).join('')}</div>
+<div class="lower"><div><h3>15-second LinkedIn cut, 4:5</h3><div class="cut">${b.cut.map(c=>`<div class="beat"><b>${c[1]}</b><div><p>${c[2]}</p><div class="bar" style="width:${c[0]}%"></div></div></div>`).join('')}</div></div>
+<div><h3>Claims on screen, all from their homepage</h3><ul class="src">${b.claims.map(c=>`<li>${c}</li>`).join('')}</ul><h3 style="margin-top:16px">What we need from them</h3><p style="font-size:15px;color:var(--mute)">${b.need}</p></div></div>
+</div></section>`).join('');
+}
+</script>
+</body>
+</html>
