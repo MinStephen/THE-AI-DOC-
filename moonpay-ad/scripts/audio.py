@@ -6,7 +6,8 @@ import os, subprocess, wave
 import numpy as np
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
-SR, DUR = 48000, 57.0
+NO_CREDIT = os.environ.get('NO_CREDIT') == '1'   # version that ends on the end card (54.8 s)
+SR, DUR = 48000, (54.8 if NO_CREDIT else 57.0)
 N = int(SR * DUR)
 rng = np.random.default_rng(7)
 R = lambda *p: os.path.join(ROOT, *p)
@@ -61,7 +62,7 @@ place(beat, bt, BEAT_AT)
 gb = np.ones(N); gb[:int(BEAT_AT * SR)] = 0
 s0, s1 = int(BEAT_AT * SR), int(38.9 * SR)
 gb[s0:s1] = np.linspace(0.0, 0.35, s1 - s0)      # the beat creeps in under the question, then drops at the tear
-fo2 = int(56.0 * SR); gb[fo2:] = np.linspace(1, 0, N - fo2) ** 1.4
+fo2 = int((53.9 if NO_CREDIT else 56.0) * SR); gb[fo2:] = np.linspace(1, 0, N - fo2) ** 1.4
 
 # duck both under speech
 vm = np.abs(voice).mean(1)
@@ -167,11 +168,12 @@ for at in (49.95, 50.2, 50.45): rec('pop5', at, 0.55)
 rec('whoosh_deep', 50.95, 0.45); thud(51.2, 0.7); bell(51.25, 76, 0.22, 2.0); bell(51.3, 83, 0.18, 2.0)
 for i in range(4): rec('stickit', 51.6 + i * 0.1, 0.3, peak=True)
 rec('chime', 52.0, 0.35)
-rec('whoosh_deep', 54.65, 0.35); bell(55.0, 76, 0.14, 1.4)
+if not NO_CREDIT:
+    rec('whoosh_deep', 54.65, 0.35); bell(55.0, 76, 0.14, 1.4)
 
 mix = music + voice + fx * 0.7
 pk = np.abs(mix).max(); mix = np.tanh(mix / pk * 1.3) * 0.95
 os.makedirs(R('out'), exist_ok=True)
-with wave.open(R('out/mix_raw.wav'), 'wb') as w:
+with wave.open(R('out/mix_raw_nocredit.wav' if NO_CREDIT else 'out/mix_raw.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
 print('ok', len(KEY_HITS), 'key hits')

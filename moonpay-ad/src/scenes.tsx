@@ -1,5 +1,8 @@
 import React from 'react';
-import {AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, getInputProps, Img, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+
+// render with --props='{"noCredit":true}' for the version that ends on the end card
+const NO_CREDIT = Boolean((getInputProps() as {noCredit?: boolean}).noCredit);
 import {MIAMI, US_H, US_PATH, US_W} from './usa';
 import {C, FPS, SANS, SERIF, TYPE} from './theme';
 import {expoIn, expoOut, Flash, Icon, inOut, io, Rings, Shards, snap} from './fx';
@@ -605,6 +608,7 @@ export const End: React.FC = () => {
       <div style={{position: 'absolute', top: 1660, width: 1080, textAlign: 'center', ...enter(52.0, 52.4, 0)}}>
         <div style={{...sans(28, C.lilac, {fontWeight: 500, letterSpacing: '0.01em', lineHeight: 1.45}), opacity: 0.8}}>Fan-made entry for the @moonpay prompt competition.<br />Crypto is volatile. Not financial advice.</div>
       </div>
+      {NO_CREDIT && <AbsoluteFill style={{background: '#000', opacity: io(t, 54.4, 54.8, 0, 1, expoIn)}} />}
     </AbsoluteFill>
   );
 };
