@@ -36,6 +36,7 @@ a{color:inherit;text-underline-offset:3px}
 .kind{color:var(--grey);margin-top:8px;font-weight:600;font-size:15px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
 .pair figure{margin:0}
+.pair.solo{grid-template-columns:minmax(0,1fr);max-width:820px}
 .pair figcaption{font-size:14px;font-weight:600;color:var(--grey);margin-bottom:6px}
 canvas,video{display:block;width:100%;aspect-ratio:16/9;background:#040404}
 .ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
@@ -69,9 +70,10 @@ th{border-bottom:2px solid var(--rule)}
 <div><b id="nfx">17</b>motion graphics rebuilt</div>
 <div><b>432K</b>views on the source post on X</div>
 <div><b>10–30 fps</b>frame study for timing</div>
+<div><b id="ndp">11</b>built from a design pack (DP), not a video</div>
 </div>
 <div class="filters" id="filters" role="group" aria-label="Filter by kind"></div>
-<div class="filters"><label for="q" class="note">Search</label><input id="q" type="search" placeholder="counter, map, quiz…"><span class="count" id="cnt"></span></div>
+<div class="filters"><label for="q" class="note">Search</label><input id="q" type="search" placeholder="counter, chapter, AI…"><span class="count" id="cnt"></span></div>
 </div></header>
 
 <main class="band" style="padding-top:0"><div class="wrap" id="entries"></div></main>
@@ -85,6 +87,7 @@ th{border-bottom:2px solid var(--rule)}
 <tr><td><a href="https://youtu.be/PwfNQQBnJe0">How to Build an App Using Base44 in 13 Minutes</a></td><td>Mikey No Code</td><td>Waiting for the full video</td></tr>
 <tr><td><a href="https://youtu.be/KokwuPBmP44">The ONLY Vibe Coding Tutorial Beginners Need in 2026</a></td><td>Mikey No Code</td><td>Waiting for the full video. Its screen punch-in is on the layouts page.</td></tr>
 <tr><td><a href="https://x.com/EHuanglu/status/2132165087683371222">30-second ad made by AI as code</a></td><td>EHuanglu</td><td>Studied at 60 fps. 8 moves rebuilt (MG-18 to MG-25) with its brand, icons and product shots left out. AI-made and 36K views, so lower proof than the others.</td></tr>
+<tr><td>d3motion-pro design pack (uploaded zip of motion recipes)</td><td>Design pack, no channel</td><td>11 recipes built as DP-01 to DP-11, in their own series. No video behind them, so no original to match and no view count: use them for UI, data and callout moments, and prefer an MG graphic when one fits.</td></tr>
 </tbody></table>
 <p class="note" style="margin-top:14px">Layouts and a colour look taken from single frames are kept apart, because they don't move: <a href="layouts.html">Layouts and looks</a>.</p>
 </div></section>
@@ -92,9 +95,11 @@ th{border-bottom:2px solid var(--rule)}
 <script src="motion.js"></script>
 <script src="motion2.js"></script>
 <script src="motion3.js"></script>
+<script src="motion4.js"></script>
 <script>
 {
 const SRC={nick:`Nick Saraev, <a href="https://x.com/nicksaraev/status/2130854878608339240">The World's Shortest Course on Surviving the AI Economy</a>.`,
+d3:`The <b>d3motion-pro</b> design pack (an uploaded skill pack of written motion recipes). <b>Not from a video</b>: built from its springs, timings and colours, so there is no original clip to check it against.`,
 eh:`EHuanglu on X, <a href="https://x.com/EHuanglu/status/2132165087683371222">a 30-second AI-made ad written as code</a> (36K views). Motion only: its brand, icons and product shots are left out.`};
 const E=[
 {k:'headline',id:'MG-01',name:'Word-by-word headline',kind:'Kinetic type',dur:2.4,
@@ -171,18 +176,51 @@ const E=[
  specs:[['Pause','two white bars 50 × 230 px, radius 12, gap 47 px; shrinks from 125% to 86%, fades from 0.38 s'],['Question','Inter 700, cap height 164 px, 678 px wide from x 621, baseline y 604; pops from 45% to 106% and settles to 100% by 0.72 s'],['Dot','the dot of the ? turns red at 0.66 s, hops up and over to the centre growing to 100 px, 0.85 s to 1.12 s; text fades 1.0 s to 1.05 s'],['Rewind','two white triangles 412 × 235 px, rounded corners, scale from 62% to 100% in 0.17 s'],['Rings','teal, violet and red 8 px rings grow from 420 to 1060 px radius and fade, 0.08 s apart']]},
 {k:'dotburst',id:'MG-25',src:'eh',name:'Colour arcs into a full stop',kind:'Kinetic type',dur:2.45,
  use:'Closing line or call to action. A burst of colour shrinks into one red dot, which becomes the full stop, then hops off.',
- specs:[['Arcs','9 arcs 64 px thick, radii 110 to 782 px, coral, violet, blue, green, yellow, orange; spin in and shrink to nothing by 0.33 s'],['Orbit','six 60 px coloured dots spiral in from 380 px radius, 0.42 s to 0.85 s, with short trails'],['Dot','red 103 px dot squashes, hops 154 px up and back with stretch and squash, 0.9 s to 1.38 s'],['Line','Inter 700, cap height 190 px, 1034 px wide from x 414, baseline y 612; letters rise in over 0.08 s from 1.38 s; the dot slides to x 1486 and shrinks to 37 px as the full stop'],['Exit','the dot hops up and left from 2.12 s while the line fades, 2.25 s to 2.38 s']]}
+ specs:[['Arcs','9 arcs 64 px thick, radii 110 to 782 px, coral, violet, blue, green, yellow, orange; spin in and shrink to nothing by 0.33 s'],['Orbit','six 60 px coloured dots spiral in from 380 px radius, 0.42 s to 0.85 s, with short trails'],['Dot','red 103 px dot squashes, hops 154 px up and back with stretch and squash, 0.9 s to 1.38 s'],['Line','Inter 700, cap height 190 px, 1034 px wide from x 414, baseline y 612; letters rise in over 0.08 s from 1.38 s; the dot slides to x 1486 and shrinks to 37 px as the full stop'],['Exit','the dot hops up and left from 2.12 s while the line fades, 2.25 s to 2.38 s']]},
+{k:'planroll',id:'DP-01',src:'d3',name:'Plan switch with rolling price',kind:'Stat counter',dur:3.4,
+ use:'Any number that changes: price drops, before/after figures, "from 29 to 24". Each digit rolls on its own, and the badge pops when it lands.',
+ specs:[['Card','800 × 740 at (560, 170), #141417, radius 28, 2 px white 8% edge; springs from 94% in 0.6 s'],['Toggle','520 × 84 track; 252 × 68 pill slides with the spring (12% overshoot) in 0.5 s at 1.0 s; labels crossfade'],['Price','Inter 700 200 px; each digit rolls up or down its own column, 0.04 s apart, spring 0.65 s'],['Badge','"Save 20%", green #34D399 on 16% green, pops from 0 with the spring overshoot at 1.25 s'],['Subline','crossfades with a 4 px blur instead of snapping']]},
+{k:'island',id:'DP-02',name:'Morph island notification',src:'d3',kind:'Callout',dur:4.6,
+ use:'A pop-up over A-roll: "render finished", "new message", a recording timer. Works as an on-screen notification without covering the face.',
+ specs:[['Pill','black, top centre at y 56; idle 260 × 76'],['Springs','width, height and radius each spring on their own in 0.6 s: idle → 880 × 206 r 60 (0.5 s) → 500 × 84 timer (2.3 s) → idle (3.9 s)'],['Content','swaps with opacity plus blur 4 px → 0, never a hard cut'],['Notification','indigo icon tile at 16%, title Inter 600 40 px, subline 30 px grey, blue "Open" button'],['Timer','pulsing red dot, JetBrains Mono time, 4 live level bars']]},
+{k:'refine',id:'DP-03',name:'Cursor polishes a design',src:'d3',kind:'Before / after',dur:6.4,
+ use:'Showing an improvement in one shot: "before vs after", "what good design looks like", a redesign. The cursor seems to cause each fix.',
+ specs:[['Cursor','Figma-style blue #0D99FF arrow with a white edge and an "Editor" tag; enters from the top right, glides with quintic ease-in-out'],['Selection','3 px #0D99FF box with white handles and a size tag snaps on the moment the cursor arrives'],['Polish','starts 0.15 s after the box: title 38 → 60 px and grey → white; button grows, radius 4 → 38, grey → blue; card radius 4 → 28, padding 28 → 60, shadow'],['Exit','cursor leaves at 4.1 s; "Done ✓" pill springs in at 4.4 s; hold to the end']]},
+{k:'bento',id:'DP-04',name:'Bento dashboard build',src:'d3',kind:'Data chart',dur:5.5,
+ use:'An overview shot: "here are the numbers", channel stats, a product dashboard. Every card keeps moving so the still frame never looks dead.',
+ specs:[['Grid','4 columns 405 px wide, 20 px gaps, from x 120; each column adds up to 880 px tall'],['Stagger','card delay 0.12 + x/1920 × 0.55 + y/1080 × 0.38 s, so it sweeps from top left'],['Entrance','scale 86% → 100% with the spring, opacity with ease-out expo, content rises 6 px'],['Alive','count-up with sparkline and glowing tip, voice bars, pulse rings, growing bars, progress ring, streaming AI text, streak grid, a second cursor'],['Accents','one accent per card: blue, indigo, teal, green']]},
+{k:'thinking',id:'DP-05',name:'AI thinking, then the answer streams',src:'d3',kind:'UI card',dur:5.6,
+ use:'Any "I asked the AI…" moment. Swap in your own prompt and the reply you got.',
+ specs:[['Card','1200 × 620, #141417, radius 28'],['Prompt','right-aligned bubble springs up 16 px at 0.05 s'],['Thinking','"Thinking…" in #52525B with a white band sweeping at 110°, every 1.1 s; three skeleton bars with the same sheen'],['Swap','at 2.35 s the thinking state blurs out and the answer blurs in'],['Answer','Inter 600 46 px, streams over 1.7 s with an indigo caret'],['End','"Done in 1.7 s" and two buttons fade in at 4.35 s']]},
+{k:'likeburst',id:'DP-06',name:'Like burst with counter',src:'d3',kind:'Callout',dur:1.8,
+ use:'A call to like or subscribe, or any "people loved this" beat. Short enough to drop between two sentences.',
+ specs:[['Heart','300 px; tap at 0.35 s: 100% → 80% → 125% → 100% by 0.9 s'],['Fill','grey outline turns rose #E11D48; fill grows from the centre in 0.2 s'],['Burst','ring flash 80 → 280 px; 8 spokes of 2 dots fly out 120 → 270 px and shrink to nothing in 0.55 s'],['Counter','1,284 → 1,285 rolls digit by digit under the heart']]},
+{k:'holdok',id:'DP-07',name:'Hold to confirm',src:'d3',kind:'UI card',dur:2.8,
+ use:'"Publish", "send", "commit": a decision that takes a beat. The fill is the wait; the tick is the payoff.',
+ specs:[['Button','640 × 132 pill, #1C1C20, presses to 97%'],['Hold','blue #2563EB fill runs left to right over 1.1 s while a press dot sits on it'],['Morph','button springs into a 132 px green circle in 0.55 s; label blurs out'],['Tick','white 12 px tick pops with the spring and draws in 0.3 s'],['Label','"Published" rises 14 px under it']]},
+{k:'palette',id:'DP-08',name:'Command palette search',src:'d3',kind:'UI card',dur:4.6,
+ use:'Showing a tool doing something on command: "I just type what I want". Swap the query and the result rows.',
+ specs:[['Open','⌘K key presses 3 px at 0.12 s; the app behind blurs 10 px and dims 50%; palette scales 96% → 100% with no overshoot'],['Query','types "captions" at 12 letters a second from 0.85 s; list crossfades to the matches'],['Highlight','blue 16% pill glides down a row at 2.0 s and 2.45 s with the spring'],['Enter','highlight flashes at 3.05 s; palette closes 3.7 s (scales to 98%)'],['Toast','"Captions added" springs up from the bottom at 3.95 s']]},
+{k:'checklist',id:'DP-09',name:'Checklist that ticks itself off',src:'d3',kind:'Checklist reveal',dur:3.6,
+ use:'Steps done so far, a to-do list, "here is what we covered". Leave the last row open for what comes next.',
+ specs:[['Card','800 × 780, rows 110 px apart, rise in 0.06 s apart'],['Check','box springs 60% → 100% in blue #2563EB, white tick draws in 0.22 s'],['Strike','line runs across the label in 0.32 s, label dims to 55%'],['Progress','segment bar fills with the spring; "n of 5" rolls'],['Timing','rows ticked at 0.8, 1.25, 1.7 and 2.15 s']]},
+{k:'dock',id:'DP-10',name:'Chapter bar with stretchy pill',src:'d3',kind:'Chapter card',dur:4.8,
+ use:'A running chapter marker over A-roll: Intro, Setup, Demo, Results. Change chapters on the beat you start a new section.',
+ specs:[['Bar','4 tabs 220 px wide, 104 px tall, centred at y 870, black 86%; rises 50 px in'],['Pill','white; the leading edge springs in 0.34 s, the trailing edge in 0.7 s, so it stretches then catches up'],['Labels','Inter 600 32 px, turn dark as the pill passes under them'],['Number','"CHAPTER 02" above the bar; the number rolls to the new chapter'],['Steps','at 1.0, 2.2 and 3.4 s']]},
+{k:'meter',id:'DP-11',name:'Stacked bar breakdown',src:'d3',kind:'Data chart',dur:3.8,
+ use:'How a whole splits up: where time or money goes, what share each part takes. Then point at the biggest one.',
+ specs:[['Bar','1500 × 72 at (210, 510), segments 8 px apart, each springs open 0.12 s after the last'],['Colours','blue, teal, indigo, amber, rose: one per part'],['Legend','dot, name and hours that count up, 300 px apart'],['Focus','at 2.3 s the other parts dim to 30%; a label pill springs in above the chosen part']]}
 ];
 const kinds=['All',...[...new Set(E.map(e=>e.kind))].sort()],fl=document.getElementById('filters'),qi=document.getElementById('q'),cnt=document.getElementById('cnt');let kind='All';
-document.getElementById('nfx').textContent=E.length;
+document.getElementById('nfx').textContent=E.filter(e=>e.src!=='d3').length;document.getElementById('ndp').textContent=E.filter(e=>e.src==='d3').length;
 fl.innerHTML=kinds.map(k=>`<button data-k="${k}" aria-pressed="${k==='All'}">${k} <span class="count">${k==='All'?E.length:E.filter(e=>e.kind===k).length}</span></button>`).join('');
 const applyF=()=>{const q=qi.value.trim().toLowerCase();let n=0;E.forEach(e=>{const el=document.getElementById(e.k),ok=(kind==='All'||e.kind===kind)&&(!q||(e.name+' '+e.kind+' '+e.use).toLowerCase().includes(q));el.hidden=!ok;if(ok)n++});cnt.textContent=n+' shown'};
 fl.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;kind=b.dataset.k;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));applyF()});qi.addEventListener('input',applyF);
 document.getElementById('entries').innerHTML=E.map((e,i)=>`<article class="entry" id="${e.k}">
 <div><div class="id">${e.id}</div><div class="kind">${e.kind}</div></div>
 <div><h3>${e.name}</h3>
-<div class="pair"><figure><figcaption>Rebuild</figcaption><canvas id="cv${i}" width="1280" height="720"></canvas></figure>
-<figure><figcaption>Original</figcaption><video id="vd${i}" src="clips/${e.k}.mp4" muted loop playsinline preload="metadata"></video></figure></div>
+${e.src==='d3'?`<div class="pair solo"><figure><figcaption>Built from a recipe: no original clip</figcaption><canvas id="cv${i}" width="1280" height="720"></canvas></figure></div>`:`<div class="pair"><figure><figcaption>Rebuild</figcaption><canvas id="cv${i}" width="1280" height="720"></canvas></figure>
+<figure><figcaption>Original</figcaption><video id="vd${i}" src="clips/${e.k}.mp4" muted loop playsinline preload="metadata"></video></figure></div>`}
 <div class="ctl"><button id="pl${i}" data-a="play" data-i="${i}">Pause</button><button id="sl${i}" data-a="slow" data-i="${i}" aria-pressed="false">Slow motion</button><button id="rs${i}" data-a="restart" data-i="${i}">Restart</button><output id="tm${i}">0.00 s</output></div>
 <div class="cols"><div><div class="k">Specs at 1920 × 1080</div><dl>${e.specs.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('')}<dt>Length</dt><dd>${e.dur} s</dd></dl></div>
 <div><div class="k">When to use it</div><p>${e.use}</p><div class="k">Source</div><p>${SRC[e.src||'nick']}</p>
@@ -190,20 +228,20 @@ document.getElementById('entries').innerHTML=E.map((e,i)=>`<article class="entry
 <pre><code id="cd${i}"></code></pre>
 </div></article>`).join('');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const S=E.map((e,i)=>({e,cv:document.getElementById('cv'+i),ctx:document.getElementById('cv'+i).getContext('2d'),v:document.getElementById('vd'+i),out:document.getElementById('tm'+i),play:!reduce,vis:false,clock:0,last:0}));
-S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (plus motion2.js for MG-09 to MG-17, motion3.js for MG-18 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
+const S=E.map((e,i)=>({e,cv:document.getElementById('cv'+i),ctx:document.getElementById('cv'+i).getContext('2d'),v:document.getElementById('vd'+i),rate:1,out:document.getElementById('tm'+i),play:!reduce,vis:false,clock:0,last:0}));
+S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (plus motion2.js for MG-09 to MG-17, motion3.js for MG-18 on, motion4.js for DP-01 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
 const draw=(s,t)=>{s.ctx.setTransform(s.cv.width/MG.W,0,0,s.cv.height/MG.H,0,0);s.ctx.globalAlpha=1;s.ctx.shadowBlur=0;MG.G[s.e.k](s.ctx,t);s.out.textContent=t.toFixed(2)+' s'};
-const vidOk=s=>s.v.readyState>=2&&!s.v.error;
+const vidOk=s=>s.v&&s.v.readyState>=2&&!s.v.error;
 const loop=now=>{for(const s of S){if(!s.vis)continue;let t;
- if(vidOk(s)){t=s.v.currentTime}else{if(s.play)s.clock=(s.clock+(now-(s.last||now))/1000*(s.v.playbackRate||1))%s.e.dur;t=s.clock}
+ if(vidOk(s)){t=s.v.currentTime}else{if(s.play)s.clock=(s.clock+(now-(s.last||now))/1000*s.rate)%s.e.dur;t=s.clock}
  s.last=now;draw(s,Math.min(t,s.e.dur))}requestAnimationFrame(loop)};
-const io=new IntersectionObserver(es=>{for(const en of es){const s=S.find(x=>x.cv===en.target);s.vis=en.isIntersecting;s.last=0;if(s.vis&&s.play)s.v.play().catch(()=>{});else s.v.pause()}},{threshold:.15});
-S.forEach(s=>{io.observe(s.cv);s.v.addEventListener('loadeddata',()=>draw(s,s.v.currentTime))});
+const io=new IntersectionObserver(es=>{for(const en of es){const s=S.find(x=>x.cv===en.target);s.vis=en.isIntersecting;s.last=0;if(!s.v)return;if(s.vis&&s.play)s.v.play().catch(()=>{});else s.v.pause()}},{threshold:.15});
+S.forEach(s=>{io.observe(s.cv);if(s.v)s.v.addEventListener('loadeddata',()=>draw(s,s.v.currentTime))});
 applyF();document.fonts.ready.then(()=>{S.forEach(s=>draw(s,reduce?s.e.dur-.05:0));requestAnimationFrame(loop)});
 document.getElementById('entries').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const s=S[b.dataset.i],a=b.dataset.a;
- if(a==='play'){s.play=!s.play;b.textContent=s.play?'Pause':'Play';s.play?s.v.play().catch(()=>{}):s.v.pause()}
- if(a==='slow'){const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);s.v.playbackRate=on?.25:1}
- if(a==='restart'){s.v.currentTime=0;s.clock=0;if(s.play)s.v.play().catch(()=>{})}
+ if(a==='play'){s.play=!s.play;b.textContent=s.play?'Pause':'Play';if(s.v)s.play?s.v.play().catch(()=>{}):s.v.pause()}
+ if(a==='slow'){const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);s.rate=on?.25:1;if(s.v)s.v.playbackRate=s.rate}
+ if(a==='restart'){s.clock=0;if(s.v){s.v.currentTime=0;if(s.play)s.v.play().catch(()=>{})}}
  if(a==='copy'){const n=document.getElementById('nt'+b.dataset.i);try{navigator.clipboard.writeText(document.getElementById('cd'+b.dataset.i).textContent).then(()=>n.textContent='Copied',()=>n.textContent='Copy blocked: select the code below')}catch(_){n.textContent='Copy blocked: select the code below'}}
 });
 }

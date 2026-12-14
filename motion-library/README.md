@@ -66,6 +66,29 @@ LIBRARY folder on claude.ai. Its source is `site/`: `index.html` (cards),
 | MG-24 | Pause, question, rewind | kinetic type |
 | MG-25 | Colour arcs into a full stop | kinetic type |
 
+### DP series: built from a design pack, not a video
+
+These break the rule above on purpose, because the d3motion-pro design pack was
+uploaded and the request was to add from it. They have their own `DP-` ids so
+they never get mixed up with the MG rebuilds. There is no original clip and no
+view count behind them, so pick an MG graphic first when one fits. Code:
+`site/motion4.js` (uses the helpers in motion.js to motion3.js, plus the pack's
+deterministic `spring` and `soft` easings).
+
+| id | name | type |
+|---|---|---|
+| DP-01 | Plan switch with rolling price | stat counter |
+| DP-02 | Morph island notification | callout |
+| DP-03 | Cursor polishes a design | before / after |
+| DP-04 | Bento dashboard build | data chart |
+| DP-05 | AI thinking, then the answer streams | UI card |
+| DP-06 | Like burst with counter | callout |
+| DP-07 | Hold to confirm | UI card |
+| DP-08 | Command palette search | UI card |
+| DP-09 | Checklist that ticks itself off | checklist reveal |
+| DP-10 | Chapter bar with stretchy pill | chapter card |
+| DP-11 | Stacked bar breakdown | data chart |
+
 MG-01 to MG-08 are in `site/motion.js`, MG-09 to MG-17 in `site/motion2.js`, MG-18 to MG-25 in `site/motion3.js` (each uses the helpers in the files before it). MG-18 to MG-25 come from an AI-made ad by EHuanglu on X; only the motion was copied, with its brand, icons and product shots replaced by neutral shapes and a placeholder photo.
 
 All eight come from Nick Saraev, "The World's Shortest Course on Surviving the
