@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');
+const SITE='/home/user/THE-AI-DOC-/motion-library/site/fonts/';
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1920,height:1080}});
+const fs0=require('fs');fs0.writeFileSync(__dirname+'/_labels.html',`<style>@font-face{font-family:U;src:url(file://${SITE}unbounded-latin-800-normal.woff2)}@font-face{font-family:I;font-weight:600;src:url(file://${SITE}inter-latin-600-normal.woff2)}</style><canvas id=c width=1920 height=1080></canvas><span style="font-family:U">a</span><span style="font:600 10px I">a</span>`);await p.goto('file://'+__dirname+'/_labels.html');
+await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);
+const shot=async(w,h,fn)=>Buffer.from((await p.evaluate(([w,h,fn])=>{const c=document.getElementById('c');c.width=w;c.height=h;const x=c.getContext('2d');new Function('x','w','h',fn)(x,w,h);return c.toDataURL('image/png')},[w,h,fn])).split(',')[1],'base64');
+require('fs').writeFileSync('cmp_bg.png',await shot(1920,1080,`x.fillStyle='#0b0b0c';x.fillRect(0,0,w,h);
+ x.fillStyle='#fff';x.font='800 64px U';x.fillText('Before',16,250);x.fillText('After',976,250);
+ x.font='600 30px I';x.fillStyle='#9a9a9a';x.fillText('Raw footage, the same moments',16,300);x.fillText('Edited',976,300);
+ x.fillStyle='#e4002b';x.fillRect(976,318,928,6);x.fillStyle='#555';x.fillRect(16,318,928,6);
+ x.font='600 26px I';x.fillStyle='#7a7a7a';x.fillText('Sound: the edited version',16,930);`));
+require('fs').writeFileSync('gap.png',await shot(928,522,`x.fillStyle='#1a1a1c';x.fillRect(0,0,w,h);x.fillStyle='#bdbdbd';x.font='600 34px I';x.textAlign='center';x.fillText('Not in the footage:',w/2,h/2-10);x.fillText('graphic added in the edit',w/2,h/2+38);`));
+await b.close();console.log('ok')})();
