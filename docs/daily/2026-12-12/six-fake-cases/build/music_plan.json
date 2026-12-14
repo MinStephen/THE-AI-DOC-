@@ -1,5 +1,5 @@
 {
- "duration": 109.6,
+ "duration": 112.4,
  "vo": "public/vo/vo.wav",
  "under": 6.5,
  "duck": 4,
@@ -8,11 +8,11 @@
   {
    "file": "music_src/trap_tension.mp3",
    "start": 0,
-   "end": 29.0,
+   "end": 30.45,
    "src": 0,
    "loop": true,
    "fade_in": 0.02,
-   "fade_out": 0.08,
+   "fade_out": 0.1,
    "sweep_lp": [
     4.9,
     5.35,
@@ -21,33 +21,21 @@
    ]
   },
   {
-   "file": "music_src/detective_loop.mp3",
+   "file": "music_src/hurricane.mp3",
    "start": 30.35,
-   "end": 52.2,
-   "src": 0,
-   "loop": true,
-   "loop_len": 16.04,
-   "fade_in": 0.02,
-   "fade_out": 0.6,
-   "gain_db": 7
-  },
-  {
-   "file": "music_src/suspense_hiphop.mp3",
-   "start": 51.7,
    "end": 70.25,
-   "src": 0,
-   "loop": true,
-   "fade_in": 0.5,
+   "src": 32.0,
+   "fade_in": 0.02,
    "fade_out": 0.15,
-   "gain_db": -1.5
+   "gain_db": 0
   },
   {
    "file": "music_src/dark_orchestra.mp3",
    "start": 70.1,
-   "end": 84.25,
+   "end": 87.6,
    "src": 23.95,
    "fade_in": 0.02,
-   "fade_out": 0.08,
+   "fade_out": 0.4,
    "gain_db": 0
   },
   {
@@ -60,32 +48,24 @@
    "gain_db": 0
   },
   {
-   "file": "music_src/detective_loop.mp3",
+   "file": "music_src/hurricane.mp3",
    "start": 94.3,
    "end": 103.1,
-   "src": 0,
-   "loop": true,
-   "loop_len": 16.04,
-   "fade_in": 0.05,
+   "src": 82.0,
+   "fade_in": 0.3,
    "fade_out": 0.3,
-   "gain_db": 7
+   "gain_db": 0
   },
   {
    "file": "music_src/trap_tension.mp3",
    "start": 103.0,
-   "end": 109.6,
+   "end": 112.4,
    "src": 0,
    "loop": true,
    "fade_in": 0.05,
    "fade_out": 0.02,
    "lp": 900
   }
- ],
- "stops": [
-  [
-   84.25,
-   87.45
-  ]
  ],
  "hits": [
   30.35,
@@ -94,8 +74,19 @@
  ],
  "credits": [
   "\"Suspense/Tension trap loop\" by User391915396 (Freesound 396765, CC0)",
-  "\"Detective Loop/ Mysterious Background Music\" by Lilfoxeone (Freesound 745414, CC0)",
-  "\"{Suspense Hip-Hop Loop}\" by PaynesBeats (Freesound 249730, CC0)",
+  "\"Suspense Orchestral Soundtrack - Hurricane\" by MusicByMisterbates (Freesound 608813, CC0)",
   "\"Dark Myst Orchestra Strings Winds Organ Drums\" by szegvari (Freesound 639662, CC0)"
+ ],
+ "dips": [
+  [
+   29.05,
+   30.3,
+   8
+  ],
+  [
+   84.25,
+   86.2,
+   9
+  ]
  ]
 }

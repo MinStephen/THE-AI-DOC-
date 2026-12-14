@@ -3,7 +3,7 @@
 // paper border, paper grain and a drop shadow. Characters are generic cartoons labelled by role,
 // never likenesses of real people. All times are absolute film seconds.
 import React, {useId} from 'react';
-import {Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {FONTS} from './theme';
 
 type Opts = Record<string, any>;
@@ -962,5 +962,92 @@ export const ChatBubble: React.FC<{text: string; x: number; y: number; w: number
         {typing ? <span style={{letterSpacing: 8, fontSize: size * 1.2}}>{'•'.repeat(1 + (Math.floor(t * 8) % 3))}</span> : body}
       </div>
     </div>
+  );
+};
+
+// ------------------------------------------------------------------ end card (visual only)
+const Bell: React.FC<{size: number; ring: number}> = ({size, ring}) => (
+  <svg width={size} height={size} viewBox="0 0 100 100" style={{overflow: 'visible'}}>
+    <g transform={`rotate(${ring} 50 12)`}>
+      <path d="M50 10 C30 10 24 28 24 44 L24 62 L14 74 L86 74 L76 62 L76 44 C76 28 70 10 50 10 Z" fill="#F5D531" stroke="#1E1E1E" strokeWidth={5} strokeLinejoin="round" />
+      <circle cx={50} cy={84} r={9} fill="#F5D531" stroke="#1E1E1E" strokeWidth={5} />
+      <circle cx={50} cy={8} r={5} fill="#1E1E1E" />
+    </g>
+    {Math.abs(ring) > 4 ? (
+      <g stroke="#1E1E1E" strokeWidth={5} strokeLinecap="round">
+        <path d="M8 30 L-4 24" /><path d="M6 46 L-8 46" /><path d="M92 30 L104 24" /><path d="M94 46 L108 46" />
+      </g>
+    ) : null}
+  </svg>
+);
+
+const Pointer: React.FC<{size: number}> = ({size}) => (
+  <svg width={size} height={size * 1.25} viewBox="0 0 80 100">
+    <path d="M30 6 C30 0 40 0 40 6 L40 44 L44 42 C46 36 54 36 55 42 L58 42 C60 37 68 37 68 44 L70 46 C72 41 79 42 79 49 L79 70 C79 88 68 98 52 98 L44 98 C34 98 28 92 22 84 L6 62 C2 56 8 50 14 54 L30 66 Z"
+      fill="#F1C7A5" stroke="#1E1E1E" strokeWidth={4} strokeLinejoin="round" />
+    <path d="M30 80 L66 80 L66 98 L30 98 Z" fill="#26365C" />
+  </svg>
+);
+
+/** Subscribe + bell end card, screen space, over everything. Visual only (no narration):
+ * the frame dims, a paper card drops in, a hand taps SUBSCRIBE (it turns to SUBSCRIBED), then
+ * taps the bell, which rings. Starts at `at`, lasts `dur` seconds. */
+export const EndCard: React.FC<{at: number; dur?: number; line?: string; handle?: string}> = ({at, dur = 3.6, line = 'NEW CASE EVERY DAY', handle}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = f / fps;
+  if (t < at) return null;
+  const k = (s: number) => spring({frame: f - Math.round((at + s) * fps), fps, config: {damping: 12, stiffness: 170}});
+  const dim = clamp01((t - at) / 0.3) * 0.6;
+  const card = k(0.05);
+  const btn = k(0.3);
+  const tapSub = at + 1.15;
+  const tapBell = at + 2.05;
+  const subbed = t >= tapSub;
+  // the hand: enters from bottom right, presses the button, then the bell
+  const hx = interpolate(t, [at + 0.5, tapSub - 0.05, tapSub + 0.35, tapBell - 0.05, at + dur], [760, 420, 470, 790, 900], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
+  const hy = interpolate(t, [at + 0.5, tapSub - 0.05, tapSub + 0.35, tapBell - 0.05, at + dur], [1500, 1030, 1080, 1030, 1500], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
+  const press = (tp: number) => (t >= tp - 0.05 && t < tp + 0.12 ? 0.9 : 1);
+  const ringT = t - tapBell;
+  const ring = ringT > 0 && ringT < 1.2 ? Math.sin(ringT * 28) * 22 * (1 - ringT / 1.2) : 0;
+  const bellPop = k(1.5);
+  const burst = clamp01((t - tapSub) / 0.4);
+  const out = clamp01((t - (at + dur - 0.25)) / 0.25);
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: 1 - out * 0}}>
+      <AbsoluteFill style={{background: `rgba(10,12,16,${dim})`}} />
+      <div style={{position: 'absolute', left: 90, width: 900, top: 620, height: 640, transform: `translateY(${(1 - card) * -900}px) rotate(${(1 - card) * -8 - 1.5}deg)`,
+        background: '#F4EFE3', boxShadow: '16px 22px 40px rgba(0,0,0,0.45)', borderRadius: 10, clipPath: tornPolygonLocal(900, 640, 'endcard', 9, 22)}}>
+        <div style={{position: 'absolute', top: 60, width: '100%', textAlign: 'center', fontFamily: FONTS.label, fontSize: 50, letterSpacing: 4, color: '#1E1E1E'}}>{line}</div>
+        {handle ? <div style={{position: 'absolute', top: 132, width: '100%', textAlign: 'center', fontFamily: FONTS.typewriter, fontSize: 40, color: '#5A5A5A'}}>{handle}</div> : null}
+        {/* subscribe button */}
+        <div style={{position: 'absolute', left: 70, top: 300, width: 580, height: 140, borderRadius: 70, background: subbed ? '#3A3A3A' : '#E1251B',
+          transform: `scale(${(0.4 + 0.6 * btn) * press(tapSub)})`, boxShadow: '6px 9px 0 rgba(0,0,0,0.25)',
+          display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONTS.label, fontSize: subbed ? 48 : 58, color: '#FFFFFF', letterSpacing: subbed ? 1 : 3, whiteSpace: 'nowrap'}}>
+          {subbed ? 'SUBSCRIBED' : 'SUBSCRIBE'}
+          {subbed ? <svg width={44} height={44} viewBox="0 0 24 24" style={{marginLeft: 14}}><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#FFFFFF" strokeWidth={3.6} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
+        </div>
+        {/* bell */}
+        <div style={{position: 'absolute', left: 680, top: 290, width: 160, height: 160, borderRadius: 80, background: '#FFFFFF', boxShadow: '6px 9px 0 rgba(0,0,0,0.2)',
+          display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${(0.3 + 0.7 * bellPop) * press(tapBell)})`}}>
+          <Bell size={104} ring={ring} />
+        </div>
+        {t >= tapBell ? (
+          <div style={{position: 'absolute', left: 0, top: 500, width: 900, textAlign: 'center', whiteSpace: 'nowrap', letterSpacing: 2, fontFamily: FONTS.label, fontSize: 40, color: '#C9161D', opacity: clamp01((t - tapBell) / 0.2)}}>ALL NOTIFICATIONS ON</div>
+        ) : null}
+        {/* paper confetti at the first tap */}
+        {burst > 0 && burst < 1
+          ? Array.from({length: 14}).map((_, i) => {
+              const a = (i / 14) * Math.PI * 2;
+              const r = 60 + burst * 230;
+              return <div key={i} style={{position: 'absolute', left: 360 + Math.cos(a) * r, top: 370 + Math.sin(a) * r * 0.7, width: 22, height: 12,
+                background: ['#F5D531', '#E1251B', '#4E72D6', '#1FB8B2'][i % 4], transform: `rotate(${i * 47 + burst * 300}deg)`, opacity: 1 - burst}} />;
+            })
+          : null}
+      </div>
+      <div style={{position: 'absolute', left: hx - 40, top: hy, transform: `scale(${t >= tapSub - 0.05 && t < tapSub + 0.12 ? 0.9 : 1}) rotate(-12deg)`, opacity: clamp01((t - at - 0.5) / 0.2)}}>
+        <Pointer size={150} />
+      </div>
+    </AbsoluteFill>
   );
 };

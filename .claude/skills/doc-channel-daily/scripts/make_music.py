@@ -7,7 +7,7 @@ The bed is composed procedurally:
 - strings at full intensity, and a convolution reverb.
 
 Sections follow the edit, with one mood and one intensity per section. Hits land on reveals,
-with a short stop and a riser before them. With --vo the bed is ducked under the narration and
+with a short dip (never silence) and a riser before them. With --vo the bed is ducked under the narration and
 levelled against it, so the music is clearly heard but never fights the voice. Everything it
 writes is original: no licence and no Content ID claim, which matters for Shorts over 1 minute.
 
@@ -710,15 +710,17 @@ def render_section(sec, length, tonic, is_last, hits_rel):
         lead = lead * 1.3  # the hook is the point of these moods: keep it on top of the beat
     dry = (pad * g[0] + lead * g[1] + bass * g[2] + perc * g[3] + strg * 0.35 + drone * 0.12) * swell
     send = pad * g[0] * 0.45 + lead * g[1] * 0.5 + perc * g[3] * 0.15 + strg * 0.45
-    # stops before hits inside this section: fade out 0.15 s, silent 0.3 s before the hit
+    # dips before hits inside this section: down to DIP_FLOOR over 0.15 s, held 0.3 s before the hit.
+    # The channel rule is music all the way through, so the bed dips hard but never goes silent.
+    DIP_FLOOR = 0.18  # about -15 dB
     gain = np.ones(n)
     for h in hits_rel:
         a, b = h - 0.45, h - 0.3
         ia, ib, ih = int(max(0, a) * SR), int(max(0, b) * SR), int(max(0, h) * SR)
         if ib > 0:
             if ib > ia:
-                gain[ia:ib] *= np.linspace(1, 0, ib - ia)
-            gain[ib:(n if h >= length - 1e-3 else ih)] = 0  # a hit at the section's end silences its tail too
+                gain[ia:ib] *= np.linspace(1, DIP_FLOOR, ib - ia)
+            gain[ib:(n if h >= length - 1e-3 else ih)] = DIP_FLOOR  # a hit at the section's end dips its tail too
     return dry * gain, send * gain
 
 
@@ -826,7 +828,7 @@ def main(argv=None):
     ap.add_argument("--plan", help="JSON with duration, key, sections, hits, under, duck, seed")
     ap.add_argument("--duration", type=float)
     ap.add_argument("--sections", default="0:tension:1")
-    ap.add_argument("--hits", default="", help="comma list of times (s) for a stop + boom")
+    ap.add_argument("--hits", default="", help="comma list of times (s) for a dip + boom")
     ap.add_argument("--key", default="D")
     ap.add_argument("--vo", help="narration WAV: duck and level the music against it")
     ap.add_argument("--under", type=float, default=7.0, help="LU the music sits under the voice during speech (BS.1770 momentary, median)")

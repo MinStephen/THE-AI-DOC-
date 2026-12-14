@@ -119,7 +119,7 @@ Check every script and edit against this list:
 3. **One open loop held to the end.** The hook is fully explained only at `REVEAL`.
 4. **A re-hook every 15–20 s**: a change of look, a new document, a "but", a number, a date, or
    a music change. The checker flags any beat over about 20 s.
-5. **Pattern interrupts**: the music stops for half a second before a reveal, then hits. A join.
+5. **Pattern interrupts**: the music dips hard for half a second before a reveal (never to silence), then hits. A join.
    A typewriter line typing in. Use one per act, not one per line.
 6. **Concrete over abstract**: a printout, a name, a sum of money, a date. On-screen text is a
    key phrase of ≤ 6 words, never a full subtitle.
@@ -147,6 +147,12 @@ If a story has nothing to hold up, its P score is low, so pick another story or 
 question.
 
 ## 6. The music plan
+
+**Owner rules (they override everything below):** the music is emotional and captivating; it
+plays from the first frame to the last, end card included; drama gets a **dip** (8–10 dB for
+about 1–2 s), never a stop; the mood follows the act (wonder → mystery → tension → revelation
+swell → warm resolve). Verify with `scripts/check_bed.py bed.wav`. Sparse loops with true
+silences between notes fail that check: replace them with a continuous score.
 
 Catchy music keeps thumbs still. What makes a bed catchy is a **hook**: a short tune that
 repeats, over a beat the viewer can nod to. There are three routes.
@@ -191,20 +197,23 @@ Never download a song, a "sped-up" edit or a TikTok sound and bake it into the f
 ### Route C: real recordings under a free licence (`fit_music.py`)
 Use this when the owner wants real music baked in. Pick 3–4 CC0 or CC BY tracks, one per act:
 - a dense beat for the cinematic acts;
-- a sparse loop for the paper act, so the words stay clear;
+- a continuous, softer score for the paper act (the voice carve keeps the words clear; sparse
+  loops leave silent holes);
 - something bigger for the turn.
 Write a plan with these parts:
 - `pieces`: file, film start/end, `src` second, `loop`/`loop_len`, `gain_db`, `lp`, and
   `sweep_lp` for a muffled hook that drops open;
-- `stops` for a line that must land alone;
+- `dips` ([start, end, dB]) for a line that must land alone (`stops` exist but break the
+  music-throughout rule);
 - `hits`;
 - `carve` (dB taken out of 250 Hz–4 kHz while the narrator speaks).
 
-Pieces are loudness-matched before `gain_db`. A sparse loop measures quiet, so give it about +6 dB.
+Pieces are loudness-matched before `gain_db`. The last piece must run to the film's `duration`,
+past the end card.
 Then measure each section against the voice: it should sit about 4–7 LU under. Put the
 music credits in the description. The six-fake-cases build is the worked example.
 
-Each `--hits` time gets a riser, a short stop, then a boom on the beat. A hit at a section
+Each `--hits` time gets a riser, a short dip, then a boom on the beat. A hit at a section
 boundary also clears that section's tail.
 
 With `--vo`, `make_music.py` ducks the bed under the voice (50 ms attack, 450 ms release). It

@@ -175,6 +175,14 @@ Never draw a likeness of a real person, a real logo or a real livery. A new obje
 spoken word in yellow. Pass the narration's word times from `transcribe.py --json` (each word as
 `{w, s, e}`), at `y` about 1500 for 9:16. Keep the main subject of every frame above y ≈ 1380.
 
+**End card** (the `Hybrid` composition's `endCard` prop, or `<EndCard at dur line handle />` from
+`illo.tsx` in any composition): a visual-only subscribe + bell animation, never narrated.
+`{at: lastWordEnd + 0.8, dur: 3.6, line: 'NEW CASE EVERY DAY', handle?: '@channel'}`. Timeline from
+`at`: the frame dims and a torn paper card drops in (0–0.4 s); a red SUBSCRIBE button pops (0.3 s);
+a paper hand taps it at +1.15 s (it turns to grey SUBSCRIBED ✓ with confetti); the bell pops at
++1.5 s and is tapped at +2.05 s (it rings, "ALL NOTIFICATIONS ON"). Put tick SFX on both taps and
+let the composition run 0.2 s past `at + dur`, with music under all of it.
+
 ## 6. Sound
 See `sound-vox.md`. Generate the cue sheet as `sound_cues.json` and render it:
 ```bash

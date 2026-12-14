@@ -28,9 +28,15 @@
   - 2026-12-12 used the fallback (ElevenLabs had 27 credits left; about 1,430 were needed).
     Regenerate with Octavius after a top-up.
 
-## Music (updated 2026-12-12: catchy, viral-feeling music)
-- **Every video has catchy background music that is clearly heard.** It sits about 7 LU under
-  the voice while it speaks, swells in the pauses, and stops before each hit.
+## Music (updated 2026-12-13: emotional, captivating, all the way through)
+- **The music plays from the first frame to the last**, end card included, with no silent gaps.
+  Drama gets a dip (8–10 dB), never a stop. `check_bed.py bed.wav` must print OK.
+- **Emotional and captivating**: cinematic, orchestral, choir and culture-flavoured scores
+  (strings, piano, taiko; duduk/oud for Egypt). Mood by act: wonder → mystery → tension →
+  revelation swell → warm resolve.
+- It sits about 6–7 LU under the voice while it speaks and swells in the pauses.
+- Real CC0/CC BY scores are fitted with `fit_music.py` (e.g. MusicByMisterbates and szegvari on
+  Freesound); credit every track, even CC0.
 - **Default: an original hook-driven bed** from `make_music.py --vo`. Genre moods `phonk`,
   `trap`, `lofi` and `epic` repeat one two-bar hook through the film. Typical plan: hook
   `trap`/`phonk` → paper act `lofi` → turn `epic` → echo back to the hook's mood. Try 2–3
@@ -43,8 +49,10 @@
 - SFX are synthesized with `synth_sfx.py`.
 
 ## Series
-- One series: **THE AI DOC**. End card (optional): "THE AI DOC · DOCUMENTING THE AI REVOLUTION".
-  No outro line: the echo loops the Short.
+- Series: **history's secrets, investigated** (ancient secrets first; modern tech cases as an
+  occasional strand).
+- **End card on every video**: a visual-only subscribe + bell animation (`endCard`, about 3.6 s,
+  "NEW CASE EVERY DAY"), starting about 0.8 s after the last word. Not narrated; music under it.
 
 ## Publishing
 - **Times** (channel time zone): TODO. Suggested: story 1 at midday, story 2 in the evening, the same times every day.

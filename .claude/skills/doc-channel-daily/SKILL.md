@@ -108,8 +108,17 @@ time and music section comes from those word times.
   `whip` or `dip`, and use `flash` only for a shock. Put a whoosh or paper SFX on every join.
 
 ### 6. Music (required) and sound
-The music must be **catchy and clearly heard**: it is half of what keeps people watching. There
-are three routes (details in `references/hybrid-format.md` §6):
+The music must be **emotional, captivating and clearly heard**: it is half of what keeps people
+watching. Owner rules:
+- **It plays from the first frame to the last**, end card included. No silent gaps, ever. For a
+  line that must land, **dip** the music (`dips` in `fit_music.py`, about 8–10 dB), never stop it.
+- **Mood follows the act**: wonder (hook) → mystery (the question) → tension (theories tested) →
+  a **revelation swell** on the evidence, then a warm resolve under the echo and end card.
+- Prefer cinematic, orchestral, choir or culture-flavoured scores that move people (strings,
+  piano, taiko, duduk/oud for Egypt and the Near East) over plain beats.
+- Check it: `python3 scripts/check_bed.py music/bed.wav` must print `OK` (no window below −45 dBFS).
+
+There are three routes (details in `references/hybrid-format.md` §6):
 
 **A. Original catchy bed (default, always safe).** Use `scripts/make_music.py` (it ships with all
 three skills). The genre moods `phonk`, `trap`, `lofi` and `epic` carry one repeating two-bar
@@ -140,10 +149,16 @@ connected, `vidiq_tiktok_trending_sound_search` can show what's trending (it use
 first).
 **C. Real recorded music under a free licence.** When the owner wants real music in the file,
 fit CC0 or CC BY recordings to the beats with `scripts/fit_music.py plan.json -o music/bed.wav`.
-Each piece loops or plays a stretch of one track over a section. The plan also sets stops, hits
+Each piece loops or plays a stretch of one track over a section. The plan also sets dips, hits
 and a voice carve, and the result is ducked and levelled like route A. Sources that work from
 this environment:
 - **Freesound** (filter: CC0): search pages on freesound.org; previews on cdn.freesound.org.
+- **Emotional CC0 scores that worked** (Freesound): MusicByMisterbates ("Suspense Orchestral
+  Soundtrack - Hurricane" 608813, "Emotional Spiritual Soundtrack - Respect" 603711, "Uplifting
+  Dramatic Soundtrack - War Around Us" 608811, "Emotional Uplifting Soundtrack - For Her" 596510),
+  Daniel Prellball "Epic Dark Fantasy" 701688 (choir), and szegvari's Egypt cues ("Dark Sahara
+  Egypt" 557552, "Egypt action" 593911, "Egypt Detective Flute Orchestra" 609748). Re-check each
+  licence on its page before use.
 - **Kevin MacLeod** (CC BY) via Wikimedia Commons / Openverse. Wikimedia often rate-limits this
   connection (HTTP 429): retry once later, don't hammer it.
 Rules for this route:
@@ -154,8 +169,8 @@ Rules for this route:
 - Credit every track in the description, even CC0.
 Worked example: `docs/daily/2026-12-12/six-fake-cases/build/music_plan.json`.
 
-- **Hits** go on the paper entry and on the reveal. The music stops just before each hit, so the
-  silence lands.
+- **Hits** go on the paper entry and on the reveal. The music dips just before each hit, so the
+  hit lands, but it never goes silent.
 - With `--vo`, the bed is ducked and levelled automatically: about **7 LU under the voice** while
   it speaks, and swelling in the pauses. Import it at volume 1. Don't drop it to "background"
   levels: viewers must hear it.
@@ -170,6 +185,12 @@ Then add SFX per the style skills (`sound-design.md`, `sound-vox.md`).
    documents in as evidence. Burn in karaoke captions with the `captions` prop. See "The look that
    competes" in `references/hybrid-format.md`. Check stills at every join and every caption,
    then render with `--concurrency=1`.
+   **End card (every video):** set `endCard: {at, dur: 3.6, line: 'NEW CASE EVERY DAY'}` with `at`
+   about 0.8 s after the last word, and `duration` = `at + 3.8`. It is visual only, not in the
+   script: a torn paper card drops in, a hand taps SUBSCRIBE (it turns to SUBSCRIBED ✓ with
+   confetti), then taps the bell (it rings, "ALL NOTIFICATIONS ON"). Add `tick` SFX at `at + 1.15`
+   and `at + 2.05`. The music bed must run to the end of `duration`. Check stills at
+   `at + 0.3 … at + 3.4`.
 3. Master to −14 LUFS and true peak ≤ −1 dBTP, then run `check_render.sh` (it ships with both
    style skills).
 4. Make the **upload copy** with `scripts/make_upload.sh film.mp4` and deliver that file. It is
@@ -192,9 +213,10 @@ Fill `youtube.md` per `references/youtube-packaging.md`:
 - [ ] `script_timing.py --style hybrid` passes. The film runs 90–150 s and stays under 3:00.
 - [ ] The first frame is the story already moving: no logo, no title card.
 - [ ] Both looks appear. Each join has a transition and a sound.
-- [ ] The music is catchy and audible all the way through, ducked under the voice, with a stop
-      before each hit. It is original, or a Shorts-library sound added in the YouTube app:
-      never a downloaded song baked in.
+- [ ] The music is emotional and audible from the first frame to the last (`check_bed.py` OK),
+      ducked under the voice, dipping (never stopping) before each hit. It is original or
+      CC0/CC BY, or a Shorts-library sound added in the YouTube app: never a downloaded song baked in.
+- [ ] The subscribe + bell end card plays after the last word, with music under it.
 - [ ] `check_render.sh` shows only planned jumps, −14 LUFS ±1, and true peak ≤ −1 dBTP.
 - [ ] The file delivered is the `make_upload.sh` copy, and it opens in the YouTube app's editor.
 - [ ] Each style skill's QC checklist passed for its acts.
@@ -230,7 +252,8 @@ Follow `references/channel-rules.md` §6:
 | Path | Use |
 |---|---|
 | `scripts/new_day.sh <slug> [<slug2>] [date] [root]` | Scaffold one folder per story with `youtube.md`. Creates the channel files on first run. Warns about repeats |
-| `scripts/fit_music.py plan.json -o bed.wav` | Fit real licensed recordings (CC0/CC BY) to the beat map. It handles loops, crossfades, stops, hits, a low-pass "drop" and a voice carve, then ducks and levels the result under the narration like `make_music.py` |
+| `scripts/check_bed.py bed.wav` | Check the bed has no silent holes (the music-throughout rule) |
+| `scripts/fit_music.py plan.json -o bed.wav` | Fit real licensed recordings (CC0/CC BY) to the beat map. It handles loops, crossfades, dips, hits, a low-pass "drop" and a voice carve, then ducks and levels the result under the narration like `make_music.py` |
 | `scripts/make_music.py` | Original music bed by sections, moods and hits: story moods plus catchy genre moods (`phonk`, `trap`, `lofi`, `epic`) with a repeating hook. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
 | `scripts/make_upload.sh <film.mp4> [out.mp4]` | Phone-safe upload copy (H.264 High@4.1, yuv420p, BT.709, constant 30 fps, no B-frames or ICC data, faststart) that mobile editors accept |
 | `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |

@@ -6,7 +6,8 @@ tracks from Freesound, Wikimedia Commons or Kevin MacLeod, or a YouTube Audio Li
 Each piece of the plan puts a stretch of one track on the film's timeline:
 - a piece can loop a short loop to fill its section;
 - pieces crossfade where their windows overlap;
-- a stop is a hard silence for a line that must land on its own, and a hit is a boom on a reveal;
+- a dip drops the music by `db` for a line that must land on its own (the music never goes silent:
+  `stops`, hard silences, still exist but the channel no longer uses them), and a hit is a boom on a reveal;
 - the voice carve dips the music's 250 Hz to 4 kHz band while the narrator speaks, so a dense
   beat stays clear of the words;
 - the result is levelled `under` LU below the voice during speech and ducked `duck` dB while it
@@ -22,7 +23,7 @@ Plan (JSON):
      "fade_in": 0.05, "fade_out": 0.35, "gain_db": 0, "lp": 0, "hp": 0, "sweep_lp": [0, 3.5, 700, 16000]},
     {"file": "music/pluck.mp3", "start": 30.4, "end": 52, "src": 0, "loop": true, "loop_len": 16.0}
   ],
-  "stops": [[84.1, 85.9]],
+  "dips": [[84.1, 85.9, 10]],
   "hits": [30.5, 85.9],
   "credits": ["'Title' by Author (Freesound, CC0)"]
 }
@@ -144,9 +145,23 @@ def main(argv=None):
             g[i0 - e:i0] = np.minimum(g[i0 - e:i0], np.linspace(1, 0, e))
         if i1 + e <= n:
             g[i1:i1 + e] = np.minimum(g[i1:i1 + e], np.linspace(0, 1, e))
+    # dips: the music keeps playing but drops `db` (default 10) with 0.25 s ramps. Use these for
+    # dramatic moments; the channel rule is that the music never goes silent.
+    for d in plan.get("dips", []):
+        s0, s1 = float(d[0]), float(d[1])
+        depth = 10 ** (-abs(float(d[2]) if len(d) > 2 else 10.0) / 20)
+        i0, i1 = max(0, int(s0 * SR)), min(n, int(s1 * SR))
+        r = int(0.25 * SR)
+        seg = np.full(n, 1.0)
+        seg[i0:i1] = depth
+        if i0 - r >= 0:
+            seg[i0 - r:i0] = np.linspace(1, depth, r)
+        if i1 + r <= n:
+            seg[i1:i1 + r] = np.linspace(depth, 1, r)
+        g = np.minimum(g, seg)
     mix *= g[None, :]
     report = {"duration": round(duration, 2), "pieces": len(plan["pieces"]),
-              "stops": plan.get("stops", []), "hits": plan.get("hits", [])}
+              "stops": plan.get("stops", []), "dips": plan.get("dips", []), "hits": plan.get("hits", [])}
     if vo is not None:
         duck = float(plan.get("duck", 4.0))
         under = float(plan.get("under", 7.0))

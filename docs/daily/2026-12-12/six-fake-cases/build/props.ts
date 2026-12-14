@@ -365,12 +365,13 @@ const whips = [4.7, 10.65, 14.0, 19.25, 23.3, 26.75, 29.9, 34.75, 37.75, 42.85, 
 const S = (src: string, at: number, volume: number) => ({src: `sfx/${src}.wav`, at, volume});
 
 export const filmProps: HybridProps = {
-  duration: 109.6,
+  duration: 112.4,
   vo: 'vo/vo.wav',
   music: 'music/bed.wav',
   captions: {words: WORDS, y: 1500, size: 80},
+  endCard: {at: 108.6, dur: 3.6, line: 'NEW CASE EVERY DAY'},
   segments: [
-    {style: 'vox', from: 0, to: 109.6, props: {
+    {style: 'vox', from: 0, to: 112.4, props: {
       palette: 'paper', world: {w: 540 * 2 + COLW * 2, h: 960 * 2 + ROWH * 6}, light: 0.45, grain: 0.04,
       cameraVertical, pieces,
       wipes: [{at: 102.8, dur: 0.6, from: 'right'}],
@@ -409,5 +410,6 @@ export const filmProps: HybridProps = {
     S('paper_slide', 95.6, 0.3), S('stamp', 96.0, 0.5), S('desk_thud', 96.15, 0.4), S('tick', 96.6, 0.3), S('stamp', 97.4, 0.55),
     S('papers_drop', 98.6, 0.4), S('paper_slide', 100.9, 0.25), S('tick', 101.4, 0.3), S('marker_underline', 101.74, 0.32),
     S('sheet_reveal', 102.8, 0.4), S('tick', 106.35, 0.3), S('tick', 106.8, 0.3),
+    S('paper_slide', 108.65, 0.3), S('tick', 109.75, 0.45), S('tick', 110.65, 0.45),
   ],
 };

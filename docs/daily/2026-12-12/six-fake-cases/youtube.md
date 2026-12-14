@@ -28,7 +28,7 @@ Sources
 
 Credits
 - Court documents: U.S. District Court, S.D.N.Y. (public domain, U.S. government works)
-- Music (CC0, Freesound): "Suspense/Tension trap loop" by User391915396; "Detective Loop/ Mysterious Background Music" by Lilfoxeone; "{Suspense Hip-Hop Loop}" by PaynesBeats; "Dark Myst Orchestra Strings Winds Organ Drums" by szegvari
+- Music (CC0, Freesound): "Suspense/Tension trap loop" by User391915396; "Suspense Orchestral Soundtrack - Hurricane" by MusicByMisterbates; "Dark Myst Orchestra Strings Winds Organ Drums" by szegvari
 - Narration: synthetic voice
 
 #AI #ChatGPT #law
@@ -52,5 +52,6 @@ Mata v. Avianca, ChatGPT lawyer, fake court cases, AI hallucination, ChatGPT fak
 - [x] The title and first frame promise exactly what the first 30 s deliver
 - [x] Every source in the dossier is in the description; every asset is credited
 - [x] `check_render.sh`: only planned jumps (21 cuts), −14.1 LUFS, peak −1.6 dBFS
-- [x] Music audible throughout, ducked under the voice; every join has a sound
+- [x] Music plays from the first frame to the last (check_bed.py OK), ducked under the voice; every join has a sound
+- [x] v3: subscribe + bell end card after the last word (108.6–112.2 s)
 - [x] Nothing repeats an earlier video's script or visuals

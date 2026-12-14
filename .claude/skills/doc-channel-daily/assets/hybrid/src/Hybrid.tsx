@@ -12,7 +12,7 @@ import {HistoryDoc, HistoryDocProps} from './cine/HistoryDoc';
 import {VoxDoc, VoxDocProps} from './vox/VoxDoc';
 import {CamKey, SheetWipe} from './vox/world';
 import {PALETTES as PAPER} from './vox/theme';
-import {CapWord, Captions} from './vox/illo';
+import {CapWord, Captions, EndCard} from './vox/illo';
 
 /** How a segment enters (the join with the segment before it). */
 export type Join = 'cut' | 'paper' | 'whip' | 'flash' | 'dip';
@@ -37,6 +37,8 @@ export type HybridProps = {
   duration?: number;
   /** Burned-in karaoke captions from word timings (screen space, over every segment). */
   captions?: {words: CapWord[]; y?: number; size?: number; hide?: [number, number][]};
+  /** Visual-only subscribe + bell end card (not narrated). Starts at `at`; keep music under it. */
+  endCard?: {at: number; dur?: number; line?: string; handle?: string};
 };
 
 const JOIN_DUR: Record<Join, number> = {cut: 0, paper: 0.9, whip: 0.34, flash: 0.3, dip: 0.6};
@@ -124,6 +126,7 @@ export const Hybrid: React.FC<HybridProps> = (props) => {
         ) : null,
       )}
       {props.captions ? <Captions {...props.captions} /> : null}
+      {props.endCard ? <EndCard {...props.endCard} /> : null}
       {props.music ? <Audio src={src(props.music)} volume={props.musicVolume ?? 1} /> : null}
       {props.vo ? <Audio src={src(props.vo)} /> : null}
       {(props.sfx ?? []).map((s, i) => (
