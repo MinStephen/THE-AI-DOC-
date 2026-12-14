@@ -18,6 +18,9 @@ npx remotion render src/index.ts InterLink out/render.mp4 --codec h264 --crf 15 
 python3 scripts/qa.py out/render.mp4 deliverables/InterLink-HumanNetwork-9x16.mp4 out/qa_sheet.jpg
 ```
 
+4K (2160x3840): render with `--scale=2` in short frame-range chunks (`scripts/render4k.sh 0-179 c0`, …), join them,
+mux `public/audio/mix.wav`, encode H.264 CRF 17. The 4K master is about 260 MB, over GitHub's file limit, so it is not committed.
+
 ## Files
 - `src/app.ts` the phone screen (InterLink app + X), drawn on a canvas each frame; `src/shots.ts` the 3D shots; `src/engine.ts` renderer and 3D builders
 - `src/scenes.tsx` kinetic type, chips and X post cards; `src/ui.tsx` primitives; `src/World.tsx` shot compositing; `scripts/audio.py` the mix and cue sheet
