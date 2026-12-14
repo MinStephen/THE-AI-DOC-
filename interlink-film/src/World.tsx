@@ -1,7 +1,7 @@
 // Renders the active 3D shot(s) for the current frame into one canvas (crossfades composite two shots).
 import React, {useLayoutEffect, useRef} from 'react';
 import {continueRender, delayRender, useCurrentFrame} from 'remotion';
-import {engineReady, renderShot, Shot} from './engine';
+import {engineReady, renderShot, Shot, Q} from './engine';
 import {buildEnd, buildHook, buildItlg, buildPhone, buildTitle} from './shots';
 import {DUR, FPS, H, SC, W} from './theme';
 
@@ -23,7 +23,7 @@ export const World: React.FC = () => {
     const h = delayRender('world ' + frame);
     engineReady().then(() => {
       const ctx = ref.current!.getContext('2d')!;
-      ctx.globalAlpha = 1; ctx.fillStyle = '#04030c'; ctx.fillRect(0, 0, W, H);
+      ctx.globalAlpha = 1; ctx.fillStyle = '#04030c'; ctx.fillRect(0, 0, W * Q, H * Q);
       for (const s of SEGS) {
         if (t < s.from || t >= s.to) continue;
         const a = s.fade ? Math.min(1, (t - s.from) / s.fade) : 1;
@@ -37,5 +37,5 @@ export const World: React.FC = () => {
   // whip blur on the cuts (the spin into X included)
   const whip = (at: number, len = 0.3) => Math.max(0, 1 - Math.abs(t - at) / len);
   const blur = 18 * Math.max(whip(SC.title[0], 0.22), whip(SC.verify[0], 0.28), whip(SC.x[0] - 0.05, 0.3), whip(SC.itlg[0], 0.3), whip(SC.end[0], 0.3));
-  return <canvas ref={ref} width={W} height={H} style={{position: 'absolute', inset: 0, width: W, height: H, filter: blur > 0.2 ? `blur(${blur}px)` : undefined}} />;
+  return <canvas ref={ref} width={W * Q} height={H * Q} style={{position: 'absolute', inset: 0, width: W, height: H, filter: blur > 0.2 ? `blur(${blur}px)` : undefined}} />;
 };

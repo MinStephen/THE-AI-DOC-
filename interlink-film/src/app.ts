@@ -1,10 +1,10 @@
 // The phone screen: InterLink's app (light UI, rebuilt from the app screens on interlinklabs.ai and @inter_link's own INS video)
 // and @inter_link on X (dark UI, real posts and counts). Drawn on a 2D canvas each frame, authored in 390x844 points.
 import {C, FONT, SC, S, E} from './theme';
-import {clamp, ease, easeIO, icon, img, k01, lerp, pop} from './engine';
+import {clamp, ease, easeIO, icon, img, k01, lerp, pop, SCREEN} from './engine';
 
 type X = CanvasRenderingContext2D;
-const PW = 390, PH = 844, SCALE = 1080 / 390;
+const PW = 390, PH = 844, SCALE = SCREEN.w / 390;
 
 // ---------------------------------------------------------------- toolkit
 const fnt = (x: X, w: number, s: number) => { x.font = `${w} ${s}px ${FONT}`; };
@@ -64,7 +64,21 @@ const markPath = (x: X, X0: number, Y0: number, s: number, col: string) => {
   MARKP.forEach((p) => x.fill(p)); x.restore();
 };
 let MARKP: Path2D[] = [];
+// ITLG / ITL coin drawn as vectors (the site's coin PNGs are only 67x72, too soft for 4K): tilted disc, rim, ring, embossed glyph
+const coin = (x: X, X0: number, Y0: number, w: number, h: number, gold = true) => {
+  const P = gold ? ['#FFF1B8', '#F9CF4F', '#E2A410', '#A96F00', '#FFF6D6'] : ['#F1EEFF', '#BDB6FF', '#8A83F5', '#4F47D6', '#FFFFFF'];
+  const r = Math.min(w, h) * 0.5;
+  x.save(); x.translate(X0 + w / 2, Y0 + h / 2); x.rotate(-0.42); x.scale(0.9, 1);
+  circ(x, r * 0.09, r * 0.03, r * 0.97, P[3]);
+  const g = x.createLinearGradient(-r, -r, r, r); g.addColorStop(0, P[0]); g.addColorStop(0.45, P[1]); g.addColorStop(1, P[2]); circ(x, 0, 0, r * 0.97, g);
+  x.beginPath(); x.arc(0, 0, r * 0.8, 0, Math.PI * 2); x.lineWidth = r * 0.06; x.strokeStyle = 'rgba(255,255,255,.55)'; x.stroke();
+  const g2 = x.createRadialGradient(-r * 0.3, -r * 0.35, 0, 0, 0, r * 0.8); g2.addColorStop(0, P[1]); g2.addColorStop(1, P[2]); circ(x, 0, 0, r * 0.77, g2);
+  x.rotate(0.42); const s = r * 1.42;
+  markPath(x, -s / 2 + r * 0.05, -s / 2 + r * 0.06, s, P[3]); markPath(x, -s / 2, -s / 2, s, P[4]);
+  x.restore();
+};
 export const setMarkPaths = (svg: string) => { MARKP = [...svg.matchAll(/<path d="([^"]+)" fill="white"/g)].map((m) => new Path2D(m[1])); };
+const coinP = (x: X, gold: boolean, X0: number, Y0: number, w: number, h: number, _r = 0, _c = false) => coin(x, X0, Y0, w, h, gold);
 const logoTile = (x: X, X0: number, Y0: number, s: number) => {
   const g = x.createRadialGradient(X0 + s * 0.2, Y0 - s * 0.1, 0, X0 + s * 0.2, Y0 - s * 0.1, s * 1.25); g.addColorStop(0, '#D6B8F8'); g.addColorStop(0.78, '#6962F1');
   rr(x, X0, Y0, s, s, s * 0.3, g); markPath(x, X0, Y0, s, '#fff');
@@ -108,7 +122,7 @@ const nodes = (x: X, t: number) => {
   shadow(x); rr(x, 16, 112, 358, 300, 22, '#fff'); noShadow(x);
   circ(x, 166, 146, 9, C.ui); ic(x, 'user', '#FFFFFF', 159, 139, 14); txt(x, 'Interlink@9999', 182, 152, 17, 600, C.ui);
   const bal = 205 + 20 * kc;
-  pic(x, 'img/coin-itlg.png', 132, 186, 46, 50, 0, false); txt(x, count(bal), 186, 226, 40, 700, '#D99A06');
+  coinP(x, true, 132, 186, 46, 50, 0, false); txt(x, count(bal), 186, 226, 40, 700, '#D99A06');
   txt(x, 'ITLG', 186 + (bal >= 1000 ? 98 : 78), 226, 16, 600, C.ui3);
   [['Base Reward', '20 $ITLG'], ['Base Rate', '~0.86 ↗'], ['Human Hash Power (HHP)', '13.2 ↗']].forEach(([a, b], i) => {
     const y = 262 + i * 44; rr(x, 32, y, 326, 36, 10, '#F7F7FB'); txt(x, a, 46, y + 24, 14, 500, C.ui2); txt(x, b, 344, y + 24, 14, 600, i ? C.violet : C.ui, 'right');
@@ -179,11 +193,11 @@ const walletTop = (x: X, t: number, tapSend: number) => {
   tapRing(x, 60, 214, tapSend, t);
   rr(x, 16, 290, 358, 106, 20, '#fff'); txt(x, 'Transferable ITLG is here', 34, 326, 16, 700, C.ui); txt(x, 'Send it to a name, not an address', 34, 348, 13, 500, C.ui2);
   rr(x, 34, 360, 74, 26, 13, C.ui); txt(x, 'Explore', 71, 378, 12, 600, '#fff', 'center');
-  [[300, 312], [326, 330], [282, 340]].forEach(([X0, Y0], i) => pic(x, 'img/coin-itlg.png', X0, Y0 + Math.sin(t * 2 + i) * 2, 38, 41, 0, false));
+  [[300, 312], [326, 330], [282, 340]].forEach(([X0, Y0], i) => coinP(x, true, X0, Y0 + Math.sin(t * 2 + i) * 2, 38, 41, 0, false));
   shadow(x); rr(x, 16, 410, 358, 196, 20, '#fff'); noShadow(x);
   rr(x, 30, 424, 96, 34, 17, '#EEEDFF'); txt(x, 'Token', 78, 446, 15, 600, C.violet, 'center'); txt(x, 'NFT', 186, 446, 15, 500, C.ui3, 'center'); txt(x, 'History', 300, 446, 15, 500, C.ui3, 'center');
-  pic(x, 'img/coin-itl.png', 32, 478, 36, 39, 0, false); txt(x, 'InterLink Token', 80, 494, 15, 600, C.ui); txt(x, 'ITL', 80, 513, 13, 500, C.ui3); txt(x, '0.41372687 ITL', 358, 502, 15, 600, C.ui, 'right');
-  pic(x, 'img/coin-itlg.png', 32, 540, 36, 39, 0, false); txt(x, 'InterLink Genesis Token', 80, 556, 15, 600, C.ui); txt(x, 'ITLG', 80, 575, 13, 500, C.ui3); txt(x, '8.09 ITLG', 358, 564, 15, 600, C.ui, 'right');
+  coinP(x, false, 32, 478, 36, 39, 0, false); txt(x, 'InterLink Token', 80, 494, 15, 600, C.ui); txt(x, 'ITL', 80, 513, 13, 500, C.ui3); txt(x, '0.41372687 ITL', 358, 502, 15, 600, C.ui, 'right');
+  coinP(x, true, 32, 540, 36, 39, 0, false); txt(x, 'InterLink Genesis Token', 80, 556, 15, 600, C.ui); txt(x, 'ITLG', 80, 575, 13, 500, C.ui3); txt(x, '8.09 ITLG', 358, 564, 15, 600, C.ui, 'right');
   shadow(x); rr(x, 16, 620, 358, 126, 20, '#fff'); noShadow(x); txt(x, 'Business Token Vaults', 34, 652, 16, 700, C.ui); txt(x, 'Trading pairs with ITL', 34, 673, 13, 500, C.ui2);
   pic(x, 'img/ITLCHAIN_Logo.png', 296, 640, 60, 60, 0, false);
   tabBar(x, 0);
@@ -195,7 +209,7 @@ const send = (x: X, t: number) => {
   const resolved = t > ty1 + 0.2; const amt = t > ty1 + 0.55;
   rr(x, 0, 0, PW, PH, 0, '#fff'); statusBar(x); header(x, 'Send ITLG');
   txt(x, 'Token & network', 20, 130, 14, 500, C.ui2);
-  rr(x, 16, 142, 358, 54, 14, '#F7F7FB'); pic(x, 'img/coin-itlg.png', 30, 152, 32, 35, 0, false); txt(x, 'ITLG', 72, 175, 16, 600, C.ui); txt(x, 'InterLink', 358, 175, 14, 500, C.ui2, 'right');
+  rr(x, 16, 142, 358, 54, 14, '#F7F7FB'); coinP(x, true, 30, 152, 32, 35, 0, false); txt(x, 'ITLG', 72, 175, 16, 600, C.ui); txt(x, 'InterLink', 358, 175, 14, 500, C.ui2, 'right');
   txt(x, 'To', 20, 232, 14, 500, C.ui2); ic(x, 'bookmark', C.ui2, 312, 216, 20); ic(x, 'scan', C.ui2, 344, 216, 20);
   rr(x, 16, 244, 358, 56, 14, '#fff', typed ? C.violet : '#E2E3EA', typed ? 2 : 1.2);
   fnt(x, 500, 18); x.fillStyle = C.ui; x.fillText(typed || '', 32, 279);
@@ -218,7 +232,7 @@ const NEXT = () => S('L08', 2) + 0.35, CONFIRM = () => S('L08', 2) + 1.2, SENT =
 const confirm = (x: X, t: number) => {
   rr(x, 0, 0, PW, PH, 0, '#fff'); statusBar(x); header(x, 'Confirm');
   txt(x, 'You will send', 20, 136, 15, 500, C.ui2);
-  rr(x, 16, 150, 358, 64, 16, '#FFF8E6'); pic(x, 'img/coin-itlg.png', 32, 162, 38, 41, 0, false); txt(x, '1 ITLG', 82, 190, 20, 700, C.ui);
+  rr(x, 16, 150, 358, 64, 16, '#FFF8E6'); coinP(x, true, 32, 162, 38, 41, 0, false); txt(x, '1 ITLG', 82, 190, 20, 700, C.ui);
   const row = (y: number, lab: string, hue: number, a: string, b: string) => {
     circ(x, 26, y - 6, 3, C.ui2); txt(x, lab, 36, y, 14, 500, C.ui2); avatarDisc(x, 44, y + 34, 18, hue, ''); txt(x, a, 74, y + 32, 15, 600, C.ui); txt(x, b, 74, y + 51, 12, 500, C.ui3);
   };

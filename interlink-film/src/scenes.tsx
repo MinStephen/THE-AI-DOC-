@@ -173,7 +173,7 @@ export const End: React.FC = () => {
         transform: `translateY(${(1 - eo(k01(t, S('L18', 0), S('L18', 0) + 0.45))) * 40}px)`}}>
         {/* the real wordmark from interlinklabs.ai (cropped from the logo lockup, whitened) */}
         <div style={{display: 'inline-block', width: 351 * 1.7, height: 160 * 1.7, overflow: 'hidden', filter: 'drop-shadow(0 0 28px rgba(139,133,255,.85))'}}>
-          <Img src={staticFile('img/logo-interlink-purple.png')} style={{height: 160 * 1.7, marginLeft: -160 * 1.7, filter: 'brightness(0) invert(1)', display: 'block'}} />
+          <Img src={staticFile('img/logo-interlink-white-4x.png')} style={{height: 160 * 1.7, marginLeft: -160 * 1.7, display: 'block'}} />
         </div>
       </div>
       <Words t={t} text="Become a Human Node today." at={l} y={830} size={62} weight={600} align="center" x={40} w={1000} emph={['Human', 'Node']} stagger={0.12} />

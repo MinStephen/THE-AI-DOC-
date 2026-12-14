@@ -12,6 +12,8 @@ import {staticFile} from 'remotion';
 import {C, FONT, W, H, fontsReady} from './theme';
 
 export {THREE, RoundedBoxGeometry};
+// render scale: 1 at 1080x1920, 2 for the native 4K render (remotion render --scale=2 sets devicePixelRatio)
+export const Q = typeof window === 'undefined' ? 1 : Math.max(1, Math.min(2, Math.round(window.devicePixelRatio || 1)));
 
 // ---------------------------------------------------------------- renderer
 let R: THREE.WebGLRenderer | null = null;
@@ -21,13 +23,13 @@ export const renderer = () => {
   if (R) return R;
   const canvas = document.createElement('canvas');
   R = new THREE.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance'});
-  R.setPixelRatio(1); R.setSize(W, H, false);
+  R.setPixelRatio(1); R.setSize(W * Q, H * Q, false);
   R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05; R.outputColorSpace = THREE.SRGBColorSpace;
   const pm = new THREE.PMREMGenerator(R); ENV = pm.fromScene(new RoomEnvironment(), 0.04).texture;
-  const rt = new THREE.WebGLRenderTarget(W, H, {type: THREE.HalfFloatType, samples: 4});
-  composer = new EffectComposer(R, rt); composer.setPixelRatio(1); composer.setSize(W, H);
+  const rt = new THREE.WebGLRenderTarget(W * Q, H * Q, {type: THREE.HalfFloatType, samples: 4});
+  composer = new EffectComposer(R, rt); composer.setPixelRatio(1); composer.setSize(W * Q, H * Q);
   renderPass = new RenderPass(new THREE.Scene(), new THREE.PerspectiveCamera());
-  bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.45, 0.5, 0.9);
+  bloom = new UnrealBloomPass(new THREE.Vector2(W * Q / 2, H * Q / 2), 0.45, 0.5, 0.9);
   composer.addPass(renderPass); composer.addPass(bloom); composer.addPass(new OutputPass());
   return R;
 };
@@ -53,7 +55,7 @@ export const loadIcon = async (n: string, c: string, sw = 2) => {
   const k = iconKey(n, c, sw); if (icons.has(k)) return;
   const src = await (await fetch(staticFile(`icons/${n}.svg`))).text();
   const svg = src.replace(/<!--.*?-->/s, '').replace(/currentColor/g, c).replace(/stroke-width="2"/, `stroke-width="${sw}"`)
-    .replace(/width="24"/, 'width="192"').replace(/height="24"/, 'height="192"');
+    .replace(/width="24"/, `width="${192 * Q}"`).replace(/height="24"/, `height="${192 * Q}"`);
   const img = new Image(); img.src = 'data:image/svg+xml;base64,' + btoa(svg); await img.decode(); icons.set(k, img);
 };
 export const icon = (n: string, c = '#FFFFFF', sw = 2) => {
@@ -223,7 +225,7 @@ export const coin = (kind: 'itlg' | 'itl' = 'itlg', r = 1) => {
 };
 
 // ---------------------------------------------------------------- the phone: pearl body, live canvas screen
-export const SCREEN = {w: 1080, h: 2340}; // texture px; UI is authored in 390x844 points (x2.769)
+export const SCREEN = {w: 1080 * Q, h: 2340 * Q}; // texture px; UI is authored in 390x844 points (x2.769 per Q)
 export const makePhone = () => {
   const g = new THREE.Group();
   const body = new THREE.Mesh(new RoundedBoxGeometry(3.3, 6.9, 0.36, 8, 0.5), MAT.lilac()); g.add(body);
@@ -322,7 +324,7 @@ export const network = (n = 90, r = 3.25, seed = 5) => {
 // ---------------------------------------------------------------- the InterLink virtual card (black, as on the site)
 export const virtualCard = () => {
   const g = new THREE.Group(); const w = 3.4, h = 2.15;
-  const [c, x] = canvas2d(1020, 645);
+  const [c, x] = canvas2d(1020 * Q, 645 * Q); x.scale(Q, Q);
   const gr = x.createLinearGradient(0, 0, 1020, 645); gr.addColorStop(0, '#2a2a33'); gr.addColorStop(0.55, '#121218'); gr.addColorStop(1, '#050507'); x.fillStyle = gr; x.fillRect(0, 0, 1020, 645);
   x.globalAlpha = 0.09; x.save(); x.translate(560, 150); x.scale(14, 14); x.fillStyle = '#fff';
   const p = MARK_SVG.match(/<path d="(M17\.3607[^"]+)"/); const p2 = MARK_SVG.match(/<path d="(M10\.9653[^"]+)"/);
@@ -347,7 +349,7 @@ export const virtualCard = () => {
 export const dappTile = (src: string, size = 1) => {
   const g = new THREE.Group();
   g.add(new THREE.Mesh(new RoundedBoxGeometry(1, 1, 0.26, 5, 0.22), MAT.pearl()));
-  const [c, x] = canvas2d(256, 256); x.beginPath(); x.roundRect(8, 8, 240, 240, 56); x.clip(); x.drawImage(img(src), 8, 8, 240, 240);
+  const [c, x] = canvas2d(256 * Q, 256 * Q); x.scale(Q, Q); x.beginPath(); x.roundRect(8, 8, 240, 240, 56); x.clip(); x.drawImage(img(src), 8, 8, 240, 240);
   const f = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.9), new THREE.MeshBasicMaterial({map: tex(c), transparent: true, toneMapped: false, color: new THREE.Color(0.92, 0.92, 0.92)}));
   f.position.z = 0.135; g.add(f); g.scale.setScalar(size); return g;
 };
@@ -355,7 +357,7 @@ export const dappTile = (src: string, size = 1) => {
 // ---------------------------------------------------------------- a person orb (group mining): glossy sphere with a face disc
 export const personOrb = (hue: number, initials: string) => {
   const g = new THREE.Group();
-  const [c, x] = canvas2d(256, 256); const gr = x.createRadialGradient(90, 70, 10, 128, 128, 160);
+  const [c, x] = canvas2d(256 * Q, 256 * Q); x.scale(Q, Q); const gr = x.createRadialGradient(90, 70, 10, 128, 128, 160);
   gr.addColorStop(0, `hsl(${hue},90%,78%)`); gr.addColorStop(1, `hsl(${hue + 25},70%,45%)`); x.fillStyle = gr; x.fillRect(0, 0, 256, 256);
   x.fillStyle = '#fff'; x.font = `700 96px ${FONT}`; x.textAlign = 'center'; x.fillText(initials, 128, 160);
   const s = new THREE.Mesh(new THREE.SphereGeometry(0.5, 48, 32), new THREE.MeshPhysicalMaterial({map: tex(c), roughness: 0.25, clearcoat: 1, envMap: ENV, envMapIntensity: 0.9}));
