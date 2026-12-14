@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio library</title>
+<meta name="claude:search" content="Free-to-use music and sound effects for video edits: music beds by real producers (CC0 and CC BY 4.0) sorted by mood with BPM and beat times, and CC0 whooshes, risers, impacts, pops, clicks and reactions with sync points. Each sound has a waveform, a play button, its licence and a credit line. Includes which sound to put on each motion graphic. Also called a music library, SFX pack or sound design kit.">
+<style>
+@font-face{font-family:Unbounded;font-weight:800;src:url(fonts/unbounded-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--grey:light-dark(#666,#a3a3a3);--rule:light-dark(#111,#f2f2f2);--line:light-dark(#ddd,#2a2a2a);--red:#e4002b;--chip:light-dark(#f4f4f4,#1a1a1a);--wave:light-dark(#c4c4c4,#4a4a4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Unbounded,"Arial Black",Arial,sans-serif;font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,5vw,48px);border-top:8px solid var(--rule);padding-top:18px}
+h2{font-size:clamp(22px,3vw,32px);border-top:4px solid var(--rule);padding-top:14px;margin-bottom:14px}
+h3{font-size:18px;margin:26px 0 10px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:inherit;text-underline-offset:3px}
+.lead{font-size:18px;margin-top:16px}
+.lead b{color:var(--red)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-weight:600;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px 32px;margin-top:22px}
+.facts div{border-top:2px solid var(--rule);padding-top:8px}
+.facts b{display:block;font-family:Unbounded,"Arial Black",sans-serif;font-size:30px;line-height:1.1}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.filters button{min-height:40px;padding:0 12px;font-size:14px}
+input[type=search]{font:15px Inter,Arial,sans-serif;min-height:40px;padding:0 12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);width:min(100%,260px)}
+.count{color:var(--grey);font-size:14px;margin-left:4px}
+button{font:600 15px Inter,Arial,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.note{color:var(--grey);font-size:14px}
+.play{width:44px;padding:0;flex:none;display:grid;place-items:center}
+.play svg{width:16px;height:16px;fill:currentColor}
+/* music rows */
+.trk{display:grid;grid-template-columns:44px minmax(0,1.2fr) minmax(0,2fr) auto;gap:8px 18px;align-items:center;border-top:1px solid var(--line);padding-block:12px}
+.trk .t{font-weight:600;line-height:1.3}
+.trk .m{color:var(--grey);font-size:14px;font-variant-numeric:tabular-nums}
+.trk .x{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.trk .x button,.trk .x a.btn{min-height:40px;font-size:14px;padding:0 12px}
+a.btn{display:inline-grid;place-items:center;border:2px solid var(--ink);font-weight:600;text-decoration:none;min-height:40px;padding:0 12px;font-size:14px}
+.lic{font-size:12px;font-weight:700;padding:2px 6px;border:1.5px solid currentColor;white-space:nowrap}
+.lic.by{color:var(--red)}
+canvas.wv{display:block;width:100%;height:44px;cursor:pointer}
+/* sfx grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin-top:12px}
+.sx{border:1.5px solid var(--line);padding:10px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 10px;align-items:center}
+.sx .t{font-weight:600;font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+.sx .m{grid-column:1/-1;color:var(--grey);font-size:13px;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sx canvas{grid-column:1/-1;height:36px}
+.cat{font-family:Unbounded,"Arial Black",sans-serif;font-size:15px;margin:28px 0 2px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.cat span{font:14px Inter,Arial,sans-serif;color:var(--grey)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{border-bottom:2px solid var(--rule)}
+td .play{width:36px;min-height:36px;display:inline-grid;vertical-align:middle;margin-right:6px}
+.pr{display:flex;flex-direction:column;gap:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 40px;margin-top:10px}
+.k{font-weight:700;margin-bottom:4px}
+@media(max-width:820px){.trk{grid-template-columns:44px minmax(0,1fr)}.trk canvas{grid-column:1/-1}.trk .x{grid-column:1/-1;justify-content:flex-start}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--grey)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Audio library</h1>
+<p class="lead">Music and sound effects made by real producers and sound designers, <b>free to use in videos, including monetised ones</b>. None of it is AI-made or generated by code. Each sound is ranked by how many times editors have downloaded it.</p>
+<nav class="nav" aria-label="Library pages"><a href="index.html">Motion graphics</a><a href="layouts.html">Layouts and looks</a><a href="#music">Music</a><a href="#sfx">Sound effects</a><a href="#pairs">Sound for each graphic</a><a href="#licence">Licences</a></nav>
+<div class="facts">
+<div><b id="nm">0</b>music tracks, sorted by mood</div>
+<div><b id="ns">0</b>sound effects, all CC0</div>
+<div><b id="ndl">0</b>downloads between them on Freesound</div>
+</div>
+<div class="filters"><label for="q" class="note">Search</label><input id="q" type="search" placeholder="whoosh, lo-fi, riser…"><span class="count" id="cnt"></span></div>
+</div></header>
+
+<section class="band" id="music" style="padding-top:0"><div class="wrap">
+<h2>Music</h2>
+<p class="note">Levelled to −16 LUFS. The red ticks on each waveform are the beats it found: cut on them. Under a voice, turn music down about 18–22 dB.</p>
+<div class="filters" id="mf" role="group" aria-label="Filter music by mood"></div>
+<div id="ml"></div>
+</div></section>
+
+<section class="band" id="sfx" style="padding-top:0"><div class="wrap">
+<h2>Sound effects</h2>
+<p class="note">Each one is trimmed to start on its first sound and peaks at −1.5 dB, so levels match. The red line is the sync point, the loudest moment. Put it on the frame where the move lands; for risers and reverse cymbals that is the end.</p>
+<div class="filters" id="sf" role="group" aria-label="Filter sound effects by family"></div>
+<div id="sl"></div>
+</div></section>
+
+<section class="band" id="pairs" style="padding-top:0"><div class="wrap">
+<h2>Sound for each graphic</h2>
+<p class="note">Which sound to use on each motion graphic in the library, and where it goes. The button plays the most-downloaded sound of that kind.</p>
+<table class="stack"><thead><tr><th>Graphic</th><th>Sound</th><th>Where it goes</th></tr></thead><tbody id="pt"></tbody></table>
+</div></section>
+
+<section class="band" id="licence" style="padding-top:0"><div class="wrap">
+<h2>Licences</h2>
+<div class="cols">
+<div><p class="k">CC0 1.0</p><p>Public domain. Use it anywhere, no credit needed. All the sound effects and about half the music.</p></div>
+<div><p class="k">CC BY 4.0</p><p>Free to use, including monetised videos, as long as you credit the author. Press <b>Copy credit</b> and paste it in the video description.</p></div>
+<div><p class="k">Why no trending songs</p><p>The songs trending on TikTok and Reels are owned by labels. In a YouTube video they get a Content ID claim: the video is muted, or its money goes to the label. Everything here is safe from that.</p></div>
+</div>
+<p class="note" style="margin-top:14px">Source: <a href="https://freesound.org">Freesound</a>, filtered to CC0 and CC BY only (no non-commercial licences), most downloaded first. Each sound links to its page there. The famous Kevin MacLeod tracks (CC BY) are next: his own site and Wikimedia Commons were not reachable from my machine this time.</p>
+</div></section>
+
+<script src="audio-data.js"></script>
+<script>
+{
+const A=window.AUDIO,$=s=>document.querySelector(s);
+const PLAY='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>',STOP='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5h11v11h-11z"/></svg>';
+const fmt=d=>d>=60?`${Math.floor(d/60)}:${String(Math.round(d%60)).padStart(2,'0')}`:`${d.toFixed(d<10?2:1)} s`;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const credit=e=>`"${e.t}" by ${e.a} (${e.src}), licensed ${e.lic}`;
+$('#nm').textContent=A.music.length;$('#ns').textContent=A.sfx.length;
+const tot=[...A.music,...A.sfx].reduce((s,e)=>s+e.dl,0);$('#ndl').textContent=tot>=1e6?(tot/1e6).toFixed(1)+'M':Math.round(tot/1e3)+'K';
+const LAB=c=>({ui:'UI',subdrop:'Sub drop',tada:'Ta-da'}[c]||c[0].toUpperCase()+c.slice(1));const CAT={};for(const e of A.sfx)(CAT[e.c]??=[]).push(e);
+
+/* music */
+$('#ml').innerHTML=A.music.map((e,i)=>`<div class="trk" data-mood="${e.m}" data-q="${esc((e.t+' '+e.a+' '+A.mood[e.m]+' '+e.tags.join(' ')).toLowerCase())}">
+<button class="play" data-k="m${i}" aria-label="Play ${esc(e.t)}">${PLAY}</button>
+<div><div class="t">${esc(e.t)}</div><div class="m">${A.mood[e.m]} · ${fmt(e.d)}${e.bpm?` · ${e.bpm} BPM`:''} · <a href="${e.src}">${esc(e.a)}</a></div></div>
+<canvas class="wv" id="wm${i}" data-k="m${i}" aria-label="Waveform; click to play from a point"></canvas>
+<div class="x"><span class="lic${e.lic==='CC0 1.0'?'':' by'}">${e.lic}</span>${e.lic==='CC0 1.0'?'':`<button data-copy="${i}">Copy credit</button>`}<a class="btn" href="audio/music/${e.f}" download>Download</a></div></div>`).join('');
+
+/* sfx */
+const famHtml=f=>{const cats=[...new Set(A.sfx.filter(e=>e.fam===f).map(e=>e.c))];
+ return cats.map(c=>`<div class="cg" data-fam="${f}"><p class="cat">${LAB(c)}<span>${A.use[c]}</span></p><div class="grid">${CAT[c].map(e=>{const i=A.sfx.indexOf(e);return`<div class="sx" data-q="${esc((e.t+' '+e.c+' '+f+' '+A.use[c]).toLowerCase())}">
+<button class="play" data-k="s${i}" aria-label="Play ${esc(e.t)}">${PLAY}</button><div class="t">${esc(e.t)}</div>
+<canvas class="wv" id="ws${i}" data-k="s${i}" aria-label="Waveform"></canvas>
+<div class="m"><span>${fmt(e.d)} · sync ${e.s.toFixed(2)} s</span><span><a href="${e.src}">${esc(e.a)}</a> · <a href="audio/sfx/${e.f}" download>file</a></span></div></div>`}).join('')}</div></div>`).join('')};
+$('#sl').innerHTML=A.fam.map(famHtml).join('');
+
+/* pairings */
+const P=[['MG-01 Word-by-word headline',[['pop','on each word as it lands, quiet'],['whoosh','on the cut out']]],
+['MG-02 Numbered section title',[['swoosh','as the hairline draws'],['subdrop','as the title rises']]],
+['MG-03 Racing counter',[['tick','under the count'],['ding','the frame the number stops']]],
+['MG-04 Answer-sheet scan',[['click','on each mark'],['wrong','on a cross you want to stress']]],
+['MG-05 Feedback loop ring',[['whoosh','as each arrow draws'],['success','when the loop closes']]],
+['MG-06 Balance-beam comparison',[['thud','the frame the beam tips']]],
+['MG-07 Racing bar charts',[['riser','while the bars grow, ending as they stop'],['hit','on the winning bar']]],
+['MG-08 Price collapse + split',[['cash','on the first price'],['subdrop','as the price collapses']]],
+['MG-09 Pass-mark pictogram chart',[['pop','on each figure, very quiet']]],
+['MG-10 Scrambling scoreboard',[['glitch','while the digits scramble'],['hit','when they lock']]],
+['MG-11 Quiz card with hunting cursor',[['mouse','on each cursor click'],['success','on the right answer']]],
+['MG-12 Racing progress bars',[['riser','under the race'],['ding','at the finish']]],
+['MG-13 Title with typed subline',[['typing','under the typed line']]],
+['MG-14 Two-stage filter funnel',[['swoosh','as each stage narrows'],['pop','on the survivors']]],
+['MG-15 Dotted world map takeover',[['reveal','as the dots fill'],['subdrop','on the takeover']]],
+['MG-16 Running clock',[['tick','for as long as it runs']]],
+['MG-17 Timeline ruler',[['swipe','as the highlight sweeps'],['click','on each year marker']]],
+['MG-18 Full stop that hops away',[['pop','on each hop']]],
+['MG-19 Tap to play, flood to white',[['mouse','on the tap'],['whoosh','as the white floods in']]],
+['MG-20 Progress rings that become a letter',[['swoosh','as the rings fill'],['sparkle','as the letter lands']]],
+['MG-21 Fly into a letter, zoom-level pill',[['riser','ending on the zoom'],['impact','on the full-frame cut']]],
+['MG-22 Scribble annotations on a photo',[['swipe','on each scribble']]],
+['MG-23 Card vortex',[['reverse','ending on the cut'],['subdrop','right after it']]],
+['MG-24 Pause, question, rewind',[['scratch','on the pause'],['tape','on the rewind']]],
+['MG-25 Colour arcs into a full stop',[['swoosh','as the arcs spin'],['thud','as the full stop lands']]]];
+$('#pt').innerHTML=P.map(([g,s])=>`<tr><td>${g}</td><td><div class="pr">${s.map(([c])=>{const e=CAT[c][0],i=A.sfx.indexOf(e);return`<span><button class="play" data-k="s${i}" aria-label="Play ${c}">${PLAY}</button>${LAB(c)}</span>`}).join('')}</div></td><td><div class="pr">${s.map(([,w])=>`<span style="min-height:36px;display:flex;align-items:center">${w}</span>`).join('')}</div></td></tr>`).join('');
+
+/* waveforms */
+const probe=document.createElement('span');probe.hidden=true;document.body.append(probe);
+const col=()=>{probe.style.color='var(--wave)';const wave=getComputedStyle(probe).color;probe.style.color='var(--ink)';return{wave,ink:getComputedStyle(probe).color}};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>cvs.forEach(c=>c.width&&draw(c,0)));
+const get=k=>k[0]==='m'?A.music[+k.slice(1)]:A.sfx[+k.slice(1)];
+function draw(cv,prog){const e=get(cv.dataset.k),r=devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;if(!W)return;
+ if(cv.width!==W*r){cv.width=W*r;cv.height=H*r}const x=cv.getContext('2d');x.setTransform(r,0,0,r,0,0);x.clearRect(0,0,W,H);
+ const {wave,ink}=col(),n=e.w.length,bw=W/n;
+ for(let j=0;j<n;j++){const h=Math.max(1.5,e.w[j]*(H-8));x.fillStyle=(j+.5)/n<=prog?ink:wave;x.fillRect(j*bw+bw*.15,(H-h)/2,bw*.7,h)}
+ x.fillStyle='#e4002b';
+ if(e.beats){for(const b of e.beats)x.fillRect(b/e.d*W,H-3,1.5,3)}
+ else x.fillRect(e.s/e.d*W-1,0,2,H);
+ if(prog>0&&prog<1){x.fillStyle=ink;x.fillRect(prog*W-1,0,2,H)}}
+const cvs=[...document.querySelectorAll('canvas.wv')];
+const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){draw(en.target,0);io.unobserve(en.target)}});cvs.forEach(c=>io.observe(c));
+addEventListener('resize',()=>cvs.forEach(c=>c.width&&draw(c,c===cur?.cv?au.currentTime/get(c.dataset.k).d:0)));
+
+/* one player for the page */
+const au=new Audio();au.preload='auto';let cur=null;
+function setBtns(k,on){document.querySelectorAll(`button.play[data-k="${k}"]`).forEach(b=>{b.innerHTML=on?STOP:PLAY;b.setAttribute('aria-pressed',on)})}
+function stop(){if(!cur)return;au.pause();setBtns(cur.k,false);if(cur.cv)draw(cur.cv,0);cur=null}
+function play(k,at=0){const same=cur&&cur.k===k;stop();if(same&&at===0)return;const e=get(k);
+ au.src=`audio/${k[0]==='m'?'music':'sfx'}/${e.f}`;au.currentTime=at;au.play().catch(()=>{});
+ cur={k,cv:document.getElementById('w'+k)};setBtns(k,true);tick()}
+function tick(){if(!cur)return;if(cur.cv)draw(cur.cv,au.currentTime/get(cur.k).d);requestAnimationFrame(tick)}
+au.addEventListener('ended',stop);
+document.addEventListener('click',ev=>{const b=ev.target.closest('button.play');if(b)return play(b.dataset.k);
+ const c=ev.target.closest('canvas.wv');if(c){const r=c.getBoundingClientRect();return play(c.dataset.k,Math.max(0,(ev.clientX-r.left)/r.width)*get(c.dataset.k).d)}
+ const cp=ev.target.closest('button[data-copy]');if(cp){navigator.clipboard?.writeText(credit(A.music[+cp.dataset.copy])).then(()=>{cp.textContent='Copied';setTimeout(()=>cp.textContent='Copy credit',1500)})}});
+
+/* filters */
+let mood='all',fam='all';
+const chip=(el,items,lab,set)=>{el.innerHTML=[['all','All'],...items].map(([v,l])=>`<button data-v="${v}" aria-pressed="${v==='all'}">${l}</button>`).join('');
+ el.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));set(b.dataset.v);apply()})};
+chip($('#mf'),Object.entries(A.mood).filter(([k])=>A.music.some(e=>e.m===k)),'mood',v=>mood=v);
+chip($('#sf'),A.fam.map(f=>[f,f]),'fam',v=>fam=v);
+function apply(){const q=$('#q').value.trim().toLowerCase();let n=0;
+ document.querySelectorAll('.trk').forEach(r=>{const on=(mood==='all'||r.dataset.mood===mood)&&(!q||r.dataset.q.includes(q));r.hidden=!on;n+=on});
+ document.querySelectorAll('.cg').forEach(g=>{let any=0;g.querySelectorAll('.sx').forEach(s=>{const on=(fam==='all'||g.dataset.fam===fam)&&(!q||s.dataset.q.includes(q));s.hidden=!on;any+=on;n+=on});g.hidden=!any});
+ $('#cnt').textContent=q||mood!=='all'||fam!=='all'?`${n} sounds`:'';
+ cvs.forEach(c=>{if(!c.closest('[hidden]'))draw(c,0)})}
+$('#q').addEventListener('input',apply);
+}
+</script>
+</body>
+</html>

@@ -76,6 +76,28 @@ source's display font; Inter for small labels.
 Layouts and a colour look taken from single frames (not motion graphics) are in
 `site/layouts.html`.
 
+## Audio: music and sound effects
+
+`site/audio.html` (and the files in `site/audio/`) is the sound side of the library.
+Every file was made by a real producer or sound designer (no AI, no code-made
+sound), comes from Freesound, and is free to use in monetised videos:
+
+- **Music** (`site/audio/music/`): beds by mood (upbeat, funky, lo-fi, trap,
+  corporate, cinematic, suspense, comedy and more), CC0 or CC BY 4.0, most
+  downloaded first. Levelled to -16 LUFS; BPM and beat times are in the data so
+  cuts can land on the beat.
+- **Sound effects** (`site/audio/sfx/`): whooshes, risers, reverse cymbals,
+  impacts, sub drops, pops, clicks, UI sounds, reactions. All CC0. Each is
+  trimmed to start on its first sound and peaks at -1.5 dB. `sync` is the
+  loudest moment in seconds: put it on the frame where the move lands.
+- `audio/audio.json` lists every file with licence, author, source page,
+  duration, BPM/beats or sync point. `audio/CREDITS.md` has the credit line
+  each CC BY track needs in the video description.
+- The page also says which sound goes on each motion graphic (MG-01 to MG-25).
+
+Rule for audio: CC0 or CC BY only. Never non-commercial (NC) licences, and no
+label-owned trending songs, which get Content ID claims on YouTube.
+
 ## Getting full videos
 
 YouTube blocks downloads from the cloud session. What works:
