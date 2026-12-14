@@ -11,3 +11,5 @@
 | `log/published.csv` | Log each published Short's stats here to see which pillars and hooks win |
 
 To write a Short in Claude Code: *"Use the edu-shorts skill to write #0001."*
+
+Channel art (banner + profile picture): see `../brand/README.md`.

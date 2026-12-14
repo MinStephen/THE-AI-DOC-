@@ -19,10 +19,10 @@ thumbnail or sequence of scenes. Research the topic from real sources and write 
 
 | Element | Rule |
 |---|---|
-| **Channel name** | `[CHANNEL NAME]` — set by the owner. |
+| **Channel name** | **Steph Dfilms** (wordmark: STEPH in off-white, DFILMS in the main accent). Profile icon: "SD" monogram in a scan ring. Files in `brand/out/`. |
 | **Host** | An **original** recurring guide character, designed once and reused (look, outfit, personality). Must not be based on another creator's character or on any existing logo. Calm, curious, a little dry-witty. Write its exact visual description here once chosen: `[HOST DESCRIPTION]`. |
 | **Signature move** | **DEEP SCAN** — a scan line sweeps the subject and it turns see-through (bones, organs, wires, layers). Used at least once per video, usually at the "explain" beat. |
-| **Colors** | One dark background + two accent colors, the same in every video: `[BG HEX]`, `[ACCENT 1 HEX]`, `[ACCENT 2 HEX]`. |
+| **Colors** | Amber (default): background `#0F1012`, main accent `#FF7A1A`, glow accent `#FFC23D`, text `#F6F1EA`. If the coral or lime option is chosen instead, use its values from `brand/render.js`. |
 | **Voice** | One consistent narrator voice: warm, clear, mid-pitch, natural pacing. Same voice every video. |
 | **Captions** | Bold white, 2–4 words per line, key word highlighted in accent 1. Center-lower third. |
 | **Sound** | Soft "scan" whoosh on DEEP SCAN, subtle low synth bed. Original or licensed audio only. |
