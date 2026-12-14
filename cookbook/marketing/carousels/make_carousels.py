@@ -1,233 +1,204 @@
-"""Two Instagram carousels (1080 x 1350, 4:5) for The Non-GMO Master Cookbook, in the book's own palette.
+"""Two Instagram carousels (1080 x 1350, 4:5) for The Non-GMO Master Cookbook, built on the carousel-writer method.
 
-  A  'The Real Cost'    : sourced facts on ultra-processed food and salt, then the turn to the kitchen and the book
-  B  'Inside the Book'  : real pages, step pictures, nutrition, budget swaps, shopping guides, meal plans
+Spine, slide text, design system and caption live in brief.md and captions.md. One template for every slide:
+  top bar  : wordmark left, kicker right (where you are in the spine)
+  visual   : one card, same frame on every body slide (receipt stat, real photo or real book page)
+  text     : ONE headline (Playfair) + at most ONE supporting line (Inter)
+  footer   : n/N bottom-left, source (or link) centred, swipe arrow bottom-right
+  palette  : forest, cream, gold only
 
-usage:  python3 make_carousels.py            writes html/*.html
-        NODE_PATH=/opt/node-tools/node_modules node shoot.cjs   renders out/*.jpg (2x supersampled)
-Every number on a slide carries its source on the same slide.
+usage:  python3 make_carousels.py                                 writes html/*.html
+        NODE_PATH=/opt/node-tools/node_modules node shoot.cjs     renders png2x/*.png (2x)
+        python3 make_carousels.py --jpg                           out/*.jpg, 1080 x 1350
 """
+import glob
 import html
 import os
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'html')
-os.makedirs(OUT, exist_ok=True)
 FONTS = '../../../fonts/static'
-PHOTOS = '../../../assets/photos'
+PH = '../../../assets/photos'
 A = '../assets'
 e = html.escape
 
-CSS = f"""
-@font-face {{ font-family: PF; src: url({FONTS}/PlayfairDisplay-600.ttf); font-weight: 600; }}
-@font-face {{ font-family: PF; src: url({FONTS}/PlayfairDisplay-700.ttf); font-weight: 700; }}
-@font-face {{ font-family: PF; src: url({FONTS}/PlayfairDisplay-800.ttf); font-weight: 800; }}
-@font-face {{ font-family: PF; src: url({FONTS}/PlayfairDisplay-900.ttf); font-weight: 900; }}
-@font-face {{ font-family: IN; src: url({FONTS}/Inter-500.ttf); font-weight: 500; }}
-@font-face {{ font-family: IN; src: url({FONTS}/Inter-600.ttf); font-weight: 600; }}
-@font-face {{ font-family: IN; src: url({FONTS}/Inter-700.ttf); font-weight: 700; }}
-@font-face {{ font-family: IN; src: url({FONTS}/Inter-800.ttf); font-weight: 800; }}
-:root {{ --forest:#1E3A2E; --deep:#132820; --cream:#F6F0E2; --gold:#D6B05C; --goldd:#8A6A1E; --ink:#1C1B19; --sage:#B9C8A8; }}
-* {{ box-sizing: border-box; margin: 0; padding: 0; }}
-html, body {{ width: 1080px; height: 1350px; overflow: hidden; background: var(--forest); }}
-.s {{ position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--cream); font-family: IN;
-  background:
-    radial-gradient(120% 80% at 50% 0%, rgba(255,255,255,.05), rgba(0,0,0,0) 60%),
-    radial-gradient(140% 90% at 50% 120%, rgba(0,0,0,.35), rgba(0,0,0,0) 60%),
-    repeating-linear-gradient(45deg, rgba(0,0,0,.035) 0 2px, rgba(0,0,0,0) 2px 9px),
-    var(--forest); }}
-.top {{ position: absolute; left: 72px; right: 72px; top: 58px; display: flex; justify-content: space-between; align-items: center;
-  font: 700 22px IN; letter-spacing: 4px; color: var(--gold); text-transform: uppercase; }}
-.top .n {{ color: rgba(246,240,226,.6); letter-spacing: 2px; }}
-.band {{ position: absolute; left: 0; right: 0; bottom: 0; height: 22px;
-  background:
-    repeating-linear-gradient(90deg, rgba(185,200,168,.55) 0 22px, rgba(0,0,0,0) 22px 44px),
-    repeating-linear-gradient(0deg, rgba(185,200,168,.55) 0 11px, rgba(0,0,0,0) 11px 22px), var(--cream); }}
-.band::before {{ content: ''; position: absolute; left: 0; right: 0; top: -4px; height: 4px; background: var(--gold); }}
-.swipe {{ position: absolute; right: 72px; bottom: 64px; font: 700 26px IN; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; }}
-.src {{ position: absolute; left: 72px; right: 72px; bottom: 66px; font: 600 21px IN; letter-spacing: 2.5px; color: rgba(246,240,226,.62); text-transform: uppercase; }}
-.src b {{ color: var(--gold); font-weight: 700; }}
-h1, h2 {{ font-family: PF; font-weight: 800; line-height: 1.02; letter-spacing: -0.5px; }}
-.big {{ font-family: PF; font-weight: 900; color: var(--gold); line-height: .86; letter-spacing: -6px; }}
-.lead {{ font: 600 44px/1.3 IN; color: var(--cream); }}
-.lead em {{ font-style: normal; color: var(--gold); }}
-.rule {{ width: 120px; height: 5px; background: var(--gold); }}
-.card {{ background: var(--cream); box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 4px 12px rgba(0,0,0,.25); }}
-.card img {{ display: block; width: 100%; }}
-.photo {{ position: absolute; background-size: cover; background-position: center; }}
-.book {{ position: absolute; box-shadow: 0 40px 80px rgba(0,0,0,.55), 0 8px 18px rgba(0,0,0,.35); }}
-.book::after {{ content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.28) 0, rgba(255,255,255,.18) 1.2%, rgba(0,0,0,0) 4%, rgba(0,0,0,0) 100%); }}
-.book img {{ display: block; width: 100%; height: 100%; }}
-.chip {{ display: inline-block; padding: 14px 28px; border: 3px solid var(--gold); border-radius: 60px; font: 700 30px IN; color: var(--cream); margin: 0 14px 16px 0; }}
-.pill {{ display: inline-block; padding: 26px 56px; border-radius: 80px; background: var(--gold); color: var(--forest); font: 800 36px IN; letter-spacing: 5px; }}
-/* receipt */
-.rc {{ position: absolute; background: var(--cream); color: var(--ink); font-family: IN; padding: 64px 56px 40px;
-  clip-path: polygon(0 18px, 4% 0, 8% 18px, 12% 0, 16% 18px, 20% 0, 24% 18px, 28% 0, 32% 18px, 36% 0, 40% 18px, 44% 0, 48% 18px, 52% 0, 56% 18px, 60% 0, 64% 18px, 68% 0, 72% 18px, 76% 0, 80% 18px, 84% 0, 88% 18px, 92% 0, 96% 18px, 100% 0, 100% 100%, 0 100%);
-  filter: drop-shadow(0 30px 40px rgba(0,0,0,.5)); }}
-.rc .h {{ text-align: center; font: 700 26px IN; letter-spacing: 5px; }}
-.rc .r {{ border-top: 3px dashed #8a857c; margin: 22px 0; }}
-.rc .l {{ display: flex; justify-content: space-between; font: 700 33px/1.5 IN; letter-spacing: 1px; }}
-.rc .x {{ font: 500 27px/1.5 IN; color: #6b6760; padding-left: 34px; letter-spacing: 1px; }}
-.rc .x::before {{ content: '+ '; color: var(--goldd); font-weight: 700; }}
-.rc .t {{ display: flex; justify-content: space-between; font: 800 40px IN; letter-spacing: 2px; }}
-.rc .t span:last-child {{ color: var(--goldd); }}
+if '--jpg' in sys.argv:
+    from PIL import Image
+    os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
+    for f in glob.glob(os.path.join(HERE, 'out', '*.jpg')):
+        os.remove(f)
+    for p in sorted(glob.glob(os.path.join(HERE, 'png2x', '*.png'))):
+        im = Image.open(p).convert('RGB').resize((1080, 1350), Image.LANCZOS)
+        im.save(os.path.join(HERE, 'out', os.path.basename(p)[:-4] + '.jpg'), quality=95, subsampling=0)
+    print('jpg', len(glob.glob(os.path.join(HERE, 'out', '*.jpg'))))
+    sys.exit()
+
+os.makedirs(OUT, exist_ok=True)
+for f in glob.glob(os.path.join(OUT, '*.html')):
+    os.remove(f)
+
+FF = ''.join(f"@font-face{{font-family:{n};src:url({FONTS}/{f}-{w}.ttf);font-weight:{w}}}"
+             for n, f, ws in (('PF', 'PlayfairDisplay', (700, 800, 900)), ('IN', 'Inter', (500, 600, 700, 800))) for w in ws)
+ZIG = ','.join(f'{i * 2.5}% {0 if i % 2 else 16}px' for i in range(41))
+CSS = FF + f"""
+:root{{--forest:#1E3A2E;--deep:#132820;--cream:#F6F0E2;--gold:#D6B05C;--goldd:#8A6A1E;--ink:#1C1B19}}
+*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{width:1080px;height:1350px;overflow:hidden;background:var(--forest)}}
+.s{{position:relative;width:1080px;height:1350px;overflow:hidden;color:var(--cream);font-family:IN;
+  background:radial-gradient(120% 70% at 50% 0%,rgba(255,255,255,.06),transparent 60%),
+  repeating-linear-gradient(45deg,rgba(0,0,0,.035) 0 2px,transparent 2px 9px),var(--forest)}}
+.top{{position:absolute;left:72px;right:72px;top:52px;display:flex;justify-content:space-between;
+  font:700 21px IN;letter-spacing:4px;text-transform:uppercase;color:rgba(246,240,226,.7)}}
+.top .k{{color:var(--gold)}}
+.vis{{position:absolute;left:72px;top:118px;width:936px;height:640px;border-radius:26px;overflow:hidden;
+  box-shadow:0 30px 70px rgba(0,0,0,.45)}}
+.txt{{position:absolute;left:72px;right:72px;top:812px;display:flex;flex-direction:column;gap:26px}}
+h1,h2{{font-family:PF;font-weight:800;line-height:1.04;letter-spacing:-.5px}}
+h2{{font-size:86px}} h1{{font-size:112px;line-height:1}}
+em{{font-style:normal;color:var(--gold)}}
+.sup{{font:600 41px/1.32 IN;color:rgba(246,240,226,.86)}}
+.foot{{position:absolute;left:72px;right:72px;bottom:58px;display:flex;align-items:center;justify-content:space-between;gap:24px}}
+.foot .n{{font:800 26px IN;color:var(--gold);letter-spacing:2px;min-width:70px}}
+.foot .src{{flex:1;text-align:center;font:600 19px/1.3 IN;letter-spacing:2px;text-transform:uppercase;color:rgba(246,240,226,.6)}}
+.foot .a{{font:700 26px IN;color:var(--gold);letter-spacing:3px;min-width:70px;text-align:right;white-space:nowrap}}
+.band{{position:absolute;left:0;right:0;bottom:0;height:22px;background:
+  repeating-linear-gradient(90deg,rgba(185,200,168,.55) 0 22px,transparent 22px 44px),
+  repeating-linear-gradient(0deg,rgba(185,200,168,.55) 0 11px,transparent 11px 22px),var(--cream)}}
+.band::before{{content:'';position:absolute;left:0;right:0;top:-4px;height:4px;background:var(--gold)}}
+/* receipt card */
+.rc{{background:var(--cream);color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:46px 70px 40px;
+  clip-path:polygon({ZIG},100% 100%,0 100%)}}
+.rc .h{{display:flex;justify-content:space-between;font:700 24px IN;letter-spacing:5px;color:#6b6760}}
+.rc .r{{border-top:3px dashed #9a958a;margin:20px 0}}
+.rc .big{{font-family:PF;font-weight:900;color:var(--forest);text-align:center;line-height:1;letter-spacing:-4px}}
+.rc .lab{{text-align:center;font:800 32px IN;letter-spacing:4px;margin-top:34px}}
+.rc .t{{display:flex;justify-content:space-between;font:800 32px IN;letter-spacing:3px}}
+.rc .t span:last-child{{color:var(--goldd)}}
+.rc .l{{display:flex;justify-content:space-between;font:700 36px/1.4 IN;letter-spacing:1px}}
+.rc .x{{font:500 29px/1.4 IN;color:#6b6760;padding-left:30px}}
+.rc .x::before{{content:'+ ';color:var(--goldd);font-weight:800}}
+.ph{{background-size:cover;background-position:center}}
+.pg{{position:absolute;background:#fff;box-shadow:0 24px 50px rgba(0,0,0,.45)}}
+.pg img{{display:block;width:100%}}
+.book{{position:absolute;box-shadow:0 36px 70px rgba(0,0,0,.6)}}
+.book img{{display:block;width:100%}}
+.book::after{{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(255,255,255,.16) 1.4%,transparent 4.5%)}}
+.mark{{position:absolute;left:50%;top:50%;width:250px;height:330px;transform:translate(-50%,-50%);background:var(--gold);
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%);display:flex;justify-content:center;padding-top:96px;
+  font:800 46px IN;letter-spacing:6px;color:var(--forest)}}
 """
 
 
-def page(name, n, total, title, body, swipe=True, src=None):
-    top = f'<div class="top"><span>The Non-GMO Master Cookbook</span><span class="n">{n:02d} / {total:02d}</span></div>'
-    foot = ''
-    if src:
-        foot += f'<div class="src">{src}</div>'
-    if swipe and not src:
-        foot += '<div class="swipe">Swipe &rarr;</div>'
-    doc = f'<!doctype html><html><head><meta charset="utf-8"><title>{e(title)}</title><style>{CSS}</style></head><body><div class="s">{top}{body}{foot}<div class="band"></div></div></body></html>'
+def slide(name, n, N, kicker, vis, head, sup=None, src='', cover=False):
+    top = f'<div class="top"><span>The Non-GMO Master Cookbook</span><span class="k">{kicker}</span></div>'
+    arrow = 'Swipe &rarr;' if n == 1 else ('&rarr;' if n < N else '')
+    foot = f'<div class="foot"><span class="n">{n}/{N}</span><span class="src">{src}</span><span class="a">{arrow}</span></div>'
+    if cover:
+        body = (f'<div class="txt" style="top:112px;gap:30px"><h1>{head}</h1><div class="sup" style="font:700 44px IN;color:var(--gold)">{sup}</div></div>'
+                f'<div class="vis" style="top:640px;height:560px">{vis}</div>')
+    else:
+        body = f'<div class="vis">{vis}</div><div class="txt"><h2>{head}</h2>' + (f'<div class="sup">{sup}</div>' if sup else '') + '</div>'
+    doc = (f'<!doctype html><html><head><meta charset="utf-8"><title>{name}</title><style>{CSS}</style></head>'
+           f'<body><div class="s">{top}{body}{foot}<div class="band"></div></div></body></html>')
     open(os.path.join(OUT, name + '.html'), 'w').write(doc)
 
 
-def receipt(lines, total, x, y, w, rot, head=('CORNER STORE', 'RECEIPT  #0417')):
-    rows = ''.join(f'<div class="x">{e(l[1:])}</div>' if l.startswith('+') else
-                   f'<div class="l"><span>{e(l.split("|")[0])}</span><span>{e(l.split("|")[1]) if "|" in l else ""}</span></div>' for l in lines)
-    return (f'<div class="rc" style="left:{x}px;top:{y}px;width:{w}px;transform:rotate({rot}deg)">'
-            f'<div class="h">{e(head[0])}</div><div class="h" style="margin-top:6px">{e(head[1])}</div><div class="r"></div>{rows}'
-            f'<div class="r"></div><div class="t"><span>{e(total[0])}</span><span>{e(total[1])}</span></div></div>')
+def stat(k, big, size, lab):
+    return (f'<div class="rc" style="width:100%;height:100%"><div class="h"><span>HIDDEN RECEIPT</span><span>{k}</span></div><div class="r"></div>'
+            f'<div class="big" style="font-size:{size}px">{big}</div><div class="lab">{lab}</div><div class="r"></div>'
+            f'<div class="t"><span>CHARGED TO</span><span>YOUR HEALTH</span></div></div>')
 
 
-def bookimg(x, y, w, rot=0):
-    h = round(w * 2339 / 1653)
-    return f'<div class="book" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;transform:rotate({rot}deg);z-index:5"><img src="{A}/p1.jpg"></div>'
+def photos(*fs, cols=None):
+    cols = cols or len(fs)
+    cells = ''.join(f'<div class="ph" style="background-image:url({PH}/{f})"></div>' for f in fs)
+    return f'<div style="display:grid;grid-template-columns:repeat({cols},1fr);gap:8px;width:100%;height:100%;background:var(--deep)">{cells}</div>'
 
 
-def pagecard(src, x, y, w, rot=0, z=1):
-    return f'<div class="card" style="position:absolute;left:{x}px;top:{y}px;width:{w}px;transform:rotate({rot}deg);z-index:{z}"><img src="{A}/{src}"></div>'
+def pagecrop(f, pad=34):
+    return (f'<div style="width:100%;height:100%;background:var(--cream);display:flex;align-items:center;justify-content:center;padding:{pad}px">'
+            f'<img src="{A}/{f}" style="max-width:100%;max-height:100%;box-shadow:0 10px 30px rgba(0,0,0,.18)"></div>')
 
 
-# ======================================================================== A: THE REAL COST
-TA = 9
-page('A01', 1, TA, 'cover', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:104px">Your food comes with a <span style="color:var(--gold)">hidden receipt.</span></h1>
-  {receipt(['INSTANT NOODLES|x2', '+FLAVOUR ENHANCER E621', '+ANTIOXIDANT E319', 'SOFT DRINK 50CL|x1', '+GLUCOSE-FRUCTOSE SYRUP',
-            'STOCK CUBES|x4', '+HYDROGENATED FAT'], ('TOTAL', 'YOUR HEALTH'), 196, 520, 688, -3)}
-  <div class="swipe" style="bottom:70px">Read it &rarr;</div>""", swipe=False)
+def pages(*fs, w=400, rot=(-3, 3)):
+    gap = 40
+    x0 = (936 - len(fs) * w - (len(fs) - 1) * gap) // 2
+    cards = ''.join(f'<div class="pg" style="left:{x0 + i * (w + gap)}px;top:36px;width:{w}px;transform:rotate({rot[i % 2]}deg)"><img src="{A}/{f}"></div>'
+                    for i, f in enumerate(fs))
+    return f'<div style="position:relative;width:100%;height:100%;background:var(--deep)">{cards}</div>'
 
-page('A02', 2, TA, '55%', """
-  <div style="position:absolute;left:72px;top:150px" class="lead"><em>MORE THAN HALF</em> OF EVERY PLATE</div>
-  <div class="big" style="position:absolute;left:60px;top:250px;font-size:400px">55%</div>
-  <div class="lead" style="position:absolute;left:72px;right:90px;top:640px;font-size:52px;line-height:1.25">of the calories Americans eat every day come from <span style="color:var(--gold)">ultra-processed food.</span></div>
-  <div style="position:absolute;left:72px;right:72px;top:930px;padding-top:34px;border-top:3px solid rgba(214,176,92,.5)">
-    <div class="lead" style="font-size:42px">For children and teens? <span style="font-family:PF;font-weight:900;color:var(--gold);font-size:76px">62%</span></div>
-  </div>""", src='Source: <b>CDC</b> · NCHS Data Brief No. 536 · 2025')
 
-page('A03', 3, TA, '+500', """
-  <div style="position:absolute;left:72px;top:150px" class="lead"><em>IN A CONTROLLED NIH STUDY</em></div>
-  <div class="big" style="position:absolute;left:52px;top:250px;font-size:330px">+500</div>
-  <h2 style="position:absolute;left:72px;top:560px;font-size:84px">calories a day.</h2>
-  <div class="lead" style="position:absolute;left:72px;right:90px;top:720px;font-size:46px">That's how much more people ate on an ultra-processed diet, without trying. They gained about <em>2 lb (0.9 kg) in just two weeks.</em></div>""",
-     src='Source: <b>NIH</b> · Hall et al., Cell Metabolism · 2019')
+def bookset(bw=330, fan=('p72.jpg', 'p112.jpg')):
+    bh = round(bw * 2339 / 1653)
+    l, r = fan
+    return (f'<div style="position:relative;width:100%;height:100%;background:radial-gradient(60% 70% at 50% 45%,#2b5140,var(--deep))">'
+            f'<div class="pg" style="left:110px;top:{(640 - 360 * 1.415) / 2 + 30:.0f}px;width:300px;transform:rotate(-8deg)"><img src="{A}/{l}"></div>'
+            f'<div class="pg" style="left:526px;top:{(640 - 360 * 1.415) / 2 + 30:.0f}px;width:300px;transform:rotate(8deg)"><img src="{A}/{r}"></div>'
+            f'<div class="book" style="left:{(936 - bw) // 2}px;top:{(640 - bh) // 2}px;width:{bw}px;z-index:5"><img src="{A}/p1.jpg"></div></div>')
 
-page('A04', 4, TA, '32', """
-  <div style="position:absolute;left:72px;top:150px" class="lead"><em>ONE REVIEW. 45 META-ANALYSES.</em></div>
-  <div class="big" style="position:absolute;left:52px;top:240px;font-size:440px">32</div>
-  <h2 style="position:absolute;left:72px;top:720px;right:72px;font-size:76px">harmful health effects linked to ultra-processed food.</h2>
-  <div class="lead" style="position:absolute;left:72px;right:90px;top:1000px;font-size:44px">Including about a <em>50% higher risk of dying from heart disease.</em></div>""",
-     src='Source: <b>The BMJ</b> · Lane et al. · February 2024')
 
-page('A05', 5, TA, 'salt', """
-  <div style="position:absolute;left:72px;top:150px" class="lead"><em>THE SALT YOU DON'T SEE</em></div>
-  <div class="big" style="position:absolute;left:60px;top:250px;font-size:250px;letter-spacing:-4px">1.89<span style="font-size:120px;letter-spacing:0"> million</span></div>
-  <h2 style="position:absolute;left:72px;top:520px;right:72px;font-size:76px">deaths a year are linked to eating too much salt.</h2>
-  <div class="lead" style="position:absolute;left:72px;right:90px;top:800px;font-size:44px">The average adult eats <em>10.8 g a day,</em> more than double the 5 g limit. Much of it hides in stock cubes, sauces and packets.</div>""",
-     src='Source: <b>World Health Organization</b> · 2023 / 2025')
+def savecard(f):
+    return (f'<div class="ph" style="position:relative;width:100%;height:100%;background-image:linear-gradient(rgba(19,40,32,.5),rgba(19,40,32,.5)),url({PH}/{f})">'
+            f'<div class="mark">SAVE</div></div>')
 
-page('A06', 6, TA, 'every meal', """
-  <h1 style="position:absolute;left:72px;right:72px;top:190px;font-size:108px;line-height:1.02">It's not one meal.<br><span style="color:var(--gold)">It's every meal,</span><br>adding up.</h1>
-  <div class="rule" style="position:absolute;left:72px;top:600px"></div>
-  <div class="lead" style="position:absolute;left:72px;right:90px;top:650px;font-size:50px">An unhealthy diet is one of the leading global risks to health.</div>
-  <div style="position:absolute;left:72px;right:60px;top:860px"><span class="chip">Heart disease</span><span class="chip">Diabetes</span><span class="chip">Cancer</span></div>""",
-     src='Source: <b>World Health Organization</b> · Healthy diet fact sheet')
 
-page('A07', 7, TA, 'kitchen', f"""
-  <div class="photo" style="left:0;top:0;width:1080px;height:1350px;background-image:url({PHOTOS}/n_jollof.jpg);clip-path:polygon(0 52%,100% 38%,100% 100%,0 100%)"></div>
-  <div class="photo" style="left:0;top:0;width:1080px;height:760px;background-image:url({PHOTOS}/w_shakshuka.jpg);clip-path:polygon(0 0,100% 0,100% 64.5%,0 87.5%)"></div>
-  <div style="position:absolute;left:-40px;right:-40px;top:574px;height:150px;background:var(--forest);transform:rotate(-7.4deg);border-top:4px solid var(--gold);border-bottom:4px solid var(--gold);display:flex;align-items:center;justify-content:center">
-    <h2 style="font-size:70px;color:var(--cream)">The answer is your kitchen.</h2></div>
-  <div style="position:absolute;left:0;right:0;bottom:22px;height:300px;background:linear-gradient(0deg,rgba(19,40,32,.95),rgba(19,40,32,0))"></div>
-  <div class="lead" style="position:absolute;left:72px;right:72px;bottom:70px;font-size:46px;text-align:center">Real food. <em>Nothing hidden.</em></div>""", swipe=False)
+# ============================================================ A  "The Real Cost"   (listicle: 5 hidden costs)
+N = 9
+slide('A01', 1, N, '5 hidden costs',
+      '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--deep)">'
+      '<div class="rc" style="width:800px;height:520px;transform:rotate(-2deg);padding:46px 64px 34px;zoom:1.0">'
+      '<div class="h" style="justify-content:center">EVERYDAY SHOP &middot; RECEIPT</div><div class="r" style="margin:14px 0"></div>'
+      '<div class="l"><span>INSTANT NOODLES</span><span>x2</span></div><div class="x">FLAVOUR ENHANCER E621</div>'
+      '<div class="l"><span>SOFT DRINK 50CL</span><span>x1</span></div><div class="x">GLUCOSE-FRUCTOSE SYRUP</div>'
+      '<div class="l"><span>STOCK CUBES</span><span>x4</span></div><div class="x">HYDROGENATED FAT</div>'
+      '<div class="r" style="margin:14px 0"></div><div class="t"><span>TOTAL</span><span>YOUR HEALTH</span></div></div></div>',
+      'Your food comes with a <em>hidden receipt.</em>', '5 costs nobody prints on the label', cover=True)
+slide('A02', 2, N, 'Cost 1 of 5', stat('01', '55%', 280, 'OF DAILY CALORIES'),
+      'Over half of what we eat is <em>ultra-processed.</em>', 'For children and teens, it is 62%.',
+      'CDC &middot; NCHS Data Brief 536 &middot; 2025')
+slide('A03', 3, N, 'Cost 2 of 5', stat('02', '+500', 270, 'CALORIES A DAY'),
+      'It makes you eat <em>more</em> without noticing.', 'People gained about 2 lb (0.9 kg) in just two weeks.',
+      'NIH &middot; Hall et al., Cell Metabolism &middot; 2019')
+slide('A04', 4, N, 'Cost 3 of 5', stat('03', '32', 290, 'HARMFUL HEALTH EFFECTS'),
+      'Linked to <em>32 ways</em> of harming your health.', 'Including about a 50% higher risk of dying from heart disease.',
+      'The BMJ &middot; Lane et al. &middot; 2024')
+slide('A05', 5, N, 'Cost 4 of 5', stat('04', '10.8 g', 240, 'SALT A DAY &middot; LIMIT 5 g'),
+      'We eat <em>double</em> the salt we should.', 'Most of it hides in stock cubes, sauces and packets.',
+      'World Health Organization &middot; 2023')
+slide('A06', 6, N, 'Cost 5 of 5', stat('05', '1.89M', 240, 'DEATHS A YEAR'),
+      'Too much salt is linked to <em>1.89 million deaths</em> a year.', 'The good news is on the next slide.',
+      'World Health Organization &middot; 2025')
+slide('A07', 7, N, 'The fix', photos('w_shakshuka.jpg', 'n_jollof.jpg'),
+      'Real food comes <em>without</em> a hidden receipt.', 'Cook it yourself and you know every ingredient.')
+slide('A08', 8, N, 'Where to start', bookset(),
+      '<em>42 real-food recipes</em> to start tonight.', 'Western and Nigerian. 120 pages. Instant PDF.',
+      'nestuge.com/nongmomastercookbook')
+slide('A09', 9, N, 'Keep this', savecard('n_egusi.jpg'),
+      'Save this for your next <em>grocery run.</em>', 'Then cook one real meal this week.',
+      'The book: link in bio')
 
-page('A08', 8, TA, 'the book', f"""
-  {bookimg(72, 150, 420, -2)}
-  <div style="position:absolute;left:540px;right:60px;top:170px">
-    <h2 style="font-size:66px">The Non-GMO Master Cookbook</h2>
-    <div class="rule" style="margin:34px 0"></div>
-    <div class="lead" style="font-size:32px;line-height:1.6">
-      <div><em>42</em> Western &amp; Nigerian recipes</div>
-      <div><em>250+</em> step-by-step pictures</div>
-      <div>Nutrition for <em>every</em> dish</div>
-      <div>A budget swap on <em>every</em> recipe</div>
-      <div><em>No</em> stock cubes. <em>No</em> packets.</div></div></div>
-  <div class="lead" style="position:absolute;left:72px;right:72px;top:930px;font-size:46px">By Stephen Wisdom, author of <em>Commandments of Health.</em></div>""")
-
-page('A09', 9, TA, 'cta', f"""
-  {bookimg(330, 130, 420, 0)}
-  <h2 style="position:absolute;left:72px;right:72px;top:770px;font-size:76px;text-align:center">Start with one real meal this week.</h2>
-  <div style="position:absolute;left:0;right:0;top:985px;text-align:center"><span class="pill">GET IT NOW</span></div>
-  <div style="position:absolute;left:0;right:0;top:1130px;text-align:center;font:700 38px IN;color:var(--cream)">nestuge.com/nongmomastercookbook</div>
-  <div style="position:absolute;left:0;right:0;top:1190px;text-align:center;font:700 23px IN;letter-spacing:3px;color:var(--gold)">ALSO ON LEAFTIN · LINK IN BIO · SAVE THIS POST</div>""", swipe=False)
-
-# ======================================================================== B: INSIDE THE BOOK
-TB = 8
-page('B01', 1, TB, 'cover', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:104px">120 pages.<br>42 recipes.<br><span style="color:var(--gold)">Nothing hidden.</span></h1>
-  {pagecard('p96.jpg', 90, 640, 400, -9, 1)}
-  {pagecard('p97.jpg', 590, 650, 400, 8, 1)}
-  {bookimg(340, 560, 400, 0)}
-  <div class="swipe" style="bottom:70px">Look inside &rarr;</div>""", swipe=False)
-
-DISH = [('w_shakshuka', 'Shakshuka'), ('n_egusi', 'Egusi Soup'), ('w_roastchk', 'Roast Chicken'),
-        ('n_suya', 'Beef Suya'), ('w_pizza', 'Veggie Pizza'), ('n_moimoi', 'Moi Moi')]
-grid = ''.join(f'<div style="position:relative;width:300px;height:300px;margin:0 18px 18px 0;background:url({PHOTOS}/{k}.jpg) center/cover;box-shadow:0 14px 30px rgba(0,0,0,.4)">'
-               f'<div style="position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(0deg,rgba(19,40,32,.92),rgba(19,40,32,0));font:700 26px IN;color:var(--cream)">{e(t)}</div></div>' for k, t in DISH)
-page('B02', 2, TB, 'two kitchens', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:100px">Two kitchens.<br><span style="color:var(--gold)">One table.</span></h1>
-  <div style="position:absolute;left:72px;top:400px;width:960px;display:flex;flex-wrap:wrap">{grid}</div>
-  <div class="lead" style="position:absolute;left:72px;right:72px;top:1060px;font-size:40px"><em>20</em> Western classics. <em>22</em> Nigerian favourites. Made the real way.</div>""")
-
-page('B03', 3, TB, 'steps', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:96px">A picture for <span style="color:var(--gold)">every step.</span></h1>
-  {pagecard('c_steps.jpg', 80, 370, 920, -1.2)}
-  <div class="lead" style="position:absolute;left:72px;right:72px;top:1060px;font-size:42px"><em>250+</em> step pictures. If you can boil water, you can cook this.</div>""")
-
-page('B04', 4, TB, 'nutrition', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:96px">Know exactly what <span style="color:var(--gold)">you're eating.</span></h1>
-  {pagecard('c_nutrition.jpg', 230, 380, 620, 1.5)}
-  <div class="lead" style="position:absolute;left:72px;right:72px;top:1070px;font-size:42px">Calories, protein, carbs, fat and fibre, <em>per serving, for every recipe.</em></div>""")
-
-page('B05', 5, TB, 'budget', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:96px">Eat well on <span style="color:var(--gold)">little money.</span></h1>
-  {pagecard('p14.jpg', 600, 440, 400, 6, 1)}
-  {pagecard('c_budget.jpg', 72, 470, 620, -2, 2)}
-  <div class="lead" style="position:absolute;left:72px;right:72px;top:1060px;font-size:42px">A budget swap on every recipe. <em>Healthy shouldn't be a luxury.</em></div>""")
-
-page('B06', 6, TB, 'shop', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:84px">Shop like you <span style="color:var(--gold)">mean it.</span></h1>
-  {pagecard('p10.jpg', 60, 450, 360, -7, 1)}
-  {pagecard('p9.jpg', 360, 420, 360, 0, 3)}
-  {pagecard('p12.jpg', 660, 450, 360, 7, 2)}
-  <div class="lead" style="position:absolute;left:72px;right:72px;top:1010px;font-size:42px">Non-GMO guides for the supermarket <em>and</em> the open market, including how to read a label.</div>""")
-
-page('B07', 7, TB, 'week', f"""
-  <h1 style="position:absolute;left:72px;right:72px;top:130px;font-size:96px">Your week, <span style="color:var(--gold)">sorted.</span></h1>
-  {pagecard('p112.jpg', 60, 410, 300, -6, 1)}
-  {pagecard('p113.jpg', 280, 390, 300, -2, 2)}
-  {pagecard('p72.jpg', 500, 390, 300, 2, 3)}
-  {pagecard('p115.jpg', 720, 410, 300, 6, 4)}
-  <div style="position:absolute;left:72px;right:40px;top:900px"><span class="chip">Meal plans</span><span class="chip">Swallow guide</span><span class="chip">Drinks &amp; snacks</span><span class="chip">Glossary: English · Yoruba · Igbo · Hausa</span></div>""")
-
-page('B08', 8, TB, 'cta', f"""
-  {bookimg(330, 130, 420, 0)}
-  <h2 style="position:absolute;left:72px;right:72px;top:770px;font-size:70px;text-align:center">Instant PDF. On your phone today, <span style="color:var(--gold)">in your kitchen tonight.</span></h2>
-  <div style="position:absolute;left:0;right:0;top:1000px;text-align:center"><span class="pill">GET IT NOW</span></div>
-  <div style="position:absolute;left:0;right:0;top:1140px;text-align:center;font:700 38px IN;color:var(--cream)">nestuge.com/nongmomastercookbook</div>
-  <div style="position:absolute;left:0;right:0;top:1200px;text-align:center;font:700 23px IN;letter-spacing:3px;color:var(--gold)">ALSO ON LEAFTIN · LINK IN BIO · SAVE FOR YOUR NEXT MARKET RUN</div>""", swipe=False)
-
-print('html ->', OUT)
+# ============================================================ B  "Inside the Book"   (listicle: 6 things inside)
+N = 9
+slide('B01', 1, N, '6 things inside', bookset(360, ('p96.jpg', 'p97.jpg')),
+      '120 pages.<br>42 recipes.<br><em>Nothing hidden.</em>', "Here's everything inside the book", cover=True)
+slide('B02', 2, N, 'Inside 1 of 6',
+      photos('n_jollof.jpg', 'w_roastchk.jpg', 'n_egusi.jpg', 'w_pancakes.jpg', 'n_moimoi.jpg', 'w_minestrone.jpg', cols=3),
+      'Two kitchens. <em>One table.</em>', '20 Western classics. 22 Nigerian favourites.')
+slide('B03', 3, N, 'Inside 2 of 6', pagecrop('c_steps.jpg'),
+      'A picture for <em>every step.</em>', 'If you can boil water, you can cook this.')
+slide('B04', 4, N, 'Inside 3 of 6', pagecrop('c_nutrition.jpg', 60),
+      'Know exactly what <em>you are eating.</em>', 'Calories, protein, carbs, fat and fibre for every recipe.')
+slide('B05', 5, N, 'Inside 4 of 6', pagecrop('c_budget.jpg', 60),
+      'Eat well on <em>little money.</em>', 'A budget swap on every recipe.')
+slide('B06', 6, N, 'Inside 5 of 6', pages('p10.jpg', 'p12.jpg'),
+      'Shop like <em>you mean it.</em>', 'Non-GMO guides for the supermarket and the open market.')
+slide('B07', 7, N, 'Inside 6 of 6', pages('p112.jpg', 'p113.jpg'),
+      'Your week, <em>sorted.</em>', 'Ready-made meal plans, plus a glossary in Yoruba, Igbo and Hausa.')
+slide('B08', 8, N, 'All in one', bookset(),
+      'Everything you need to cook <em>real food at home.</em>', 'Instant PDF. On your phone today, in your kitchen tonight.',
+      'nestuge.com/nongmomastercookbook')
+slide('B09', 9, N, 'Keep this', savecard('w_shakshuka.jpg'),
+      'Save this for your next <em>market run.</em>', 'Then pick one recipe to cook this week.',
+      'The book: link in bio')
+print('html', len(os.listdir(OUT)))

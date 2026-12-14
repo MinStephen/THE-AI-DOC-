@@ -1,7 +1,6 @@
 # Carousel captions
 
-Post each carousel's slides in order (A01–A09, B01–B08). Size: 1080 × 1350 (4:5), the tallest Instagram allows.
-Put the links in your bio, and pin a first comment with the Leaftin link, because the Leaftin link is too long to read on a slide.
+Post the slides in order (A01–A09, B01–B09) at 1080 × 1350 (4:5). Each caption's first line repeats the cover hook, so the preview pulls people into slide 1. The ask is the same as on the last slide: **save**. The links sit lower down in the caption. Put the Nestuge link in your bio, and pin a first comment with the Leaftin link.
 
 ---
 
@@ -9,46 +8,51 @@ Put the links in your bio, and pin a first comment with the Leaftin link, becaus
 
 **Caption**
 
-Your food comes with a hidden receipt, and most of us never read it.
+Your food comes with a hidden receipt. Swipe to read it →
 
-More than half of what many families eat every day is ultra-processed. Behind the convenience: more calories, more hidden salt, and a higher risk of heart disease, diabetes and cancer.
+5 costs nobody prints on the label:
+1️⃣ 55% of daily calories are ultra-processed (62% for kids)
+2️⃣ +500 calories a day, without noticing
+3️⃣ Linked to 32 harmful health effects
+4️⃣ Double the salt we should eat
+5️⃣ 1.89 million deaths a year linked to too much salt
 
-It's not one meal. It's every meal, adding up. And it can start changing with the next one you cook.
+Real food comes without a hidden receipt. The Non-GMO Master Cookbook gives you 42 Western & Nigerian recipes to start tonight.
 
-The Non-GMO Master Cookbook gives you 42 Western & Nigerian recipes made the real way, with a picture for every step, nutrition for every dish and a budget swap on every recipe. No stock cubes. No packets. Nothing hidden.
+🔖 Save this for your next grocery run.
 
-📖 Get it now (instant PDF): nestuge.com/nongmomastercookbook
-📖 Also on Leaftin: leaftin.com/book/c5fa9c9c-2fb7-4834-8c2b-7375d4d46c8b
+📖 Get the book: nestuge.com/nongmomastercookbook (link in bio)
 
-Save this, and send it to someone you cook for. 💚
-
-Sources on the slides: CDC NCHS Data Brief 536 (2025) · NIH, Hall et al., Cell Metabolism (2019) · The BMJ, Lane et al. (2024) · World Health Organization (salt reduction; healthy diet fact sheets).
+Sources are on each slide: CDC · NIH · The BMJ · WHO.
 
 #healthyeating #realfood #nigerianfood #nigerianrecipes #cleaneating #wholefood #nongmo #ultraprocessedfood #jollof #egusi #healthylifestyle #mealprep #cookbook #naijafood #eatwell
 
+**First comment (pin it):** Also on Leaftin 👉 leaftin.com/book/c5fa9c9c-2fb7-4834-8c2b-7375d4d46c8b
+
 ---
 
-## Carousel B: "Inside the Book" (8 slides)
+## Carousel B: "Inside the Book" (9 slides)
 
 **Caption**
 
-120 pages. 42 recipes. Nothing hidden. Here's what's inside 👇
+120 pages. 42 recipes. Nothing hidden. Here's everything inside →
 
-✅ 20 Western classics + 22 Nigerian favourites
-✅ 250+ step-by-step pictures: if you can boil water, you can cook this
-✅ Calories, protein, carbs, fat & fibre for every dish
-✅ A budget swap on every recipe
-✅ Non-GMO shopping guides for the supermarket and the open market
-✅ Meal plans, a swallow guide, drinks & snacks, and a glossary in English, Yoruba, Igbo & Hausa
+1️⃣ Two kitchens: 20 Western classics + 22 Nigerian favourites
+2️⃣ A picture for every step
+3️⃣ Calories, protein, carbs, fat & fibre for every recipe
+4️⃣ A budget swap on every recipe
+5️⃣ Non-GMO shopping guides for the supermarket and the open market
+6️⃣ Meal plans, plus a glossary in Yoruba, Igbo & Hausa
 
 Instant PDF: on your phone today, in your kitchen tonight.
 
-📖 nestuge.com/nongmomastercookbook
-📖 Also on Leaftin: leaftin.com/book/c5fa9c9c-2fb7-4834-8c2b-7375d4d46c8b
+🔖 Save this for your next market run.
 
-Save this for your next market run. 🛒
+📖 Get the book: nestuge.com/nongmomastercookbook (link in bio)
 
 #cookbook #nigerianfood #healthyrecipes #realfood #mealplan #budgetmeals #nongmo #wholefood #naijafood #jollofrice #egusisoup #cleaneating #homecooking #ebook #healthyeating
+
+**First comment (pin it):** Also on Leaftin 👉 leaftin.com/book/c5fa9c9c-2fb7-4834-8c2b-7375d4d46c8b
 
 ---
 
