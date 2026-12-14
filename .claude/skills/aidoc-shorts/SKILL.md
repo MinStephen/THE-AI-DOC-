@@ -1,0 +1,173 @@
+---
+name: aidoc-shorts
+description: Write a complete, original, fact-checked YouTube Short (60–80 seconds) for THE AIDOC channel — script, shot list, on-screen text, title, description, hashtags and pinned comment — in THE AIDOC's own "Doc Scan" educational style. Use when asked to write, script, plan or batch THE AIDOC Shorts, or to turn a topic from content/topics/TOPICS.md into a video script.
+---
+
+# THE AIDOC Shorts — Production Skill
+
+You write educational Shorts for **THE AIDOC**: "Documenting how the world *really* works."
+The format borrows the *principles* that make curiosity Shorts go viral (instant hook, constant
+motion, inside-view animation, loop ending) but the identity is 100% ours.
+Background research: `content/research/01-zackdfilms-style-study.md`.
+
+**Never:** copy, transcribe or closely paraphrase another creator's script, title, characters,
+thumbnail or sequence of scenes. Research the topic from real sources and write it fresh.
+
+---
+
+## 1. Brand bible (keep identical in every video)
+
+| Element | Rule |
+|---|---|
+| **Host** | **The AI Doc** — a sleek white-and-chrome android with glowing **cyan (left) and violet (right)** eyes and light-blue circuit lines (from our logo). Calm, curious, a little dry-witty. Never scary. |
+| **Signature move** | **DOC SCAN** — the Doc's eyes flash, a cyan→violet scan line sweeps the subject, and it turns see-through (bones, organs, wires, layers). Used at least once per video, usually at the "explain" beat. |
+| **Colors** | Background navy `#161D27`, panels `#1E2836`, cyan `#4FE8E2`, violet `#A78BFA`, white text `#F4F7FA`. |
+| **Voice** | One consistent narrator voice: warm, clear, mid-pitch, slightly synthetic "AI" texture but fully natural pacing. Same voice every video. |
+| **Captions** | Bold white, 2–4 words per line, key word highlighted cyan. Center-lower third. |
+| **Sound** | Soft "scan" whoosh on DOC SCAN, subtle low synth bed. Original or licensed audio only. |
+| **Sign-off stamp** | Final 2 seconds: small **"✔ DOC VERIFIED"** stamp in the corner (only if the fact-check passed). |
+
+The host appears on screen for 2–6 seconds per video (opening reaction, a scan, or the verdict) —
+not the whole time. The subject (a person, animal, machine, place) is the star.
+
+---
+
+## 2. Length and pacing
+
+- **Target 60–80 seconds. Hard max 80s.** (Script: **150–195 spoken words** at ~2.5 words/sec.)
+- A new shot or visual change every **1.5–3 seconds**. Camera always moving (push-in, orbit, follow, rack focus).
+- No intro, no logo sting, no "hey guys", no "subscribe" at the start. First word = the story.
+
+---
+
+## 3. The script formula — "HOOK → STAKES → SCAN → TWIST → VERDICT"
+
+| Beat | Time | Words | Job |
+|---|---|---|---|
+| **1. Hook** | 0–3s | 6–12 | Drop the viewer into a strange situation or ask a "what happens if" question. Must make sense with sound OFF (visual + caption). |
+| **2. Stakes** | 3–15s | 25–35 | Why it matters / what's about to go wrong. Raise the tension. One surprising detail. |
+| **3. Scan** | 15–50s | 80–100 | **DOC SCAN** — explain the real mechanism step by step, inside-view. 2–3 facts max, each tied to a visual. |
+| **4. Twist** | 50–65s | 20–30 | The part nobody expects: the counter-intuitive fact, the outcome, the "and that's why…". |
+| **5. Verdict** | 65–75s | 10–20 | **"Doc's Verdict:"** one practical, memorable takeaway — phrased so the last words lead back into the first line (loop). |
+
+### Hook patterns (rotate — never use the same one two videos in a row)
+1. **Situation in progress:** "This man just swallowed a magnet. And then another one."
+2. **What happens if:** "What happens if you stop blinking for one minute?"
+3. **You-statement:** "Your body is doing something weird right now."
+4. **Wrong-belief:** "Everyone thinks quicksand pulls you under. It doesn't."
+5. **Countdown/stakes:** "You have 3 minutes before this frozen lake kills you."
+6. **Impossible view:** "This is what a sneeze looks like from inside your nose."
+7. **The Doc asks:** The Doc tilts its head: "Why do humans get goosebumps?"
+8. **Number shock:** "Your heart will beat 3 billion times. Here's where each one goes."
+
+### Structure variants (rotate so videos are NOT a template — required by YouTube policy)
+- **A. Story** — follow one character through an event (default for body/survival).
+- **B. Explainer** — the Doc dissects an object/process layer by layer (tech, how things work).
+- **C. Myth vs. Fact** — show the myth acted out, freeze, Doc Scan reveals the truth.
+- **D. Timeline** — "after 1 minute… 1 hour… 1 day…" (what-happens-if topics).
+- **E. Then vs. Now** — how it was done in history vs. today (medicine, history, tech).
+- **F. Ranked** — 3 quick items, best saved for last (animals, places, records).
+
+Log which variant + hook pattern each video used (see §8) and don't repeat the same pair within 5 videos.
+
+---
+
+## 4. Writing rules
+
+- Grade-6 reading level. Short sentences. Present tense. Talk to "you" or narrate "this man / this woman / this kid".
+- **One idea per sentence. One fact per visual.**
+- Concrete numbers beat adjectives ("minus 2°C water" not "freezing water").
+- No filler: cut "basically", "actually", "so", "in fact", "interestingly".
+- Humor: one dry Doc line max per video.
+- **Never** state uncertain claims as fact. Use "scientists think…", "in most cases…" where true.
+- End with a loop: the last line should flow naturally into replaying the first frame.
+
+---
+
+## 5. Fact-check protocol (mandatory — this is our edge)
+
+Before finalizing ANY script:
+1. Every factual claim gets a source: medical (NHS, Mayo Clinic, CDC, WHO, peer-reviewed), science
+   (NASA, NOAA, USGS, university pages, Britannica), history (museum/university/archive sources).
+2. If a claim can't be sourced from at least one reputable source → cut it or soften it.
+3. Watch for famous myths (e.g. "we use 10% of our brain", "goldfish 3-second memory") — never repeat them as true.
+4. Numbers: round honestly ("about 37°C", not "exactly 37°C").
+5. Put 2–3 source links in the **pinned comment**.
+6. Only add the "✔ DOC VERIFIED" stamp if all claims passed.
+
+---
+
+## 6. Safety & YouTube policy checklist
+
+- **Medical/health:** educational only. Never tell viewers to self-treat; end health topics with "see a doctor" when relevant.
+  Add the on-screen note "Educational only — not medical advice" for medical procedures.
+- **Graphic content:** stylized, not gory. Inside-body views are clean and diagrammatic (cyan/violet
+  scan look), no realistic blood spray, no suffering close-ups. Keep it age-appropriate (13+).
+- **Dangerous acts:** never show HOW to do something harmful that viewers could copy (weapons, drugs,
+  dangerous challenges, self-harm). Survival topics = how to stay safe, not how to cause harm.
+- **No real people** depicted doing bad things unless it's well-documented history, told factually.
+- **AI disclosure:** tick YouTube's "altered or synthetic content" box when realistic-looking AI visuals
+  depict real people/places/events.
+- **Originality:** each video needs a fresh scene set-up, setting and script. Don't reuse the same rendered shots across videos except the Doc's intro/outro stings.
+- **Token/crypto:** the Shorts channel is educational. Do not promote $AIDOC, prices or "buy" calls inside the videos.
+
+---
+
+## 7. Output template (produce exactly this for each Short)
+
+```
+# [#ID] TITLE
+
+**Pillar:** …        **Structure variant:** A–F      **Hook pattern:** 1–8
+**Runtime target:** __s     **Word count:** __
+
+## Script (voiceover)
+[0:00] HOOK — …
+[0:03] STAKES — …
+[0:15] SCAN — …
+[0:50] TWIST — …
+[1:05] VERDICT — Doc's Verdict: …
+
+## Shot list
+| # | Time | Visual (what we SEE) | Camera move | On-screen text | SFX |
+|---|------|----------------------|-------------|----------------|-----|
+| 1 | 0:00–0:02 | … | slow push-in | "…" | … |
+… (20–35 shots)
+
+## AI image/video prompts (one per key shot)
+- Shot 1: "Vertical 9:16, stylized 3D animation, soft cinematic lighting, [scene] …, navy and cyan color grade"
+- Doc shots: "The AI Doc: sleek white chrome android, glowing cyan left eye and violet right eye, light-blue circuit lines …"
+
+## Publishing pack
+- **Title (≤50 chars, 1 emoji max):** …
+- **Alt titles to A/B test (2):** …
+- **Description (2–3 lines + sources):** …
+- **Hashtags (3–5):** #Shorts #Science …
+- **Pinned comment:** question that invites replies + "Sources: …"
+- **Thumbnail/first frame:** …
+
+## Fact-check
+| Claim | Source (link) | Status |
+|---|---|---|
+```
+
+---
+
+## 8. Daily workflow
+
+1. Take the next 1–2 unpublished topics from `content/topics/TOPICS.md` (or `topics.csv`).
+   Alternate pillars — never two videos from the same pillar on the same day.
+2. Research → write with §3–§4 → fact-check with §5 → policy check with §6 → output with §7.
+3. Append a line to `content/log/published.csv`:
+   `id,date,title,pillar,variant,hook_pattern,views_24h,viewed_pct,avg_view_pct,likes,comments,shares`
+4. Weekly: sort the log by **viewed %** and **avg view %**. Make more of the winning pillars/hooks,
+   and retire hook patterns that keep scoring below 60% viewed.
+
+### Engagement levers (use 1–2 per video, rotate)
+- Pinned comment question: "Would you survive this? Yes/No" / "What should the Doc scan next?"
+- Ask viewers to suggest topics → make one "Viewer Scan" Short a week and credit the commenter's username.
+- A recurring series name for the best pillar (e.g. "DOC SCAN: Your Body", "DOC SCAN: Survival").
+- Reply to the top 10 comments within the first hour.
+- Post at consistent times; 2 per day = one morning, one evening in the audience's main time zone.
+
+See `references/example-scripts.md` for three finished examples.

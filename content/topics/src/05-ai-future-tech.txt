@@ -1,0 +1,105 @@
+How does AI actually pick its next word?
+What is a neural network, really?
+How does AI learn from data?
+Why AI sometimes makes things up
+How facial recognition finds one face in a crowd
+How AI turns text into images
+How AI makes videos from a sentence
+How AI clones a voice
+How to spot a deepfake
+How self-driving cars see the road
+How a robot learns to walk
+How AI beat the world champion at Go
+How AI plays chess
+How AI translates languages instantly
+How voice assistants understand you
+How YouTube's recommendations decide what you see
+How TikTok's algorithm learns what you like
+How spam filters catch junk email
+How AI detects cancer in scans
+How AI predicted the shapes of proteins
+How AI helps forecast the weather
+How AI writes code
+How a chatbot remembers a conversation
+What is a GPU and why AI needs it
+How much electricity AI uses
+Why AI data centers need so much water
+How AI is trained on the internet
+What is a token in AI?
+What is a prompt?
+How AI image upscaling works
+How AI removes backgrounds from photos
+How AI noise removal works on calls
+How AI helps farmers grow food
+How AI drones fight wildfires
+How AI finds new medicines
+How AI reads ancient scrolls
+How AI listens to whales to understand them
+How robot surgeons work with AI
+How warehouse robots pack your order
+How delivery robots cross the street
+How AI catches credit card fraud
+How a CAPTCHA tells humans from bots
+Why AI struggles to draw hands
+What is the Turing test?
+Can AI feel emotions?
+What is AGI?
+What is a large language model?
+How AI glasses could change your life
+How brain-computer interfaces read thoughts
+How a robot hand feels touch
+How humanoid robots balance
+How quantum computers are different
+What is a qubit?
+How AI could change jobs
+What jobs AI can't do (yet)
+How AI art is made from noise
+How AI music generators work
+How AI subtitles videos automatically
+How AI reads handwriting
+How smart cameras count cars
+How AI helps blind people see
+How AI-powered prosthetics move like real hands
+How AI predicts earthquakes (and why it's hard)
+How AI helps find lost hikers
+How AI detects wildfires from space
+How AI sorts recycling
+How AI spots fake reviews
+How AI chess engines think moves ahead
+How AI learned to play video games
+What is reinforcement learning?
+What is computer vision?
+What is machine learning vs AI?
+How AI makes 3D models from photos
+How AI helps astronomers find planets
+How AI decodes animal sounds
+How AI keeps airplanes safe
+How AI could run a whole city's traffic lights
+How AI tutors could teach kids
+How AI scams work and how to beat them
+How to tell if a photo is AI-generated
+How AI watermarks work
+Why AI needs human feedback
+What is AI bias?
+How AI could help cure diseases
+How smart homes predict what you want
+How robots are built in factories by other robots
+How a robot dog climbs stairs
+How lab-grown meat is made
+How vertical farms grow food without soil
+How 3D-printed houses are built
+How flying cars work
+How hyperloop was supposed to work
+How space elevators could work
+How nuclear fusion could power the world
+How solid-state batteries could change phones
+How satellites give internet from space
+How smart contact lenses could work
+How exoskeletons help people walk
+How the first computer worked
+How the internet was invented
+How smartphones changed in 20 years
+What happens to your data when you use free apps
+How your phone tracks you
+How AI predicts what you'll type next
+How AI will document the future
