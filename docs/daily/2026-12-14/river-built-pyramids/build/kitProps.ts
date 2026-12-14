@@ -1,0 +1,37 @@
+import {HybridProps} from './Hybrid';
+import './vox/ancient';
+const L = (x: number, y: number) => ({x, y});
+export const kitProps: HybridProps = {
+  duration: 4,
+  segments: [{style: 'vox', from: 0, to: 4, props: {palette: 'paper', world: {w: 2160, h: 3840}, light: 0.5,
+    cameraVertical: [{t: 0, x: 1080, y: 1920, zoom: 0.5}, {t: 4, x: 1080, y: 1920, zoom: 0.5}],
+    pieces: [
+      {kind: 'fig', fig: 'pyramid', ...L(330, 300), w: 560, opts: {build: [0, 1.5]}},
+      {kind: 'fig', fig: 'pyramid', ...L(900, 300), w: 400, opts: {casing: true, cap: true}},
+      {kind: 'fig', fig: 'sun', ...L(1300, 250), w: 220},
+      {kind: 'fig', fig: 'earth', ...L(1650, 300), w: 420},
+      {kind: 'fig', fig: 'palm', ...L(2000, 300), w: 200},
+      {kind: 'fig', fig: 'dunes', ...L(540, 750), w: 1000, edge: false},
+      {kind: 'fig', fig: 'river', ...L(1600, 750), w: 1000, opts: {dry: [1, 3]}},
+      {kind: 'fig', fig: 'egyptian', ...L(150, 1250), w: 260, opts: {hold: 'pen', armR: [[0, 60]], sash: '#2F55B8'}},
+      {kind: 'fig', fig: 'egyptian', ...L(420, 1250), w: 260, opts: {hold: 'lever', armR: [[0, 40]]}},
+      {kind: 'fig', fig: 'boat', ...L(900, 1250), w: 620, opts: {blocks: 3, crew: 6}},
+      {kind: 'fig', fig: 'block', ...L(1350, 1250), w: 200, opts: {tag: '2+ t'}},
+      {kind: 'fig', fig: 'block', ...L(1600, 1250), w: 200, opts: {color: 'granite'}},
+      {kind: 'fig', fig: 'sledge', ...L(1900, 1250), w: 360},
+      {kind: 'fig', fig: 'ramp', ...L(300, 1750), w: 500},
+      {kind: 'fig', fig: 'ufo', ...L(800, 1700), w: 320},
+      {kind: 'fig', fig: 'scroll', ...L(1400, 1750), w: 760, opts: {unroll: [0, 2]}},
+      {kind: 'fig', fig: 'satellite', ...L(1950, 1700), w: 380, opts: {ping: true}},
+      {kind: 'fig', fig: 'drillsite', ...L(300, 2500), w: 500, opts: {drill: [0, 1], core: [1, 2]}},
+      {kind: 'fig', fig: 'pollen', ...L(750, 2300), w: 200},
+      {kind: 'fig', fig: 'reeds', ...L(1050, 2350), w: 300, opts: {grow: [0, 1.5]}},
+      {kind: 'fig', fig: 'magnifier', ...L(1450, 2350), w: 380},
+      {kind: 'fig', fig: 'cave', ...L(1900, 2350), w: 480, opts: {glow: [0, 1]}},
+      {kind: 'fig', fig: 'branchmap', ...L(250, 3350), w: 360, opts: {draw: [0, 1.5], pops: [1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7], cause: [1.8, 2.5], river: true}},
+      {kind: 'fig', fig: 'egyptmap', ...L(750, 3300), w: 500},
+      {kind: 'fig', fig: 'tower', ...L(1150, 3300), w: 140, opts: {grow: [0, 2]}},
+      {kind: 'fig', fig: 'buried', ...L(1700, 3300), w: 800, opts: {reveal: [0, 1.5]}},
+      {kind: 'stamp', text: 'POSSIBLE', x: 1700, y: 2900, size: 120, color: '#2E8B57', at: 0},
+    ]}}],
+};

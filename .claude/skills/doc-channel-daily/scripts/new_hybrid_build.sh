@@ -18,7 +18,7 @@ mkdir -p "$out/src/cine" "$out/src/vox" "$out/public/fonts" "$out/public/vo" "$o
 cp "$here/assets/hybrid/package.json" "$here/assets/hybrid/README.md" "$out/"
 cp "$cine/tsconfig.json" "$cine/remotion.config.ts" "$cine/.gitignore" "$out/"
 cp "$cine/src/HistoryDoc.tsx" "$cine/src/components.tsx" "$cine/src/theme.ts" "$out/src/cine/"
-cp "$vox/src/VoxDoc.tsx" "$vox/src/pieces.tsx" "$vox/src/illo.tsx" "$vox/src/world.tsx" "$vox/src/theme.ts" "$out/src/vox/"
+cp "$vox/src/VoxDoc.tsx" "$vox/src/pieces.tsx" "$vox/src/illo.tsx" "$vox/src/world.tsx" "$vox/src/theme.ts" "$vox/src/ancient.tsx" "$out/src/vox/"
 cp "$here/assets/hybrid/src/"*.ts "$here/assets/hybrid/src/"*.tsx "$out/src/"
 if command -v ffmpeg >/dev/null; then
   bash "$cine/make_placeholders.sh" "$out/public/demo" >/dev/null

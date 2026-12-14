@@ -87,7 +87,8 @@ Read this file first. Load the skills and references only when you need them, to
 - 2026-12-14:
   - Music-throughout rule built in: `dips` (not stops), `check_bed.py`, emotional CC0 scores listed in the skill.
   - Subscribe + bell `endCard` added to the kit; Six Fake Cases v3 has it.
-  - Pyramids dossier, script (108.5 s) and storyboard done in `docs/daily/2026-12-14/river-built-pyramids/`: waiting for the owner's OK.
+  - Pyramids approved and built: Kokoro narration, CC0 score (4 szegvari/Prellball tracks), new ancient-world
+    figures (`vox/ancient.tsx`, now in the kit and the scaffold), youtube.md and SRT. Rendering, then master and deliver.
 - 2026-12-13:
   - Six Fake Cases v2 delivered: illustrated, with captions.
   - Channel moved to ancient secrets.

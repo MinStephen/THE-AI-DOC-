@@ -1,0 +1,254 @@
+[
+ {
+  "beat": "HOOK",
+  "text": "Two point three million stone blocks.",
+  "start": 0.25,
+  "end": 2.432
+ },
+ {
+  "beat": "HOOK",
+  "text": "Standing in the desert, far from the Nile.",
+  "start": 2.672,
+  "end": 5.048
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "The Great Pyramid weighs about six million tonnes.",
+  "start": 5.428,
+  "end": 8.2
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "Its blocks average more than two tonnes each.",
+  "start": 8.44,
+  "end": 10.921
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "For nearly four thousand years, it was the tallest thing humans had ever built.",
+  "start": 11.161,
+  "end": 15.724
+ },
+ {
+  "beat": "QUESTION",
+  "text": "So how did the stone get there?",
+  "start": 16.274,
+  "end": 17.826
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "For centuries, people guessed.",
+  "start": 18.406,
+  "end": 20.03
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Ramps.",
+  "start": 20.27,
+  "end": 20.914
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Sledges.",
+  "start": 21.054,
+  "end": 21.806
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Even aliens.",
+  "start": 21.946,
+  "end": 22.997
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Ramps and sledges?",
+  "start": 23.497,
+  "end": 24.717
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "Possible, for the last stretch.",
+  "start": 24.957,
+  "end": 26.548
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "But dragging every block across the desert?",
+  "start": 26.788,
+  "end": 29.012
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "It doesn't add up.",
+  "start": 29.252,
+  "end": 30.308
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Clue one turned up in 2013, in a cave by the Red Sea.",
+  "start": 31.108,
+  "end": 34.807
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Papyrus.",
+  "start": 35.047,
+  "end": 35.818
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "The oldest written papyri ever found.",
+  "start": 35.958,
+  "end": 38.204
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "A logbook, kept by an inspector named Merer.",
+  "start": 38.444,
+  "end": 41.101
+ },
+ {
+  "beat": "WITNESS",
+  "text": "For months, Merer and about forty boatmen hauled white limestone from the quarries at Tura to the Great Pyramid.",
+  "start": 41.481,
+  "end": 48.638
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Not by road.",
+  "start": 48.878,
+  "end": 49.892
+ },
+ {
+  "beat": "WITNESS",
+  "text": "By boat.",
+  "start": 50.032,
+  "end": 50.813
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Around two hundred blocks a month.",
+  "start": 51.053,
+  "end": 52.922
+ },
+ {
+  "beat": "TURN",
+  "text": "But a boat needs water.",
+  "start": 53.422,
+  "end": 54.855
+ },
+ {
+  "beat": "TURN",
+  "text": "And Giza is desert.",
+  "start": 55.095,
+  "end": 56.49
+ },
+ {
+  "beat": "TURN",
+  "text": "Unless the desert wasn't always dry.",
+  "start": 56.73,
+  "end": 58.909
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Clue two.",
+  "start": 59.559,
+  "end": 60.328
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "In 2022, scientists drilled into the plain below Giza.",
+  "start": 60.468,
+  "end": 64.603
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "The mud was full of pollen from papyrus and river plants.",
+  "start": 64.843,
+  "end": 68.112
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "A lost arm of the Nile once reached the pyramids.",
+  "start": 68.352,
+  "end": 71.264
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Clue three.",
+  "start": 71.644,
+  "end": 72.463
+ },
+ {
+  "beat": "REVEAL",
+  "text": "In 2024, a team read radar images from space.",
+  "start": 72.603,
+  "end": 76.765
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Under the sand, a buried river channel, sixty-four kilometres long.",
+  "start": 77.005,
+  "end": 81.087
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Along its banks, thirty-one pyramids.",
+  "start": 81.327,
+  "end": 83.645
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Their causeways run right to its edge.",
+  "start": 83.885,
+  "end": 85.989
+ },
+ {
+  "beat": "ANSWER",
+  "text": "The pyramids weren't built far from the river.",
+  "start": 86.589,
+  "end": 88.856
+ },
+ {
+  "beat": "ANSWER",
+  "text": "The river left them.",
+  "start": 89.096,
+  "end": 90.23
+ },
+ {
+  "beat": "ANSWER",
+  "text": "It drifted east, and the desert swallowed it.",
+  "start": 90.73,
+  "end": 93.203
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "Scholars still argue about how deep it ran.",
+  "start": 93.583,
+  "end": 96.075
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "Most core blocks were cut right on the plateau.",
+  "start": 96.315,
+  "end": 98.762
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "But the fine stone and the granite came by water.",
+  "start": 99.002,
+  "end": 101.873
+ },
+ {
+  "beat": "ECHO",
+  "text": "Two point three million blocks.",
+  "start": 102.573,
+  "end": 104.374
+ },
+ {
+  "beat": "ECHO",
+  "text": "And the road that carried them is buried under the sand.",
+  "start": 104.614,
+  "end": 107.628
+ }
+]

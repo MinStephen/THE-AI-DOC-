@@ -167,6 +167,24 @@ The `fig` names and their `opts`:
   `tile` (`word`, `bar` 0–1, `hot`). Bars are schematic: never print numbers you didn't source.
 - Graphic: `gavel` (`strikes` seconds), `burst` (`text`), `bubble` (`lines`, `tail`, `font`), `question`.
 
+**Ancient world (`src/ancient.tsx`).** Add `import './vox/ancient';` once in `props.ts`; it adds these
+to `FIGS`. Every `[from, to]` opt animates between those film seconds. The worked example is
+`docs/daily/2026-12-14/river-built-pyramids/build/props.ts`.
+- Places:
+  - `pyramid`: `build` lays the courses bottom-up; also `light`, `shade`, `cap`, `casing`.
+  - `sun` (`color`, `ray`), `earth`, `palm`, `dunes` (`back`, `mid`, `front`).
+  - `river` (1200×260 band): `fill`/`dry` grow or shrink the water, `bank` (`'none'` for no bank), `color`.
+    A horizontal band reads best. Move it with `path` (e.g. "drifted east"), and lay a sand `panel` under it.
+  - `egyptmap`, `branchmap` (`draw`, `pops` [times], `cause`, `river`), `buried` (`reveal`), `cave` (`glow`),
+    `tower` (`grow`, `h`, `color`, `roof`): use `tower` for a height comparison.
+- People and work: `egyptian` (generic worker or official: `skin`, `kilt`, `armL`/`armR` keys,
+  `hold` `pen`/`lever`/`log`, `holdL`, `sash`); `boat` (`crew`, `blocks`, `row`, `sail`, `cargo`; `flip` for
+  leftward travel); `block` (`color` `white`/`local`/`granite`, `tag`); `sledge`, `ramp`.
+- Evidence and science: `scroll` (`unroll`, `red`), `satellite` (`ping`), `drillsite` (`drill`, `core`),
+  `pollen` (`color`, `seed`), `reeds` (`grow`, `n`), `magnifier`, and `ufo` for busted theories.
+- `stamp` pieces take `color` (e.g. green for EVIDENCE, amber for POSSIBLE). A stamp on cork or a dark
+  backdrop is faint: put it on paper or sky, or use a dark `label` tape (e.g. STILL DEBATED) instead.
+
 People stay generic and are labelled by role (`THE LAWYER`, `THE JUDGE`), or by name on a label tape.
 Never draw a likeness of a real person, a real logo or a real livery. A new object is a new `Draw` entry in
 `FIGS` with a `viewBox` size and an SVG `draw({t, o})`: flat fills, three or four colours, no outlines.
