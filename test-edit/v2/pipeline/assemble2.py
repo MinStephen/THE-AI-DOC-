@@ -32,12 +32,21 @@ ins += ['-framerate', '30', '-i', O + 'ovf/f_%05d.png']
 fc.append(f"[{k}:v]format=rgba[ov]"); fc.append(f"[{last}][ov]overlay=0:0:format=auto,format=yuv420p[vout]"); k += 1
 
 # 3. sound: cleaned voice + library SFX (sync point on the beat) + ducked music bed
-fc.append("[ca]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=85,afftdn=nr=8:nf=-35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3dB,equalizer=f=3200:t=q:w=1.2:g=2.5,asplit=2[vo][key]")
+# MODE: 'none' = no sound effects; 'ducked' = effects 12 dB quieter and pushed down further whenever he talks
+MODE = os.environ.get('MODE', 'ducked'); OUT = os.environ.get('OUT', 'after_v2.mp4')
+if MODE == 'none': d['sfx'] = []
+fc.append("[ca]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=85,afftdn=nr=8:nf=-35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3dB,equalizer=f=3200:t=q:w=1.2:g=2.5,asplit=3[vo][key][key2]")
 mix = ['[vo]']
 for j, (f, t, g) in enumerate(d['sfx']):
     st = max(0, t - SYNC[os.path.basename(f)]); ms = int(st * 1000)
     ins += ['-i', f]
-    fc.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={g}dB,adelay={ms}|{ms}[s{j}]"); mix.append(f'[s{j}]'); k += 1
+    fc.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={g - 12}dB,adelay={ms}|{ms}[s{j}]"); k += 1
+if d['sfx']:
+    n_s = len(d['sfx'])
+    fc.append(''.join(f'[s{j}]' for j in range(n_s)) + f"amix=inputs={n_s}:normalize=0[sfxbus]")
+    fc.append("[sfxbus][key2]sidechaincompress=threshold=0.03:ratio=6:attack=5:release=250[sfxd]"); mix.append('[sfxd]')
+else:
+    fc.append('[key2]anullsink')
 m = d['music']; lift = '+'.join(f"between(t,{a:.2f},{b:.2f})" for a, b in (cut['embrace'], cut['endcard']))
 ins += ['-i', m['f']]
 fc.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:{T:.3f},"
@@ -46,5 +55,5 @@ fc.append("[mus][key]sidechaincompress=threshold=0.04:ratio=4:attack=15:release=
 fc.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9[aout]")
 run([*ins, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aout]', '-t', f'{T:.3f}',
      '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-threads', '4', '-pix_fmt', 'yuv420p',
-     '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', O + 'after_v2.mp4'])
+     '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', O + OUT])
 print('ok')

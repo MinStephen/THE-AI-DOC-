@@ -95,6 +95,8 @@ sound), comes from Freesound, and is free to use in monetised videos:
   each CC BY track needs in the video description.
 - The page also says which sound goes on each motion graphic (MG-01 to MG-25).
 
+Rule for sound effects: full-level whooshes, pops and impacts are for brand commercials only. On talking-head edits use music and voice, or keep effects at least 12 dB down and ducked under the voice.
+
 Rule for audio: CC0 or CC BY only. Never non-commercial (NC) licences, and no
 label-owned trending songs, which get Content ID claims on YouTube.
 
