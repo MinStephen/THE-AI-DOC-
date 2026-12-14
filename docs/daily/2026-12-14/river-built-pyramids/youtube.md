@@ -1,4 +1,4 @@
-# YouTube package: river-built-pyramids (about 112 s Short)
+# YouTube package: river-built-pyramids (112.2 s Short)
 <!-- Paste the fields into YouTube Studio at upload. -->
 
 ## Title (≤ 70 characters visible)
@@ -48,7 +48,7 @@ pyramids, how were the pyramids built, Great Pyramid, Nile, Ahramat branch, lost
 - Music: real recorded CC0 tracks from Freesound, fitted to the acts with `fit_music.py`
   (plan: `build/music_plan.json`). Wonder, then mystery, then tension, then the revelation swell.
   The music is mixed in, so don't add an app sound.
-- Length: about 112 s (narration 108.6 s, then the end card)
+- Length: 112.2 s (narration 108.6 s, then the end card)
 - Pinned comment: "Which clue convinced you: the logbook, the pollen or the radar?"
 
 ## Check before publishing
@@ -58,5 +58,6 @@ pyramids, how were the pyramids built, Great Pyramid, Nile, Ahramat branch, lost
 - [x] Scholars' disagreement is on screen (HOW DEEP? · STILL DEBATED, 93–96 s)
 - [x] Music plays from the first frame to the last (`check_bed.py` OK, quietest −41.9 dBFS), ducked under the voice
 - [x] Subscribe + bell end card after the last word (108.4–112.0 s)
-- [ ] `check_render.sh`: only planned jumps, −14 LUFS ±1, true peak ≤ −1 dBTP (filled in after mastering)
+- [x] `check_render.sh`: only planned jumps (13: camera whips, the orbit cut, the end-card dim), −14.3 LUFS, peak −1.6 dBFS
+- [x] Upload copy: H.264 High@4.1, yuv420p, 3,366 frames, 112.2 s
 - [x] Nothing repeats an earlier video's script or visuals
