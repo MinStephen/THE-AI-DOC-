@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><title>the book</title><style>
+@font-face { font-family: PF; src: url(../../../fonts/static/PlayfairDisplay-600.ttf); font-weight: 600; }
+@font-face { font-family: PF; src: url(../../../fonts/static/PlayfairDisplay-700.ttf); font-weight: 700; }
+@font-face { font-family: PF; src: url(../../../fonts/static/PlayfairDisplay-800.ttf); font-weight: 800; }
+@font-face { font-family: PF; src: url(../../../fonts/static/PlayfairDisplay-900.ttf); font-weight: 900; }
+@font-face { font-family: IN; src: url(../../../fonts/static/Inter-500.ttf); font-weight: 500; }
+@font-face { font-family: IN; src: url(../../../fonts/static/Inter-600.ttf); font-weight: 600; }
+@font-face { font-family: IN; src: url(../../../fonts/static/Inter-700.ttf); font-weight: 700; }
+@font-face { font-family: IN; src: url(../../../fonts/static/Inter-800.ttf); font-weight: 800; }
+:root { --forest:#1E3A2E; --deep:#132820; --cream:#F6F0E2; --gold:#D6B05C; --goldd:#8A6A1E; --ink:#1C1B19; --sage:#B9C8A8; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--forest); }
+.s { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--cream); font-family: IN;
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(255,255,255,.05), rgba(0,0,0,0) 60%),
+    radial-gradient(140% 90% at 50% 120%, rgba(0,0,0,.35), rgba(0,0,0,0) 60%),
+    repeating-linear-gradient(45deg, rgba(0,0,0,.035) 0 2px, rgba(0,0,0,0) 2px 9px),
+    var(--forest); }
+.top { position: absolute; left: 72px; right: 72px; top: 58px; display: flex; justify-content: space-between; align-items: center;
+  font: 700 22px IN; letter-spacing: 4px; color: var(--gold); text-transform: uppercase; }
+.top .n { color: rgba(246,240,226,.6); letter-spacing: 2px; }
+.band { position: absolute; left: 0; right: 0; bottom: 0; height: 22px;
+  background:
+    repeating-linear-gradient(90deg, rgba(185,200,168,.55) 0 22px, rgba(0,0,0,0) 22px 44px),
+    repeating-linear-gradient(0deg, rgba(185,200,168,.55) 0 11px, rgba(0,0,0,0) 11px 22px), var(--cream); }
+.band::before { content: ''; position: absolute; left: 0; right: 0; top: -4px; height: 4px; background: var(--gold); }
+.swipe { position: absolute; right: 72px; bottom: 64px; font: 700 26px IN; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; }
+.src { position: absolute; left: 72px; right: 72px; bottom: 66px; font: 600 21px IN; letter-spacing: 2.5px; color: rgba(246,240,226,.62); text-transform: uppercase; }
+.src b { color: var(--gold); font-weight: 700; }
+h1, h2 { font-family: PF; font-weight: 800; line-height: 1.02; letter-spacing: -0.5px; }
+.big { font-family: PF; font-weight: 900; color: var(--gold); line-height: .86; letter-spacing: -6px; }
+.lead { font: 600 44px/1.3 IN; color: var(--cream); }
+.lead em { font-style: normal; color: var(--gold); }
+.rule { width: 120px; height: 5px; background: var(--gold); }
+.card { background: var(--cream); box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 4px 12px rgba(0,0,0,.25); }
+.card img { display: block; width: 100%; }
+.photo { position: absolute; background-size: cover; background-position: center; }
+.book { position: absolute; box-shadow: 0 40px 80px rgba(0,0,0,.55), 0 8px 18px rgba(0,0,0,.35); }
+.book::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.28) 0, rgba(255,255,255,.18) 1.2%, rgba(0,0,0,0) 4%, rgba(0,0,0,0) 100%); }
+.book img { display: block; width: 100%; height: 100%; }
+.chip { display: inline-block; padding: 14px 28px; border: 3px solid var(--gold); border-radius: 60px; font: 700 30px IN; color: var(--cream); margin: 0 14px 16px 0; }
+.pill { display: inline-block; padding: 26px 56px; border-radius: 80px; background: var(--gold); color: var(--forest); font: 800 36px IN; letter-spacing: 5px; }
+/* receipt */
+.rc { position: absolute; background: var(--cream); color: var(--ink); font-family: IN; padding: 64px 56px 40px;
+  clip-path: polygon(0 18px, 4% 0, 8% 18px, 12% 0, 16% 18px, 20% 0, 24% 18px, 28% 0, 32% 18px, 36% 0, 40% 18px, 44% 0, 48% 18px, 52% 0, 56% 18px, 60% 0, 64% 18px, 68% 0, 72% 18px, 76% 0, 80% 18px, 84% 0, 88% 18px, 92% 0, 96% 18px, 100% 0, 100% 100%, 0 100%);
+  filter: drop-shadow(0 30px 40px rgba(0,0,0,.5)); }
+.rc .h { text-align: center; font: 700 26px IN; letter-spacing: 5px; }
+.rc .r { border-top: 3px dashed #8a857c; margin: 22px 0; }
+.rc .l { display: flex; justify-content: space-between; font: 700 33px/1.5 IN; letter-spacing: 1px; }
+.rc .x { font: 500 27px/1.5 IN; color: #6b6760; padding-left: 34px; letter-spacing: 1px; }
+.rc .x::before { content: '+ '; color: var(--goldd); font-weight: 700; }
+.rc .t { display: flex; justify-content: space-between; font: 800 40px IN; letter-spacing: 2px; }
+.rc .t span:last-child { color: var(--goldd); }
+</style></head><body><div class="s"><div class="top"><span>The Non-GMO Master Cookbook</span><span class="n">08 / 09</span></div>
+  <div class="book" style="left:72px;top:150px;width:420px;height:594px;transform:rotate(-2deg);z-index:5"><img src="../assets/p1.jpg"></div>
+  <div style="position:absolute;left:540px;right:60px;top:170px">
+    <h2 style="font-size:66px">The Non-GMO Master Cookbook</h2>
+    <div class="rule" style="margin:34px 0"></div>
+    <div class="lead" style="font-size:32px;line-height:1.6">
+      <div><em>42</em> Western &amp; Nigerian recipes</div>
+      <div><em>250+</em> step-by-step pictures</div>
+      <div>Nutrition for <em>every</em> dish</div>
+      <div>A budget swap on <em>every</em> recipe</div>
+      <div><em>No</em> stock cubes. <em>No</em> packets.</div></div></div>
+  <div class="lead" style="position:absolute;left:72px;right:72px;top:930px;font-size:46px">By Stephen Wisdom, author of <em>Commandments of Health.</em></div><div class="swipe">Swipe &rarr;</div><div class="band"></div></div></body></html>
