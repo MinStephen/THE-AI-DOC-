@@ -1,6 +1,6 @@
 # Study: How Zack D. Films Makes Viral Educational Shorts
 
-> Purpose: learn the *principles* behind the channel's success so THE AIDOC can build its **own** format.
+> Purpose: learn the *principles* behind the channel's success so our channel can build its **own** format.
 > We copy no characters, scripts, titles, music, voice, or visual identity.
 
 **How this was researched (be honest about it):** web search results, third-party tracker summaries,
@@ -108,7 +108,7 @@ YouTube's **"inauthentic content"** policy (renamed from "repetitious content" i
 - **Reused content** is a separate rule: re-uploading or lightly editing someone else's work is not allowed even with permission.
 - **AI is allowed.** The test is whether WE add originality and value.
 
-So THE AIDOC must have:
+So our channel must have:
 1. Its own **host character, voice, look and name** (not a faceless Zack clone).
 2. **Real variation** between videos (different scenes, settings, structures — not one template with swapped words).
 3. **Original scripts written from research**, never transcripts of someone else's videos.
@@ -117,17 +117,17 @@ So THE AIDOC must have:
 
 ---
 
-## 7. Where THE AIDOC is different (our positioning)
+## 7. Where our channel is different (positioning)
 
-| Zack D. Films | THE AIDOC |
+| Zack D. Films | Our channel |
 |---|---|
-| Faceless, unseen narrator | **A visible host**: The AI Doc, the cyan/violet-eyed android from our logo |
-| Realistic humans in danger | The Doc **scans** the subject — signature "DOC SCAN" x-ray effect in brand colors |
+| Faceless, unseen narrator | **A visible, original host character** that appears briefly in each video |
+| Realistic humans in danger | The subject gets a signature **"DEEP SCAN"** x-ray effect in our own colors |
 | Sometimes exaggerated | **"Verified" stamp**: every Short is fact-checked; sources pinned in comments |
-| Broad shock-curiosity | Same curiosity, plus a **signature AI & future-tech pillar** (on-brand for THE AIDOC) |
-| Ends on a twist | Ends on the twist + **"Doc's Verdict"** one-line takeaway the viewer can use |
+| Broad shock-curiosity | Same curiosity, plus an **AI & future-tech pillar** most curiosity channels don't cover |
+| Ends on a twist | Ends on the twist + **"The Verdict"**, a one-line takeaway the viewer can use |
 
-See `.claude/skills/aidoc-shorts/SKILL.md` for the full production rules.
+See `.claude/skills/edu-shorts/SKILL.md` for the full production rules.
 
 ---
 

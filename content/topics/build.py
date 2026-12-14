@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build THE AIDOC topic list.
+"""Build the Shorts topic list.
 
 Reads content/topics/src/NN-pillar.txt (one topic per line) and writes:
   - TOPICS.md   : the posting order, 2 per day, pillars spread out evenly
@@ -124,7 +124,7 @@ def main():
             w.writerow([f"{i + 1:04d}", i // PER_DAY + 1, "AM" if i % PER_DAY == 0 else "PM", name, t, status.get(t, "todo")])
 
     lines = [
-        "# THE AIDOC — Shorts Topic Bank",
+        "# Educational Shorts — Topic Bank",
         "",
         f"**{len(order)} topics** · {len(pillars)} pillars · posting **{PER_DAY} per day** = **{days} days** of content.",
         "",
@@ -132,7 +132,7 @@ def main():
         "Post one-a-day? Just go down the list one ID at a time.",
         "",
         "Every topic is a *starting point*: research it, fact-check it, and write it with the",
-        "`aidoc-shorts` skill (`.claude/skills/aidoc-shorts/SKILL.md`). Titles here are working titles, not final.",
+        "`edu-shorts` skill (`.claude/skills/edu-shorts/SKILL.md`). Titles here are working titles, not final.",
         "Track progress in `topics.csv` (status: todo → scripted → published).",
         "",
         "Regenerate after editing the source lists: `python3 content/topics/build.py`",

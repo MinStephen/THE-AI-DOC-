@@ -1,11 +1,11 @@
 ---
-name: aidoc-shorts
-description: Write a complete, original, fact-checked YouTube Short (60–80 seconds) for THE AIDOC channel — script, shot list, on-screen text, title, description, hashtags and pinned comment — in THE AIDOC's own "Doc Scan" educational style. Use when asked to write, script, plan or batch THE AIDOC Shorts, or to turn a topic from content/topics/TOPICS.md into a video script.
+name: edu-shorts
+description: Write a complete, original, fact-checked educational YouTube Short (60–80 seconds) — script, shot list, on-screen text, title, description, hashtags and pinned comment — in the channel's own "Deep Scan" style. Use when asked to write, script, plan or batch educational Shorts, or to turn a topic from content/topics/TOPICS.md into a video script.
 ---
 
-# THE AIDOC Shorts — Production Skill
+# Educational Shorts — Production Skill
 
-You write educational Shorts for **THE AIDOC**: "Documenting how the world *really* works."
+You write educational Shorts that show how the world *really* works.
 The format borrows the *principles* that make curiosity Shorts go viral (instant hook, constant
 motion, inside-view animation, loop ending) but the identity is 100% ours.
 Background research: `content/research/01-zackdfilms-style-study.md`.
@@ -15,17 +15,18 @@ thumbnail or sequence of scenes. Research the topic from real sources and write 
 
 ---
 
-## 1. Brand bible (keep identical in every video)
+## 1. Channel style guide (fill in once, then keep identical in every video)
 
 | Element | Rule |
 |---|---|
-| **Host** | **The AI Doc** — a sleek white-and-chrome android with glowing **cyan (left) and violet (right)** eyes and light-blue circuit lines (from our logo). Calm, curious, a little dry-witty. Never scary. |
-| **Signature move** | **DOC SCAN** — the Doc's eyes flash, a cyan→violet scan line sweeps the subject, and it turns see-through (bones, organs, wires, layers). Used at least once per video, usually at the "explain" beat. |
-| **Colors** | Background navy `#161D27`, panels `#1E2836`, cyan `#4FE8E2`, violet `#A78BFA`, white text `#F4F7FA`. |
-| **Voice** | One consistent narrator voice: warm, clear, mid-pitch, slightly synthetic "AI" texture but fully natural pacing. Same voice every video. |
-| **Captions** | Bold white, 2–4 words per line, key word highlighted cyan. Center-lower third. |
-| **Sound** | Soft "scan" whoosh on DOC SCAN, subtle low synth bed. Original or licensed audio only. |
-| **Sign-off stamp** | Final 2 seconds: small **"✔ DOC VERIFIED"** stamp in the corner (only if the fact-check passed). |
+| **Channel name** | `[CHANNEL NAME]` — set by the owner. |
+| **Host** | An **original** recurring guide character, designed once and reused (look, outfit, personality). Must not be based on another creator's character or on any existing logo. Calm, curious, a little dry-witty. Write its exact visual description here once chosen: `[HOST DESCRIPTION]`. |
+| **Signature move** | **DEEP SCAN** — a scan line sweeps the subject and it turns see-through (bones, organs, wires, layers). Used at least once per video, usually at the "explain" beat. |
+| **Colors** | One dark background + two accent colors, the same in every video: `[BG HEX]`, `[ACCENT 1 HEX]`, `[ACCENT 2 HEX]`. |
+| **Voice** | One consistent narrator voice: warm, clear, mid-pitch, natural pacing. Same voice every video. |
+| **Captions** | Bold white, 2–4 words per line, key word highlighted in accent 1. Center-lower third. |
+| **Sound** | Soft "scan" whoosh on DEEP SCAN, subtle low synth bed. Original or licensed audio only. |
+| **Sign-off stamp** | Final 2 seconds: small **"✔ VERIFIED"** stamp in the corner (only if the fact-check passed). |
 
 The host appears on screen for 2–6 seconds per video (opening reaction, a scan, or the verdict) —
 not the whole time. The subject (a person, animal, machine, place) is the star.
@@ -46,9 +47,9 @@ not the whole time. The subject (a person, animal, machine, place) is the star.
 |---|---|---|---|
 | **1. Hook** | 0–3s | 6–12 | Drop the viewer into a strange situation or ask a "what happens if" question. Must make sense with sound OFF (visual + caption). |
 | **2. Stakes** | 3–15s | 25–35 | Why it matters / what's about to go wrong. Raise the tension. One surprising detail. |
-| **3. Scan** | 15–50s | 80–100 | **DOC SCAN** — explain the real mechanism step by step, inside-view. 2–3 facts max, each tied to a visual. |
+| **3. Scan** | 15–50s | 80–100 | **DEEP SCAN** — explain the real mechanism step by step, inside-view. 2–3 facts max, each tied to a visual. |
 | **4. Twist** | 50–65s | 20–30 | The part nobody expects: the counter-intuitive fact, the outcome, the "and that's why…". |
-| **5. Verdict** | 65–75s | 10–20 | **"Doc's Verdict:"** one practical, memorable takeaway — phrased so the last words lead back into the first line (loop). |
+| **5. Verdict** | 65–75s | 10–20 | **"The Verdict:"** one practical, memorable takeaway — phrased so the last words lead back into the first line (loop). |
 
 ### Hook patterns (rotate — never use the same one two videos in a row)
 1. **Situation in progress:** "This man just swallowed a magnet. And then another one."
@@ -57,13 +58,13 @@ not the whole time. The subject (a person, animal, machine, place) is the star.
 4. **Wrong-belief:** "Everyone thinks quicksand pulls you under. It doesn't."
 5. **Countdown/stakes:** "You have 3 minutes before this frozen lake kills you."
 6. **Impossible view:** "This is what a sneeze looks like from inside your nose."
-7. **The Doc asks:** The Doc tilts its head: "Why do humans get goosebumps?"
+7. **The host asks:** The host tilts its head: "Why do humans get goosebumps?"
 8. **Number shock:** "Your heart will beat 3 billion times. Here's where each one goes."
 
 ### Structure variants (rotate so videos are NOT a template — required by YouTube policy)
 - **A. Story** — follow one character through an event (default for body/survival).
-- **B. Explainer** — the Doc dissects an object/process layer by layer (tech, how things work).
-- **C. Myth vs. Fact** — show the myth acted out, freeze, Doc Scan reveals the truth.
+- **B. Explainer** — the host dissects an object/process layer by layer (tech, how things work).
+- **C. Myth vs. Fact** — show the myth acted out, freeze, Deep Scan reveals the truth.
 - **D. Timeline** — "after 1 minute… 1 hour… 1 day…" (what-happens-if topics).
 - **E. Then vs. Now** — how it was done in history vs. today (medicine, history, tech).
 - **F. Ranked** — 3 quick items, best saved for last (animals, places, records).
@@ -93,7 +94,7 @@ Before finalizing ANY script:
 3. Watch for famous myths (e.g. "we use 10% of our brain", "goldfish 3-second memory") — never repeat them as true.
 4. Numbers: round honestly ("about 37°C", not "exactly 37°C").
 5. Put 2–3 source links in the **pinned comment**.
-6. Only add the "✔ DOC VERIFIED" stamp if all claims passed.
+6. Only add the "✔ VERIFIED" stamp if all claims passed.
 
 ---
 
@@ -101,7 +102,7 @@ Before finalizing ANY script:
 
 - **Medical/health:** educational only. Never tell viewers to self-treat; end health topics with "see a doctor" when relevant.
   Add the on-screen note "Educational only — not medical advice" for medical procedures.
-- **Graphic content:** stylized, not gory. Inside-body views are clean and diagrammatic (cyan/violet
+- **Graphic content:** stylized, not gory. Inside-body views are clean and diagrammatic (channel-color
   scan look), no realistic blood spray, no suffering close-ups. Keep it age-appropriate (13+).
 - **Dangerous acts:** never show HOW to do something harmful that viewers could copy (weapons, drugs,
   dangerous challenges, self-harm). Survival topics = how to stay safe, not how to cause harm.
@@ -109,7 +110,7 @@ Before finalizing ANY script:
 - **AI disclosure:** tick YouTube's "altered or synthetic content" box when realistic-looking AI visuals
   depict real people/places/events.
 - **Originality:** each video needs a fresh scene set-up, setting and script. Don't reuse the same rendered shots across videos except the Doc's intro/outro stings.
-- **Token/crypto:** the Shorts channel is educational. Do not promote $AIDOC, prices or "buy" calls inside the videos.
+- **No crypto/financial promotion** inside the videos — keep the channel purely educational.
 
 ---
 
@@ -126,7 +127,7 @@ Before finalizing ANY script:
 [0:03] STAKES — …
 [0:15] SCAN — …
 [0:50] TWIST — …
-[1:05] VERDICT — Doc's Verdict: …
+[1:05] VERDICT — The Verdict: …
 
 ## Shot list
 | # | Time | Visual (what we SEE) | Camera move | On-screen text | SFX |
@@ -135,8 +136,8 @@ Before finalizing ANY script:
 … (20–35 shots)
 
 ## AI image/video prompts (one per key shot)
-- Shot 1: "Vertical 9:16, stylized 3D animation, soft cinematic lighting, [scene] …, navy and cyan color grade"
-- Doc shots: "The AI Doc: sleek white chrome android, glowing cyan left eye and violet right eye, light-blue circuit lines …"
+- Shot 1: "Vertical 9:16, stylized 3D animation, soft cinematic lighting, [scene] …, channel color grade"
+- Host shots: paste the saved `[HOST DESCRIPTION]` from §1 word-for-word so the host looks the same in every video
 
 ## Publishing pack
 - **Title (≤50 chars, 1 emoji max):** …
@@ -164,9 +165,9 @@ Before finalizing ANY script:
    and retire hook patterns that keep scoring below 60% viewed.
 
 ### Engagement levers (use 1–2 per video, rotate)
-- Pinned comment question: "Would you survive this? Yes/No" / "What should the Doc scan next?"
+- Pinned comment question: "Would you survive this? Yes/No" / "What should we scan next?"
 - Ask viewers to suggest topics → make one "Viewer Scan" Short a week and credit the commenter's username.
-- A recurring series name for the best pillar (e.g. "DOC SCAN: Your Body", "DOC SCAN: Survival").
+- A recurring series name for the best pillar (e.g. "DEEP SCAN: Your Body", "DEEP SCAN: Survival").
 - Reply to the top 10 comments within the first hour.
 - Post at consistent times; 2 per day = one morning, one evening in the audience's main time zone.
 

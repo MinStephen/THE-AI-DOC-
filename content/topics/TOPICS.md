@@ -1,4 +1,4 @@
-# THE AIDOC — Shorts Topic Bank
+# Educational Shorts — Topic Bank
 
 **1184 topics** · 14 pillars · posting **2 per day** = **592 days** of content.
 
@@ -6,7 +6,7 @@ Order is already shuffled so pillars are spread evenly and the two videos on one
 Post one-a-day? Just go down the list one ID at a time.
 
 Every topic is a *starting point*: research it, fact-check it, and write it with the
-`aidoc-shorts` skill (`.claude/skills/aidoc-shorts/SKILL.md`). Titles here are working titles, not final.
+`edu-shorts` skill (`.claude/skills/edu-shorts/SKILL.md`). Titles here are working titles, not final.
 Track progress in `topics.csv` (status: todo → scripted → published).
 
 Regenerate after editing the source lists: `python3 content/topics/build.py`
@@ -2990,5 +2990,5 @@ Regenerate after editing the source lists: `python3 content/topics/build.py`
 
 ### Day 592
 
-- **#1183** How AI will document the future — _AI & Future Tech_
+- **#1183** How AI could change school in 10 years — _AI & Future Tech_
 - **#1184** How much air you breathe in a day — _Your Body_
