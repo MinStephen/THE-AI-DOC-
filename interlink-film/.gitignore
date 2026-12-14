@@ -4,3 +4,4 @@ out/
 # third-party post videos (only stills from them are used) and the generated mix (python3 scripts/audio.py)
 research/x/media/*.mp4
 public/audio/*.wav
+deliverables/*-4K.mp4
