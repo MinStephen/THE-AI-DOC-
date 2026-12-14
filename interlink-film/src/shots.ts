@@ -178,7 +178,8 @@ export const buildItlg = (): Shot => {
   const big = coin('itlg', 1.7); scene.add(big);
   const ring = new THREE.Mesh(new THREE.TorusGeometry(2.35, 0.02, 8, 160), MAT.glow(0xFFE7A3, 0.55)); scene.add(ring);
   const ring2 = new THREE.Mesh(new THREE.TorusGeometry(2.9, 0.015, 8, 160), MAT.glow(0xB9B4FF, 0.6)); scene.add(ring2);
-  const R0 = rng(31); const small = Array.from({length: 14}, (_, i) => { const c = coin(i % 3 ? 'itlg' : 'itl', 0.32); scene.add(c); return {c, a: R0() * 6.28, r: 4 + R0() * 2.4, y: (R0() - 0.5) * 7, z: -1 - R0() * 5, s: 0.4 + R0()}; });
+  // small coins stay out of the headline and chip band (world y -3.2 .. 0.2)
+  const R0 = rng(31); const small = Array.from({length: 14}, (_, i) => { const c = coin(i % 3 ? 'itlg' : 'itl', 0.32); scene.add(c); return {c, a: R0() * 6.28, r: 4 + R0() * 2.4, y: i % 3 === 2 ? -3.8 - R0() * 1.4 : 0.6 + R0() * 3.6, z: -1 - R0() * 5, s: 0.4 + R0()}; });
   const glow = new THREE.PointLight(0xFFC94A, 0, 14); glow.position.set(0, 0, 4); scene.add(glow);
   const d = dust(260, 30, 0xFFE7A3, 0.07, 12); scene.add(d);
   const t0 = SC.itlg[0];

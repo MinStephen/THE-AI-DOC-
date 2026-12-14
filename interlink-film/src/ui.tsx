@@ -47,10 +47,10 @@ export const Words: React.FC<{
           {ln.split(' ').map((word, i) => {
             const st = times ? (times[wi] ?? at) : at + wi * stagger; wi++;
             const k = eo(k01(t, st, st + 0.45));
-            const isG = gold.some((e) => clean(word) === e.toLowerCase()); const isE = !isG && emph.some((e) => clean(word) === e.toLowerCase());
+            const isG = gold.some((e) => clean(word) === clean(e)); const isE = !isG && emph.some((e) => clean(word) === clean(e));
             return (
               <span key={i} style={{display: 'inline-block', marginRight: '0.24em', opacity: k, transform: `translateY(${(1 - k) * 0.55 * size}px) scale(${0.92 + 0.08 * k})`,
-                filter: `blur(${(1 - k) * 14}px)`, ...(isG ? goldText : isE ? violetText : {})}}>{word}</span>
+                ...(isG ? goldText : isE ? violetText : {}), filter: `blur(${(1 - k) * 14}px)${isG || isE ? ' drop-shadow(0 4px 14px rgba(16,8,48,.5))' : ''}`}}>{word}</span>
             );
           })}
         </div>
