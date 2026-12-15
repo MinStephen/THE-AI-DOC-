@@ -20,7 +20,7 @@ thumbnail or sequence of scenes. Research the topic from real sources and write 
 | Element | Rule |
 |---|---|
 | **Channel name** | **Stephdfilms** (@Stephdfilms) — "Documentaries. History. Knowledge." / "Explore • Learn • Discover". Logo: chrome "S" play-button icon + chrome italic wordmark. See `brand/README.md`. |
-| **Host** | **Not decided yet** — ask the owner before writing host shots. Until then, write videos **host-free** (narrator only) and skip host lines. If a real person is used as host, use only footage/likeness they have approved. Once chosen, write its exact visual description here: `[HOST DESCRIPTION]`. |
+| **Host** | The person in `brand/channel-art/profile-original-1254.png` (owner confirmed; likeness approved). Pass that photo as the reference image in every host shot so the face stays identical. Look: young man, short dark hair, light-blue shirt, navy patterned tie, warm smile — on a deep-blue cinematic background. On screen 2–6 s (opening reaction or the Verdict). Tick YouTube's "altered or synthetic content" box when realistic AI footage of the host is used. |
 | **Signature move** | **DEEP SCAN** — an electric-blue scan line sweeps the subject and it turns see-through (bones, organs, wires, layers, the inside of a monument). Used at least once per video, usually at the "explain" beat. |
 | **Colors** | Match the channel art: deep navy `#000813`→`#001432`, electric blue `#37CFFE`, royal blue `#1060FF`, chrome white `#F1F2F3`. Cinematic, night-time, documentary grade. |
 | **Voice** | One consistent narrator voice: warm, clear, mid-pitch, natural pacing. Same voice every video. |
