@@ -156,6 +156,30 @@ Before finalizing ANY script:
 
 ---
 
+## 7b. Delivering a finished video (always)
+
+Every time a finished video is sent to the owner, the SAME message must include the upload text, ready to copy-paste:
+
+```
+TITLE: … (≤50 characters, 1 emoji max, main keyword first)
+
+DESCRIPTION:
+Line 1 — the hook as a question or bold claim (shows in search and under the Short)
+Line 2 — one-sentence payoff that makes people want to watch to the end
+Line 3 — call to action: "Follow for a new documentary every day."
+Sources: [1–3 links]
+
+#Shorts #History #[topic tag] #[topic tag] #Stephdfilms   (3–5 hashtags; the first 3 show above the title)
+
+PINNED COMMENT: a question that is easy to answer in one word, to get comments going
+```
+
+Also save the same text as `content/videos/<id>/upload.txt` next to the video file.
+
+Viral rules for this text: the title and first description line must create a curiosity gap without lying;
+hashtags are specific (#AncientEgypt beats #Facts); never more than 5 hashtags (YouTube ignores all of them
+above 60, and too many looks like spam); no misleading claims, no engagement bait like "like if you agree".
+
 ## 8. Daily workflow
 
 1. Take the next 1–2 unpublished topics from `content/topics/TOPICS.md` (or `topics.csv`).
