@@ -36,7 +36,14 @@ PILLAR_NAMES = {
     "myths-busted": "Myths Busted",
     "how-its-made-jobs": "How It's Made & Wild Jobs",
     "what-if": "What If?",
+    "ancient-civilizations": "Ancient Civilizations",
+    "mysteries": "History's Mysteries",
+    "african-history": "African History",
+    "great-minds": "Great Minds & Inventors",
 }
+
+# The channel is "Documentaries. History. Knowledge." -> each day: one of these (AM) + one other pillar (PM)
+LEAD_PILLARS = {"history", "ancient-civilizations", "mysteries", "african-history", "great-minds"}
 
 
 def load():
@@ -105,7 +112,12 @@ def main():
         print("Fix duplicates first.")
         return 1
 
-    order = interleave(pillars)
+    lead = interleave([p for p in pillars if p[0] in LEAD_PILLARS])
+    rest = interleave([p for p in pillars if p[0] not in LEAD_PILLARS])
+    order = []
+    for i in range(max(len(lead), len(rest))):
+        if i < len(lead): order.append(lead[i])
+        if i < len(rest): order.append(rest[i])
     csv_path = HERE / "topics.csv"
     status = {}
     if csv_path.exists() and "--reset" not in sys.argv:
@@ -128,7 +140,8 @@ def main():
         "",
         f"**{len(order)} topics** · {len(pillars)} pillars · posting **{PER_DAY} per day** = **{days} days** of content.",
         "",
-        "Order is already shuffled so pillars are spread evenly and the two videos on one day are never from the same pillar.",
+        f"**Daily rhythm:** AM = a history/documentary Short, PM = a science/curiosity Short, for the first {len(lead)} days. After that, two curiosity Shorts a day (add more history topics to extend it).",
+        "Within each group, subjects are spread evenly, and the two videos on one day are never from the same subject.",
         "Post one-a-day? Just go down the list one ID at a time.",
         "",
         "Every topic is a *starting point*: research it, fact-check it, and write it with the",

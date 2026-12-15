@@ -5,7 +5,7 @@ re-checked before publishing (links can change).
 
 ---
 
-# [#0008] You have 1 minute after falling through ice
+# [#0014] You have 1 minute after falling through ice
 
 **Pillar:** Survival & Emergencies   **Structure variant:** A (Story)   **Hook pattern:** 5 (Countdown)
 **Runtime target:** 72s   **Word count:** ~178
@@ -46,7 +46,7 @@ re-checked before publishing (links can change).
 
 ---
 
-# [#0026] Why do you get goosebumps?
+# [#0048] Why do you get goosebumps?
 
 **Pillar:** Your Body   **Structure variant:** B (Explainer)   **Hook pattern:** 7 (The host asks)
 **Runtime target:** 62s   **Word count:** ~155
@@ -72,7 +72,7 @@ re-checked before publishing (links can change).
 
 ---
 
-# [#0002] How does AI actually pick its next word?
+# [#0004] How does AI actually pick its next word?
 
 **Pillar:** AI & Future Tech   **Structure variant:** C (Myth vs. Fact)   **Hook pattern:** 4 (Wrong belief)
 **Runtime target:** 68s   **Word count:** ~170

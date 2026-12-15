@@ -1,1185 +1,1330 @@
 id,day,slot,pillar,title,status
-0001,1,AM,Your Body,What happens if you never sleep?,todo
-0002,1,PM,AI & Future Tech,How does AI actually pick its next word?,todo
-0003,2,AM,How Things Work,How a microwave heats food,todo
-0004,2,PM,Medical & Health,How doctors remove a kidney stone,todo
-0005,3,AM,Animals & Nature,How a botfly lays eggs using mosquitoes,todo
-0006,3,PM,Space & Earth,What happens to your body in space?,todo
-0007,4,AM,History's Strange Stories,How the pyramids were built,todo
-0008,4,PM,Survival & Emergencies,You have 1 minute after falling through ice,todo
-0009,5,AM,Engineering & Travel,How a plane stays in the air,todo
-0010,5,PM,Food Science,Why garlic smells so strong,todo
-0011,6,AM,Mind & Brain,Why you dream,todo
-0012,6,PM,Myths Busted,Do we really use only 10% of our brain?,todo
-0013,7,AM,How It's Made & Wild Jobs,How pencils are made,todo
-0014,7,PM,What If?,What if humans could photosynthesize?,todo
-0015,8,AM,Your Body,What happens if you hold in a sneeze?,todo
-0016,8,PM,AI & Future Tech,"What is a neural network, really?",todo
-0017,9,AM,How Things Work,How a refrigerator keeps food cold,todo
-0018,9,PM,Medical & Health,How a cast is removed without cutting your skin,todo
-0019,10,AM,Animals & Nature,How a tapeworm survives inside you,todo
-0020,10,PM,Space & Earth,What would happen if you fell into a black hole?,todo
-0021,11,AM,History's Strange Stories,How the Romans built roads that still exist,todo
-0022,11,PM,Survival & Emergencies,What to do if your car goes into water,todo
-0023,12,AM,Engineering & Travel,Why airplane windows are round,todo
-0024,12,PM,Food Science,Why spicy food burns,todo
-0025,13,AM,Mind & Brain,Why you forget your dreams,todo
-0026,13,PM,Your Body,Why do you get goosebumps?,todo
-0027,14,AM,AI & Future Tech,How does AI learn from data?,todo
-0028,14,PM,How Things Work,How an air conditioner works,todo
-0029,15,AM,Myths Busted,Do goldfish really have 3-second memories?,todo
-0030,15,PM,How It's Made & Wild Jobs,How crayons are made,todo
-0031,16,AM,Medical & Health,How braces move your teeth,todo
-0032,16,PM,Animals & Nature,How the zombie-ant fungus takes over ants,todo
-0033,17,AM,Space & Earth,How astronauts go to the toilet in space,todo
-0034,17,PM,History's Strange Stories,"How Roman concrete lasts 2,000 years",todo
-0035,18,AM,What If?,What if you never cut your hair?,todo
-0036,18,PM,Survival & Emergencies,How to survive a rip current,todo
-0037,19,AM,Your Body,What happens to your body when you hold your breath?,todo
-0038,19,PM,Engineering & Travel,Why you have to put your phone in airplane mode,todo
-0039,20,AM,AI & Future Tech,Why AI sometimes makes things up,todo
-0040,20,PM,Food Science,Why milk helps with spicy food,todo
-0041,21,AM,How Things Work,How a toilet flushes,todo
-0042,21,PM,Mind & Brain,What is déjà vu?,todo
-0043,22,AM,Medical & Health,How a root canal works,todo
-0044,22,PM,Animals & Nature,How a mosquito finds you in the dark,todo
-0045,23,AM,Space & Earth,How astronauts sleep in space,todo
-0046,23,PM,History's Strange Stories,How ancient Egyptians made mummies,todo
-0047,24,AM,Survival & Emergencies,What to do if you're lost in the woods,todo
-0048,24,PM,Your Body,Why your stomach growls,todo
-0049,25,AM,Myths Busted,Does cracking knuckles cause arthritis?,todo
-0050,25,PM,How It's Made & Wild Jobs,How LEGO bricks are made,todo
-0051,26,AM,AI & Future Tech,How facial recognition finds one face in a crowd,todo
-0052,26,PM,Engineering & Travel,How pilots land in fog,todo
-0053,27,AM,How Things Work,How a lock and key work,todo
-0054,27,PM,What If?,What if you swallowed a magnet?,todo
-0055,28,AM,Medical & Health,How a tooth is pulled,todo
-0056,28,PM,Animals & Nature,Why mosquitoes love some people more,todo
-0057,29,AM,Space & Earth,How astronauts shower in space,todo
-0058,29,PM,Food Science,How popcorn pops,todo
-0059,30,AM,Your Body,What happens when you crack your knuckles?,todo
-0060,30,PM,History's Strange Stories,How knights put on armor,todo
-0061,31,AM,Mind & Brain,Why you jerk awake when falling asleep,todo
-0062,31,PM,Survival & Emergencies,How to survive an avalanche,todo
-0063,32,AM,AI & Future Tech,How AI turns text into images,todo
-0064,32,PM,How Things Work,How a zipper works,todo
-0065,33,AM,Medical & Health,How dentists fill a cavity,todo
-0066,33,PM,Engineering & Travel,How autopilot flies a plane,todo
-0067,34,AM,Your Body,Why do you yawn when others yawn?,todo
-0068,34,PM,Animals & Nature,How a spider spins a web,todo
-0069,35,AM,Myths Busted,Does sugar make kids hyper?,todo
-0070,35,PM,How It's Made & Wild Jobs,How glass bottles are made,todo
-0071,36,AM,Space & Earth,What happens if you take off your helmet in space?,todo
-0072,36,PM,History's Strange Stories,How castles were defended,todo
-0073,37,AM,Food Science,How bread rises,todo
-0074,37,PM,Survival & Emergencies,What to do in an earthquake,todo
-0075,38,AM,AI & Future Tech,How AI makes videos from a sentence,todo
-0076,38,PM,Mind & Brain,What is sleep paralysis?,todo
-0077,39,AM,How Things Work,How a ballpoint pen works,todo
-0078,39,PM,What If?,What if you only ate fast food for a month?,todo
-0079,40,AM,Your Body,What happens if you swallow a cherry pit?,todo
-0080,40,PM,Medical & Health,How LASIK eye surgery works,todo
-0081,41,AM,Animals & Nature,Why spider silk is stronger than steel (by weight),todo
-0082,41,PM,Space & Earth,How a rocket reaches space,todo
-0083,42,AM,Engineering & Travel,How a plane's black box survives a crash,todo
-0084,42,PM,History's Strange Stories,How a catapult works,todo
-0085,43,AM,AI & Future Tech,How AI clones a voice,todo
-0086,43,PM,Survival & Emergencies,How to survive a tornado,todo
-0087,44,AM,How Things Work,How a light bulb works,todo
-0088,44,PM,Your Body,Why your fingers wrinkle in water,todo
-0089,45,AM,Myths Busted,Do you lose most body heat through your head?,todo
-0090,45,PM,How It's Made & Wild Jobs,How aluminum cans are made,todo
-0091,46,AM,Food Science,How cheese is made,todo
-0092,46,PM,Medical & Health,How a pacemaker keeps your heart beating,todo
-0093,47,AM,Animals & Nature,How a chameleon changes color,todo
-0094,47,PM,Mind & Brain,Why you talk in your sleep,todo
-0095,48,AM,Space & Earth,How a rocket lands itself,todo
-0096,48,PM,AI & Future Tech,How to spot a deepfake,todo
-0097,49,AM,History's Strange Stories,How a trebuchet throws so far,todo
-0098,49,PM,Engineering & Travel,How plane toilets work,todo
-0099,50,AM,Your Body,What happens when you get brain freeze?,todo
-0100,50,PM,What If?,What if you drank only coffee for a week?,todo
-0101,51,AM,How Things Work,How an LED makes light,todo
-0102,51,PM,Survival & Emergencies,What to do if you're caught in a flood,todo
-0103,52,AM,Medical & Health,How a heart transplant works,todo
-0104,52,PM,Animals & Nature,How an octopus camouflages instantly,todo
-0105,53,AM,Food Science,Why some cheese has holes,todo
-0106,53,PM,Space & Earth,How the space station stays in orbit,todo
-0107,54,AM,AI & Future Tech,How self-driving cars see the road,todo
-0108,54,PM,Myths Busted,Does shaving make hair grow back thicker?,todo
-0109,55,AM,How It's Made & Wild Jobs,How paper is made from trees,todo
-0110,55,PM,Your Body,Why you get hiccups,todo
-0111,56,AM,History's Strange Stories,How Vikings navigated without compasses,todo
-0112,56,PM,Mind & Brain,How your brain stores memories,todo
-0113,57,AM,How Things Work,How a battery stores energy,todo
-0114,57,PM,Engineering & Travel,Why planes leave white trails,todo
-0115,58,AM,Survival & Emergencies,How to survive a lightning storm outdoors,todo
-0116,58,PM,Medical & Health,How a defibrillator restarts a heart,todo
-0117,59,AM,Animals & Nature,How an octopus thinks with its arms,todo
-0118,59,PM,AI & Future Tech,How a robot learns to walk,todo
-0119,60,AM,Your Body,What happens to your body when you drink only water for a week?,todo
-0120,60,PM,Space & Earth,Why the space station doesn't fall down,todo
-0121,61,AM,What If?,What if you stopped using your phone for a month?,todo
-0122,61,PM,Food Science,How chocolate is made,todo
-0123,62,AM,History's Strange Stories,How sailors used the stars,todo
-0124,62,PM,How Things Work,How a phone charger works,todo
-0125,63,AM,Survival & Emergencies,What to do if a bear charges at you,todo
-0126,63,PM,Mind & Brain,Why you forget names right after hearing them,todo
-0127,64,AM,Engineering & Travel,How turbulence works (and why it's safe),todo
-0128,64,PM,Medical & Health,How CPR keeps someone alive,todo
-0129,65,AM,Myths Busted,Does reading in the dark ruin your eyes?,todo
-0130,65,PM,How It's Made & Wild Jobs,How toilet paper is made,todo
-0131,66,AM,Animals & Nature,How a jellyfish lives without a brain,todo
-0132,66,PM,AI & Future Tech,How AI beat the world champion at Go,todo
-0133,67,AM,Your Body,Why do you get a stitch when you run?,todo
-0134,67,PM,Space & Earth,How astronauts train underwater,todo
-0135,68,AM,How Things Work,How wireless charging works,todo
-0136,68,PM,History's Strange Stories,How scurvy was beaten by limes,todo
-0137,69,AM,Food Science,Why chocolate is toxic to dogs,todo
-0138,69,PM,Survival & Emergencies,What to do if you meet a mountain lion,todo
-0139,70,AM,Your Body,What happens inside you when you blush?,todo
-0140,70,PM,Medical & Health,How an MRI sees inside your body,todo
-0141,71,AM,AI & Future Tech,How AI plays chess,todo
-0142,71,PM,Animals & Nature,How a starfish regrows an arm,todo
-0143,72,AM,Engineering & Travel,How a jet engine works,todo
-0144,72,PM,What If?,"What if you walked 10,000 steps every day for a year?",todo
-0145,73,AM,Mind & Brain,Why you walk into a room and forget why,todo
-0146,73,PM,Space & Earth,What does space smell like?,todo
-0147,74,AM,How Things Work,How a touchscreen knows where you tap,todo
-0148,74,PM,History's Strange Stories,How people brushed teeth before toothbrushes,todo
-0149,75,AM,Myths Busted,Is the Great Wall visible from space?,todo
-0150,75,PM,How It's Made & Wild Jobs,How toothpaste gets its stripes,todo
-0151,76,AM,Your Body,Why your eyes water when you cut onions,todo
-0152,76,PM,AI & Future Tech,How AI translates languages instantly,todo
-0153,77,AM,Medical & Health,How an X-ray works,todo
-0154,77,PM,Survival & Emergencies,What to do if a shark is near you,todo
-0155,78,AM,Food Science,How coffee wakes you up,todo
-0156,78,PM,Animals & Nature,How an axolotl regrows body parts,todo
-0157,79,AM,Engineering & Travel,How planes are de-iced,todo
-0158,79,PM,Space & Earth,How hot is the sun's core?,todo
-0159,80,AM,How Things Work,How your phone's camera takes a photo,todo
-0160,80,PM,Mind & Brain,How optical illusions trick your brain,todo
-0161,81,AM,History's Strange Stories,How people stayed cool before air conditioning,todo
-0162,81,PM,Your Body,What happens to your body in the first hour after you wake up?,todo
-0163,82,AM,AI & Future Tech,How voice assistants understand you,todo
-0164,82,PM,What If?,What if you didn't brush your teeth for a year?,todo
-0165,83,AM,Medical & Health,How a CT scan works,todo
-0166,83,PM,Survival & Emergencies,What to do if a dog attacks,todo
-0167,84,AM,Animals & Nature,How a shark smells blood,todo
-0168,84,PM,Myths Busted,Does lightning never strike twice?,todo
-0169,85,AM,How It's Made & Wild Jobs,How soap bars are made,todo
-0170,85,PM,How Things Work,How GPS knows where you are,todo
-0171,86,AM,Space & Earth,How the sun makes light,todo
-0172,86,PM,Food Science,What happens when you drink too much coffee,todo
-0173,87,AM,Your Body,Why does your leg fall asleep?,todo
-0174,87,PM,Engineering & Travel,How air traffic control keeps planes apart,todo
-0175,88,AM,History's Strange Stories,How people kept food cold before fridges,todo
-0176,88,PM,AI & Future Tech,How YouTube's recommendations decide what you see,todo
-0177,89,AM,Medical & Health,How an ultrasound sees a baby,todo
-0178,89,PM,Mind & Brain,Why your brain sees faces in objects,todo
-0179,90,AM,Animals & Nature,How a shark's skin works like armor,todo
-0180,90,PM,Survival & Emergencies,How to survive a snake bite,todo
-0181,91,AM,How Things Work,How Wi-Fi sends data through the air,todo
-0182,91,PM,Your Body,What happens when you stand up too fast?,todo
-0183,92,AM,Space & Earth,What would happen if the sun disappeared?,todo
-0184,92,PM,AI & Future Tech,How TikTok's algorithm learns what you like,todo
-0185,93,AM,What If?,What if you stayed awake for 3 days?,todo
-0186,93,PM,Food Science,How decaf coffee is made,todo
-0187,94,AM,History's Strange Stories,How people told time before clocks,todo
-0188,94,PM,Engineering & Travel,How a plane dumps fuel,todo
-0189,95,AM,Myths Busted,Do bulls hate the color red?,todo
-0190,95,PM,How It's Made & Wild Jobs,How candles are made,todo
-0191,96,AM,Medical & Health,How a vaccine trains your body,todo
-0192,96,PM,Animals & Nature,How a great white hunts seals,todo
-0193,97,AM,Your Body,How your body makes a scab,todo
-0194,97,PM,Survival & Emergencies,What to do if you get stung by a jellyfish,todo
-0195,98,AM,How Things Work,How Bluetooth works,todo
-0196,98,PM,Mind & Brain,Why time flies when you're having fun,todo
-0197,99,AM,Space & Earth,How long light takes to reach us from the sun,todo
-0198,99,PM,AI & Future Tech,How spam filters catch junk email,todo
-0199,100,AM,History's Strange Stories,How medieval doctors treated illness,todo
-0200,100,PM,Medical & Health,How anesthesia puts you to sleep,todo
-0201,101,AM,Engineering & Travel,How a cruise ship stays balanced,todo
-0202,101,PM,Your Body,Why your voice sounds weird on recordings,todo
-0203,102,AM,Food Science,How tea is made,todo
-0204,102,PM,Animals & Nature,How a whale holds its breath for an hour,todo
-0205,103,AM,How Things Work,How noise-cancelling headphones work,todo
-0206,103,PM,Survival & Emergencies,How to escape quicksand,todo
-0207,104,AM,Myths Busted,Do ostriches bury their heads in sand?,todo
-0208,104,PM,How It's Made & Wild Jobs,How sneakers are made,todo
-0209,105,AM,Space & Earth,Why the sky is blue,todo
-0210,105,PM,What If?,What if you lived on the International Space Station for a year?,todo
-0211,106,AM,AI & Future Tech,How AI detects cancer in scans,todo
-0212,106,PM,Mind & Brain,Why you procrastinate,todo
-0213,107,AM,History's Strange Stories,How the plague spread,todo
-0214,107,PM,Your Body,What happens to your body when you sit all day?,todo
-0215,108,AM,Medical & Health,How doctors remove your appendix,todo
-0216,108,PM,Animals & Nature,How a whale sleeps,todo
-0217,109,AM,How Things Work,How a speaker makes sound,todo
-0218,109,PM,Engineering & Travel,How a cruise ship makes fresh water,todo
-0219,110,AM,Food Science,How sugar is made from plants,todo
-0220,110,PM,Survival & Emergencies,How to survive in the desert,todo
-0221,111,AM,AI & Future Tech,How AI predicted the shapes of proteins,todo
-0222,111,PM,Space & Earth,Why sunsets are orange,todo
-0223,112,AM,Your Body,Why do your ears pop on a plane?,todo
-0224,112,PM,History's Strange Stories,Why plague doctors wore bird masks,todo
-0225,113,AM,Medical & Health,How stitches heal a cut,todo
-0226,113,PM,Myths Busted,Are bats really blind?,todo
-0227,114,AM,How It's Made & Wild Jobs,How jeans are made,todo
-0228,114,PM,Animals & Nature,How dolphins sleep with half their brain,todo
-0229,115,AM,Mind & Brain,How habits form in your brain,todo
-0230,115,PM,How Things Work,How a microphone works,todo
-0231,116,AM,What If?,What if the oceans dried up?,todo
-0232,116,PM,AI & Future Tech,How AI helps forecast the weather,todo
-0233,117,AM,Engineering & Travel,How an aircraft carrier launches jets,todo
-0234,117,PM,Survival & Emergencies,How to find water in the wild,todo
-0235,118,AM,Space & Earth,How rainbows form,todo
-0236,118,PM,Your Body,What happens to your body when you get a fever?,todo
-0237,119,AM,Food Science,How salt is harvested,todo
-0238,119,PM,Medical & Health,How a broken nose is fixed,todo
-0239,120,AM,History's Strange Stories,How the first vaccine was discovered,todo
-0240,120,PM,How Things Work,How a QR code works,todo
-0241,121,AM,Animals & Nature,How bats see with sound,todo
-0242,121,PM,AI & Future Tech,How AI writes code,todo
-0243,122,AM,Your Body,How your body heals a broken bone,todo
-0244,122,PM,Mind & Brain,How to break a bad habit (the science),todo
-0245,123,AM,Space & Earth,How the moon causes tides,todo
-0246,123,PM,Survival & Emergencies,How to start a fire without matches,todo
-0247,124,AM,Myths Busted,Does gum stay in your stomach for 7 years?,todo
-0248,124,PM,How It's Made & Wild Jobs,How a hoodie is made,todo
-0249,125,AM,Engineering & Travel,How a bullet train goes so fast,todo
-0250,125,PM,Medical & Health,How a hip replacement works,todo
-0251,126,AM,History's Strange Stories,How penicillin was discovered by accident,todo
-0252,126,PM,Food Science,How ice cream is made,todo
-0253,127,AM,How Things Work,How a barcode scanner works,todo
-0254,127,PM,What If?,What if bees went extinct?,todo
-0255,128,AM,Animals & Nature,How owls turn their heads so far,todo
-0256,128,PM,AI & Future Tech,How a chatbot remembers a conversation,todo
-0257,129,AM,Your Body,Why we have fingerprints,todo
-0258,129,PM,Space & Earth,Why we always see the same side of the moon,todo
-0259,130,AM,Survival & Emergencies,How to survive a night in the snow,todo
-0260,130,PM,Mind & Brain,Why you crave junk food,todo
-0261,131,AM,Engineering & Travel,How a maglev train floats,todo
-0262,131,PM,Medical & Health,How a knee replacement works,todo
-0263,132,AM,How Things Work,How a credit card chip works,todo
-0264,132,PM,History's Strange Stories,How the printing press changed the world,todo
-0265,133,AM,Your Body,What happens when you swallow something the wrong way?,todo
-0266,133,PM,AI & Future Tech,What is a GPU and why AI needs it,todo
-0267,134,AM,Animals & Nature,How an owl flies silently,todo
-0268,134,PM,Myths Busted,Should you pee on a jellyfish sting?,todo
-0269,135,AM,How It's Made & Wild Jobs,How baseballs are made,todo
-0270,135,PM,Food Science,How ice cream stays scoopable in the freezer,todo
-0271,136,AM,Space & Earth,What would happen without the moon?,todo
-0272,136,PM,Survival & Emergencies,How to build a snow shelter,todo
-0273,137,AM,What If?,What if mosquitoes went extinct?,todo
-0274,137,PM,Medical & Health,How a cochlear implant helps deaf people hear,todo
-0275,138,AM,Your Body,Why your nose runs when it's cold,todo
-0276,138,PM,How Things Work,How tap-to-pay works,todo
-0277,139,AM,AI & Future Tech,How much electricity AI uses,todo
-0278,139,PM,History's Strange Stories,How paper money was invented,todo
-0279,140,AM,Engineering & Travel,How the Channel Tunnel was dug,todo
-0280,140,PM,Animals & Nature,How a woodpecker doesn't get a headache,todo
-0281,141,AM,Mind & Brain,Why your phone is so addictive,todo
-0282,141,PM,Space & Earth,How the moon was formed,todo
-0283,142,AM,Food Science,How soda gets its fizz,todo
-0284,142,PM,Your Body,What happens to your body when you stop drinking soda?,todo
-0285,143,AM,Survival & Emergencies,How to signal for rescue,todo
-0286,143,PM,Myths Busted,Is one dog year really seven human years?,todo
-0287,144,AM,How It's Made & Wild Jobs,How basketballs are made,todo
-0288,144,PM,Medical & Health,How a hearing aid works,todo
-0289,145,AM,How Things Work,How an ATM knows your money,todo
-0290,145,PM,AI & Future Tech,Why AI data centers need so much water,todo
-0291,146,AM,History's Strange Stories,How the first coins were made,todo
-0292,146,PM,Animals & Nature,How a hummingbird hovers,todo
-0293,147,AM,Engineering & Travel,How tunnel boring machines work,todo
-0294,147,PM,Your Body,How your liver cleans your blood,todo
-0295,148,AM,Space & Earth,How the Earth was formed,todo
-0296,148,PM,Mind & Brain,How dopamine actually works,todo
-0297,149,AM,What If?,What if the Earth had two moons?,todo
-0298,149,PM,AI & Future Tech,How AI is trained on the internet,todo
-0299,150,AM,How Things Work,How a vending machine detects coins,todo
-0300,150,PM,Medical & Health,How doctors remove tonsils,todo
-0301,151,AM,Survival & Emergencies,How to survive being stranded at sea,todo
-0302,151,PM,Food Science,Why shaking soda makes it explode,todo
-0303,152,AM,Animals & Nature,How birds migrate thousands of miles,todo
-0304,152,PM,History's Strange Stories,How the first camera worked,todo
-0305,153,AM,Myths Busted,Do you need to wait 30 minutes after eating to swim?,todo
-0306,153,PM,How It's Made & Wild Jobs,How golf balls get their dimples,todo
-0307,154,AM,Your Body,What happens to your body in extreme heat?,todo
-0308,154,PM,Engineering & Travel,How bridges hold so much weight,todo
-0309,155,AM,Space & Earth,What's at the center of the Earth?,todo
-0310,155,PM,AI & Future Tech,What is a token in AI?,todo
-0311,156,AM,How Things Work,How an elevator works,todo
-0312,156,PM,Medical & Health,How an endoscopy camera travels through your body,todo
-0313,157,AM,Survival & Emergencies,Why you should never drink seawater,todo
-0314,157,PM,Mind & Brain,Why you get bored,todo
-0315,158,AM,Animals & Nature,How pigeons find their way home,todo
-0316,158,PM,History's Strange Stories,How the telephone was invented,todo
-0317,159,AM,Food Science,How chewing gum is made,todo
-0318,159,PM,Your Body,What happens to your body in extreme cold?,todo
-0319,160,AM,What If?,What if the internet shut down for a day?,todo
-0320,160,PM,Space & Earth,Why the Earth has seasons,todo
-0321,161,AM,AI & Future Tech,What is a prompt?,todo
-0322,161,PM,Engineering & Travel,How a suspension bridge works,todo
-0323,162,AM,How Things Work,How an escalator works,todo
-0324,162,PM,Medical & Health,How a blood test works,todo
-0325,163,AM,Myths Busted,Does cold weather give you a cold?,todo
-0326,163,PM,How It's Made & Wild Jobs,How tennis balls are made,todo
-0327,164,AM,Survival & Emergencies,How to survive a house fire,todo
-0328,164,PM,Animals & Nature,How a penguin survives Antarctica,todo
-0329,165,AM,Your Body,Why do you shiver?,todo
-0330,165,PM,History's Strange Stories,How the light bulb was invented,todo
-0331,166,AM,Mind & Brain,Why music gives you chills,todo
-0332,166,PM,Food Science,How honey never spoils,todo
-0333,167,AM,AI & Future Tech,How AI image upscaling works,todo
-0334,167,PM,Space & Earth,How long a day lasts on other planets,todo
-0335,168,AM,How Things Work,How a car engine works,todo
-0336,168,PM,Medical & Health,How doctors measure blood pressure,todo
-0337,169,AM,Engineering & Travel,How a drawbridge lifts,todo
-0338,169,PM,Your Body,How your kidneys make urine,todo
-0339,170,AM,Animals & Nature,How polar bears stay warm,todo
-0340,170,PM,Survival & Emergencies,What to do if your clothes catch fire,todo
-0341,171,AM,What If?,What if all satellites stopped working?,todo
-0342,171,PM,History's Strange Stories,How the first airplane flew,todo
-0343,172,AM,AI & Future Tech,How AI removes backgrounds from photos,todo
-0344,172,PM,Myths Busted,Can you catch a cold from wet hair?,todo
-0345,173,AM,How It's Made & Wild Jobs,How skateboards are made,todo
-0346,173,PM,How Things Work,How an electric car works,todo
-0347,174,AM,Space & Earth,How hot Venus really is,todo
-0348,174,PM,Mind & Brain,Why some songs get stuck in your head,todo
-0349,175,AM,Medical & Health,How insulin works for diabetes,todo
-0350,175,PM,Your Body,What happens when you get a bruise?,todo
-0351,176,AM,Food Science,How peanut butter is made,todo
-0352,176,PM,Animals & Nature,How a camel survives without water,todo
-0353,177,AM,Engineering & Travel,How skyscrapers survive earthquakes,todo
-0354,177,PM,Survival & Emergencies,How to use a fire extinguisher,todo
-0355,178,AM,History's Strange Stories,How the Titanic sank,todo
-0356,178,PM,AI & Future Tech,How AI noise removal works on calls,todo
-0357,179,AM,How Things Work,How a hybrid car works,todo
-0358,179,PM,Your Body,Why you get dizzy when you spin,todo
-0359,180,AM,Space & Earth,Why Mars is red,todo
-0360,180,PM,Medical & Health,How dialysis cleans your blood,todo
-0361,181,AM,What If?,What if you fell through the Earth?,todo
-0362,181,PM,Mind & Brain,Why you can't stop scrolling,todo
-0363,182,AM,Animals & Nature,How a cheetah runs so fast,todo
-0364,182,PM,Food Science,Why peanut allergies happen,todo
-0365,183,AM,Myths Busted,Does eating carrots give you night vision?,todo
-0366,183,PM,How It's Made & Wild Jobs,How guitar strings are made,todo
-0367,184,AM,Survival & Emergencies,How to survive a plane crash,todo
-0368,184,PM,AI & Future Tech,How AI helps farmers grow food,todo
-0369,185,AM,History's Strange Stories,Why the Titanic's rivets mattered,todo
-0370,185,PM,Engineering & Travel,How skyscrapers sway in the wind,todo
-0371,186,AM,Your Body,What happens inside your ear when you hear a sound?,todo
-0372,186,PM,How Things Work,How car brakes work,todo
-0373,187,AM,Space & Earth,What would happen if you stood on Jupiter?,todo
-0374,187,PM,Medical & Health,How a kidney transplant works,todo
-0375,188,AM,Animals & Nature,How a snake swallows prey bigger than its head,todo
-0376,188,PM,AI & Future Tech,How AI drones fight wildfires,todo
-0377,189,AM,Your Body,How your tongue tastes five flavors,todo
-0378,189,PM,Survival & Emergencies,Why you should count the rows to the exit on a plane,todo
-0379,190,AM,History's Strange Stories,How Alcatraz prisoners escaped,todo
-0380,190,PM,Mind & Brain,How your brain multitasks (it doesn't),todo
-0381,191,AM,How Things Work,How an airbag inflates in milliseconds,todo
-0382,191,PM,Food Science,How eggs are checked for chicks,todo
-0383,192,AM,Engineering & Travel,How the tallest building in the world was built,todo
-0384,192,PM,What If?,What if gravity got twice as strong?,todo
-0385,193,AM,Space & Earth,How Saturn's rings formed,todo
-0386,193,PM,Medical & Health,How doctors fix a torn ACL,todo
-0387,194,AM,Myths Busted,Do camels store water in their humps?,todo
-0388,194,PM,How It's Made & Wild Jobs,How pianos are made,todo
-0389,195,AM,Animals & Nature,How snake venom works,todo
-0390,195,PM,AI & Future Tech,How AI finds new medicines,todo
-0391,196,AM,Your Body,Why some people can roll their tongue,todo
-0392,196,PM,Survival & Emergencies,What to do if an elevator gets stuck,todo
-0393,197,AM,History's Strange Stories,How the Great Wall of China was built,todo
-0394,197,PM,How Things Work,How a seatbelt locks in a crash,todo
-0395,198,AM,Medical & Health,How a skin graft works,todo
-0396,198,PM,Space & Earth,What's inside a comet,todo
-0397,199,AM,Engineering & Travel,How cranes build skyscrapers,todo
-0398,199,PM,Food Science,Why eggs turn white when cooked,todo
-0399,200,AM,Mind & Brain,Why you get nervous before speaking,todo
-0400,200,PM,Your Body,What happens when you get a sunburn?,todo
-0401,201,AM,AI & Future Tech,How AI reads ancient scrolls,todo
-0402,201,PM,Animals & Nature,How a rattlesnake rattles,todo
-0403,202,AM,How Things Work,How cruise control works,todo
-0404,202,PM,Myths Busted,Are daddy longlegs the most venomous spiders?,todo
-0405,203,AM,How It's Made & Wild Jobs,How fireworks are packed,todo
-0406,203,PM,History's Strange Stories,How Stonehenge was built,todo
-0407,204,AM,What If?,What if you could see infrared?,todo
-0408,204,PM,Survival & Emergencies,What to do if you're stuck in a crowd crush,todo
-0409,205,AM,Medical & Health,How burns are treated,todo
-0410,205,PM,Space & Earth,How a meteor becomes a shooting star,todo
-0411,206,AM,Your Body,How tears are made,todo
-0412,206,PM,AI & Future Tech,How AI listens to whales to understand them,todo
-0413,207,AM,Engineering & Travel,How cranes get to the top of skyscrapers,todo
-0414,207,PM,Animals & Nature,How a frog can freeze solid and come back to life,todo
-0415,208,AM,Food Science,Why microwaves heat food unevenly,todo
-0416,208,PM,Mind & Brain,Why you feel someone staring at you,todo
-0417,209,AM,How Things Work,How a speed camera catches you,todo
-0418,209,PM,History's Strange Stories,How Machu Picchu survives earthquakes,todo
-0419,210,AM,Survival & Emergencies,How to survive a hurricane,todo
-0420,210,PM,Your Body,Why you have an appendix,todo
-0421,211,AM,Medical & Health,How a prosthetic arm moves,todo
-0422,211,PM,Space & Earth,What would happen if an asteroid hit Earth?,todo
-0423,212,AM,AI & Future Tech,How robot surgeons work with AI,todo
-0424,212,PM,Myths Busted,Do we swallow spiders in our sleep?,todo
-0425,213,AM,How It's Made & Wild Jobs,How coins are made at the mint,todo
-0426,213,PM,Animals & Nature,How a tardigrade survives space,todo
-0427,214,AM,Engineering & Travel,How concrete hardens,todo
-0428,214,PM,What If?,What if humans had night vision like cats?,todo
-0429,215,AM,How Things Work,How traffic lights know when to change,todo
-0430,215,PM,Food Science,Why apples turn brown,todo
-0431,216,AM,Your Body,What happens to your body after you die?,todo
-0432,216,PM,History's Strange Stories,How the Colosseum was flooded for sea battles,todo
-0433,217,AM,Mind & Brain,How the placebo effect works,todo
-0434,217,PM,Survival & Emergencies,What to do in a tsunami warning,todo
-0435,218,AM,Medical & Health,How a bionic leg works,todo
-0436,218,PM,AI & Future Tech,How warehouse robots pack your order,todo
-0437,219,AM,Space & Earth,How NASA tracks asteroids,todo
-0438,219,PM,Animals & Nature,How a mantis shrimp punches like a bullet,todo
-0439,220,AM,How Things Work,How a smoke detector works,todo
-0440,220,PM,Your Body,How your heart beats without you thinking,todo
-0441,221,AM,Engineering & Travel,How a road is built,todo
-0442,221,PM,History's Strange Stories,How gladiators really fought,todo
-0443,222,AM,Myths Busted,Does a penny dropped from a skyscraper kill?,todo
-0444,222,PM,How It's Made & Wild Jobs,How paper money stops counterfeiters,todo
-0445,223,AM,AI & Future Tech,How delivery robots cross the street,todo
-0446,223,PM,Medical & Health,How a stent opens a blocked artery,todo
-0447,224,AM,Survival & Emergencies,How to survive extreme heat,todo
-0448,224,PM,Food Science,Why bananas ripen faster together,todo
-0449,225,AM,Space & Earth,How the Northern Lights form,todo
-0450,225,PM,Mind & Brain,Why you trust confident people,todo
-0451,226,AM,What If?,What if you got stuck in an elevator for a week?,todo
-0452,226,PM,Animals & Nature,How an electric eel makes electricity,todo
-0453,227,AM,How Things Work,How a carbon monoxide detector works,todo
-0454,227,PM,Your Body,What happens to your blood when you donate it?,todo
-0455,228,AM,AI & Future Tech,How AI catches credit card fraud,todo
-0456,228,PM,History's Strange Stories,How ancient Olympics were different,todo
-0457,229,AM,Engineering & Travel,How potholes form,todo
-0458,229,PM,Medical & Health,How bypass surgery works,todo
-0459,230,AM,Survival & Emergencies,How to spot heatstroke,todo
-0460,230,PM,Space & Earth,How auroras look from space,todo
-0461,231,AM,Your Body,How long can you survive without water?,todo
-0462,231,PM,Food Science,How frozen food stays fresh,todo
-0463,232,AM,Animals & Nature,How a pistol shrimp's snap makes a flash of light,todo
-0464,232,PM,How Things Work,How a fire sprinkler knows there's a fire,todo
-0465,233,AM,Myths Busted,Can you see the Great Pyramid from the moon?,todo
-0466,233,PM,How It's Made & Wild Jobs,How gold bars are made,todo
-0467,234,AM,Mind & Brain,How lie detectors work,todo
-0468,234,PM,AI & Future Tech,How a CAPTCHA tells humans from bots,todo
-0469,235,AM,History's Strange Stories,How Morse code saved ships,todo
-0470,235,PM,Medical & Health,How doctors treat a snake bite,todo
-0471,236,AM,What If?,What if you went to the deepest part of the ocean without a sub?,todo
-0472,236,PM,Engineering & Travel,How a roller coaster stays on the track,todo
-0473,237,AM,Survival & Emergencies,How to spot hypothermia,todo
-0474,237,PM,Space & Earth,How a star is born,todo
-0475,238,AM,Your Body,How long can you survive without food?,todo
-0476,238,PM,How Things Work,How a thermostat works,todo
-0477,239,AM,Animals & Nature,How a cuckoo tricks other birds,todo
-0478,239,PM,Food Science,How canned food lasts for years,todo
-0479,240,AM,AI & Future Tech,Why AI struggles to draw hands,todo
-0480,240,PM,Mind & Brain,How to tell if someone is lying (what science says),todo
-0481,241,AM,Medical & Health,How antivenom is made,todo
-0482,241,PM,History's Strange Stories,How the first submarine worked,todo
-0483,242,AM,Your Body,What happens when you go deaf from loud music?,todo
-0484,242,PM,Myths Busted,Do hair and nails keep growing after death?,todo
-0485,243,AM,How It's Made & Wild Jobs,How diamonds are cut,todo
-0486,243,PM,Space & Earth,How a star dies,todo
-0487,244,AM,Survival & Emergencies,How to treat a deep cut in an emergency,todo
-0488,244,PM,How Things Work,How a washing machine cleans clothes,todo
-0489,245,AM,Engineering & Travel,How a Ferris wheel works,todo
-0490,245,PM,Animals & Nature,How ants build colonies,todo
-0491,246,AM,AI & Future Tech,What is the Turing test?,todo
-0492,246,PM,Your Body,Why your skin peels,todo
-0493,247,AM,What If?,What if you climbed Everest without oxygen?,todo
-0494,247,PM,Medical & Health,How antibiotics kill bacteria,todo
-0495,248,AM,Food Science,Why food tastes bland when you have a cold,todo
-0496,248,PM,History's Strange Stories,How Leonardo da Vinci's inventions worked,todo
-0497,249,AM,Space & Earth,What is a supernova?,todo
-0498,249,PM,How Things Work,How a dishwasher works,todo
-0499,250,AM,Survival & Emergencies,How to stop a nosebleed the right way,todo
-0500,250,PM,Mind & Brain,Why you remember embarrassing moments,todo
-0501,251,AM,Animals & Nature,How bees make honey,todo
-0502,251,PM,AI & Future Tech,Can AI feel emotions?,todo
-0503,252,AM,Engineering & Travel,How a zipline brakes,todo
-0504,252,PM,Myths Busted,Is blood blue inside your body?,todo
-0505,253,AM,How It's Made & Wild Jobs,How lab-grown diamonds are made,todo
-0506,253,PM,Your Body,How your hair grows,todo
-0507,254,AM,Medical & Health,Why antibiotics don't work on viruses,todo
-0508,254,PM,History's Strange Stories,How Galileo proved the Earth moves,todo
-0509,255,AM,How Things Work,How a vacuum cleaner works,todo
-0510,255,PM,Space & Earth,What is a neutron star?,todo
-0511,256,AM,Food Science,How your taste buds change with age,todo
-0512,256,PM,Animals & Nature,How bees choose a new home,todo
-0513,257,AM,Survival & Emergencies,What to do if someone is choking,todo
-0514,257,PM,AI & Future Tech,What is AGI?,todo
-0515,258,AM,Your Body,Why hair turns grey,todo
-0516,258,PM,What If?,What if you lived in Antarctica for a winter?,todo
-0517,259,AM,Mind & Brain,Why first impressions happen in seconds,todo
-0518,259,PM,Engineering & Travel,How a dam holds back a lake,todo
-0519,260,AM,Medical & Health,How painkillers know where the pain is,todo
-0520,260,PM,History's Strange Stories,How Newton discovered gravity,todo
-0521,261,AM,How Things Work,How a robot vacuum maps your house,todo
-0522,261,PM,Space & Earth,How big is the universe?,todo
-0523,262,AM,Myths Busted,Does alcohol keep you warm?,todo
-0524,262,PM,How It's Made & Wild Jobs,How smartphones are assembled,todo
-0525,263,AM,Animals & Nature,How a bee sting works,todo
-0526,263,PM,AI & Future Tech,What is a large language model?,todo
-0527,264,AM,Your Body,Why do men go bald?,todo
-0528,264,PM,Survival & Emergencies,What to do if someone faints,todo
-0529,265,AM,Food Science,Why cilantro tastes like soap to some people,todo
-0530,265,PM,Medical & Health,How a cough syrup works,todo
-0531,266,AM,Engineering & Travel,How the Falkirk Wheel lifts boats,todo
-0532,266,PM,Mind & Brain,Why you can't resist a cliffhanger,todo
-0533,267,AM,How Things Work,How a 3D printer works,todo
-0534,267,PM,History's Strange Stories,How Marie Curie discovered radium,todo
-0535,268,AM,Your Body,How your nails grow,todo
-0536,268,PM,Space & Earth,How scientists know the universe is expanding,todo
-0537,269,AM,AI & Future Tech,How AI glasses could change your life,todo
-0538,269,PM,Animals & Nature,Why bees die after stinging you,todo
-0539,270,AM,What If?,Why swallowing a button battery is an emergency,todo
-0540,270,PM,Survival & Emergencies,What to do if someone has a seizure,todo
-0541,271,AM,Myths Busted,Should you put butter on a burn?,todo
-0542,271,PM,How It's Made & Wild Jobs,How computer chips are made from sand,todo
-0543,272,AM,Medical & Health,How allergy shots work,todo
-0544,272,PM,Food Science,How hot sauce is measured,todo
-0545,273,AM,How Things Work,How an inkjet printer works,todo
-0546,273,PM,Your Body,Why do we have eyebrows?,todo
-0547,274,AM,AI & Future Tech,How brain-computer interfaces read thoughts,todo
-0548,274,PM,History's Strange Stories,How X-rays were discovered by accident,todo
-0549,275,AM,Engineering & Travel,How the Panama Canal lifts ships,todo
-0550,275,PM,Space & Earth,What is dark matter?,todo
-0551,276,AM,Animals & Nature,How fireflies glow,todo
-0552,276,PM,Mind & Brain,Why you feel hungry when you're bored,todo
-0553,277,AM,Survival & Emergencies,How to spot a stroke fast,todo
-0554,277,PM,Medical & Health,How an EpiPen saves a life,todo
-0555,278,AM,Your Body,What happens inside your mouth when you get a cavity?,todo
-0556,278,PM,How Things Work,How a calculator does math,todo
-0557,279,AM,AI & Future Tech,How a robot hand feels touch,todo
-0558,279,PM,What If?,What if you ate a whole ghost pepper?,todo
-0559,280,AM,Food Science,How the world's hottest pepper is grown,todo
-0560,280,PM,History's Strange Stories,How the microwave oven was invented by accident,todo
-0561,281,AM,Space & Earth,How old is the universe?,todo
-0562,281,PM,Animals & Nature,How deep-sea fish make light,todo
-0563,282,AM,Engineering & Travel,How oil rigs stand in the ocean,todo
-0564,282,PM,Myths Busted,Should you tilt your head back for a nosebleed?,todo
-0565,283,AM,How It's Made & Wild Jobs,How tires are recycled,todo
-0566,283,PM,Survival & Emergencies,How to spot a heart attack,todo
-0567,284,AM,Your Body,How your teeth form before you're born,todo
-0568,284,PM,Mind & Brain,How stress affects your body,todo
-0569,285,AM,Medical & Health,How doctors reset a dislocated shoulder,todo
-0570,285,PM,How Things Work,How a computer chip works,todo
-0571,286,AM,AI & Future Tech,How humanoid robots balance,todo
-0572,286,PM,History's Strange Stories,How Post-it notes were invented by accident,todo
-0573,287,AM,Space & Earth,How telescopes see back in time,todo
-0574,287,PM,Animals & Nature,How an anglerfish catches prey,todo
-0575,288,AM,Food Science,How french fries are made in factories,todo
-0576,288,PM,Your Body,Why you have wisdom teeth,todo
-0577,289,AM,Engineering & Travel,How offshore wind farms are built,todo
-0578,289,PM,Survival & Emergencies,What to do if you're stung by a swarm of bees,todo
-0579,290,AM,Medical & Health,How a tracheotomy works,todo
-0580,290,PM,How Things Work,How a hard drive stores data,todo
-0581,291,AM,AI & Future Tech,How quantum computers are different,todo
-0582,291,PM,What If?,What if you drank too much water?,todo
-0583,292,AM,Myths Busted,Should you clean a cut with hydrogen peroxide?,todo
-0584,292,PM,How It's Made & Wild Jobs,How plastic bottles are recycled,todo
-0585,293,AM,Mind & Brain,How anxiety works in the brain,todo
-0586,293,PM,History's Strange Stories,How Velcro was inspired by a dog walk,todo
-0587,294,AM,Space & Earth,How the James Webb telescope sees so far,todo
-0588,294,PM,Animals & Nature,How a vampire bat drinks blood,todo
-0589,295,AM,Your Body,What happens in your head during a migraine?,todo
-0590,295,PM,Medical & Health,How a ventilator breathes for you,todo
-0591,296,AM,Survival & Emergencies,What to do if you get a tick on you,todo
-0592,296,PM,How Things Work,How a USB stick stores data,todo
-0593,297,AM,AI & Future Tech,What is a qubit?,todo
-0594,297,PM,Engineering & Travel,How an underwater tunnel is built,todo
-0595,298,AM,Food Science,How potato chips are made,todo
-0596,298,PM,Your Body,How your lungs take in air,todo
-0597,299,AM,Animals & Nature,How leeches were used in medicine,todo
-0598,299,PM,Space & Earth,How Voyager is still sending messages,todo
-0599,300,AM,History's Strange Stories,How the first computer bug was a real bug,todo
-0600,300,PM,Mind & Brain,How meditation changes the brain,todo
-0601,301,AM,Myths Busted,Can a chameleon match any color?,todo
-0602,301,PM,How It's Made & Wild Jobs,How glass is recycled,todo
-0603,302,AM,What If?,What if you sat in a sauna for too long?,todo
-0604,302,PM,AI & Future Tech,How AI could change jobs,todo
-0605,303,AM,How Things Work,How the internet travels under the ocean,todo
-0606,303,PM,Medical & Health,How a C-section works,todo
-0607,304,AM,Survival & Emergencies,How to tell if a mushroom is poisonous (you can't by looking),todo
-0608,304,PM,Engineering & Travel,How subways are built under cities,todo
-0609,305,AM,Your Body,What happens when you laugh?,todo
-0610,305,PM,Food Science,How cereal is made,todo
-0611,306,AM,Animals & Nature,How a parasite controls a snail's eyes,todo
-0612,306,PM,Space & Earth,How we photographed a black hole,todo
-0613,307,AM,History's Strange Stories,How codebreakers cracked Enigma,todo
-0614,307,PM,AI & Future Tech,What jobs AI can't do (yet),todo
-0615,308,AM,How Things Work,How email reaches someone in seconds,todo
-0616,308,PM,Medical & Health,How IVF works,todo
-0617,309,AM,Mind & Brain,Why you feel better after exercise,todo
-0618,309,PM,Your Body,Why you sneeze when you look at the sun,todo
-0619,310,AM,Survival & Emergencies,How to tell if a plant is safe to eat,todo
-0620,310,PM,Myths Busted,Do elephants really never forget?,todo
-0621,311,AM,How It's Made & Wild Jobs,How mattresses are made,todo
-0622,311,PM,Engineering & Travel,How a race car grips the track,todo
-0623,312,AM,Animals & Nature,How cats always land on their feet,todo
-0624,312,PM,Space & Earth,How satellites stay in orbit,todo
-0625,313,AM,History's Strange Stories,How the Moon landing was filmed,todo
-0626,313,PM,Food Science,How pasta is made,todo
-0627,314,AM,What If?,What if you never left your room?,todo
-0628,314,PM,AI & Future Tech,How AI art is made from noise,todo
-0629,315,AM,How Things Work,How a password is stored safely,todo
-0630,315,PM,Your Body,How your immune system fights a cold,todo
-0631,316,AM,Medical & Health,How twins are formed,todo
-0632,316,PM,Survival & Emergencies,Why you shouldn't eat snow when you're thirsty,todo
-0633,317,AM,Mind & Brain,Why sunlight improves your mood,todo
-0634,317,PM,Animals & Nature,Why cats purr,todo
-0635,318,AM,Space & Earth,How space junk is dangerous,todo
-0636,318,PM,Engineering & Travel,How F1 pit stops take 2 seconds,todo
-0637,319,AM,History's Strange Stories,How the Wright brothers learned to fly,todo
-0638,319,PM,AI & Future Tech,How AI music generators work,todo
-0639,320,AM,Your Body,What happens when a mosquito bites you?,todo
-0640,320,PM,How Things Work,How two-factor authentication works,todo
-0641,321,AM,Food Science,How rice is grown,todo
-0642,321,PM,Medical & Health,How doctors remove a splinter deep in the skin,todo
-0643,322,AM,Myths Busted,Do dogs see in black and white?,todo
-0644,322,PM,How It's Made & Wild Jobs,How umbrellas are made,todo
-0645,323,AM,Survival & Emergencies,How to survive a volcano eruption,todo
-0646,323,PM,What If?,What if you lived to 150?,todo
-0647,324,AM,Animals & Nature,Why dogs tilt their heads,todo
-0648,324,PM,AI & Future Tech,How AI subtitles videos automatically,todo
-0649,325,AM,Space & Earth,How a volcano erupts,todo
-0650,325,PM,Your Body,Why mosquito bites itch,todo
-0651,326,AM,History's Strange Stories,How the first heart transplant happened,todo
-0652,326,PM,How Things Work,How Face ID recognizes your face,todo
-0653,327,AM,Mind & Brain,Why you get grumpy when hungry,todo
-0654,327,PM,Engineering & Travel,How crash tests are done,todo
-0655,328,AM,Medical & Health,How an IV drip works,todo
-0656,328,PM,Food Science,How maple syrup is made,todo
-0657,329,AM,Survival & Emergencies,What to do if you're caught in a wildfire,todo
-0658,329,PM,Your Body,How your body digests a burger,todo
-0659,330,AM,AI & Future Tech,How AI reads handwriting,todo
-0660,330,PM,Animals & Nature,How a dog's nose smells so much,todo
-0661,331,AM,Myths Busted,Do cats always land safely from any height?,todo
-0662,331,PM,How It's Made & Wild Jobs,How sunglasses lenses are made,todo
-0663,332,AM,Space & Earth,How lava cools into rock,todo
-0664,332,PM,How Things Work,How a fingerprint scanner works,todo
-0665,333,AM,History's Strange Stories,How dentistry worked 300 years ago,todo
-0666,333,PM,Medical & Health,How a blood transfusion works,todo
-0667,334,AM,Engineering & Travel,How car crumple zones save lives,todo
-0668,334,PM,Mind & Brain,Why you get the urge to jump from high places,todo
-0669,335,AM,What If?,What if everyone on Earth jumped at once?,todo
-0670,335,PM,Your Body,What happens to food in your stomach in the first hour?,todo
-0671,336,AM,AI & Future Tech,How smart cameras count cars,todo
-0672,336,PM,Survival & Emergencies,How to survive being buried in sand,todo
-0673,337,AM,Animals & Nature,How a horse sleeps standing up,todo
-0674,337,PM,Food Science,How vanilla is grown,todo
-0675,338,AM,Space & Earth,How earthquakes happen,todo
-0676,338,PM,How Things Work,How a smartwatch measures your heart rate,todo
-0677,339,AM,History's Strange Stories,How glasses were invented,todo
-0678,339,PM,Medical & Health,How blood types were discovered,todo
-0679,340,AM,Your Body,How long food stays in your body,todo
-0680,340,PM,Myths Busted,Can mother birds reject babies touched by humans?,todo
-0681,341,AM,How It's Made & Wild Jobs,How contact lenses are made,todo
-0682,341,PM,Engineering & Travel,How tires are made,todo
-0683,342,AM,AI & Future Tech,How AI helps blind people see,todo
-0684,342,PM,Animals & Nature,Why cows have four stomach parts,todo
-0685,343,AM,Mind & Brain,Why laughing is contagious,todo
-0686,343,PM,Survival & Emergencies,How to survive falling from a height,todo
-0687,344,AM,How Things Work,How a step counter counts steps,todo
-0688,344,PM,Space & Earth,How scientists measure earthquakes,todo
-0689,345,AM,History's Strange Stories,How soap was invented,todo
-0690,345,PM,Food Science,Why vanilla is so expensive,todo
-0691,346,AM,Medical & Health,Why some blood types can't mix,todo
-0692,346,PM,Your Body,Why you get heartburn,todo
-0693,347,AM,What If?,What if trees grew 10 times faster?,todo
-0694,347,PM,AI & Future Tech,How AI-powered prosthetics move like real hands,todo
-0695,348,AM,Animals & Nature,How a giraffe's heart pumps blood so high,todo
-0696,348,PM,Engineering & Travel,How a motorcycle leans into turns,todo
-0697,349,AM,How Things Work,How a compass works,todo
-0698,349,PM,Survival & Emergencies,What to do if your brakes fail,todo
-0699,350,AM,Space & Earth,How a tsunami forms,todo
-0700,350,PM,Myths Busted,Does the full moon make people act crazy?,todo
-0701,351,AM,How It's Made & Wild Jobs,How a hot air balloon is made,todo
-0702,351,PM,Your Body,What happens when you eat too much salt?,todo
-0703,352,AM,History's Strange Stories,How toilets were invented,todo
-0704,352,PM,Medical & Health,How organ donation works,todo
-0705,353,AM,Mind & Brain,Why you blink without thinking,todo
-0706,353,PM,AI & Future Tech,How AI predicts earthquakes (and why it's hard),todo
-0707,354,AM,Food Science,Why saffron is so expensive,todo
-0708,354,PM,Animals & Nature,How elephants talk through the ground,todo
-0709,355,AM,How Things Work,How a magnet works,todo
-0710,355,PM,Your Body,What happens when you eat too much sugar?,todo
-0711,356,AM,Space & Earth,How a hurricane forms,todo
-0712,356,PM,Survival & Emergencies,What to do if your car tire blows out,todo
-0713,357,AM,Engineering & Travel,How a tank drives over anything,todo
-0714,357,PM,What If?,What if the sun was twice as big?,todo
-0715,358,AM,Medical & Health,How doctors reattach a severed finger,todo
-0716,358,PM,History's Strange Stories,How people survived winters 500 years ago,todo
-0717,359,AM,AI & Future Tech,How AI helps find lost hikers,todo
-0718,359,PM,Mind & Brain,How your brain fills in your blind spot,todo
-0719,360,AM,Myths Busted,Is Mount Everest the tallest mountain?,todo
-0720,360,PM,How It's Made & Wild Jobs,How a stuffed toy is made,todo
-0721,361,AM,How Things Work,How solar panels make electricity,todo
-0722,361,PM,Animals & Nature,How a hippo makes its own sunscreen,todo
-0723,362,AM,Food Science,How olive oil is made,todo
-0724,362,PM,Your Body,Why do your muscles get sore after exercise?,todo
-0725,363,AM,Space & Earth,How a tornado forms,todo
-0726,363,PM,Survival & Emergencies,How to escape a sinking car window,todo
-0727,364,AM,Medical & Health,How robotic surgery works,todo
-0728,364,PM,Engineering & Travel,How a fighter jet breaks the sound barrier,todo
-0729,365,AM,History's Strange Stories,How pirates actually lived,todo
-0730,365,PM,AI & Future Tech,How AI detects wildfires from space,todo
-0731,366,AM,Your Body,What happens to your muscles when you lift weights?,todo
-0732,366,PM,How Things Work,How wind turbines make electricity,todo
-0733,367,AM,Animals & Nature,How a crocodile holds its breath,todo
-0734,367,PM,What If?,What if you were the size of an ant?,todo
-0735,368,AM,Mind & Brain,Why colors look different to different people,todo
-0736,368,PM,Space & Earth,How lightning forms,todo
-0737,369,AM,Food Science,How butter is made,todo
-0738,369,PM,Survival & Emergencies,How to survive a blizzard in your car,todo
-0739,370,AM,Medical & Health,How laser tattoo removal works,todo
-0740,370,PM,AI & Future Tech,How AI sorts recycling,todo
-0741,371,AM,History's Strange Stories,How the first map of the world was made,todo
-0742,371,PM,Myths Busted,Is the sun yellow?,todo
-0743,372,AM,How It's Made & Wild Jobs,How balloons are made,todo
-0744,372,PM,Engineering & Travel,What is a sonic boom?,todo
-0745,373,AM,Your Body,How your body burns fat,todo
-0746,373,PM,How Things Work,How a nuclear power plant works,todo
-0747,374,AM,Animals & Nature,Why flamingos are pink,todo
-0748,374,PM,Space & Earth,How thunder is made,todo
-0749,375,AM,AI & Future Tech,How AI spots fake reviews,todo
-0750,375,PM,Medical & Health,How wisdom teeth are removed,todo
-0751,376,AM,Survival & Emergencies,What to do if you get lost at sea in a kayak,todo
-0752,376,PM,Mind & Brain,Why you can't remember being a baby,todo
-0753,377,AM,History's Strange Stories,How the Panama Canal was dug,todo
-0754,377,PM,Your Body,What happens when you get a cramp?,todo
-0755,378,AM,Food Science,How yogurt is made,todo
-0756,378,PM,How Things Work,How a dam makes electricity,todo
-0757,379,AM,What If?,What if ants were the size of dogs?,todo
-0758,379,PM,Engineering & Travel,How a stealth plane hides from radar,todo
-0759,380,AM,Animals & Nature,How a platypus finds food with electricity,todo
-0760,380,PM,Myths Busted,Does space have no gravity?,todo
-0761,381,AM,How It's Made & Wild Jobs,How bubble wrap was invented,todo
-0762,381,PM,AI & Future Tech,How AI chess engines think moves ahead,todo
-0763,382,AM,Space & Earth,How hail forms,todo
-0764,382,PM,Medical & Health,How dental implants work,todo
-0765,383,AM,Your Body,Why you feel tired after eating,todo
-0766,383,PM,Survival & Emergencies,How to navigate without a phone,todo
-0767,384,AM,History's Strange Stories,How the Eiffel Tower was built,todo
-0768,384,PM,How Things Work,How electricity gets to your house,todo
-0769,385,AM,Mind & Brain,How memory champions remember everything,todo
-0770,385,PM,Food Science,How vinegar is made,todo
-0771,386,AM,Animals & Nature,How a koala survives on poisonous leaves,todo
-0772,386,PM,Engineering & Travel,How radar works,todo
-0773,387,AM,AI & Future Tech,How AI learned to play video games,todo
-0774,387,PM,Your Body,What happens in your body when you get nervous?,todo
-0775,388,AM,Space & Earth,How snowflakes form,todo
-0776,388,PM,Medical & Health,How false teeth are made,todo
-0777,389,AM,Survival & Emergencies,How to find north using the sun,todo
-0778,389,PM,What If?,What if you could hold your breath like a whale?,todo
-0779,390,AM,History's Strange Stories,How the Statue of Liberty was built,todo
-0780,390,PM,Myths Busted,Did Vikings wear horned helmets?,todo
-0781,391,AM,How It's Made & Wild Jobs,How matches are made,todo
-0782,391,PM,How Things Work,How a power outlet works,todo
-0783,392,AM,Animals & Nature,How a sloth moves so slowly,todo
-0784,392,PM,AI & Future Tech,What is reinforcement learning?,todo
-0785,393,AM,Your Body,How adrenaline gives you superpowers,todo
-0786,393,PM,Mind & Brain,How the brain learns a new language,todo
-0787,394,AM,Food Science,How fermentation works,todo
-0788,394,PM,Engineering & Travel,How sonar works,todo
-0789,395,AM,Space & Earth,Why no two snowflakes are alike (probably),todo
-0790,395,PM,Medical & Health,How a nose job works,todo
-0791,396,AM,How Things Work,How a circuit breaker saves your house,todo
-0792,396,PM,History's Strange Stories,How Mount Rushmore was carved,todo
-0793,397,AM,Survival & Emergencies,How to find north using the stars,todo
-0794,397,PM,Your Body,Why you get butterflies in your stomach,todo
-0795,398,AM,AI & Future Tech,What is computer vision?,todo
-0796,398,PM,Animals & Nature,How a kangaroo hops so far,todo
-0797,399,AM,Myths Busted,Was Napoleon really short?,todo
-0798,399,PM,How It's Made & Wild Jobs,How lighters work,todo
-0799,400,AM,Medical & Health,How glasses fix blurry vision,todo
-0800,400,PM,Space & Earth,How clouds float,todo
-0801,401,AM,What If?,What if humans hibernated?,todo
-0802,401,PM,Engineering & Travel,How a helicopter rescue hoist works,todo
-0803,402,AM,Food Science,How kimchi is made,todo
-0804,402,PM,How Things Work,How glass is made,todo
-0805,403,AM,Mind & Brain,Why kids learn languages faster,todo
-0806,403,PM,History's Strange Stories,How the Hoover Dam was built,todo
-0807,404,AM,Survival & Emergencies,How to purify water in the wild,todo
-0808,404,PM,Your Body,What happens to your eyes when you stare at a screen all day?,todo
-0809,405,AM,AI & Future Tech,What is machine learning vs AI?,todo
-0810,405,PM,Animals & Nature,How a gecko walks on walls,todo
-0811,406,AM,Medical & Health,How contact lenses stay on your eye,todo
-0812,406,PM,Space & Earth,How fog forms,todo
-0813,407,AM,How Things Work,How a mirror works,todo
-0814,407,PM,Your Body,How your eye focuses on things,todo
-0815,408,AM,Engineering & Travel,How a lifeboat self-rights,todo
-0816,408,PM,History's Strange Stories,How the first skyscraper stood up,todo
-0817,409,AM,AI & Future Tech,How AI makes 3D models from photos,todo
-0818,409,PM,Survival & Emergencies,How to treat a burn,todo
-0819,410,AM,Myths Busted,Did people think the Earth was flat in the Middle Ages?,todo
-0820,410,PM,How It's Made & Wild Jobs,How tattoos stay in your skin,todo
-0821,411,AM,Food Science,How sushi rice is made,todo
-0822,411,PM,Animals & Nature,How a lizard drops its tail,todo
-0823,412,AM,Mind & Brain,How your brain reads jumbled words,todo
-0824,412,PM,What If?,What if you had a robot doctor at home?,todo
-0825,413,AM,Medical & Health,How eye drops dilate your pupils,todo
-0826,413,PM,Space & Earth,How rain forms,todo
-0827,414,AM,Your Body,Why you see stars when you rub your eyes,todo
-0828,414,PM,How Things Work,How a camera lens focuses,todo
-0829,415,AM,AI & Future Tech,How AI helps astronomers find planets,todo
-0830,415,PM,History's Strange Stories,How the Leaning Tower of Pisa hasn't fallen,todo
-0831,416,AM,Survival & Emergencies,How to survive a jellyfish-filled beach,todo
-0832,416,PM,Engineering & Travel,How a ship's anchor holds,todo
-0833,417,AM,Animals & Nature,How a pufferfish puffs up,todo
-0834,417,PM,Food Science,How tofu is made,todo
-0835,418,AM,Your Body,What happens when you get an eye floater?,todo
-0836,418,PM,Medical & Health,How doctors test your reflexes,todo
-0837,419,AM,Mind & Brain,Why your brain loves patterns,todo
-0838,419,PM,Space & Earth,How deserts form,todo
-0839,420,AM,How Things Work,How a telescope works,todo
-0840,420,PM,Myths Busted,Is the tongue map real?,todo
-0841,421,AM,How It's Made & Wild Jobs,How hair dye changes your hair color,todo
-0842,421,PM,AI & Future Tech,How AI decodes animal sounds,todo
-0843,422,AM,History's Strange Stories,How Pompeii was buried in a day,todo
-0844,422,PM,What If?,What if AI ran your whole day?,todo
-0845,423,AM,Survival & Emergencies,What to do if you fall off a boat,todo
-0846,423,PM,Animals & Nature,How a salmon finds its birthplace,todo
-0847,424,AM,Your Body,How your body grows taller,todo
-0848,424,PM,Engineering & Travel,How a container ship is loaded,todo
-0849,425,AM,Medical & Health,How a stethoscope works,todo
-0850,425,PM,How Things Work,How a microscope works,todo
-0851,426,AM,Space & Earth,How caves form,todo
-0852,426,PM,AI & Future Tech,How AI keeps airplanes safe,todo
-0853,427,AM,Food Science,How soy sauce is made,todo
-0854,427,PM,Mind & Brain,Why you see things that aren't there in the dark,todo
-0855,428,AM,History's Strange Stories,Was Atlantis real?,todo
-0856,428,PM,Your Body,Why you're taller in the morning,todo
-0857,429,AM,Animals & Nature,How a sea turtle finds the beach it was born on,todo
-0858,429,PM,Survival & Emergencies,How to float to survive in water,todo
-0859,430,AM,Myths Busted,Do you have only five senses?,todo
-0860,430,PM,How It's Made & Wild Jobs,How nail polish is made,todo
-0861,431,AM,Medical & Health,How a thermometer reads your temperature,todo
-0862,431,PM,How Things Work,How night-vision goggles work,todo
-0863,432,AM,Engineering & Travel,How shipping containers changed the world,todo
-0864,432,PM,AI & Future Tech,How AI could run a whole city's traffic lights,todo
-0865,433,AM,Space & Earth,How stalactites grow,todo
-0866,433,PM,What If?,What if every car drove itself tomorrow?,todo
-0867,434,AM,Your Body,What happens to your bones in space?,todo
-0868,434,PM,Food Science,How instant noodles are made,todo
-0869,435,AM,History's Strange Stories,How the Library of Alexandria was lost,todo
-0870,435,PM,Animals & Nature,How coral reefs are built by tiny animals,todo
-0871,436,AM,Mind & Brain,How your brain decides what to notice,todo
-0872,436,PM,Survival & Emergencies,How to survive a fall into a fast river,todo
-0873,437,AM,Medical & Health,How a pulse oximeter reads oxygen through your skin,todo
-0874,437,PM,How Things Work,How a thermal camera sees heat,todo
-0875,438,AM,AI & Future Tech,How AI tutors could teach kids,todo
-0876,438,PM,Space & Earth,How diamonds form,todo
-0877,439,AM,Engineering & Travel,How icebreaker ships smash ice,todo
-0878,439,PM,Your Body,How many bacteria live in your body?,todo
-0879,440,AM,Myths Busted,Does microwaving food make it radioactive?,todo
-0880,440,PM,How It's Made & Wild Jobs,How perfume is made,todo
-0881,441,AM,History's Strange Stories,How ancient people made fire,todo
-0882,441,PM,Animals & Nature,How a Venus flytrap catches flies,todo
-0883,442,AM,Food Science,How marshmallows are made,todo
-0884,442,PM,Survival & Emergencies,What to do if you're trapped in a cave,todo
-0885,443,AM,Medical & Health,How chemotherapy fights cancer,todo
-0886,443,PM,How Things Work,How a metal detector works,todo
-0887,444,AM,AI & Future Tech,How AI scams work and how to beat them,todo
-0888,444,PM,Your Body,What does your gut bacteria actually do?,todo
-0889,445,AM,Space & Earth,How gold got to Earth,todo
-0890,445,PM,Mind & Brain,Why you hear your name in a noisy room,todo
-0891,446,AM,What If?,What if you lost your sense of smell?,todo
-0892,446,PM,Engineering & Travel,How a space shuttle re-entered the atmosphere,todo
-0893,447,AM,Animals & Nature,How trees talk to each other underground,todo
-0894,447,PM,History's Strange Stories,How the wheel was invented,todo
-0895,448,AM,AI & Future Tech,How to tell if a photo is AI-generated,todo
-0896,448,PM,How Things Work,How airport scanners see through bags,todo
-0897,449,AM,Medical & Health,How radiation therapy targets tumors,todo
-0898,449,PM,Myths Busted,Is MSG bad for you?,todo
-0899,450,AM,How It's Made & Wild Jobs,How a mirror is made,todo
-0900,450,PM,Survival & Emergencies,How to survive a power outage in winter,todo
-0901,451,AM,Your Body,Why you have a belly button,todo
-0902,451,PM,Food Science,How cotton candy is made,todo
-0903,452,AM,Space & Earth,How oil was formed,todo
-0904,452,PM,Mind & Brain,Why you feel phantom phone vibrations,todo
-0905,453,AM,Animals & Nature,How a seed knows which way is up,todo
-0906,453,PM,Engineering & Travel,How heat shields protect spacecraft,todo
-0907,454,AM,History's Strange Stories,How writing was invented,todo
-0908,454,PM,AI & Future Tech,How AI watermarks work,todo
-0909,455,AM,How Things Work,How sunglasses block glare,todo
-0910,455,PM,Your Body,How your skin protects you,todo
-0911,456,AM,Medical & Health,How a biopsy works,todo
-0912,456,PM,What If?,What if you only slept 4 hours a night?,todo
-0913,457,AM,Survival & Emergencies,How to survive a heatwave without AC,todo
-0914,457,PM,Space & Earth,How mountains grow,todo
-0915,458,AM,Food Science,How jelly beans are made,todo
-0916,458,PM,Myths Busted,Does detox tea really detox?,todo
-0917,459,AM,How It's Made & Wild Jobs,How bricks are made,todo
-0918,459,PM,Animals & Nature,How a cactus stores water,todo
-0919,460,AM,AI & Future Tech,Why AI needs human feedback,todo
-0920,460,PM,Your Body,What happens when you get a blister?,todo
-0921,461,AM,History's Strange Stories,How the calendar was created,todo
-0922,461,PM,How Things Work,How a parachute works,todo
-0923,462,AM,Medical & Health,How doctors remove a brain tumor while you're awake,todo
-0924,462,PM,Engineering & Travel,How water towers work,todo
-0925,463,AM,Mind & Brain,How your brain handles pain,todo
-0926,463,PM,Survival & Emergencies,How to prepare a 72-hour emergency kit,todo
-0927,464,AM,Space & Earth,Why the Dead Sea makes you float,todo
-0928,464,PM,Your Body,Why your feet smell,todo
-0929,465,AM,AI & Future Tech,What is AI bias?,todo
-0930,465,PM,Animals & Nature,How the world's oldest trees survive,todo
-0931,466,AM,What If?,What if you ate nothing but bananas?,todo
-0932,466,PM,How Things Work,How a hot air balloon flies,todo
-0933,467,AM,Food Science,How gummy bears are made,todo
-0934,467,PM,History's Strange Stories,How leap years fixed the calendar,todo
-0935,468,AM,Medical & Health,How a spinal tap works,todo
-0936,468,PM,Engineering & Travel,How sewer systems work,todo
-0937,469,AM,Myths Busted,Do you need 8 glasses of water a day?,todo
-0938,469,PM,How It's Made & Wild Jobs,How steel is made,todo
-0939,470,AM,Survival & Emergencies,What to do if you smell gas at home,todo
-0940,470,PM,Space & Earth,How deep is the deepest ocean?,todo
-0941,471,AM,Mind & Brain,Why scratching an itch feels so good,todo
-0942,471,PM,Your Body,How sweat cools you down,todo
-0943,472,AM,AI & Future Tech,How AI could help cure diseases,todo
-0944,472,PM,Animals & Nature,How a carnivorous pitcher plant works,todo
-0945,473,AM,How Things Work,How a helicopter flies,todo
-0946,473,PM,History's Strange Stories,How chess was invented,todo
-0947,474,AM,Medical & Health,How epidurals work,todo
-0948,474,PM,Food Science,How candy canes get their stripes,todo
-0949,475,AM,Your Body,Why some people sweat more than others,todo
-0950,475,PM,Space & Earth,What lives at the bottom of the ocean?,todo
-0951,476,AM,Survival & Emergencies,What to do if carbon monoxide alarms go off,todo
-0952,476,PM,Engineering & Travel,How a water treatment plant makes water safe,todo
-0953,477,AM,AI & Future Tech,How smart homes predict what you want,todo
-0954,477,PM,What If?,What if you never got sunlight?,todo
-0955,478,AM,How Things Work,How a submarine dives and surfaces,todo
-0956,478,PM,Mind & Brain,How fear works in your brain,todo
-0957,479,AM,Animals & Nature,How mushrooms spread underground,todo
-0958,479,PM,Myths Busted,Is breakfast the most important meal?,todo
-0959,480,AM,How It's Made & Wild Jobs,How a sword is forged,todo
-0960,480,PM,Medical & Health,How a hernia is fixed,todo
-0961,481,AM,History's Strange Stories,How the first Olympics marathon began,todo
-0962,481,PM,Your Body,What happens when you get dehydrated?,todo
-0963,482,AM,Space & Earth,How glaciers move,todo
-0964,482,PM,AI & Future Tech,How robots are built in factories by other robots,todo
-0965,483,AM,Survival & Emergencies,How to survive a fall through a frozen pond with a friend,todo
-0966,483,PM,Food Science,How a pineapple grows,todo
-0967,484,AM,Engineering & Travel,How landfills work,todo
-0968,484,PM,How Things Work,How a ship made of steel floats,todo
-0969,485,AM,Animals & Nature,How a caterpillar becomes a butterfly,todo
-0970,485,PM,Medical & Health,How gallstones are removed,todo
-0971,486,AM,Your Body,How your blood clots,todo
-0972,486,PM,History's Strange Stories,How the first photo was taken,todo
-0973,487,AM,Mind & Brain,Why horror movies are fun,todo
-0974,487,PM,AI & Future Tech,How a robot dog climbs stairs,todo
-0975,488,AM,What If?,What if lightning hit your plane?,todo
-0976,488,PM,Space & Earth,What would happen if all the ice melted?,todo
-0977,489,AM,Myths Busted,Does muscle turn into fat?,todo
-0978,489,PM,How It's Made & Wild Jobs,How a bell is cast,todo
-0979,490,AM,Survival & Emergencies,What to do if a stranger follows you,todo
-0980,490,PM,How Things Work,How a bicycle stays upright,todo
-0981,491,AM,Animals & Nature,How a dragonfly hunts,todo
-0982,491,PM,Food Science,How a banana grows,todo
-0983,492,AM,Your Body,Why your blood is red,todo
-0984,492,PM,Engineering & Travel,How recycling plants sort trash,todo
-0985,493,AM,Medical & Health,How doctors treat frostbite,todo
-0986,493,PM,History's Strange Stories,How the first movie was made,todo
-0987,494,AM,AI & Future Tech,How lab-grown meat is made,todo
-0988,494,PM,Space & Earth,How geysers erupt,todo
-0989,495,AM,Mind & Brain,Why people love roller coasters,todo
-0990,495,PM,How Things Work,How gears make a bike easier to ride,todo
-0991,496,AM,Survival & Emergencies,How to spot a scam phone call,todo
-0992,496,PM,Your Body,What happens if you lose too much blood?,todo
-0993,497,AM,Animals & Nature,How a praying mantis hunts,todo
-0994,497,PM,Medical & Health,How hypothermia is treated in hospital,todo
-0995,498,AM,Myths Busted,Can you sweat out toxins?,todo
-0996,498,PM,How It's Made & Wild Jobs,How a statue is cast in bronze,todo
-0997,499,AM,Engineering & Travel,How a nuclear submarine stays underwater for months,todo
-0998,499,PM,History's Strange Stories,How the first video game was made,todo
-0999,500,AM,Food Science,Why seedless grapes exist,todo
-1000,500,PM,What If?,What if you sneezed in space?,todo
-1001,501,AM,AI & Future Tech,How vertical farms grow food without soil,todo
-1002,501,PM,Space & Earth,How the Grand Canyon formed,todo
-1003,502,AM,Your Body,How your spleen works,todo
-1004,502,PM,How Things Work,How a pressure cooker cooks faster,todo
-1005,503,AM,Survival & Emergencies,How to survive being lost in a big city without a phone,todo
-1006,503,PM,Animals & Nature,How termites build air-conditioned towers,todo
-1007,504,AM,Mind & Brain,How peer pressure changes your choices,todo
-1008,504,PM,Medical & Health,How the Heimlich maneuver works,todo
-1009,505,AM,AI & Future Tech,How 3D-printed houses are built,todo
-1010,505,PM,History's Strange Stories,How the first email was sent,todo
-1011,506,AM,Engineering & Travel,How elevators in skyscrapers are so fast,todo
-1012,506,PM,Your Body,What does your thyroid actually do?,todo
-1013,507,AM,Food Science,How watermelons are grown,todo
-1014,507,PM,Space & Earth,How islands form,todo
-1015,508,AM,How Things Work,How a nonstick pan works,todo
-1016,508,PM,Myths Busted,Does chocolate cause acne?,todo
-1017,509,AM,How It's Made & Wild Jobs,What a bomb disposal expert actually does,todo
-1018,509,PM,Animals & Nature,How a beaver builds a dam,todo
-1019,510,AM,Survival & Emergencies,What to do if you get altitude sickness,todo
-1020,510,PM,Medical & Health,How poison control treats swallowed chemicals,todo
-1021,511,AM,What If?,What if you cried in space?,todo
-1022,511,PM,AI & Future Tech,How flying cars work,todo
-1023,512,AM,Your Body,Why you have two kidneys but only one heart,todo
-1024,512,PM,History's Strange Stories,How the first text message was sent,todo
-1025,513,AM,Mind & Brain,Why you copy people's body language,todo
-1026,513,PM,How Things Work,How a kettle switches itself off,todo
-1027,514,AM,Space & Earth,How sand is made,todo
-1028,514,PM,Engineering & Travel,How revolving doors save energy,todo
-1029,515,AM,Animals & Nature,How a squirrel remembers where it hid nuts,todo
-1030,515,PM,Food Science,Why carrots are orange,todo
-1031,516,AM,Survival & Emergencies,How to survive on a mountain overnight,todo
-1032,516,PM,Medical & Health,How activated charcoal works,todo
-1033,517,AM,AI & Future Tech,How hyperloop was supposed to work,todo
-1034,517,PM,Your Body,What happens in your body when you fall in love?,todo
-1035,518,AM,History's Strange Stories,How the first website looked,todo
-1036,518,PM,Myths Busted,Does a cold shower boost your immune system?,todo
-1037,519,AM,How It's Made & Wild Jobs,What a deep-sea welder does,todo
-1038,519,PM,How Things Work,How a toaster knows when to pop,todo
-1039,520,AM,Space & Earth,Why the ocean is salty,todo
-1040,520,PM,Mind & Brain,How your brain makes decisions,todo
-1041,521,AM,What If?,What if you lit a match in space?,todo
-1042,521,PM,Engineering & Travel,How stadium roofs open and close,todo
-1043,522,AM,Animals & Nature,How crows solve puzzles,todo
-1044,522,PM,AI & Future Tech,How space elevators could work,todo
-1045,523,AM,Medical & Health,How doctors remove something stuck in your ear,todo
-1046,523,PM,Your Body,Why you remember smells so strongly,todo
-1047,524,AM,Survival & Emergencies,What to do if you encounter a moose,todo
-1048,524,PM,Food Science,How mushrooms are farmed,todo
-1049,525,AM,History's Strange Stories,How the first phone call sounded,todo
-1050,525,PM,How Things Work,How a can opener works,todo
-1051,526,AM,Space & Earth,How the ozone layer protects you,todo
-1052,526,PM,Your Body,How your nose smells,todo
-1053,527,AM,AI & Future Tech,How nuclear fusion could power the world,todo
-1054,527,PM,Animals & Nature,How parrots copy human speech,todo
-1055,528,AM,Myths Busted,Is lightning hotter than the sun?,todo
-1056,528,PM,How It's Made & Wild Jobs,What a storm chaser does,todo
-1057,529,AM,Medical & Health,How ear tubes work in kids,todo
-1058,529,PM,Engineering & Travel,How fake snow is made at ski resorts,todo
-1059,530,AM,Mind & Brain,Why you make worse choices when tired,todo
-1060,530,PM,Survival & Emergencies,What to do if you encounter an alligator,todo
-1061,531,AM,How Things Work,How an aerosol can works,todo
-1062,531,PM,History's Strange Stories,How lighthouses guided ships,todo
-1063,532,AM,Food Science,How a cow makes milk,todo
-1064,532,PM,What If?,What if you could breathe underwater?,todo
-1065,533,AM,Space & Earth,How a solar eclipse happens,todo
-1066,533,PM,Your Body,Why your hands get cold first,todo
-1067,534,AM,AI & Future Tech,How solid-state batteries could change phones,todo
-1068,534,PM,Animals & Nature,How a mosquito drinks blood without you noticing,todo
-1069,535,AM,Medical & Health,How sleep apnea machines work,todo
-1070,535,PM,Survival & Emergencies,What to do if you see a hippo,todo
-1071,536,AM,Engineering & Travel,How a snowplow clears roads,todo
-1072,536,PM,How Things Work,How glow sticks glow,todo
-1073,537,AM,Mind & Brain,How your brain keeps you balanced,todo
-1074,537,PM,History's Strange Stories,How the Pony Express delivered mail,todo
-1075,538,AM,Your Body,Why your fingers turn white in the cold,todo
-1076,538,PM,Myths Busted,Do sharks have to keep swimming to breathe?,todo
-1077,539,AM,How It's Made & Wild Jobs,What a smoke jumper does,todo
-1078,539,PM,AI & Future Tech,How satellites give internet from space,todo
-1079,540,AM,Space & Earth,How a lunar eclipse happens,todo
-1080,540,PM,Food Science,How lactose intolerance works,todo
-1081,541,AM,Animals & Nature,How a tick finds you,todo
-1082,541,PM,Medical & Health,How a sleep study works,todo
-1083,542,AM,Survival & Emergencies,What to do if a bull charges,todo
-1084,542,PM,How Things Work,How fireworks get their colors,todo
-1085,543,AM,Your Body,How your vocal cords make sound,todo
-1086,543,PM,What If?,What if the moon was as close as the space station?,todo
-1087,544,AM,Engineering & Travel,How salt melts ice on roads,todo
-1088,544,PM,History's Strange Stories,How telegrams crossed oceans,todo
-1089,545,AM,AI & Future Tech,How smart contact lenses could work,todo
-1090,545,PM,Space & Earth,What would happen if Earth stopped spinning?,todo
-1091,546,AM,Mind & Brain,Why you get motion sickness,todo
-1092,546,PM,Animals & Nature,How lice spread,todo
-1093,547,AM,Medical & Health,How a concussion affects your brain,todo
-1094,547,PM,Food Science,How gluten affects some people,todo
-1095,548,AM,Myths Busted,Do humans have a sixth sense for danger?,todo
-1096,548,PM,How It's Made & Wild Jobs,What a window cleaner on skyscrapers does,todo
-1097,549,AM,Your Body,Why your voice changes during puberty,todo
-1098,549,PM,How Things Work,How sparklers work,todo
-1099,550,AM,Survival & Emergencies,How to survive a stampede of animals,todo
-1100,550,PM,AI & Future Tech,How exoskeletons help people walk,todo
-1101,551,AM,History's Strange Stories,How trains changed time zones,todo
-1102,551,PM,Engineering & Travel,How traffic jams form from nothing,todo
-1103,552,AM,Space & Earth,How fast the Earth is spinning right now,todo
-1104,552,PM,Animals & Nature,How bed bugs hide,todo
-1105,553,AM,Medical & Health,How doctors decide between a cast and surgery,todo
-1106,553,PM,Your Body,What happens to your body when you run a marathon?,todo
-1107,554,AM,What If?,What if Earth stopped orbiting the sun?,todo
-1108,554,PM,How Things Work,How a mechanical watch keeps time,todo
-1109,555,AM,Mind & Brain,How your brain uses 20% of your energy,todo
-1110,555,PM,AI & Future Tech,How the first computer worked,todo
-1111,556,AM,Survival & Emergencies,What to do if a wasp is in your car,todo
-1112,556,PM,Food Science,What happens when you eat expired food,todo
-1113,557,AM,History's Strange Stories,How the first car was invented,todo
-1114,557,PM,Space & Earth,How gravity works,todo
-1115,558,AM,Myths Busted,Does your phone battery need to drain fully?,todo
-1116,558,PM,How It's Made & Wild Jobs,What an air traffic controller sees,todo
-1117,559,AM,Animals & Nature,How cockroaches survive almost anything,todo
-1118,559,PM,Your Body,Why do we have toenails?,todo
-1119,560,AM,Engineering & Travel,How roundabouts reduce crashes,todo
-1120,560,PM,Medical & Health,How crutches should actually be used,todo
-1121,561,AM,How Things Work,How an atomic clock works,todo
-1122,561,PM,AI & Future Tech,How the internet was invented,todo
-1123,562,AM,Survival & Emergencies,How to survive a sandstorm,todo
-1124,562,PM,Mind & Brain,How sleep cleans your brain,todo
-1125,563,AM,History's Strange Stories,How traffic lights were invented,todo
-1126,563,PM,Your Body,How your body knows when to wake up,todo
-1127,564,AM,Food Science,Why you shouldn't wash raw chicken,todo
-1128,564,PM,Space & Earth,Why you weigh less on the moon,todo
-1129,565,AM,Animals & Nature,How the immortal jellyfish turns back time,todo
-1130,565,PM,Medical & Health,How physical therapy rebuilds muscles,todo
-1131,566,AM,What If?,What if you took a bath in the Dead Sea for an hour?,todo
-1132,566,PM,How Things Work,How a vinyl record stores music,todo
-1133,567,AM,Engineering & Travel,How speed bumps are designed,todo
-1134,567,PM,AI & Future Tech,How smartphones changed in 20 years,todo
-1135,568,AM,Myths Busted,Do private browsing modes hide you from everyone?,todo
-1136,568,PM,How It's Made & Wild Jobs,What a forensic scientist does at a crime scene,todo
-1137,569,AM,Your Body,What happens to your heart rate when you dive into cold water?,todo
-1138,569,PM,Survival & Emergencies,How to survive a hailstorm,todo
-1139,570,AM,History's Strange Stories,How seatbelts became law,todo
-1140,570,PM,Space & Earth,How a space suit keeps you alive,todo
-1141,571,AM,Animals & Nature,How the loudest animal in the ocean makes sound,todo
-1142,571,PM,Medical & Health,How surgeons scrub in before surgery,todo
-1143,572,AM,Mind & Brain,Why all-nighters hurt your memory,todo
-1144,572,PM,How Things Work,How a radio receives signals,todo
-1145,573,AM,Food Science,How food poisoning happens,todo
-1146,573,PM,AI & Future Tech,What happens to your data when you use free apps,todo
-1147,574,AM,Engineering & Travel,How highway signs are designed to be read fast,todo
-1148,574,PM,Your Body,Why you can't tickle yourself,todo
-1149,575,AM,Survival & Emergencies,What to do if you're struck by lightning,todo
-1150,575,PM,What If?,What if a volcano erupted under a city?,todo
-1151,576,AM,History's Strange Stories,How the first rocket flew,todo
-1152,576,PM,Space & Earth,How Mars rovers drive on another planet,todo
-1153,577,AM,Animals & Nature,How the smallest frog in the world lives,todo
-1154,577,PM,Medical & Health,Why surgeons wear green or blue,todo
-1155,578,AM,Myths Busted,Does closing apps save battery?,todo
-1156,578,PM,How It's Made & Wild Jobs,What a food taster does,todo
-1157,579,AM,How Things Work,How a TV shows color,todo
-1158,579,PM,AI & Future Tech,How your phone tracks you,todo
-1159,580,AM,Your Body,How your body makes vitamin D from sunlight,todo
-1160,580,PM,Mind & Brain,How your brain changes as you age,todo
-1161,581,AM,Food Science,How long leftovers are safe,todo
-1162,581,PM,Engineering & Travel,How airports handle your luggage,todo
-1163,582,AM,Survival & Emergencies,How to survive a sinkhole,todo
-1164,582,PM,History's Strange Stories,How Sputnik started the space race,todo
-1165,583,AM,Space & Earth,How we could live on Mars,todo
-1166,583,PM,Animals & Nature,How a blue whale eats tiny shrimp,todo
-1167,584,AM,Medical & Health,How hospitals keep operating rooms germ-free,todo
-1168,584,PM,How Things Work,How a projector works,todo
-1169,585,AM,AI & Future Tech,How AI predicts what you'll type next,todo
-1170,585,PM,Your Body,What happens when you eat a whole lemon?,todo
-1171,586,AM,What If?,What if you jumped into a 10-meter-deep ball pit?,todo
-1172,586,PM,Myths Busted,Can AI really read your mind?,todo
-1173,587,AM,How It's Made & Wild Jobs,What a crash test engineer does,todo
-1174,587,PM,Mind & Brain,How a left-handed brain is different,todo
-1175,588,AM,Food Science,Why reheating rice can be risky,todo
-1176,588,PM,Engineering & Travel,How a boarding bridge connects to a plane,todo
-1177,589,AM,Survival & Emergencies,What to do if you're stuck on a broken ski lift,todo
-1178,589,PM,History's Strange Stories,How the black box was invented,todo
-1179,590,AM,Space & Earth,How the first person got to the moon,todo
-1180,590,PM,Animals & Nature,How animals know an earthquake is coming (the science),todo
-1181,591,AM,Medical & Health,How the first surgery with anesthesia happened,todo
-1182,591,PM,How Things Work,How an electric guitar makes sound,todo
-1183,592,AM,AI & Future Tech,How AI could change school in 10 years,todo
-1184,592,PM,Your Body,How much air you breathe in a day,todo
+0001,1,AM,History's Strange Stories,How the pyramids were built,todo
+0002,1,PM,Your Body,What happens if you never sleep?,todo
+0003,2,AM,Ancient Civilizations,How the first cities were built in Mesopotamia,todo
+0004,2,PM,AI & Future Tech,How does AI actually pick its next word?,todo
+0005,3,AM,Great Minds & Inventors,How Nikola Tesla changed electricity,todo
+0006,3,PM,How Things Work,How a microwave heats food,todo
+0007,4,AM,History's Mysteries,What is the Voynich manuscript?,todo
+0008,4,PM,Medical & Health,How doctors remove a kidney stone,todo
+0009,5,AM,African History,Was Mansa Musa the richest person ever?,todo
+0010,5,PM,Animals & Nature,How a botfly lays eggs using mosquitoes,todo
+0011,6,AM,History's Strange Stories,How the Romans built roads that still exist,todo
+0012,6,PM,Space & Earth,What happens to your body in space?,todo
+0013,7,AM,History's Mysteries,What happened to the Mary Celeste?,todo
+0014,7,PM,Survival & Emergencies,You have 1 minute after falling through ice,todo
+0015,8,AM,Ancient Civilizations,Why the Sumerians invented writing,todo
+0016,8,PM,Engineering & Travel,How a plane stays in the air,todo
+0017,9,AM,History's Strange Stories,How ancient Egyptians made mummies,todo
+0018,9,PM,Food Science,Why garlic smells so strong,todo
+0019,10,AM,Great Minds & Inventors,Why Edison and Tesla fought the current war,todo
+0020,10,PM,Mind & Brain,Why you dream,todo
+0021,11,AM,History's Strange Stories,"How Roman concrete lasts 2,000 years",todo
+0022,11,PM,Myths Busted,Do we really use only 10% of our brain?,todo
+0023,12,AM,African History,How Mansa Musa's journey crashed the price of gold,todo
+0024,12,PM,How It's Made & Wild Jobs,How pencils are made,todo
+0025,13,AM,History's Strange Stories,How knights put on armor,todo
+0026,13,PM,What If?,What if humans could photosynthesize?,todo
+0027,14,AM,Ancient Civilizations,Were the Hanging Gardens of Babylon real?,todo
+0028,14,PM,Your Body,What happens if you hold in a sneeze?,todo
+0029,15,AM,History's Strange Stories,How castles were defended,todo
+0030,15,PM,AI & Future Tech,"What is a neural network, really?",todo
+0031,16,AM,History's Mysteries,What happened to the lost colony of Roanoke?,todo
+0032,16,PM,How Things Work,How a refrigerator keeps food cold,todo
+0033,17,AM,Great Minds & Inventors,How Ada Lovelace wrote the first computer program,todo
+0034,17,PM,Medical & Health,How a cast is removed without cutting your skin,todo
+0035,18,AM,History's Strange Stories,How a catapult works,todo
+0036,18,PM,Animals & Nature,How a tapeworm survives inside you,todo
+0037,19,AM,African History,How Great Zimbabwe was built without mortar,todo
+0038,19,PM,Space & Earth,What would happen if you fell into a black hole?,todo
+0039,20,AM,History's Strange Stories,How a trebuchet throws so far,todo
+0040,20,PM,Survival & Emergencies,What to do if your car goes into water,todo
+0041,21,AM,Ancient Civilizations,"How Mohenjo-daro had drains 4,500 years ago",todo
+0042,21,PM,Engineering & Travel,Why airplane windows are round,todo
+0043,22,AM,History's Strange Stories,How Vikings navigated without compasses,todo
+0044,22,PM,Food Science,Why spicy food burns,todo
+0045,23,AM,Great Minds & Inventors,How Alan Turing imagined the modern computer,todo
+0046,23,PM,Mind & Brain,Why you forget your dreams,todo
+0047,24,AM,History's Mysteries,What really happened at Dyatlov Pass?,todo
+0048,24,PM,Your Body,Why do you get goosebumps?,todo
+0049,25,AM,African History,How the Benin Bronzes were made,todo
+0050,25,PM,AI & Future Tech,How does AI learn from data?,todo
+0051,26,AM,History's Strange Stories,How sailors used the stars,todo
+0052,26,PM,How Things Work,How an air conditioner works,todo
+0053,27,AM,Ancient Civilizations,How the Terracotta Army was made,todo
+0054,27,PM,Myths Busted,Do goldfish really have 3-second memories?,todo
+0055,28,AM,History's Strange Stories,How scurvy was beaten by limes,todo
+0056,28,PM,How It's Made & Wild Jobs,How crayons are made,todo
+0057,29,AM,Ancient Civilizations,Why the Terracotta Army has thousands of different faces,todo
+0058,29,PM,Medical & Health,How braces move your teeth,todo
+0059,30,AM,Great Minds & Inventors,How actress Hedy Lamarr co-invented frequency hopping,todo
+0060,30,PM,Animals & Nature,How the zombie-ant fungus takes over ants,todo
+0061,31,AM,History's Strange Stories,How people brushed teeth before toothbrushes,todo
+0062,31,PM,Space & Earth,How astronauts go to the toilet in space,todo
+0063,32,AM,History's Mysteries,Is the Bermuda Triangle really dangerous?,todo
+0064,32,PM,What If?,What if you never cut your hair?,todo
+0065,33,AM,African History,Were the Walls of Benin longer than the Great Wall?,todo
+0066,33,PM,Survival & Emergencies,How to survive a rip current,todo
+0067,34,AM,History's Strange Stories,How people stayed cool before air conditioning,todo
+0068,34,PM,Your Body,What happens to your body when you hold your breath?,todo
+0069,35,AM,History's Mysteries,What was the Wow! signal?,todo
+0070,35,PM,Engineering & Travel,Why you have to put your phone in airplane mode,todo
+0071,36,AM,Ancient Civilizations,How the Maya calendar worked,todo
+0072,36,PM,AI & Future Tech,Why AI sometimes makes things up,todo
+0073,37,AM,Great Minds & Inventors,"How Archimedes shouted ""Eureka""",todo
+0074,37,PM,Food Science,Why milk helps with spicy food,todo
+0075,38,AM,History's Strange Stories,How people told time before clocks,todo
+0076,38,PM,How Things Work,How a toilet flushes,todo
+0077,39,AM,History's Mysteries,Who made the Nazca lines and why?,todo
+0078,39,PM,Mind & Brain,What is déjà vu?,todo
+0079,40,AM,African History,How the rock churches of Lalibela were carved,todo
+0080,40,PM,Medical & Health,How a root canal works,todo
+0081,41,AM,History's Strange Stories,How medieval doctors treated illness,todo
+0082,41,PM,Animals & Nature,How a mosquito finds you in the dark,todo
+0083,42,AM,Ancient Civilizations,How the Maya built cities in the jungle,todo
+0084,42,PM,Space & Earth,How astronauts sleep in space,todo
+0085,43,AM,History's Strange Stories,How the plague spread,todo
+0086,43,PM,Survival & Emergencies,What to do if you're lost in the woods,todo
+0087,44,AM,Great Minds & Inventors,How Eratosthenes measured the Earth with a stick,todo
+0088,44,PM,Your Body,Why your stomach growls,todo
+0089,45,AM,History's Strange Stories,Why plague doctors wore bird masks,todo
+0090,45,PM,Myths Busted,Does cracking knuckles cause arthritis?,todo
+0091,46,AM,History's Mysteries,What was the Tunguska explosion?,todo
+0092,46,PM,How It's Made & Wild Jobs,How LEGO bricks are made,todo
+0093,47,AM,African History,Why Sudan has more pyramids than Egypt,todo
+0094,47,PM,AI & Future Tech,How facial recognition finds one face in a crowd,todo
+0095,48,AM,History's Strange Stories,How the first vaccine was discovered,todo
+0096,48,PM,Engineering & Travel,How pilots land in fog,todo
+0097,49,AM,Ancient Civilizations,How the Aztecs built a city on a lake,todo
+0098,49,PM,How Things Work,How a lock and key work,todo
+0099,50,AM,History's Strange Stories,How penicillin was discovered by accident,todo
+0100,50,PM,What If?,What if you swallowed a magnet?,todo
+0101,51,AM,Great Minds & Inventors,How Ibn al-Haytham explained how we see,todo
+0102,51,PM,Medical & Health,How a tooth is pulled,todo
+0103,52,AM,History's Strange Stories,How people kept food cold before fridges,todo
+0104,52,PM,Animals & Nature,Why mosquitoes love some people more,todo
+0105,53,AM,African History,How the Kingdom of Aksum became a world power,todo
+0106,53,PM,Space & Earth,How astronauts shower in space,todo
+0107,54,AM,History's Strange Stories,How the printing press changed the world,todo
+0108,54,PM,Food Science,How popcorn pops,todo
+0109,55,AM,Ancient Civilizations,How Aztec floating gardens fed a whole city,todo
+0110,55,PM,Your Body,What happens when you crack your knuckles?,todo
+0111,56,AM,History's Strange Stories,How paper money was invented,todo
+0112,56,PM,Mind & Brain,Why you jerk awake when falling asleep,todo
+0113,57,AM,Great Minds & Inventors,How Al-Khwarizmi gave us algebra,todo
+0114,57,PM,Survival & Emergencies,How to survive an avalanche,todo
+0115,58,AM,History's Strange Stories,How the first coins were made,todo
+0116,58,PM,AI & Future Tech,How AI turns text into images,todo
+0117,59,AM,Ancient Civilizations,How the Inca sent messages with knotted strings,todo
+0118,59,PM,How Things Work,How a zipper works,todo
+0119,60,AM,History's Mysteries,What's buried on Oak Island?,todo
+0120,60,PM,Medical & Health,How dentists fill a cavity,todo
+0121,61,AM,African History,How Timbuktu became a city of books,todo
+0122,61,PM,Engineering & Travel,How autopilot flies a plane,todo
+0123,62,AM,History's Strange Stories,How the first camera worked,todo
+0124,62,PM,Your Body,Why do you yawn when others yawn?,todo
+0125,63,AM,History's Mysteries,What happened to the Flannan Isles lighthouse keepers?,todo
+0126,63,PM,Animals & Nature,How a spider spins a web,todo
+0127,64,AM,Great Minds & Inventors,"How Zhang Heng built an earthquake detector 2,000 years ago",todo
+0128,64,PM,Myths Busted,Does sugar make kids hyper?,todo
+0129,65,AM,Ancient Civilizations,How Inca roads crossed the Andes,todo
+0130,65,PM,How It's Made & Wild Jobs,How glass bottles are made,todo
+0131,66,AM,History's Strange Stories,How the light bulb was invented,todo
+0132,66,PM,Space & Earth,What happens if you take off your helmet in space?,todo
+0133,67,AM,History's Mysteries,What happened to Amelia Earhart?,todo
+0134,67,PM,Food Science,How bread rises,todo
+0135,68,AM,African History,Why the Great Mosque of Djenné is replastered every year,todo
+0136,68,PM,Survival & Emergencies,What to do in an earthquake,todo
+0137,69,AM,History's Strange Stories,How the first airplane flew,todo
+0138,69,PM,AI & Future Tech,How AI makes videos from a sentence,todo
+0139,70,AM,Ancient Civilizations,How Inca walls fit together without mortar,todo
+0140,70,PM,Mind & Brain,What is sleep paralysis?,todo
+0141,71,AM,History's Strange Stories,How the Titanic sank,todo
+0142,71,PM,How Things Work,How a ballpoint pen works,todo
+0143,72,AM,Great Minds & Inventors,"Who was Imhotep, the first known architect?",todo
+0144,72,PM,What If?,What if you only ate fast food for a month?,todo
+0145,73,AM,History's Strange Stories,How the telephone was invented,todo
+0146,73,PM,Your Body,What happens if you swallow a cherry pit?,todo
+0147,74,AM,African History,Who made the Nok terracotta sculptures?,todo
+0148,74,PM,Medical & Health,How LASIK eye surgery works,todo
+0149,75,AM,History's Strange Stories,Why the Titanic's rivets mattered,todo
+0150,75,PM,Animals & Nature,Why spider silk is stronger than steel (by weight),todo
+0151,76,AM,African History,How the Ife heads were cast,todo
+0152,76,PM,Space & Earth,How a rocket reaches space,todo
+0153,77,AM,Ancient Civilizations,How the Easter Island statues were moved,todo
+0154,77,PM,Engineering & Travel,How a plane's black box survives a crash,todo
+0155,78,AM,Great Minds & Inventors,Who was Hypatia of Alexandria?,todo
+0156,78,PM,AI & Future Tech,How AI clones a voice,todo
+0157,79,AM,History's Strange Stories,How the Great Wall of China was built,todo
+0158,79,PM,Survival & Emergencies,How to survive a tornado,todo
+0159,80,AM,History's Mysteries,How the sailing stones of Death Valley move,todo
+0160,80,PM,How Things Work,How a light bulb works,todo
+0161,81,AM,African History,"How the Igbo-Ukwu bronzes were made 1,000 years ago",todo
+0162,81,PM,Your Body,Why your fingers wrinkle in water,todo
+0163,82,AM,History's Strange Stories,How Stonehenge was built,todo
+0164,82,PM,Myths Busted,Do you lose most body heat through your head?,todo
+0165,83,AM,Ancient Civilizations,How Petra was carved out of a cliff,todo
+0166,83,PM,How It's Made & Wild Jobs,How aluminum cans are made,todo
+0167,84,AM,History's Strange Stories,How Machu Picchu survives earthquakes,todo
+0168,84,PM,Food Science,How cheese is made,todo
+0169,85,AM,Great Minds & Inventors,How Mary Anning found sea monsters,todo
+0170,85,PM,Medical & Health,How a pacemaker keeps your heart beating,todo
+0171,86,AM,History's Strange Stories,How the Colosseum was flooded for sea battles,todo
+0172,86,PM,Animals & Nature,How a chameleon changes color,todo
+0173,87,AM,History's Mysteries,What is the Phaistos disc?,todo
+0174,87,PM,Mind & Brain,Why you talk in your sleep,todo
+0175,88,AM,History's Strange Stories,How Alcatraz prisoners escaped,todo
+0176,88,PM,Space & Earth,How a rocket lands itself,todo
+0177,89,AM,Ancient Civilizations,How Angkor Wat was built,todo
+0178,89,PM,AI & Future Tech,How to spot a deepfake,todo
+0179,90,AM,History's Strange Stories,How gladiators really fought,todo
+0180,90,PM,Engineering & Travel,How plane toilets work,todo
+0181,91,AM,Great Minds & Inventors,How Louis Pasteur made milk safe,todo
+0182,91,PM,Your Body,What happens when you get brain freeze?,todo
+0183,92,AM,History's Strange Stories,How ancient Olympics were different,todo
+0184,92,PM,What If?,What if you drank only coffee for a week?,todo
+0185,93,AM,Ancient Civilizations,Why Göbekli Tepe changed history,todo
+0186,93,PM,How Things Work,How an LED makes light,todo
+0187,94,AM,History's Strange Stories,How Morse code saved ships,todo
+0188,94,PM,Survival & Emergencies,What to do if you're caught in a flood,todo
+0189,95,AM,History's Mysteries,What happened to the Franklin expedition?,todo
+0190,95,PM,Medical & Health,How a heart transplant works,todo
+0191,96,AM,African History,What is the Ishango bone?,todo
+0192,96,PM,Animals & Nature,How an octopus camouflages instantly,todo
+0193,97,AM,History's Strange Stories,How the first submarine worked,todo
+0194,97,PM,Food Science,Why some cheese has holes,todo
+0195,98,AM,Great Minds & Inventors,How Florence Nightingale used charts to save lives,todo
+0196,98,PM,Space & Earth,How the space station stays in orbit,todo
+0197,99,AM,Ancient Civilizations,How Persian qanats brought water to the desert,todo
+0198,99,PM,AI & Future Tech,How self-driving cars see the road,todo
+0199,100,AM,History's Strange Stories,How Leonardo da Vinci's inventions worked,todo
+0200,100,PM,Myths Busted,Does shaving make hair grow back thicker?,todo
+0201,101,AM,History's Mysteries,What happened to the Princes in the Tower?,todo
+0202,101,PM,How It's Made & Wild Jobs,How paper is made from trees,todo
+0203,102,AM,African History,How Hannibal crossed the Alps with elephants,todo
+0204,102,PM,Your Body,Why you get hiccups,todo
+0205,103,AM,History's Strange Stories,How Galileo proved the Earth moves,todo
+0206,103,PM,Mind & Brain,How your brain stores memories,todo
+0207,104,AM,African History,Who was Queen Amina of Zazzau?,todo
+0208,104,PM,How Things Work,How a battery stores energy,todo
+0209,105,AM,Ancient Civilizations,What was Greek fire?,todo
+0210,105,PM,Engineering & Travel,Why planes leave white trails,todo
+0211,106,AM,Great Minds & Inventors,How Gregor Mendel discovered genes with peas,todo
+0212,106,PM,Survival & Emergencies,How to survive a lightning storm outdoors,todo
+0213,107,AM,History's Strange Stories,How Marie Curie discovered radium,todo
+0214,107,PM,Medical & Health,How a defibrillator restarts a heart,todo
+0215,108,AM,History's Mysteries,How old is the Shroud of Turin?,todo
+0216,108,PM,Animals & Nature,How an octopus thinks with its arms,todo
+0217,109,AM,African History,How Carthage rivaled Rome,todo
+0218,109,PM,AI & Future Tech,How a robot learns to walk,todo
+0219,110,AM,History's Strange Stories,How X-rays were discovered by accident,todo
+0220,110,PM,Your Body,What happens to your body when you drink only water for a week?,todo
+0221,111,AM,Ancient Civilizations,What is the Antikythera mechanism?,todo
+0222,111,PM,Space & Earth,Why the space station doesn't fall down,todo
+0223,112,AM,Great Minds & Inventors,How Darwin's finches explained evolution,todo
+0224,112,PM,What If?,What if you stopped using your phone for a month?,todo
+0225,113,AM,History's Strange Stories,How the microwave oven was invented by accident,todo
+0226,113,PM,Food Science,How chocolate is made,todo
+0227,114,AM,African History,What is the Golden Stool of the Ashanti?,todo
+0228,114,PM,How Things Work,How a phone charger works,todo
+0229,115,AM,History's Mysteries,What happened to the Sphinx's nose?,todo
+0230,115,PM,Survival & Emergencies,What to do if a bear charges at you,todo
+0231,116,AM,History's Strange Stories,How Newton discovered gravity,todo
+0232,116,PM,Mind & Brain,Why you forget names right after hearing them,todo
+0233,117,AM,Ancient Civilizations,How Archimedes defended a city with machines,todo
+0234,117,PM,Engineering & Travel,How turbulence works (and why it's safe),todo
+0235,118,AM,History's Strange Stories,How Velcro was inspired by a dog walk,todo
+0236,118,PM,Medical & Health,How CPR keeps someone alive,todo
+0237,119,AM,Great Minds & Inventors,How Einstein changed physics in one year,todo
+0238,119,PM,Myths Busted,Does reading in the dark ruin your eyes?,todo
+0239,120,AM,History's Strange Stories,How the first computer bug was a real bug,todo
+0240,120,PM,How It's Made & Wild Jobs,How toilet paper is made,todo
+0241,121,AM,Ancient Civilizations,How Spartan boys were trained,todo
+0242,121,PM,Animals & Nature,How a jellyfish lives without a brain,todo
+0243,122,AM,History's Mysteries,What happened to Rome's Ninth Legion?,todo
+0244,122,PM,AI & Future Tech,How AI beat the world champion at Go,todo
+0245,123,AM,African History,Who was Queen Nzinga?,todo
+0246,123,PM,Your Body,Why do you get a stitch when you run?,todo
+0247,124,AM,History's Strange Stories,How codebreakers cracked Enigma,todo
+0248,124,PM,Space & Earth,How astronauts train underwater,todo
+0249,125,AM,History's Mysteries,Why the Baghdad battery probably wasn't a battery,todo
+0250,125,PM,How Things Work,How wireless charging works,todo
+0251,126,AM,Great Minds & Inventors,How Katherine Johnson's math got astronauts home,todo
+0252,126,PM,Food Science,Why chocolate is toxic to dogs,todo
+0253,127,AM,Ancient Civilizations,How Roman aqueducts carried water for miles,todo
+0254,127,PM,Survival & Emergencies,What to do if you meet a mountain lion,todo
+0255,128,AM,History's Strange Stories,How the Wright brothers learned to fly,todo
+0256,128,PM,Your Body,What happens inside you when you blush?,todo
+0257,129,AM,History's Mysteries,What was the dancing plague of 1518?,todo
+0258,129,PM,Medical & Health,How an MRI sees inside your body,todo
+0259,130,AM,African History,Who was Yaa Asantewaa?,todo
+0260,130,PM,AI & Future Tech,How AI plays chess,todo
+0261,131,AM,History's Strange Stories,How the first heart transplant happened,todo
+0262,131,PM,Animals & Nature,How a starfish regrows an arm,todo
+0263,132,AM,Great Minds & Inventors,How George Washington Carver saved farms with peanuts,todo
+0264,132,PM,Engineering & Travel,How a jet engine works,todo
+0265,133,AM,Ancient Civilizations,How Roman baths were heated,todo
+0266,133,PM,What If?,"What if you walked 10,000 steps every day for a year?",todo
+0267,134,AM,History's Strange Stories,How dentistry worked 300 years ago,todo
+0268,134,PM,Mind & Brain,Why you walk into a room and forget why,todo
+0269,135,AM,African History,How Mapungubwe made golden rhinos,todo
+0270,135,PM,Space & Earth,What does space smell like?,todo
+0271,136,AM,History's Mysteries,What was the Bloop sound in the ocean?,todo
+0272,136,PM,How Things Work,How a touchscreen knows where you tap,todo
+0273,137,AM,African History,How the Battle of Adwa kept Ethiopia free,todo
+0274,137,PM,Myths Busted,Is the Great Wall visible from space?,todo
+0275,138,AM,History's Strange Stories,How soap was invented,todo
+0276,138,PM,How It's Made & Wild Jobs,How toothpaste gets its stripes,todo
+0277,139,AM,Ancient Civilizations,How Romans used public toilets,todo
+0278,139,PM,Your Body,Why your eyes water when you cut onions,todo
+0279,140,AM,Great Minds & Inventors,How Garrett Morgan invented a safety hood,todo
+0280,140,PM,AI & Future Tech,How AI translates languages instantly,todo
+0281,141,AM,History's Strange Stories,How toilets were invented,todo
+0282,141,PM,Medical & Health,How an X-ray works,todo
+0283,142,AM,History's Mysteries,Has anyone cracked the Kryptos code?,todo
+0284,142,PM,Survival & Emergencies,What to do if a shark is near you,todo
+0285,143,AM,African History,Why Ethiopia has 13 months,todo
+0286,143,PM,Food Science,How coffee wakes you up,todo
+0287,144,AM,History's Strange Stories,How people survived winters 500 years ago,todo
+0288,144,PM,Animals & Nature,How an axolotl regrows body parts,todo
+0289,145,AM,Ancient Civilizations,Who really built the pyramids of Giza?,todo
+0290,145,PM,Engineering & Travel,How planes are de-iced,todo
+0291,146,AM,History's Strange Stories,How pirates actually lived,todo
+0292,146,PM,Space & Earth,How hot is the sun's core?,todo
+0293,147,AM,Great Minds & Inventors,How Lewis Latimer made light bulbs last longer,todo
+0294,147,PM,How Things Work,How your phone's camera takes a photo,todo
+0295,148,AM,History's Strange Stories,How the first map of the world was made,todo
+0296,148,PM,Mind & Brain,How optical illusions trick your brain,todo
+0297,149,AM,Ancient Civilizations,Cleopatra lived closer to the Moon landing than to the pyramids,todo
+0298,149,PM,Your Body,What happens to your body in the first hour after you wake up?,todo
+0299,150,AM,History's Strange Stories,How the Moon landing was filmed,todo
+0300,150,PM,AI & Future Tech,How voice assistants understand you,todo
+0301,151,AM,African History,Who was Sundiata Keita?,todo
+0302,151,PM,What If?,What if you didn't brush your teeth for a year?,todo
+0303,152,AM,History's Strange Stories,How the Panama Canal was dug,todo
+0304,152,PM,Medical & Health,How a CT scan works,todo
+0305,153,AM,Great Minds & Inventors,How Benjamin Franklin proved lightning is electricity,todo
+0306,153,PM,Survival & Emergencies,What to do if a dog attacks,todo
+0307,154,AM,History's Strange Stories,How the Eiffel Tower was built,todo
+0308,154,PM,Animals & Nature,How a shark smells blood,todo
+0309,155,AM,Ancient Civilizations,How Tutankhamun's tomb was found,todo
+0310,155,PM,Myths Busted,Does lightning never strike twice?,todo
+0311,156,AM,History's Strange Stories,How the Statue of Liberty was built,todo
+0312,156,PM,How It's Made & Wild Jobs,How soap bars are made,todo
+0313,157,AM,History's Mysteries,What makes Antarctica's Blood Falls red?,todo
+0314,157,PM,How Things Work,How GPS knows where you are,todo
+0315,158,AM,African History,How the Kano city walls were built,todo
+0316,158,PM,Space & Earth,How the sun makes light,todo
+0317,159,AM,History's Strange Stories,How Mount Rushmore was carved,todo
+0318,159,PM,Food Science,What happens when you drink too much coffee,todo
+0319,160,AM,Great Minds & Inventors,How James Watt improved the steam engine,todo
+0320,160,PM,Your Body,Why does your leg fall asleep?,todo
+0321,161,AM,Ancient Civilizations,How the Rosetta Stone cracked Egyptian hieroglyphs,todo
+0322,161,PM,Engineering & Travel,How air traffic control keeps planes apart,todo
+0323,162,AM,History's Strange Stories,How the Hoover Dam was built,todo
+0324,162,PM,AI & Future Tech,How YouTube's recommendations decide what you see,todo
+0325,163,AM,African History,How the Sokoto Caliphate was formed,todo
+0326,163,PM,Medical & Health,How an ultrasound sees a baby,todo
+0327,164,AM,History's Mysteries,Why the Great Pyramid points almost perfectly north,todo
+0328,164,PM,Mind & Brain,Why your brain sees faces in objects,todo
+0329,165,AM,History's Strange Stories,How Post-it notes were invented by accident,todo
+0330,165,PM,Animals & Nature,How a shark's skin works like armor,todo
+0331,166,AM,Great Minds & Inventors,How Jagadish Chandra Bose studied radio waves,todo
+0332,166,PM,Survival & Emergencies,How to survive a snake bite,todo
+0333,167,AM,History's Strange Stories,How the Leaning Tower of Pisa hasn't fallen,todo
+0334,167,PM,How Things Work,How Wi-Fi sends data through the air,todo
+0335,168,AM,Ancient Civilizations,How the Great Sphinx was carved,todo
+0336,168,PM,Your Body,What happens when you stand up too fast?,todo
+0337,169,AM,History's Strange Stories,How Pompeii was buried in a day,todo
+0338,169,PM,Space & Earth,What would happen if the sun disappeared?,todo
+0339,170,AM,History's Mysteries,How Stonehenge's stones traveled 150 miles,todo
+0340,170,PM,AI & Future Tech,How TikTok's algorithm learns what you like,todo
+0341,171,AM,African History,How the trans-Saharan salt trade worked,todo
+0342,171,PM,What If?,What if you stayed awake for 3 days?,todo
+0343,172,AM,History's Strange Stories,Was Atlantis real?,todo
+0344,172,PM,Food Science,How decaf coffee is made,todo
+0345,173,AM,Ancient Civilizations,How ancient Egyptians made paper from papyrus,todo
+0346,173,PM,Engineering & Travel,How a plane dumps fuel,todo
+0347,174,AM,Great Minds & Inventors,"How Ibn Battuta traveled about 75,000 miles",todo
+0348,174,PM,Myths Busted,Do bulls hate the color red?,todo
+0349,175,AM,History's Strange Stories,How the Library of Alexandria was lost,todo
+0350,175,PM,How It's Made & Wild Jobs,How candles are made,todo
+0351,176,AM,History's Mysteries,What made the Carolina Bays?,todo
+0352,176,PM,Medical & Health,How a vaccine trains your body,todo
+0353,177,AM,Ancient Civilizations,How ancient Egyptians did surgery,todo
+0354,177,PM,Animals & Nature,How a great white hunts seals,todo
+0355,178,AM,History's Strange Stories,How ancient people made fire,todo
+0356,178,PM,Your Body,How your body makes a scab,todo
+0357,179,AM,African History,How Kilwa Kisiwani became a rich trading city,todo
+0358,179,PM,Survival & Emergencies,What to do if you get stung by a jellyfish,todo
+0359,180,AM,History's Strange Stories,How the wheel was invented,todo
+0360,180,PM,How Things Work,How Bluetooth works,todo
+0361,181,AM,Great Minds & Inventors,How Zheng He's treasure fleet sailed the world,todo
+0362,181,PM,Mind & Brain,Why time flies when you're having fun,todo
+0363,182,AM,History's Strange Stories,How writing was invented,todo
+0364,182,PM,Space & Earth,How long light takes to reach us from the sun,todo
+0365,183,AM,Ancient Civilizations,How the Silk Road connected the world,todo
+0366,183,PM,AI & Future Tech,How spam filters catch junk email,todo
+0367,184,AM,History's Strange Stories,How the calendar was created,todo
+0368,184,PM,Medical & Health,How anesthesia puts you to sleep,todo
+0369,185,AM,History's Mysteries,What happened to the Lost City of Z?,todo
+0370,185,PM,Engineering & Travel,How a cruise ship stays balanced,todo
+0371,186,AM,History's Strange Stories,How glasses were invented,todo
+0372,186,PM,Your Body,Why your voice sounds weird on recordings,todo
+0373,187,AM,Great Minds & Inventors,How Shackleton's crew survived Antarctica,todo
+0374,187,PM,Food Science,How tea is made,todo
+0375,188,AM,History's Strange Stories,How leap years fixed the calendar,todo
+0376,188,PM,Animals & Nature,How a whale holds its breath for an hour,todo
+0377,189,AM,Ancient Civilizations,How the ancient Chinese made silk,todo
+0378,189,PM,How Things Work,How noise-cancelling headphones work,todo
+0379,190,AM,History's Strange Stories,How chess was invented,todo
+0380,190,PM,Survival & Emergencies,How to escape quicksand,todo
+0381,191,AM,History's Mysteries,What was the Year Without a Summer?,todo
+0382,191,PM,Myths Busted,Do ostriches bury their heads in sand?,todo
+0383,192,AM,African History,How kente cloth is woven,todo
+0384,192,PM,How It's Made & Wild Jobs,How sneakers are made,todo
+0385,193,AM,History's Strange Stories,How the first Olympics marathon began,todo
+0386,193,PM,Space & Earth,Why the sky is blue,todo
+0387,194,AM,Great Minds & Inventors,How Rosalind Franklin photographed DNA,todo
+0388,194,PM,What If?,What if you lived on the International Space Station for a year?,todo
+0389,195,AM,History's Strange Stories,How the first photo was taken,todo
+0390,195,PM,AI & Future Tech,How AI detects cancer in scans,todo
+0391,196,AM,Ancient Civilizations,How the Grand Canal of China was dug,todo
+0392,196,PM,Mind & Brain,Why you procrastinate,todo
+0393,197,AM,History's Strange Stories,How the first movie was made,todo
+0394,197,PM,Your Body,What happens to your body when you sit all day?,todo
+0395,198,AM,History's Mysteries,Why the Library of Timbuktu was hidden,todo
+0396,198,PM,Medical & Health,How doctors remove your appendix,todo
+0397,199,AM,African History,How the Swahili coast traded with China,todo
+0398,199,PM,Animals & Nature,How a whale sleeps,todo
+0399,200,AM,History's Strange Stories,How the first video game was made,todo
+0400,200,PM,How Things Work,How a speaker makes sound,todo
+0401,201,AM,Great Minds & Inventors,How Copernicus moved the Sun to the center,todo
+0402,201,PM,Engineering & Travel,How a cruise ship makes fresh water,todo
+0403,202,AM,Ancient Civilizations,How the Phoenicians spread the alphabet,todo
+0404,202,PM,Food Science,How sugar is made from plants,todo
+0405,203,AM,History's Strange Stories,How the first email was sent,todo
+0406,203,PM,Survival & Emergencies,How to survive in the desert,todo
+0407,204,AM,African History,How the Kingdom of Kush ruled Egypt,todo
+0408,204,PM,AI & Future Tech,How AI predicted the shapes of proteins,todo
+0409,205,AM,History's Mysteries,What caused the Bronze Age collapse?,todo
+0410,205,PM,Space & Earth,Why sunsets are orange,todo
+0411,206,AM,History's Strange Stories,How the first skyscraper stood up,todo
+0412,206,PM,Your Body,Why do your ears pop on a plane?,todo
+0413,207,AM,Ancient Civilizations,How the Minoans built a palace with running water,todo
+0414,207,PM,Medical & Health,How stitches heal a cut,todo
+0415,208,AM,Great Minds & Inventors,How Johannes Kepler figured out planet orbits,todo
+0416,208,PM,Myths Busted,Are bats really blind?,todo
+0417,209,AM,History's Strange Stories,How the first website looked,todo
+0418,209,PM,How It's Made & Wild Jobs,How jeans are made,todo
+0419,210,AM,African History,How Lake Chad was the center of an empire,todo
+0420,210,PM,Animals & Nature,How dolphins sleep with half their brain,todo
+0421,211,AM,Ancient Civilizations,How Troy was found,todo
+0422,211,PM,Mind & Brain,How habits form in your brain,todo
+0423,212,AM,History's Strange Stories,How lighthouses guided ships,todo
+0424,212,PM,How Things Work,How a microphone works,todo
+0425,213,AM,History's Mysteries,Who were the Sea Peoples?,todo
+0426,213,PM,What If?,What if the oceans dried up?,todo
+0427,214,AM,History's Strange Stories,How the first text message was sent,todo
+0428,214,PM,AI & Future Tech,How AI helps forecast the weather,todo
+0429,215,AM,Great Minds & Inventors,How Michael Faraday invented the electric motor,todo
+0430,215,PM,Engineering & Travel,How an aircraft carrier launches jets,todo
+0431,216,AM,History's Strange Stories,How the Pony Express delivered mail,todo
+0432,216,PM,Survival & Emergencies,How to find water in the wild,todo
+0433,217,AM,Ancient Civilizations,How the Romans built the Pantheon dome,todo
+0434,217,PM,Space & Earth,How rainbows form,todo
+0435,218,AM,History's Strange Stories,How telegrams crossed oceans,todo
+0436,218,PM,Your Body,What happens to your body when you get a fever?,todo
+0437,219,AM,History's Mysteries,How the Dead Sea Scrolls were found,todo
+0438,219,PM,Food Science,How salt is harvested,todo
+0439,220,AM,History's Strange Stories,How the first phone call sounded,todo
+0440,220,PM,Medical & Health,How a broken nose is fixed,todo
+0441,221,AM,Great Minds & Inventors,How Alexander Graham Bell's phone almost lost to a rival,todo
+0442,221,PM,How Things Work,How a QR code works,todo
+0443,222,AM,History's Strange Stories,How trains changed time zones,todo
+0444,222,PM,Animals & Nature,How bats see with sound,todo
+0445,223,AM,African History,How the Zulu kingdom rose under Shaka,todo
+0446,223,PM,AI & Future Tech,How AI writes code,todo
+0447,224,AM,Ancient Civilizations,How Hadrian's Wall was built,todo
+0448,224,PM,Your Body,How your body heals a broken bone,todo
+0449,225,AM,History's Strange Stories,How traffic lights were invented,todo
+0450,225,PM,Mind & Brain,How to break a bad habit (the science),todo
+0451,226,AM,History's Mysteries,What happened to the Vikings in Greenland?,todo
+0452,226,PM,Space & Earth,How the moon causes tides,todo
+0453,227,AM,History's Strange Stories,How the first car was invented,todo
+0454,227,PM,Survival & Emergencies,How to start a fire without matches,todo
+0455,228,AM,Great Minds & Inventors,How Wangari Maathai planted millions of trees,todo
+0456,228,PM,Myths Busted,Does gum stay in your stomach for 7 years?,todo
+0457,229,AM,History's Strange Stories,How seatbelts became law,todo
+0458,229,PM,How It's Made & Wild Jobs,How a hoodie is made,todo
+0459,230,AM,Ancient Civilizations,How the Library of Ashurbanipal survived,todo
+0460,230,PM,Engineering & Travel,How a bullet train goes so fast,todo
+0461,231,AM,History's Strange Stories,How the first rocket flew,todo
+0462,231,PM,Medical & Health,How a hip replacement works,todo
+0463,232,AM,African History,How talking drums sent messages,todo
+0464,232,PM,Food Science,How ice cream is made,todo
+0465,233,AM,History's Mysteries,What caused the Great Fire of London?,todo
+0466,233,PM,How Things Work,How a barcode scanner works,todo
+0467,234,AM,History's Strange Stories,How Sputnik started the space race,todo
+0468,234,PM,What If?,What if bees went extinct?,todo
+0469,235,AM,Great Minds & Inventors,How Ibn Sina wrote a medical book used for 600 years,todo
+0470,235,PM,Animals & Nature,How owls turn their heads so far,todo
+0471,236,AM,Ancient Civilizations,How Nabataeans hid water in the desert,todo
+0472,236,PM,AI & Future Tech,How a chatbot remembers a conversation,todo
+0473,237,AM,History's Strange Stories,How the black box was invented,todo
+0474,237,PM,Your Body,Why we have fingerprints,todo
+0475,238,AM,Space & Earth,Why we always see the same side of the moon,todo
+0476,238,PM,Survival & Emergencies,How to survive a night in the snow,todo
+0477,239,AM,Mind & Brain,Why you crave junk food,todo
+0478,239,PM,Engineering & Travel,How a maglev train floats,todo
+0479,240,AM,Medical & Health,How a knee replacement works,todo
+0480,240,PM,How Things Work,How a credit card chip works,todo
+0481,241,AM,Your Body,What happens when you swallow something the wrong way?,todo
+0482,241,PM,AI & Future Tech,What is a GPU and why AI needs it,todo
+0483,242,AM,Animals & Nature,How an owl flies silently,todo
+0484,242,PM,Myths Busted,Should you pee on a jellyfish sting?,todo
+0485,243,AM,How It's Made & Wild Jobs,How baseballs are made,todo
+0486,243,PM,Food Science,How ice cream stays scoopable in the freezer,todo
+0487,244,AM,Space & Earth,What would happen without the moon?,todo
+0488,244,PM,Survival & Emergencies,How to build a snow shelter,todo
+0489,245,AM,What If?,What if mosquitoes went extinct?,todo
+0490,245,PM,Medical & Health,How a cochlear implant helps deaf people hear,todo
+0491,246,AM,Your Body,Why your nose runs when it's cold,todo
+0492,246,PM,How Things Work,How tap-to-pay works,todo
+0493,247,AM,AI & Future Tech,How much electricity AI uses,todo
+0494,247,PM,Engineering & Travel,How the Channel Tunnel was dug,todo
+0495,248,AM,Animals & Nature,How a woodpecker doesn't get a headache,todo
+0496,248,PM,Mind & Brain,Why your phone is so addictive,todo
+0497,249,AM,Space & Earth,How the moon was formed,todo
+0498,249,PM,Food Science,How soda gets its fizz,todo
+0499,250,AM,Your Body,What happens to your body when you stop drinking soda?,todo
+0500,250,PM,Survival & Emergencies,How to signal for rescue,todo
+0501,251,AM,Myths Busted,Is one dog year really seven human years?,todo
+0502,251,PM,How It's Made & Wild Jobs,How basketballs are made,todo
+0503,252,AM,Medical & Health,How a hearing aid works,todo
+0504,252,PM,How Things Work,How an ATM knows your money,todo
+0505,253,AM,AI & Future Tech,Why AI data centers need so much water,todo
+0506,253,PM,Animals & Nature,How a hummingbird hovers,todo
+0507,254,AM,Engineering & Travel,How tunnel boring machines work,todo
+0508,254,PM,Your Body,How your liver cleans your blood,todo
+0509,255,AM,Space & Earth,How the Earth was formed,todo
+0510,255,PM,Mind & Brain,How dopamine actually works,todo
+0511,256,AM,What If?,What if the Earth had two moons?,todo
+0512,256,PM,AI & Future Tech,How AI is trained on the internet,todo
+0513,257,AM,How Things Work,How a vending machine detects coins,todo
+0514,257,PM,Medical & Health,How doctors remove tonsils,todo
+0515,258,AM,Survival & Emergencies,How to survive being stranded at sea,todo
+0516,258,PM,Food Science,Why shaking soda makes it explode,todo
+0517,259,AM,Animals & Nature,How birds migrate thousands of miles,todo
+0518,259,PM,Myths Busted,Do you need to wait 30 minutes after eating to swim?,todo
+0519,260,AM,How It's Made & Wild Jobs,How golf balls get their dimples,todo
+0520,260,PM,Your Body,What happens to your body in extreme heat?,todo
+0521,261,AM,Engineering & Travel,How bridges hold so much weight,todo
+0522,261,PM,Space & Earth,What's at the center of the Earth?,todo
+0523,262,AM,AI & Future Tech,What is a token in AI?,todo
+0524,262,PM,How Things Work,How an elevator works,todo
+0525,263,AM,Medical & Health,How an endoscopy camera travels through your body,todo
+0526,263,PM,Survival & Emergencies,Why you should never drink seawater,todo
+0527,264,AM,Mind & Brain,Why you get bored,todo
+0528,264,PM,Animals & Nature,How pigeons find their way home,todo
+0529,265,AM,Food Science,How chewing gum is made,todo
+0530,265,PM,Your Body,What happens to your body in extreme cold?,todo
+0531,266,AM,What If?,What if the internet shut down for a day?,todo
+0532,266,PM,Space & Earth,Why the Earth has seasons,todo
+0533,267,AM,AI & Future Tech,What is a prompt?,todo
+0534,267,PM,Engineering & Travel,How a suspension bridge works,todo
+0535,268,AM,How Things Work,How an escalator works,todo
+0536,268,PM,Medical & Health,How a blood test works,todo
+0537,269,AM,Myths Busted,Does cold weather give you a cold?,todo
+0538,269,PM,How It's Made & Wild Jobs,How tennis balls are made,todo
+0539,270,AM,Survival & Emergencies,How to survive a house fire,todo
+0540,270,PM,Animals & Nature,How a penguin survives Antarctica,todo
+0541,271,AM,Your Body,Why do you shiver?,todo
+0542,271,PM,Mind & Brain,Why music gives you chills,todo
+0543,272,AM,Food Science,How honey never spoils,todo
+0544,272,PM,AI & Future Tech,How AI image upscaling works,todo
+0545,273,AM,Space & Earth,How long a day lasts on other planets,todo
+0546,273,PM,How Things Work,How a car engine works,todo
+0547,274,AM,Medical & Health,How doctors measure blood pressure,todo
+0548,274,PM,Engineering & Travel,How a drawbridge lifts,todo
+0549,275,AM,Your Body,How your kidneys make urine,todo
+0550,275,PM,Animals & Nature,How polar bears stay warm,todo
+0551,276,AM,Survival & Emergencies,What to do if your clothes catch fire,todo
+0552,276,PM,What If?,What if all satellites stopped working?,todo
+0553,277,AM,AI & Future Tech,How AI removes backgrounds from photos,todo
+0554,277,PM,Myths Busted,Can you catch a cold from wet hair?,todo
+0555,278,AM,How It's Made & Wild Jobs,How skateboards are made,todo
+0556,278,PM,How Things Work,How an electric car works,todo
+0557,279,AM,Space & Earth,How hot Venus really is,todo
+0558,279,PM,Mind & Brain,Why some songs get stuck in your head,todo
+0559,280,AM,Medical & Health,How insulin works for diabetes,todo
+0560,280,PM,Your Body,What happens when you get a bruise?,todo
+0561,281,AM,Food Science,How peanut butter is made,todo
+0562,281,PM,Animals & Nature,How a camel survives without water,todo
+0563,282,AM,Engineering & Travel,How skyscrapers survive earthquakes,todo
+0564,282,PM,Survival & Emergencies,How to use a fire extinguisher,todo
+0565,283,AM,AI & Future Tech,How AI noise removal works on calls,todo
+0566,283,PM,How Things Work,How a hybrid car works,todo
+0567,284,AM,Your Body,Why you get dizzy when you spin,todo
+0568,284,PM,Space & Earth,Why Mars is red,todo
+0569,285,AM,Medical & Health,How dialysis cleans your blood,todo
+0570,285,PM,What If?,What if you fell through the Earth?,todo
+0571,286,AM,Mind & Brain,Why you can't stop scrolling,todo
+0572,286,PM,Animals & Nature,How a cheetah runs so fast,todo
+0573,287,AM,Food Science,Why peanut allergies happen,todo
+0574,287,PM,Myths Busted,Does eating carrots give you night vision?,todo
+0575,288,AM,How It's Made & Wild Jobs,How guitar strings are made,todo
+0576,288,PM,Survival & Emergencies,How to survive a plane crash,todo
+0577,289,AM,AI & Future Tech,How AI helps farmers grow food,todo
+0578,289,PM,Engineering & Travel,How skyscrapers sway in the wind,todo
+0579,290,AM,Your Body,What happens inside your ear when you hear a sound?,todo
+0580,290,PM,How Things Work,How car brakes work,todo
+0581,291,AM,Space & Earth,What would happen if you stood on Jupiter?,todo
+0582,291,PM,Medical & Health,How a kidney transplant works,todo
+0583,292,AM,Animals & Nature,How a snake swallows prey bigger than its head,todo
+0584,292,PM,AI & Future Tech,How AI drones fight wildfires,todo
+0585,293,AM,Your Body,How your tongue tastes five flavors,todo
+0586,293,PM,Survival & Emergencies,Why you should count the rows to the exit on a plane,todo
+0587,294,AM,Mind & Brain,How your brain multitasks (it doesn't),todo
+0588,294,PM,How Things Work,How an airbag inflates in milliseconds,todo
+0589,295,AM,Food Science,How eggs are checked for chicks,todo
+0590,295,PM,Engineering & Travel,How the tallest building in the world was built,todo
+0591,296,AM,What If?,What if gravity got twice as strong?,todo
+0592,296,PM,Space & Earth,How Saturn's rings formed,todo
+0593,297,AM,Medical & Health,How doctors fix a torn ACL,todo
+0594,297,PM,Myths Busted,Do camels store water in their humps?,todo
+0595,298,AM,How It's Made & Wild Jobs,How pianos are made,todo
+0596,298,PM,Animals & Nature,How snake venom works,todo
+0597,299,AM,AI & Future Tech,How AI finds new medicines,todo
+0598,299,PM,Your Body,Why some people can roll their tongue,todo
+0599,300,AM,Survival & Emergencies,What to do if an elevator gets stuck,todo
+0600,300,PM,How Things Work,How a seatbelt locks in a crash,todo
+0601,301,AM,Medical & Health,How a skin graft works,todo
+0602,301,PM,Space & Earth,What's inside a comet,todo
+0603,302,AM,Engineering & Travel,How cranes build skyscrapers,todo
+0604,302,PM,Food Science,Why eggs turn white when cooked,todo
+0605,303,AM,Mind & Brain,Why you get nervous before speaking,todo
+0606,303,PM,Your Body,What happens when you get a sunburn?,todo
+0607,304,AM,AI & Future Tech,How AI reads ancient scrolls,todo
+0608,304,PM,Animals & Nature,How a rattlesnake rattles,todo
+0609,305,AM,How Things Work,How cruise control works,todo
+0610,305,PM,Myths Busted,Are daddy longlegs the most venomous spiders?,todo
+0611,306,AM,How It's Made & Wild Jobs,How fireworks are packed,todo
+0612,306,PM,What If?,What if you could see infrared?,todo
+0613,307,AM,Survival & Emergencies,What to do if you're stuck in a crowd crush,todo
+0614,307,PM,Medical & Health,How burns are treated,todo
+0615,308,AM,Space & Earth,How a meteor becomes a shooting star,todo
+0616,308,PM,Your Body,How tears are made,todo
+0617,309,AM,AI & Future Tech,How AI listens to whales to understand them,todo
+0618,309,PM,Engineering & Travel,How cranes get to the top of skyscrapers,todo
+0619,310,AM,Animals & Nature,How a frog can freeze solid and come back to life,todo
+0620,310,PM,Food Science,Why microwaves heat food unevenly,todo
+0621,311,AM,Mind & Brain,Why you feel someone staring at you,todo
+0622,311,PM,How Things Work,How a speed camera catches you,todo
+0623,312,AM,Survival & Emergencies,How to survive a hurricane,todo
+0624,312,PM,Your Body,Why you have an appendix,todo
+0625,313,AM,Medical & Health,How a prosthetic arm moves,todo
+0626,313,PM,Space & Earth,What would happen if an asteroid hit Earth?,todo
+0627,314,AM,AI & Future Tech,How robot surgeons work with AI,todo
+0628,314,PM,Myths Busted,Do we swallow spiders in our sleep?,todo
+0629,315,AM,How It's Made & Wild Jobs,How coins are made at the mint,todo
+0630,315,PM,Animals & Nature,How a tardigrade survives space,todo
+0631,316,AM,Engineering & Travel,How concrete hardens,todo
+0632,316,PM,What If?,What if humans had night vision like cats?,todo
+0633,317,AM,How Things Work,How traffic lights know when to change,todo
+0634,317,PM,Food Science,Why apples turn brown,todo
+0635,318,AM,Your Body,What happens to your body after you die?,todo
+0636,318,PM,Mind & Brain,How the placebo effect works,todo
+0637,319,AM,Survival & Emergencies,What to do in a tsunami warning,todo
+0638,319,PM,Medical & Health,How a bionic leg works,todo
+0639,320,AM,AI & Future Tech,How warehouse robots pack your order,todo
+0640,320,PM,Space & Earth,How NASA tracks asteroids,todo
+0641,321,AM,Animals & Nature,How a mantis shrimp punches like a bullet,todo
+0642,321,PM,How Things Work,How a smoke detector works,todo
+0643,322,AM,Your Body,How your heart beats without you thinking,todo
+0644,322,PM,Engineering & Travel,How a road is built,todo
+0645,323,AM,Myths Busted,Does a penny dropped from a skyscraper kill?,todo
+0646,323,PM,How It's Made & Wild Jobs,How paper money stops counterfeiters,todo
+0647,324,AM,AI & Future Tech,How delivery robots cross the street,todo
+0648,324,PM,Medical & Health,How a stent opens a blocked artery,todo
+0649,325,AM,Survival & Emergencies,How to survive extreme heat,todo
+0650,325,PM,Food Science,Why bananas ripen faster together,todo
+0651,326,AM,Space & Earth,How the Northern Lights form,todo
+0652,326,PM,Mind & Brain,Why you trust confident people,todo
+0653,327,AM,What If?,What if you got stuck in an elevator for a week?,todo
+0654,327,PM,Animals & Nature,How an electric eel makes electricity,todo
+0655,328,AM,How Things Work,How a carbon monoxide detector works,todo
+0656,328,PM,Your Body,What happens to your blood when you donate it?,todo
+0657,329,AM,AI & Future Tech,How AI catches credit card fraud,todo
+0658,329,PM,Engineering & Travel,How potholes form,todo
+0659,330,AM,Medical & Health,How bypass surgery works,todo
+0660,330,PM,Survival & Emergencies,How to spot heatstroke,todo
+0661,331,AM,Space & Earth,How auroras look from space,todo
+0662,331,PM,Your Body,How long can you survive without water?,todo
+0663,332,AM,Food Science,How frozen food stays fresh,todo
+0664,332,PM,Animals & Nature,How a pistol shrimp's snap makes a flash of light,todo
+0665,333,AM,How Things Work,How a fire sprinkler knows there's a fire,todo
+0666,333,PM,Myths Busted,Can you see the Great Pyramid from the moon?,todo
+0667,334,AM,How It's Made & Wild Jobs,How gold bars are made,todo
+0668,334,PM,Mind & Brain,How lie detectors work,todo
+0669,335,AM,AI & Future Tech,How a CAPTCHA tells humans from bots,todo
+0670,335,PM,Medical & Health,How doctors treat a snake bite,todo
+0671,336,AM,What If?,What if you went to the deepest part of the ocean without a sub?,todo
+0672,336,PM,Engineering & Travel,How a roller coaster stays on the track,todo
+0673,337,AM,Survival & Emergencies,How to spot hypothermia,todo
+0674,337,PM,Space & Earth,How a star is born,todo
+0675,338,AM,Your Body,How long can you survive without food?,todo
+0676,338,PM,How Things Work,How a thermostat works,todo
+0677,339,AM,Animals & Nature,How a cuckoo tricks other birds,todo
+0678,339,PM,Food Science,How canned food lasts for years,todo
+0679,340,AM,AI & Future Tech,Why AI struggles to draw hands,todo
+0680,340,PM,Mind & Brain,How to tell if someone is lying (what science says),todo
+0681,341,AM,Medical & Health,How antivenom is made,todo
+0682,341,PM,Your Body,What happens when you go deaf from loud music?,todo
+0683,342,AM,Myths Busted,Do hair and nails keep growing after death?,todo
+0684,342,PM,How It's Made & Wild Jobs,How diamonds are cut,todo
+0685,343,AM,Space & Earth,How a star dies,todo
+0686,343,PM,Survival & Emergencies,How to treat a deep cut in an emergency,todo
+0687,344,AM,How Things Work,How a washing machine cleans clothes,todo
+0688,344,PM,Engineering & Travel,How a Ferris wheel works,todo
+0689,345,AM,Animals & Nature,How ants build colonies,todo
+0690,345,PM,AI & Future Tech,What is the Turing test?,todo
+0691,346,AM,Your Body,Why your skin peels,todo
+0692,346,PM,What If?,What if you climbed Everest without oxygen?,todo
+0693,347,AM,Medical & Health,How antibiotics kill bacteria,todo
+0694,347,PM,Food Science,Why food tastes bland when you have a cold,todo
+0695,348,AM,Space & Earth,What is a supernova?,todo
+0696,348,PM,How Things Work,How a dishwasher works,todo
+0697,349,AM,Survival & Emergencies,How to stop a nosebleed the right way,todo
+0698,349,PM,Mind & Brain,Why you remember embarrassing moments,todo
+0699,350,AM,Animals & Nature,How bees make honey,todo
+0700,350,PM,AI & Future Tech,Can AI feel emotions?,todo
+0701,351,AM,Engineering & Travel,How a zipline brakes,todo
+0702,351,PM,Myths Busted,Is blood blue inside your body?,todo
+0703,352,AM,How It's Made & Wild Jobs,How lab-grown diamonds are made,todo
+0704,352,PM,Your Body,How your hair grows,todo
+0705,353,AM,Medical & Health,Why antibiotics don't work on viruses,todo
+0706,353,PM,How Things Work,How a vacuum cleaner works,todo
+0707,354,AM,Space & Earth,What is a neutron star?,todo
+0708,354,PM,Food Science,How your taste buds change with age,todo
+0709,355,AM,Animals & Nature,How bees choose a new home,todo
+0710,355,PM,Survival & Emergencies,What to do if someone is choking,todo
+0711,356,AM,AI & Future Tech,What is AGI?,todo
+0712,356,PM,Your Body,Why hair turns grey,todo
+0713,357,AM,What If?,What if you lived in Antarctica for a winter?,todo
+0714,357,PM,Mind & Brain,Why first impressions happen in seconds,todo
+0715,358,AM,Engineering & Travel,How a dam holds back a lake,todo
+0716,358,PM,Medical & Health,How painkillers know where the pain is,todo
+0717,359,AM,How Things Work,How a robot vacuum maps your house,todo
+0718,359,PM,Space & Earth,How big is the universe?,todo
+0719,360,AM,Myths Busted,Does alcohol keep you warm?,todo
+0720,360,PM,How It's Made & Wild Jobs,How smartphones are assembled,todo
+0721,361,AM,Animals & Nature,How a bee sting works,todo
+0722,361,PM,AI & Future Tech,What is a large language model?,todo
+0723,362,AM,Your Body,Why do men go bald?,todo
+0724,362,PM,Survival & Emergencies,What to do if someone faints,todo
+0725,363,AM,Food Science,Why cilantro tastes like soap to some people,todo
+0726,363,PM,Medical & Health,How a cough syrup works,todo
+0727,364,AM,Engineering & Travel,How the Falkirk Wheel lifts boats,todo
+0728,364,PM,Mind & Brain,Why you can't resist a cliffhanger,todo
+0729,365,AM,How Things Work,How a 3D printer works,todo
+0730,365,PM,Your Body,How your nails grow,todo
+0731,366,AM,Space & Earth,How scientists know the universe is expanding,todo
+0732,366,PM,AI & Future Tech,How AI glasses could change your life,todo
+0733,367,AM,Animals & Nature,Why bees die after stinging you,todo
+0734,367,PM,What If?,Why swallowing a button battery is an emergency,todo
+0735,368,AM,Survival & Emergencies,What to do if someone has a seizure,todo
+0736,368,PM,Myths Busted,Should you put butter on a burn?,todo
+0737,369,AM,How It's Made & Wild Jobs,How computer chips are made from sand,todo
+0738,369,PM,Medical & Health,How allergy shots work,todo
+0739,370,AM,Food Science,How hot sauce is measured,todo
+0740,370,PM,How Things Work,How an inkjet printer works,todo
+0741,371,AM,Your Body,Why do we have eyebrows?,todo
+0742,371,PM,AI & Future Tech,How brain-computer interfaces read thoughts,todo
+0743,372,AM,Engineering & Travel,How the Panama Canal lifts ships,todo
+0744,372,PM,Space & Earth,What is dark matter?,todo
+0745,373,AM,Animals & Nature,How fireflies glow,todo
+0746,373,PM,Mind & Brain,Why you feel hungry when you're bored,todo
+0747,374,AM,Survival & Emergencies,How to spot a stroke fast,todo
+0748,374,PM,Medical & Health,How an EpiPen saves a life,todo
+0749,375,AM,Your Body,What happens inside your mouth when you get a cavity?,todo
+0750,375,PM,How Things Work,How a calculator does math,todo
+0751,376,AM,AI & Future Tech,How a robot hand feels touch,todo
+0752,376,PM,What If?,What if you ate a whole ghost pepper?,todo
+0753,377,AM,Food Science,How the world's hottest pepper is grown,todo
+0754,377,PM,Space & Earth,How old is the universe?,todo
+0755,378,AM,Animals & Nature,How deep-sea fish make light,todo
+0756,378,PM,Engineering & Travel,How oil rigs stand in the ocean,todo
+0757,379,AM,Myths Busted,Should you tilt your head back for a nosebleed?,todo
+0758,379,PM,How It's Made & Wild Jobs,How tires are recycled,todo
+0759,380,AM,Survival & Emergencies,How to spot a heart attack,todo
+0760,380,PM,Your Body,How your teeth form before you're born,todo
+0761,381,AM,Mind & Brain,How stress affects your body,todo
+0762,381,PM,Medical & Health,How doctors reset a dislocated shoulder,todo
+0763,382,AM,How Things Work,How a computer chip works,todo
+0764,382,PM,AI & Future Tech,How humanoid robots balance,todo
+0765,383,AM,Space & Earth,How telescopes see back in time,todo
+0766,383,PM,Animals & Nature,How an anglerfish catches prey,todo
+0767,384,AM,Food Science,How french fries are made in factories,todo
+0768,384,PM,Your Body,Why you have wisdom teeth,todo
+0769,385,AM,Engineering & Travel,How offshore wind farms are built,todo
+0770,385,PM,Survival & Emergencies,What to do if you're stung by a swarm of bees,todo
+0771,386,AM,Medical & Health,How a tracheotomy works,todo
+0772,386,PM,How Things Work,How a hard drive stores data,todo
+0773,387,AM,AI & Future Tech,How quantum computers are different,todo
+0774,387,PM,What If?,What if you drank too much water?,todo
+0775,388,AM,Myths Busted,Should you clean a cut with hydrogen peroxide?,todo
+0776,388,PM,How It's Made & Wild Jobs,How plastic bottles are recycled,todo
+0777,389,AM,Mind & Brain,How anxiety works in the brain,todo
+0778,389,PM,Space & Earth,How the James Webb telescope sees so far,todo
+0779,390,AM,Animals & Nature,How a vampire bat drinks blood,todo
+0780,390,PM,Your Body,What happens in your head during a migraine?,todo
+0781,391,AM,Medical & Health,How a ventilator breathes for you,todo
+0782,391,PM,Survival & Emergencies,What to do if you get a tick on you,todo
+0783,392,AM,How Things Work,How a USB stick stores data,todo
+0784,392,PM,AI & Future Tech,What is a qubit?,todo
+0785,393,AM,Engineering & Travel,How an underwater tunnel is built,todo
+0786,393,PM,Food Science,How potato chips are made,todo
+0787,394,AM,Your Body,How your lungs take in air,todo
+0788,394,PM,Animals & Nature,How leeches were used in medicine,todo
+0789,395,AM,Space & Earth,How Voyager is still sending messages,todo
+0790,395,PM,Mind & Brain,How meditation changes the brain,todo
+0791,396,AM,Myths Busted,Can a chameleon match any color?,todo
+0792,396,PM,How It's Made & Wild Jobs,How glass is recycled,todo
+0793,397,AM,What If?,What if you sat in a sauna for too long?,todo
+0794,397,PM,AI & Future Tech,How AI could change jobs,todo
+0795,398,AM,How Things Work,How the internet travels under the ocean,todo
+0796,398,PM,Medical & Health,How a C-section works,todo
+0797,399,AM,Survival & Emergencies,How to tell if a mushroom is poisonous (you can't by looking),todo
+0798,399,PM,Engineering & Travel,How subways are built under cities,todo
+0799,400,AM,Your Body,What happens when you laugh?,todo
+0800,400,PM,Food Science,How cereal is made,todo
+0801,401,AM,Animals & Nature,How a parasite controls a snail's eyes,todo
+0802,401,PM,Space & Earth,How we photographed a black hole,todo
+0803,402,AM,AI & Future Tech,What jobs AI can't do (yet),todo
+0804,402,PM,How Things Work,How email reaches someone in seconds,todo
+0805,403,AM,Medical & Health,How IVF works,todo
+0806,403,PM,Mind & Brain,Why you feel better after exercise,todo
+0807,404,AM,Your Body,Why you sneeze when you look at the sun,todo
+0808,404,PM,Survival & Emergencies,How to tell if a plant is safe to eat,todo
+0809,405,AM,Myths Busted,Do elephants really never forget?,todo
+0810,405,PM,How It's Made & Wild Jobs,How mattresses are made,todo
+0811,406,AM,Engineering & Travel,How a race car grips the track,todo
+0812,406,PM,Animals & Nature,How cats always land on their feet,todo
+0813,407,AM,Space & Earth,How satellites stay in orbit,todo
+0814,407,PM,Food Science,How pasta is made,todo
+0815,408,AM,What If?,What if you never left your room?,todo
+0816,408,PM,AI & Future Tech,How AI art is made from noise,todo
+0817,409,AM,How Things Work,How a password is stored safely,todo
+0818,409,PM,Your Body,How your immune system fights a cold,todo
+0819,410,AM,Medical & Health,How twins are formed,todo
+0820,410,PM,Survival & Emergencies,Why you shouldn't eat snow when you're thirsty,todo
+0821,411,AM,Mind & Brain,Why sunlight improves your mood,todo
+0822,411,PM,Animals & Nature,Why cats purr,todo
+0823,412,AM,Space & Earth,How space junk is dangerous,todo
+0824,412,PM,Engineering & Travel,How F1 pit stops take 2 seconds,todo
+0825,413,AM,AI & Future Tech,How AI music generators work,todo
+0826,413,PM,Your Body,What happens when a mosquito bites you?,todo
+0827,414,AM,How Things Work,How two-factor authentication works,todo
+0828,414,PM,Food Science,How rice is grown,todo
+0829,415,AM,Medical & Health,How doctors remove a splinter deep in the skin,todo
+0830,415,PM,Myths Busted,Do dogs see in black and white?,todo
+0831,416,AM,How It's Made & Wild Jobs,How umbrellas are made,todo
+0832,416,PM,Survival & Emergencies,How to survive a volcano eruption,todo
+0833,417,AM,What If?,What if you lived to 150?,todo
+0834,417,PM,Animals & Nature,Why dogs tilt their heads,todo
+0835,418,AM,AI & Future Tech,How AI subtitles videos automatically,todo
+0836,418,PM,Space & Earth,How a volcano erupts,todo
+0837,419,AM,Your Body,Why mosquito bites itch,todo
+0838,419,PM,How Things Work,How Face ID recognizes your face,todo
+0839,420,AM,Mind & Brain,Why you get grumpy when hungry,todo
+0840,420,PM,Engineering & Travel,How crash tests are done,todo
+0841,421,AM,Medical & Health,How an IV drip works,todo
+0842,421,PM,Food Science,How maple syrup is made,todo
+0843,422,AM,Survival & Emergencies,What to do if you're caught in a wildfire,todo
+0844,422,PM,Your Body,How your body digests a burger,todo
+0845,423,AM,AI & Future Tech,How AI reads handwriting,todo
+0846,423,PM,Animals & Nature,How a dog's nose smells so much,todo
+0847,424,AM,Myths Busted,Do cats always land safely from any height?,todo
+0848,424,PM,How It's Made & Wild Jobs,How sunglasses lenses are made,todo
+0849,425,AM,Space & Earth,How lava cools into rock,todo
+0850,425,PM,How Things Work,How a fingerprint scanner works,todo
+0851,426,AM,Medical & Health,How a blood transfusion works,todo
+0852,426,PM,Engineering & Travel,How car crumple zones save lives,todo
+0853,427,AM,Mind & Brain,Why you get the urge to jump from high places,todo
+0854,427,PM,What If?,What if everyone on Earth jumped at once?,todo
+0855,428,AM,Your Body,What happens to food in your stomach in the first hour?,todo
+0856,428,PM,AI & Future Tech,How smart cameras count cars,todo
+0857,429,AM,Survival & Emergencies,How to survive being buried in sand,todo
+0858,429,PM,Animals & Nature,How a horse sleeps standing up,todo
+0859,430,AM,Food Science,How vanilla is grown,todo
+0860,430,PM,Space & Earth,How earthquakes happen,todo
+0861,431,AM,How Things Work,How a smartwatch measures your heart rate,todo
+0862,431,PM,Medical & Health,How blood types were discovered,todo
+0863,432,AM,Your Body,How long food stays in your body,todo
+0864,432,PM,Myths Busted,Can mother birds reject babies touched by humans?,todo
+0865,433,AM,How It's Made & Wild Jobs,How contact lenses are made,todo
+0866,433,PM,Engineering & Travel,How tires are made,todo
+0867,434,AM,AI & Future Tech,How AI helps blind people see,todo
+0868,434,PM,Animals & Nature,Why cows have four stomach parts,todo
+0869,435,AM,Mind & Brain,Why laughing is contagious,todo
+0870,435,PM,Survival & Emergencies,How to survive falling from a height,todo
+0871,436,AM,How Things Work,How a step counter counts steps,todo
+0872,436,PM,Space & Earth,How scientists measure earthquakes,todo
+0873,437,AM,Food Science,Why vanilla is so expensive,todo
+0874,437,PM,Medical & Health,Why some blood types can't mix,todo
+0875,438,AM,Your Body,Why you get heartburn,todo
+0876,438,PM,What If?,What if trees grew 10 times faster?,todo
+0877,439,AM,AI & Future Tech,How AI-powered prosthetics move like real hands,todo
+0878,439,PM,Animals & Nature,How a giraffe's heart pumps blood so high,todo
+0879,440,AM,Engineering & Travel,How a motorcycle leans into turns,todo
+0880,440,PM,How Things Work,How a compass works,todo
+0881,441,AM,Survival & Emergencies,What to do if your brakes fail,todo
+0882,441,PM,Space & Earth,How a tsunami forms,todo
+0883,442,AM,Myths Busted,Does the full moon make people act crazy?,todo
+0884,442,PM,How It's Made & Wild Jobs,How a hot air balloon is made,todo
+0885,443,AM,Your Body,What happens when you eat too much salt?,todo
+0886,443,PM,Medical & Health,How organ donation works,todo
+0887,444,AM,Mind & Brain,Why you blink without thinking,todo
+0888,444,PM,AI & Future Tech,How AI predicts earthquakes (and why it's hard),todo
+0889,445,AM,Food Science,Why saffron is so expensive,todo
+0890,445,PM,Animals & Nature,How elephants talk through the ground,todo
+0891,446,AM,How Things Work,How a magnet works,todo
+0892,446,PM,Your Body,What happens when you eat too much sugar?,todo
+0893,447,AM,Space & Earth,How a hurricane forms,todo
+0894,447,PM,Survival & Emergencies,What to do if your car tire blows out,todo
+0895,448,AM,Engineering & Travel,How a tank drives over anything,todo
+0896,448,PM,What If?,What if the sun was twice as big?,todo
+0897,449,AM,Medical & Health,How doctors reattach a severed finger,todo
+0898,449,PM,AI & Future Tech,How AI helps find lost hikers,todo
+0899,450,AM,Mind & Brain,How your brain fills in your blind spot,todo
+0900,450,PM,Myths Busted,Is Mount Everest the tallest mountain?,todo
+0901,451,AM,How It's Made & Wild Jobs,How a stuffed toy is made,todo
+0902,451,PM,How Things Work,How solar panels make electricity,todo
+0903,452,AM,Animals & Nature,How a hippo makes its own sunscreen,todo
+0904,452,PM,Food Science,How olive oil is made,todo
+0905,453,AM,Your Body,Why do your muscles get sore after exercise?,todo
+0906,453,PM,Space & Earth,How a tornado forms,todo
+0907,454,AM,Survival & Emergencies,How to escape a sinking car window,todo
+0908,454,PM,Medical & Health,How robotic surgery works,todo
+0909,455,AM,Engineering & Travel,How a fighter jet breaks the sound barrier,todo
+0910,455,PM,AI & Future Tech,How AI detects wildfires from space,todo
+0911,456,AM,Your Body,What happens to your muscles when you lift weights?,todo
+0912,456,PM,How Things Work,How wind turbines make electricity,todo
+0913,457,AM,Animals & Nature,How a crocodile holds its breath,todo
+0914,457,PM,What If?,What if you were the size of an ant?,todo
+0915,458,AM,Mind & Brain,Why colors look different to different people,todo
+0916,458,PM,Space & Earth,How lightning forms,todo
+0917,459,AM,Food Science,How butter is made,todo
+0918,459,PM,Survival & Emergencies,How to survive a blizzard in your car,todo
+0919,460,AM,Medical & Health,How laser tattoo removal works,todo
+0920,460,PM,AI & Future Tech,How AI sorts recycling,todo
+0921,461,AM,Myths Busted,Is the sun yellow?,todo
+0922,461,PM,How It's Made & Wild Jobs,How balloons are made,todo
+0923,462,AM,Engineering & Travel,What is a sonic boom?,todo
+0924,462,PM,Your Body,How your body burns fat,todo
+0925,463,AM,How Things Work,How a nuclear power plant works,todo
+0926,463,PM,Animals & Nature,Why flamingos are pink,todo
+0927,464,AM,Space & Earth,How thunder is made,todo
+0928,464,PM,AI & Future Tech,How AI spots fake reviews,todo
+0929,465,AM,Medical & Health,How wisdom teeth are removed,todo
+0930,465,PM,Survival & Emergencies,What to do if you get lost at sea in a kayak,todo
+0931,466,AM,Mind & Brain,Why you can't remember being a baby,todo
+0932,466,PM,Your Body,What happens when you get a cramp?,todo
+0933,467,AM,Food Science,How yogurt is made,todo
+0934,467,PM,How Things Work,How a dam makes electricity,todo
+0935,468,AM,What If?,What if ants were the size of dogs?,todo
+0936,468,PM,Engineering & Travel,How a stealth plane hides from radar,todo
+0937,469,AM,Animals & Nature,How a platypus finds food with electricity,todo
+0938,469,PM,Myths Busted,Does space have no gravity?,todo
+0939,470,AM,How It's Made & Wild Jobs,How bubble wrap was invented,todo
+0940,470,PM,AI & Future Tech,How AI chess engines think moves ahead,todo
+0941,471,AM,Space & Earth,How hail forms,todo
+0942,471,PM,Medical & Health,How dental implants work,todo
+0943,472,AM,Your Body,Why you feel tired after eating,todo
+0944,472,PM,Survival & Emergencies,How to navigate without a phone,todo
+0945,473,AM,How Things Work,How electricity gets to your house,todo
+0946,473,PM,Mind & Brain,How memory champions remember everything,todo
+0947,474,AM,Food Science,How vinegar is made,todo
+0948,474,PM,Animals & Nature,How a koala survives on poisonous leaves,todo
+0949,475,AM,Engineering & Travel,How radar works,todo
+0950,475,PM,AI & Future Tech,How AI learned to play video games,todo
+0951,476,AM,Your Body,What happens in your body when you get nervous?,todo
+0952,476,PM,Space & Earth,How snowflakes form,todo
+0953,477,AM,Medical & Health,How false teeth are made,todo
+0954,477,PM,Survival & Emergencies,How to find north using the sun,todo
+0955,478,AM,What If?,What if you could hold your breath like a whale?,todo
+0956,478,PM,Myths Busted,Did Vikings wear horned helmets?,todo
+0957,479,AM,How It's Made & Wild Jobs,How matches are made,todo
+0958,479,PM,How Things Work,How a power outlet works,todo
+0959,480,AM,Animals & Nature,How a sloth moves so slowly,todo
+0960,480,PM,AI & Future Tech,What is reinforcement learning?,todo
+0961,481,AM,Your Body,How adrenaline gives you superpowers,todo
+0962,481,PM,Mind & Brain,How the brain learns a new language,todo
+0963,482,AM,Food Science,How fermentation works,todo
+0964,482,PM,Engineering & Travel,How sonar works,todo
+0965,483,AM,Space & Earth,Why no two snowflakes are alike (probably),todo
+0966,483,PM,Medical & Health,How a nose job works,todo
+0967,484,AM,How Things Work,How a circuit breaker saves your house,todo
+0968,484,PM,Survival & Emergencies,How to find north using the stars,todo
+0969,485,AM,Your Body,Why you get butterflies in your stomach,todo
+0970,485,PM,AI & Future Tech,What is computer vision?,todo
+0971,486,AM,Animals & Nature,How a kangaroo hops so far,todo
+0972,486,PM,Myths Busted,Was Napoleon really short?,todo
+0973,487,AM,How It's Made & Wild Jobs,How lighters work,todo
+0974,487,PM,Medical & Health,How glasses fix blurry vision,todo
+0975,488,AM,Space & Earth,How clouds float,todo
+0976,488,PM,What If?,What if humans hibernated?,todo
+0977,489,AM,Engineering & Travel,How a helicopter rescue hoist works,todo
+0978,489,PM,Food Science,How kimchi is made,todo
+0979,490,AM,How Things Work,How glass is made,todo
+0980,490,PM,Mind & Brain,Why kids learn languages faster,todo
+0981,491,AM,Survival & Emergencies,How to purify water in the wild,todo
+0982,491,PM,Your Body,What happens to your eyes when you stare at a screen all day?,todo
+0983,492,AM,AI & Future Tech,What is machine learning vs AI?,todo
+0984,492,PM,Animals & Nature,How a gecko walks on walls,todo
+0985,493,AM,Medical & Health,How contact lenses stay on your eye,todo
+0986,493,PM,Space & Earth,How fog forms,todo
+0987,494,AM,How Things Work,How a mirror works,todo
+0988,494,PM,Your Body,How your eye focuses on things,todo
+0989,495,AM,Engineering & Travel,How a lifeboat self-rights,todo
+0990,495,PM,AI & Future Tech,How AI makes 3D models from photos,todo
+0991,496,AM,Survival & Emergencies,How to treat a burn,todo
+0992,496,PM,Myths Busted,Did people think the Earth was flat in the Middle Ages?,todo
+0993,497,AM,How It's Made & Wild Jobs,How tattoos stay in your skin,todo
+0994,497,PM,Food Science,How sushi rice is made,todo
+0995,498,AM,Animals & Nature,How a lizard drops its tail,todo
+0996,498,PM,Mind & Brain,How your brain reads jumbled words,todo
+0997,499,AM,What If?,What if you had a robot doctor at home?,todo
+0998,499,PM,Medical & Health,How eye drops dilate your pupils,todo
+0999,500,AM,Space & Earth,How rain forms,todo
+1000,500,PM,Your Body,Why you see stars when you rub your eyes,todo
+1001,501,AM,How Things Work,How a camera lens focuses,todo
+1002,501,PM,AI & Future Tech,How AI helps astronomers find planets,todo
+1003,502,AM,Survival & Emergencies,How to survive a jellyfish-filled beach,todo
+1004,502,PM,Engineering & Travel,How a ship's anchor holds,todo
+1005,503,AM,Animals & Nature,How a pufferfish puffs up,todo
+1006,503,PM,Food Science,How tofu is made,todo
+1007,504,AM,Your Body,What happens when you get an eye floater?,todo
+1008,504,PM,Medical & Health,How doctors test your reflexes,todo
+1009,505,AM,Mind & Brain,Why your brain loves patterns,todo
+1010,505,PM,Space & Earth,How deserts form,todo
+1011,506,AM,How Things Work,How a telescope works,todo
+1012,506,PM,Myths Busted,Is the tongue map real?,todo
+1013,507,AM,How It's Made & Wild Jobs,How hair dye changes your hair color,todo
+1014,507,PM,AI & Future Tech,How AI decodes animal sounds,todo
+1015,508,AM,What If?,What if AI ran your whole day?,todo
+1016,508,PM,Survival & Emergencies,What to do if you fall off a boat,todo
+1017,509,AM,Animals & Nature,How a salmon finds its birthplace,todo
+1018,509,PM,Your Body,How your body grows taller,todo
+1019,510,AM,Engineering & Travel,How a container ship is loaded,todo
+1020,510,PM,Medical & Health,How a stethoscope works,todo
+1021,511,AM,How Things Work,How a microscope works,todo
+1022,511,PM,Space & Earth,How caves form,todo
+1023,512,AM,AI & Future Tech,How AI keeps airplanes safe,todo
+1024,512,PM,Food Science,How soy sauce is made,todo
+1025,513,AM,Mind & Brain,Why you see things that aren't there in the dark,todo
+1026,513,PM,Your Body,Why you're taller in the morning,todo
+1027,514,AM,Animals & Nature,How a sea turtle finds the beach it was born on,todo
+1028,514,PM,Survival & Emergencies,How to float to survive in water,todo
+1029,515,AM,Myths Busted,Do you have only five senses?,todo
+1030,515,PM,How It's Made & Wild Jobs,How nail polish is made,todo
+1031,516,AM,Medical & Health,How a thermometer reads your temperature,todo
+1032,516,PM,How Things Work,How night-vision goggles work,todo
+1033,517,AM,Engineering & Travel,How shipping containers changed the world,todo
+1034,517,PM,AI & Future Tech,How AI could run a whole city's traffic lights,todo
+1035,518,AM,Space & Earth,How stalactites grow,todo
+1036,518,PM,What If?,What if every car drove itself tomorrow?,todo
+1037,519,AM,Your Body,What happens to your bones in space?,todo
+1038,519,PM,Food Science,How instant noodles are made,todo
+1039,520,AM,Animals & Nature,How coral reefs are built by tiny animals,todo
+1040,520,PM,Mind & Brain,How your brain decides what to notice,todo
+1041,521,AM,Survival & Emergencies,How to survive a fall into a fast river,todo
+1042,521,PM,Medical & Health,How a pulse oximeter reads oxygen through your skin,todo
+1043,522,AM,How Things Work,How a thermal camera sees heat,todo
+1044,522,PM,AI & Future Tech,How AI tutors could teach kids,todo
+1045,523,AM,Space & Earth,How diamonds form,todo
+1046,523,PM,Engineering & Travel,How icebreaker ships smash ice,todo
+1047,524,AM,Your Body,How many bacteria live in your body?,todo
+1048,524,PM,Myths Busted,Does microwaving food make it radioactive?,todo
+1049,525,AM,How It's Made & Wild Jobs,How perfume is made,todo
+1050,525,PM,Animals & Nature,How a Venus flytrap catches flies,todo
+1051,526,AM,Food Science,How marshmallows are made,todo
+1052,526,PM,Survival & Emergencies,What to do if you're trapped in a cave,todo
+1053,527,AM,Medical & Health,How chemotherapy fights cancer,todo
+1054,527,PM,How Things Work,How a metal detector works,todo
+1055,528,AM,AI & Future Tech,How AI scams work and how to beat them,todo
+1056,528,PM,Your Body,What does your gut bacteria actually do?,todo
+1057,529,AM,Space & Earth,How gold got to Earth,todo
+1058,529,PM,Mind & Brain,Why you hear your name in a noisy room,todo
+1059,530,AM,What If?,What if you lost your sense of smell?,todo
+1060,530,PM,Engineering & Travel,How a space shuttle re-entered the atmosphere,todo
+1061,531,AM,Animals & Nature,How trees talk to each other underground,todo
+1062,531,PM,AI & Future Tech,How to tell if a photo is AI-generated,todo
+1063,532,AM,How Things Work,How airport scanners see through bags,todo
+1064,532,PM,Medical & Health,How radiation therapy targets tumors,todo
+1065,533,AM,Myths Busted,Is MSG bad for you?,todo
+1066,533,PM,How It's Made & Wild Jobs,How a mirror is made,todo
+1067,534,AM,Survival & Emergencies,How to survive a power outage in winter,todo
+1068,534,PM,Your Body,Why you have a belly button,todo
+1069,535,AM,Food Science,How cotton candy is made,todo
+1070,535,PM,Space & Earth,How oil was formed,todo
+1071,536,AM,Mind & Brain,Why you feel phantom phone vibrations,todo
+1072,536,PM,Animals & Nature,How a seed knows which way is up,todo
+1073,537,AM,Engineering & Travel,How heat shields protect spacecraft,todo
+1074,537,PM,AI & Future Tech,How AI watermarks work,todo
+1075,538,AM,How Things Work,How sunglasses block glare,todo
+1076,538,PM,Your Body,How your skin protects you,todo
+1077,539,AM,Medical & Health,How a biopsy works,todo
+1078,539,PM,What If?,What if you only slept 4 hours a night?,todo
+1079,540,AM,Survival & Emergencies,How to survive a heatwave without AC,todo
+1080,540,PM,Space & Earth,How mountains grow,todo
+1081,541,AM,Food Science,How jelly beans are made,todo
+1082,541,PM,Myths Busted,Does detox tea really detox?,todo
+1083,542,AM,How It's Made & Wild Jobs,How bricks are made,todo
+1084,542,PM,Animals & Nature,How a cactus stores water,todo
+1085,543,AM,AI & Future Tech,Why AI needs human feedback,todo
+1086,543,PM,Your Body,What happens when you get a blister?,todo
+1087,544,AM,How Things Work,How a parachute works,todo
+1088,544,PM,Medical & Health,How doctors remove a brain tumor while you're awake,todo
+1089,545,AM,Engineering & Travel,How water towers work,todo
+1090,545,PM,Mind & Brain,How your brain handles pain,todo
+1091,546,AM,Survival & Emergencies,How to prepare a 72-hour emergency kit,todo
+1092,546,PM,Space & Earth,Why the Dead Sea makes you float,todo
+1093,547,AM,Your Body,Why your feet smell,todo
+1094,547,PM,AI & Future Tech,What is AI bias?,todo
+1095,548,AM,Animals & Nature,How the world's oldest trees survive,todo
+1096,548,PM,What If?,What if you ate nothing but bananas?,todo
+1097,549,AM,How Things Work,How a hot air balloon flies,todo
+1098,549,PM,Food Science,How gummy bears are made,todo
+1099,550,AM,Medical & Health,How a spinal tap works,todo
+1100,550,PM,Engineering & Travel,How sewer systems work,todo
+1101,551,AM,Myths Busted,Do you need 8 glasses of water a day?,todo
+1102,551,PM,How It's Made & Wild Jobs,How steel is made,todo
+1103,552,AM,Survival & Emergencies,What to do if you smell gas at home,todo
+1104,552,PM,Space & Earth,How deep is the deepest ocean?,todo
+1105,553,AM,Mind & Brain,Why scratching an itch feels so good,todo
+1106,553,PM,Your Body,How sweat cools you down,todo
+1107,554,AM,AI & Future Tech,How AI could help cure diseases,todo
+1108,554,PM,Animals & Nature,How a carnivorous pitcher plant works,todo
+1109,555,AM,How Things Work,How a helicopter flies,todo
+1110,555,PM,Medical & Health,How epidurals work,todo
+1111,556,AM,Food Science,How candy canes get their stripes,todo
+1112,556,PM,Your Body,Why some people sweat more than others,todo
+1113,557,AM,Space & Earth,What lives at the bottom of the ocean?,todo
+1114,557,PM,Survival & Emergencies,What to do if carbon monoxide alarms go off,todo
+1115,558,AM,Engineering & Travel,How a water treatment plant makes water safe,todo
+1116,558,PM,AI & Future Tech,How smart homes predict what you want,todo
+1117,559,AM,What If?,What if you never got sunlight?,todo
+1118,559,PM,How Things Work,How a submarine dives and surfaces,todo
+1119,560,AM,Mind & Brain,How fear works in your brain,todo
+1120,560,PM,Animals & Nature,How mushrooms spread underground,todo
+1121,561,AM,Myths Busted,Is breakfast the most important meal?,todo
+1122,561,PM,How It's Made & Wild Jobs,How a sword is forged,todo
+1123,562,AM,Medical & Health,How a hernia is fixed,todo
+1124,562,PM,Your Body,What happens when you get dehydrated?,todo
+1125,563,AM,Space & Earth,How glaciers move,todo
+1126,563,PM,AI & Future Tech,How robots are built in factories by other robots,todo
+1127,564,AM,Survival & Emergencies,How to survive a fall through a frozen pond with a friend,todo
+1128,564,PM,Food Science,How a pineapple grows,todo
+1129,565,AM,Engineering & Travel,How landfills work,todo
+1130,565,PM,How Things Work,How a ship made of steel floats,todo
+1131,566,AM,Animals & Nature,How a caterpillar becomes a butterfly,todo
+1132,566,PM,Medical & Health,How gallstones are removed,todo
+1133,567,AM,Your Body,How your blood clots,todo
+1134,567,PM,Mind & Brain,Why horror movies are fun,todo
+1135,568,AM,AI & Future Tech,How a robot dog climbs stairs,todo
+1136,568,PM,What If?,What if lightning hit your plane?,todo
+1137,569,AM,Space & Earth,What would happen if all the ice melted?,todo
+1138,569,PM,Myths Busted,Does muscle turn into fat?,todo
+1139,570,AM,How It's Made & Wild Jobs,How a bell is cast,todo
+1140,570,PM,Survival & Emergencies,What to do if a stranger follows you,todo
+1141,571,AM,How Things Work,How a bicycle stays upright,todo
+1142,571,PM,Animals & Nature,How a dragonfly hunts,todo
+1143,572,AM,Food Science,How a banana grows,todo
+1144,572,PM,Your Body,Why your blood is red,todo
+1145,573,AM,Engineering & Travel,How recycling plants sort trash,todo
+1146,573,PM,Medical & Health,How doctors treat frostbite,todo
+1147,574,AM,AI & Future Tech,How lab-grown meat is made,todo
+1148,574,PM,Space & Earth,How geysers erupt,todo
+1149,575,AM,Mind & Brain,Why people love roller coasters,todo
+1150,575,PM,How Things Work,How gears make a bike easier to ride,todo
+1151,576,AM,Survival & Emergencies,How to spot a scam phone call,todo
+1152,576,PM,Your Body,What happens if you lose too much blood?,todo
+1153,577,AM,Animals & Nature,How a praying mantis hunts,todo
+1154,577,PM,Medical & Health,How hypothermia is treated in hospital,todo
+1155,578,AM,Myths Busted,Can you sweat out toxins?,todo
+1156,578,PM,How It's Made & Wild Jobs,How a statue is cast in bronze,todo
+1157,579,AM,Engineering & Travel,How a nuclear submarine stays underwater for months,todo
+1158,579,PM,Food Science,Why seedless grapes exist,todo
+1159,580,AM,What If?,What if you sneezed in space?,todo
+1160,580,PM,AI & Future Tech,How vertical farms grow food without soil,todo
+1161,581,AM,Space & Earth,How the Grand Canyon formed,todo
+1162,581,PM,Your Body,How your spleen works,todo
+1163,582,AM,How Things Work,How a pressure cooker cooks faster,todo
+1164,582,PM,Survival & Emergencies,How to survive being lost in a big city without a phone,todo
+1165,583,AM,Animals & Nature,How termites build air-conditioned towers,todo
+1166,583,PM,Mind & Brain,How peer pressure changes your choices,todo
+1167,584,AM,Medical & Health,How the Heimlich maneuver works,todo
+1168,584,PM,AI & Future Tech,How 3D-printed houses are built,todo
+1169,585,AM,Engineering & Travel,How elevators in skyscrapers are so fast,todo
+1170,585,PM,Your Body,What does your thyroid actually do?,todo
+1171,586,AM,Food Science,How watermelons are grown,todo
+1172,586,PM,Space & Earth,How islands form,todo
+1173,587,AM,How Things Work,How a nonstick pan works,todo
+1174,587,PM,Myths Busted,Does chocolate cause acne?,todo
+1175,588,AM,How It's Made & Wild Jobs,What a bomb disposal expert actually does,todo
+1176,588,PM,Animals & Nature,How a beaver builds a dam,todo
+1177,589,AM,Survival & Emergencies,What to do if you get altitude sickness,todo
+1178,589,PM,Medical & Health,How poison control treats swallowed chemicals,todo
+1179,590,AM,What If?,What if you cried in space?,todo
+1180,590,PM,AI & Future Tech,How flying cars work,todo
+1181,591,AM,Your Body,Why you have two kidneys but only one heart,todo
+1182,591,PM,Mind & Brain,Why you copy people's body language,todo
+1183,592,AM,How Things Work,How a kettle switches itself off,todo
+1184,592,PM,Space & Earth,How sand is made,todo
+1185,593,AM,Engineering & Travel,How revolving doors save energy,todo
+1186,593,PM,Animals & Nature,How a squirrel remembers where it hid nuts,todo
+1187,594,AM,Food Science,Why carrots are orange,todo
+1188,594,PM,Survival & Emergencies,How to survive on a mountain overnight,todo
+1189,595,AM,Medical & Health,How activated charcoal works,todo
+1190,595,PM,AI & Future Tech,How hyperloop was supposed to work,todo
+1191,596,AM,Your Body,What happens in your body when you fall in love?,todo
+1192,596,PM,Myths Busted,Does a cold shower boost your immune system?,todo
+1193,597,AM,How It's Made & Wild Jobs,What a deep-sea welder does,todo
+1194,597,PM,How Things Work,How a toaster knows when to pop,todo
+1195,598,AM,Space & Earth,Why the ocean is salty,todo
+1196,598,PM,Mind & Brain,How your brain makes decisions,todo
+1197,599,AM,What If?,What if you lit a match in space?,todo
+1198,599,PM,Engineering & Travel,How stadium roofs open and close,todo
+1199,600,AM,Animals & Nature,How crows solve puzzles,todo
+1200,600,PM,AI & Future Tech,How space elevators could work,todo
+1201,601,AM,Medical & Health,How doctors remove something stuck in your ear,todo
+1202,601,PM,Your Body,Why you remember smells so strongly,todo
+1203,602,AM,Survival & Emergencies,What to do if you encounter a moose,todo
+1204,602,PM,Food Science,How mushrooms are farmed,todo
+1205,603,AM,How Things Work,How a can opener works,todo
+1206,603,PM,Space & Earth,How the ozone layer protects you,todo
+1207,604,AM,Your Body,How your nose smells,todo
+1208,604,PM,AI & Future Tech,How nuclear fusion could power the world,todo
+1209,605,AM,Animals & Nature,How parrots copy human speech,todo
+1210,605,PM,Myths Busted,Is lightning hotter than the sun?,todo
+1211,606,AM,How It's Made & Wild Jobs,What a storm chaser does,todo
+1212,606,PM,Medical & Health,How ear tubes work in kids,todo
+1213,607,AM,Engineering & Travel,How fake snow is made at ski resorts,todo
+1214,607,PM,Mind & Brain,Why you make worse choices when tired,todo
+1215,608,AM,Survival & Emergencies,What to do if you encounter an alligator,todo
+1216,608,PM,How Things Work,How an aerosol can works,todo
+1217,609,AM,Food Science,How a cow makes milk,todo
+1218,609,PM,What If?,What if you could breathe underwater?,todo
+1219,610,AM,Space & Earth,How a solar eclipse happens,todo
+1220,610,PM,Your Body,Why your hands get cold first,todo
+1221,611,AM,AI & Future Tech,How solid-state batteries could change phones,todo
+1222,611,PM,Animals & Nature,How a mosquito drinks blood without you noticing,todo
+1223,612,AM,Medical & Health,How sleep apnea machines work,todo
+1224,612,PM,Survival & Emergencies,What to do if you see a hippo,todo
+1225,613,AM,Engineering & Travel,How a snowplow clears roads,todo
+1226,613,PM,How Things Work,How glow sticks glow,todo
+1227,614,AM,Mind & Brain,How your brain keeps you balanced,todo
+1228,614,PM,Your Body,Why your fingers turn white in the cold,todo
+1229,615,AM,Myths Busted,Do sharks have to keep swimming to breathe?,todo
+1230,615,PM,How It's Made & Wild Jobs,What a smoke jumper does,todo
+1231,616,AM,AI & Future Tech,How satellites give internet from space,todo
+1232,616,PM,Space & Earth,How a lunar eclipse happens,todo
+1233,617,AM,Food Science,How lactose intolerance works,todo
+1234,617,PM,Animals & Nature,How a tick finds you,todo
+1235,618,AM,Medical & Health,How a sleep study works,todo
+1236,618,PM,Survival & Emergencies,What to do if a bull charges,todo
+1237,619,AM,How Things Work,How fireworks get their colors,todo
+1238,619,PM,Your Body,How your vocal cords make sound,todo
+1239,620,AM,What If?,What if the moon was as close as the space station?,todo
+1240,620,PM,Engineering & Travel,How salt melts ice on roads,todo
+1241,621,AM,AI & Future Tech,How smart contact lenses could work,todo
+1242,621,PM,Space & Earth,What would happen if Earth stopped spinning?,todo
+1243,622,AM,Mind & Brain,Why you get motion sickness,todo
+1244,622,PM,Animals & Nature,How lice spread,todo
+1245,623,AM,Medical & Health,How a concussion affects your brain,todo
+1246,623,PM,Food Science,How gluten affects some people,todo
+1247,624,AM,Myths Busted,Do humans have a sixth sense for danger?,todo
+1248,624,PM,How It's Made & Wild Jobs,What a window cleaner on skyscrapers does,todo
+1249,625,AM,Your Body,Why your voice changes during puberty,todo
+1250,625,PM,How Things Work,How sparklers work,todo
+1251,626,AM,Survival & Emergencies,How to survive a stampede of animals,todo
+1252,626,PM,AI & Future Tech,How exoskeletons help people walk,todo
+1253,627,AM,Engineering & Travel,How traffic jams form from nothing,todo
+1254,627,PM,Space & Earth,How fast the Earth is spinning right now,todo
+1255,628,AM,Animals & Nature,How bed bugs hide,todo
+1256,628,PM,Medical & Health,How doctors decide between a cast and surgery,todo
+1257,629,AM,Your Body,What happens to your body when you run a marathon?,todo
+1258,629,PM,What If?,What if Earth stopped orbiting the sun?,todo
+1259,630,AM,How Things Work,How a mechanical watch keeps time,todo
+1260,630,PM,Mind & Brain,How your brain uses 20% of your energy,todo
+1261,631,AM,AI & Future Tech,How the first computer worked,todo
+1262,631,PM,Survival & Emergencies,What to do if a wasp is in your car,todo
+1263,632,AM,Food Science,What happens when you eat expired food,todo
+1264,632,PM,Space & Earth,How gravity works,todo
+1265,633,AM,Myths Busted,Does your phone battery need to drain fully?,todo
+1266,633,PM,How It's Made & Wild Jobs,What an air traffic controller sees,todo
+1267,634,AM,Animals & Nature,How cockroaches survive almost anything,todo
+1268,634,PM,Your Body,Why do we have toenails?,todo
+1269,635,AM,Engineering & Travel,How roundabouts reduce crashes,todo
+1270,635,PM,Medical & Health,How crutches should actually be used,todo
+1271,636,AM,How Things Work,How an atomic clock works,todo
+1272,636,PM,AI & Future Tech,How the internet was invented,todo
+1273,637,AM,Survival & Emergencies,How to survive a sandstorm,todo
+1274,637,PM,Mind & Brain,How sleep cleans your brain,todo
+1275,638,AM,Your Body,How your body knows when to wake up,todo
+1276,638,PM,Food Science,Why you shouldn't wash raw chicken,todo
+1277,639,AM,Space & Earth,Why you weigh less on the moon,todo
+1278,639,PM,Animals & Nature,How the immortal jellyfish turns back time,todo
+1279,640,AM,Medical & Health,How physical therapy rebuilds muscles,todo
+1280,640,PM,What If?,What if you took a bath in the Dead Sea for an hour?,todo
+1281,641,AM,How Things Work,How a vinyl record stores music,todo
+1282,641,PM,Engineering & Travel,How speed bumps are designed,todo
+1283,642,AM,AI & Future Tech,How smartphones changed in 20 years,todo
+1284,642,PM,Myths Busted,Do private browsing modes hide you from everyone?,todo
+1285,643,AM,How It's Made & Wild Jobs,What a forensic scientist does at a crime scene,todo
+1286,643,PM,Your Body,What happens to your heart rate when you dive into cold water?,todo
+1287,644,AM,Survival & Emergencies,How to survive a hailstorm,todo
+1288,644,PM,Space & Earth,How a space suit keeps you alive,todo
+1289,645,AM,Animals & Nature,How the loudest animal in the ocean makes sound,todo
+1290,645,PM,Medical & Health,How surgeons scrub in before surgery,todo
+1291,646,AM,Mind & Brain,Why all-nighters hurt your memory,todo
+1292,646,PM,How Things Work,How a radio receives signals,todo
+1293,647,AM,Food Science,How food poisoning happens,todo
+1294,647,PM,AI & Future Tech,What happens to your data when you use free apps,todo
+1295,648,AM,Engineering & Travel,How highway signs are designed to be read fast,todo
+1296,648,PM,Your Body,Why you can't tickle yourself,todo
+1297,649,AM,Survival & Emergencies,What to do if you're struck by lightning,todo
+1298,649,PM,What If?,What if a volcano erupted under a city?,todo
+1299,650,AM,Space & Earth,How Mars rovers drive on another planet,todo
+1300,650,PM,Animals & Nature,How the smallest frog in the world lives,todo
+1301,651,AM,Medical & Health,Why surgeons wear green or blue,todo
+1302,651,PM,Myths Busted,Does closing apps save battery?,todo
+1303,652,AM,How It's Made & Wild Jobs,What a food taster does,todo
+1304,652,PM,How Things Work,How a TV shows color,todo
+1305,653,AM,AI & Future Tech,How your phone tracks you,todo
+1306,653,PM,Your Body,How your body makes vitamin D from sunlight,todo
+1307,654,AM,Mind & Brain,How your brain changes as you age,todo
+1308,654,PM,Food Science,How long leftovers are safe,todo
+1309,655,AM,Engineering & Travel,How airports handle your luggage,todo
+1310,655,PM,Survival & Emergencies,How to survive a sinkhole,todo
+1311,656,AM,Space & Earth,How we could live on Mars,todo
+1312,656,PM,Animals & Nature,How a blue whale eats tiny shrimp,todo
+1313,657,AM,Medical & Health,How hospitals keep operating rooms germ-free,todo
+1314,657,PM,How Things Work,How a projector works,todo
+1315,658,AM,AI & Future Tech,How AI predicts what you'll type next,todo
+1316,658,PM,Your Body,What happens when you eat a whole lemon?,todo
+1317,659,AM,What If?,What if you jumped into a 10-meter-deep ball pit?,todo
+1318,659,PM,Myths Busted,Can AI really read your mind?,todo
+1319,660,AM,How It's Made & Wild Jobs,What a crash test engineer does,todo
+1320,660,PM,Mind & Brain,How a left-handed brain is different,todo
+1321,661,AM,Food Science,Why reheating rice can be risky,todo
+1322,661,PM,Engineering & Travel,How a boarding bridge connects to a plane,todo
+1323,662,AM,Survival & Emergencies,What to do if you're stuck on a broken ski lift,todo
+1324,662,PM,Space & Earth,How the first person got to the moon,todo
+1325,663,AM,Animals & Nature,How animals know an earthquake is coming (the science),todo
+1326,663,PM,Medical & Health,How the first surgery with anesthesia happened,todo
+1327,664,AM,How Things Work,How an electric guitar makes sound,todo
+1328,664,PM,AI & Future Tech,How AI could change school in 10 years,todo
+1329,665,AM,Your Body,How much air you breathe in a day,todo

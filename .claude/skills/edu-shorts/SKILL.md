@@ -19,17 +19,19 @@ thumbnail or sequence of scenes. Research the topic from real sources and write 
 
 | Element | Rule |
 |---|---|
-| **Channel name** | **Steph Dfilms** (wordmark: STEPH in off-white, DFILMS in the main accent). Profile icon: "SD" monogram in a scan ring. Files in `brand/out/`. |
-| **Host** | An **original** recurring guide character, designed once and reused (look, outfit, personality). Must not be based on another creator's character or on any existing logo. Calm, curious, a little dry-witty. Write its exact visual description here once chosen: `[HOST DESCRIPTION]`. |
-| **Signature move** | **DEEP SCAN** — a scan line sweeps the subject and it turns see-through (bones, organs, wires, layers). Used at least once per video, usually at the "explain" beat. |
-| **Colors** | Amber (default): background `#0F1012`, main accent `#FF7A1A`, glow accent `#FFC23D`, text `#F6F1EA`. If the coral or lime option is chosen instead, use its values from `brand/render.js`. |
+| **Channel name** | **Stephdfilms** (@Stephdfilms) — "Documentaries. History. Knowledge." / "Explore • Learn • Discover". Logo: chrome "S" play-button icon + chrome italic wordmark. See `brand/README.md`. |
+| **Host** | **Not decided yet** — ask the owner before writing host shots. Until then, write videos **host-free** (narrator only) and skip host lines. If a real person is used as host, use only footage/likeness they have approved. Once chosen, write its exact visual description here: `[HOST DESCRIPTION]`. |
+| **Signature move** | **DEEP SCAN** — an electric-blue scan line sweeps the subject and it turns see-through (bones, organs, wires, layers, the inside of a monument). Used at least once per video, usually at the "explain" beat. |
+| **Colors** | Match the channel art: deep navy `#000813`→`#001432`, electric blue `#37CFFE`, royal blue `#1060FF`, chrome white `#F1F2F3`. Cinematic, night-time, documentary grade. |
 | **Voice** | One consistent narrator voice: warm, clear, mid-pitch, natural pacing. Same voice every video. |
-| **Captions** | Bold white, 2–4 words per line, key word highlighted in accent 1. Center-lower third. |
+| **Captions** | Bold white, 2–4 words per line, key word highlighted in electric blue `#37CFFE`. Center-lower third. |
 | **Sound** | Soft "scan" whoosh on DEEP SCAN, subtle low synth bed. Original or licensed audio only. |
 | **Sign-off stamp** | Final 2 seconds: small **"✔ VERIFIED"** stamp in the corner (only if the fact-check passed). |
 
-The host appears on screen for 2–6 seconds per video (opening reaction, a scan, or the verdict) —
-not the whole time. The subject (a person, animal, machine, place) is the star.
+Once a host is chosen, it appears on screen for 2–6 seconds per video (opening reaction, a scan, or the verdict) —
+not the whole time. The subject (a person, place, machine, animal) is the star.
+
+**Channel focus:** documentaries and history first. Each day = one history/documentary Short (AM) + one science/curiosity Short (PM) — the order in `content/topics/TOPICS.md` already does this.
 
 ---
 
