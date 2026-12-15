@@ -87,6 +87,8 @@ th{border-bottom:2px solid var(--rule)}
 <tr><td><a href="https://youtu.be/PwfNQQBnJe0">How to Build an App Using Base44 in 13 Minutes</a></td><td>Mikey No Code</td><td>Waiting for the full video</td></tr>
 <tr><td><a href="https://youtu.be/KokwuPBmP44">The ONLY Vibe Coding Tutorial Beginners Need in 2026</a></td><td>Mikey No Code</td><td>Waiting for the full video. Its screen punch-in is on the layouts page.</td></tr>
 <tr><td><a href="https://x.com/EHuanglu/status/2132165087683371222">30-second ad made by AI as code</a></td><td>EHuanglu</td><td>Studied at 60 fps. 8 moves rebuilt (MG-18 to MG-25) with its brand, icons and product shots left out. AI-made and 36K views, so lower proof than the others.</td></tr>
+<tr><td><a href="https://x.com/Whysaksham/status/2132569578622574629">73-second documentary reel on 2008</a></td><td>Whysaksham</td><td>Studied frame by frame. 8 moves rebuilt (MG-26 to MG-33), people and film stills swapped for placeholders. The post says the reel got 965K views.</td></tr>
+<tr><td><a href="https://x.com/gvofeyii/status/2132748829417939356">Fintech app ad, "peak motion design"</a></td><td>gvofeyii</td><td>Studied frame by frame at 4K. 6 moves rebuilt (MG-34 to MG-39), brand, logos and tickers left out. 22K views.</td></tr>
 <tr><td>d3motion-pro design pack (uploaded zip of motion recipes)</td><td>Design pack, no channel</td><td>11 recipes built as DP-01 to DP-11, in their own series. No video behind them, so no original to match and no view count: use them for UI, data and callout moments, and prefer an MG graphic when one fits.</td></tr>
 </tbody></table>
 <p class="note" style="margin-top:14px">Layouts and a colour look taken from single frames are kept apart, because they don't move: <a href="layouts.html">Layouts and looks</a>.</p>
@@ -96,10 +98,13 @@ th{border-bottom:2px solid var(--rule)}
 <script src="motion2.js"></script>
 <script src="motion3.js"></script>
 <script src="motion4.js"></script>
+<script src="motion5.js"></script>
 <script>
 {
 const SRC={nick:`Nick Saraev, <a href="https://x.com/nicksaraev/status/2130854878608339240">The World's Shortest Course on Surviving the AI Economy</a>.`,
 d3:`The <b>d3motion-pro</b> design pack (an uploaded skill pack of written motion recipes). <b>Not from a video</b>: built from its springs, timings and colours, so there is no original clip to check it against.`,
+sk:`Whysaksham on X, <a href="https://x.com/Whysaksham/status/2132569578622574629">a 73-second documentary reel on the banker who steadied Wall Street in 2008</a> (the post says the reel got 965K views). Motion only: its people, film stills and logos are replaced by placeholders.`,
+gv:`gvofeyii on X, <a href="https://x.com/gvofeyii/status/2132748829417939356">a fintech app ad shared as "peak motion design"</a> (22K views). Motion only: its brand, logos and tickers are left out.`,
 eh:`EHuanglu on X, <a href="https://x.com/EHuanglu/status/2132165087683371222">a 30-second AI-made ad written as code</a> (36K views). Motion only: its brand, icons and product shots are left out.`};
 const E=[
 {k:'headline',id:'MG-01',name:'Word-by-word headline',kind:'Kinetic type',dur:2.4,
@@ -177,6 +182,48 @@ const E=[
 {k:'dotburst',id:'MG-25',src:'eh',name:'Colour arcs into a full stop',kind:'Kinetic type',dur:2.45,
  use:'Closing line or call to action. A burst of colour shrinks into one red dot, which becomes the full stop, then hops off.',
  specs:[['Arcs','9 arcs 64 px thick, radii 110 to 782 px, coral, violet, blue, green, yellow, orange; spin in and shrink to nothing by 0.33 s'],['Orbit','six 60 px coloured dots spiral in from 380 px radius, 0.42 s to 0.85 s, with short trails'],['Dot','red 103 px dot squashes, hops 154 px up and back with stretch and squash, 0.9 s to 1.38 s'],['Line','Inter 700, cap height 190 px, 1034 px wide from x 414, baseline y 612; letters rise in over 0.08 s from 1.38 s; the dot slides to x 1486 and shrinks to 37 px as the full stop'],['Exit','the dot hops up and left from 2.12 s while the line fades, 2.25 s to 2.38 s']]},
+{k:'namebands',id:'MG-26',src:'sk',name:'Name card with waving text ribbons',kind:'Name card',dur:2.17,
+ use:'Introducing a person in a story: "his name was…". Put a cut-out photo of them in the middle and their name bottom left.',
+ specs:[['Background','near-black with soft texture, vignette and film grain'],['Ribbons','red #C8102E bands 420 and 360 px thick that wave along a diagonal; condensed white words run along them and scroll'],['Cut-out','person centred, head at (1100, 450); ribbons sit behind'],['Name','white condensed type, 2 lines, x 350 to 770, y 540 to 890; stamps in from 130% with blur at 0.5 s, sharp by 0.67 s'],['Camera','opens blurred and 12% zoomed, sharp by 0.17 s; from 1.33 s it tilts 10° and pushes in, then dives into the face with a growing blur from 1.75 s']]},
+{k:'yearflip',id:'MG-27',src:'sk',name:'Rolodex year flip',kind:'Timeline',dur:1.9,
+ use:'Time passing fast: "for years…", "1997… 2004… 2007". Each card is a year; slow down on the year that matters.',
+ specs:[['Card','off-white 1610 × 900 at (155, 90), radius 34; numbered tab on top that alternates left and right'],['Year','condensed black, 860 px wide, about 390 px tall, centred on (960, 470)'],['Flip','the old card folds down over its bottom hinge in 0.1 s; flips at 0.07, 0.16, 0.25, 0.375 and 0.5 s'],['Close-up','at 0.56 s cuts to 144% on the year, drifting left; back wide at 1.375 s for the last two flips, which blur'],['Look','grey backdrop, two metal posts, vignette and grain']]},
+{k:'datedrum',id:'MG-28',src:'sk',name:'Calendar drum roll',kind:'Stat counter',dur:0.9,
+ use:'A span of time landing hard: "6 months later", "in 3 weeks". Very fast; use it as a beat, not a read.',
+ specs:[['Number','white bold "6", 250 px wide at x 510, lands at 0.13 s and stays'],['Glitch','0.13 to 0.33 s the drum is smeared sideways with red, green and blue streaks; one frame of TV colour bars at 0.2 s'],['Drum','dark window 1435 × 550 at (255, 280), DAY / MONTH / DATE labels at y 200, rows 150 px apart shaded like a cylinder'],['Roll','months roll MAR → APR → MAY → JUN at 0.3, 0.38 and 0.58 s'],['Caption','"6" sits over the drum; "months" sharpens in at 0.38 s']]},
+{k:'stairwords',id:'MG-29',src:'sk',name:'Staircase words with a red line',kind:'Kinetic type',dur:1.2,
+ use:'A falling or rising idea: "prices would never come down", "it only goes up". The words step like a chart.',
+ specs:[['Paper','off-white paper, blurred photo strip on the left, huge blurred word at the bottom'],['Words','Inter 600 110 px black, each one lower and further right: x 530, 740, 1052, 1230; y 388, 530, 640, 800'],['Entrance','each word sharpens from a 16 px blur in 0.1 s at 0.08, 0.17, 0.42 and 0.58 s'],['Line','4 px red line through the steps, draws on from 0.08 s to 0.25 s, turns into moving dashes at 0.67 s'],['Camera','slow 6% push-in over the shot']]},
+{k:'highlight',id:'MG-30',src:'sk',name:'Key word to highlighted quote',kind:'Callout',dur:2.33,
+ use:'Quoting a document or a book: the speaker says a phrase and the clipping with that phrase appears, highlighted.',
+ specs:[['Words','small Inter 600 62 px words tick on at y 515, about every 0.17 s'],['Jump','at 0.83 s the key word jumps to 124 px on the left'],['Clipping','a cut-out line of text on a grey strip to the right, words cut off at both ends; light-blue highlight sweeps across the phrase in 0.12 s'],['Swaps','new clipping at 1.0 s (italic serif) and 1.33 s (bold sans)'],['Document','at 1.5 s a close-up of a printed page: 100 px lines, the phrase highlighted, soft focus top and bottom, slow zoom; a second page at 1.83 s']]},
+{k:'labelstack',id:'MG-31',src:'sk',name:'Stacked word labels',kind:'Callout',dur:1.37,
+ use:'Describing something in two words: "Boring. Conservative.", "Cheap. Fast." Labels sit on the B-roll like stickers.',
+ specs:[['Entrance','whip blur into the shot in 0.1 s'],['Label 1','black box, white Inter 600 64 px, soft dark outline; pops on at 0.03 s at (1160, 507)'],['Whip zoom','0.5 to 0.6 s, the camera jumps to 138% with a blur'],['Label 2','pops on at 0.7 s under the first, offset right'],['Drift','slow push after the zoom']]},
+{k:'rgbword',id:'MG-32',src:'sk',name:'Tracking word with RGB glitch out',kind:'Kinetic type',dur:0.93,
+ use:'One heavy word: "BANK", "DEBT", "CRASH", with a short typed line under it. Ends on a glitch into the next shot.',
+ specs:[['Word','Inter 700 condensed, cap height 310 px, black, baseline y 580'],['Tracking','letters start 98 px apart and close to 20 px by 0.33 s'],['Subline','condensed 78 px, typed at x 550 with a blinking caret'],['Glitch','red and cyan copies split 16 px at 0.67 s, TV colour bars at 0.75 s'],['Paper','off-white with grey photo cut-outs around the edges']]},
+{k:'typecursor',id:'MG-33',src:'sk',name:'Typed captions that collect in corners',kind:'Kinetic type',dur:3.13,
+ use:'Listing outcomes or options: "went under / got bailed out / looking for a buyer". Each one types, then moves aside.',
+ specs:[['Type','JetBrains Mono, white with a soft glow, over dark B-roll; an arrow cursor sits under the text'],['Line 1','126 px at x 260, types in 0.2 s from 0.35 s, glitch-blurs away at 0.8 s'],['Line 2','90 px at x 530, types from 1.15 s'],['Spread','1.95 to 2.2 s: lines shrink to 28 px and fly to the top corners (x 188 and 1532, y 184)'],['Line 3','95 px at x 436, y 848, types from 2.2 s; the cursor drifts to it']]},
+{k:'slotword',id:'MG-34',src:'gv',name:'Word slot with notification',kind:'UI card',dur:2.4,
+ use:'Money or messages arriving: "you earned it", "you got paid". The middle word turns into the notification.',
+ specs:[['Line','Inter 700, 1312 px wide, y 545 on black; first word white, the rest orange #E5401A'],['Swap','middle word blurs up and out at 0.38 s; the outer words slide apart to x 176 and 1560'],['Card','#1A1A1A 904 × 170, radius 26, rises into the gap with a blur at 0.45 s: round avatar, title, "now", two lines of detail'],['Stack','a second card lands under it at 1.2 s and a third at 1.5 s; the stack re-centres on the line each time'],['Close-up','1.5 to 1.95 s the camera pushes to 184% on the last two cards']]},
+{k:'tiltbalance',id:'MG-35',src:'gv',name:'Balance count-up that tilts into a chart',kind:'Stat counter',dur:3.0,
+ use:'Growth over time: a balance, revenue, followers. The number counts up, then leans back and a line chart grows from it.',
+ specs:[['Layout','"Total Balance" 110 px at x 231; number 330 px, 1515 px wide; grey "Today" under it'],['Count','$831 → $9,465 in 0.2 s steps; starts blurred and 115%, sharp by 0.2 s'],['Shrink','to 61% and right at 1.0 s; a blue dot appears at 1.2 s'],['Tilt','1.3 to 1.6 s the block squeezes and leans back with a blur'],['Chart','blue 12 px line with a glowing tip grows from x 858 to 1428 (1.3 to 2.3 s); white flash at 2.33 s, then "Now you can" on a tilted plane']]},
+{k:'navtap',id:'MG-36',src:'gv',name:'Sidebar menu tap',kind:'UI card',dur:2.13,
+ use:'Showing where to click in an app: a new menu item appears, the camera pushes in, a hand taps it.',
+ specs:[['Menu','dark sidebar with orange glowing edges; rows with line icons, Inter 68 px'],['New row','"Invest" slides in under Home at 0.2 s and the rows below move down'],['Push','0.45 to 0.95 s the camera pushes to 171% on the rows'],['Tap','hand arrives at 0.8 s, grey hover pill; tap at 1.43 s turns it orange #C93A14, then softer'],['Exit','blur, dim and zoom from 1.93 s']]},
+{k:'tabslide',id:'MG-37',src:'gv',name:'Tab underline slide and row tap',kind:'UI card',dur:3.03,
+ use:'Walking through categories in an app: tabs switch, the list swaps, the viewer taps one item.',
+ specs:[['Tabs','Inter 600 60 px at y 128; blue 7 px underline 420 px wide'],['Intro','tabs and list sharpen from a blur, 0.1 to 0.4 s'],['Switch','underline glides to the next tab at 1.15 s and 1.75 s; rows blur in 0.06 s apart'],['Rows','round icon, name and subname on the left, price and green or red change on the right, 296 px apart'],['Tap','hand taps row 1 at 2.4 s; it fills orange with a glow, radius 56, then softens at 2.85 s']]},
+{k:'blurswap',id:'MG-38',src:'gv',name:'Blur-in line with money pills',kind:'Kinetic type',dur:2.6,
+ use:'From one stage to the next: "from your first sale… to your first investment". Pills add a small reward beat.',
+ specs:[['Line 1','Inter 700, 1164 px wide, centred at y 545; floats up from y 825 at 120% with a slant and a 22 px blur, sharp by 0.5 s; last word orange'],['Pills','green "+ $99" pills spring in from 0.6 s at the upper right and drift'],['Line 2','builds word by word from 1.27 s, each word sharpening in from the right; the line stays centred'],['Cut','white frame at 2.5 s, ready for the next line']]},
+{k:'wordsplit',id:'MG-39',src:'gv',name:'Word split with coins in the gap',kind:'Kinetic type',dur:2.53,
+ use:'Showing what goes inside an idea: a word opens and a row of items (coins, logos, faces) slides into the gap.',
+ specs:[['Line','Inter 700 124 px on white, centred at y 540; key word orange'],['Split','at 0.3 s the word opens to a 525 px gap; 5 round badges slide in from the right, 0.03 s apart'],['Close','badges shrink at 0.75 s and collapse to a dot by 1.05 s; the word closes'],['Build','"in your future" builds word by word'],['Exit','orange slab rises from the bottom from 2.08 s; white end line at 2.25 s']]},
 {k:'planroll',id:'DP-01',src:'d3',name:'Plan switch with rolling price',kind:'Stat counter',dur:3.4,
  use:'Any number that changes: price drops, before/after figures, "from 29 to 24". Each digit rolls on its own, and the badge pops when it lands.',
  specs:[['Card','800 × 740 at (560, 170), #141417, radius 28, 2 px white 8% edge; springs from 94% in 0.6 s'],['Toggle','520 × 84 track; 252 × 68 pill slides with the spring (12% overshoot) in 0.5 s at 1.0 s; labels crossfade'],['Price','Inter 700 200 px; each digit rolls up or down its own column, 0.04 s apart, spring 0.65 s'],['Badge','"Save 20%", green #34D399 on 16% green, pops from 0 with the spring overshoot at 1.25 s'],['Subline','crossfades with a 4 px blur instead of snapping']]},
@@ -229,7 +276,7 @@ ${e.src==='d3'?`<div class="pair solo"><figure><figcaption>Built from a recipe: 
 </div></article>`).join('');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const S=E.map((e,i)=>({e,cv:document.getElementById('cv'+i),ctx:document.getElementById('cv'+i).getContext('2d'),v:document.getElementById('vd'+i),rate:1,out:document.getElementById('tm'+i),play:!reduce,vis:false,clock:0,last:0}));
-S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (plus motion2.js for MG-09 to MG-17, motion3.js for MG-18 on, motion4.js for DP-01 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
+S.forEach((s,i)=>{document.getElementById('cd'+i).textContent=`// needs the helpers in motion.js (plus motion2.js for MG-09 to MG-17, motion3.js for MG-18 on, motion4.js for DP-01 on, motion5.js for MG-26 on)\nG.${s.e.k} = ${MG.G[s.e.k].toString()};`;if(reduce)document.getElementById('pl'+i).textContent='Play'});
 const draw=(s,t)=>{s.ctx.setTransform(s.cv.width/MG.W,0,0,s.cv.height/MG.H,0,0);s.ctx.globalAlpha=1;s.ctx.shadowBlur=0;MG.G[s.e.k](s.ctx,t);s.out.textContent=t.toFixed(2)+' s'};
 const vidOk=s=>s.v&&s.v.readyState>=2&&!s.v.error;
 const loop=now=>{for(const s of S){if(!s.vis)continue;let t;

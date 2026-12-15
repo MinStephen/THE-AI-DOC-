@@ -65,6 +65,20 @@ LIBRARY folder on claude.ai. Its source is `site/`: `index.html` (cards),
 | MG-23 | Card vortex | transition |
 | MG-24 | Pause, question, rewind | kinetic type |
 | MG-25 | Colour arcs into a full stop | kinetic type |
+| MG-26 | Name card with waving text ribbons | name card |
+| MG-27 | Rolodex year flip | timeline |
+| MG-28 | Calendar drum roll | stat counter |
+| MG-29 | Staircase words with a red line | kinetic type |
+| MG-30 | Key word to highlighted quote | callout |
+| MG-31 | Stacked word labels | callout |
+| MG-32 | Tracking word with RGB glitch out | kinetic type |
+| MG-33 | Typed captions that collect in corners | kinetic type |
+| MG-34 | Word slot with notification | UI card |
+| MG-35 | Balance count-up that tilts into a chart | stat counter |
+| MG-36 | Sidebar menu tap | UI card |
+| MG-37 | Tab underline slide and row tap | UI card |
+| MG-38 | Blur-in line with money pills | kinetic type |
+| MG-39 | Word split with coins in the gap | kinetic type |
 
 ### DP series: built from a design pack, not a video
 
@@ -90,6 +104,8 @@ deterministic `spring` and `soft` easings).
 | DP-11 | Stacked bar breakdown | data chart |
 
 MG-01 to MG-08 are in `site/motion.js`, MG-09 to MG-17 in `site/motion2.js`, MG-18 to MG-25 in `site/motion3.js` (each uses the helpers in the files before it). MG-18 to MG-25 come from an AI-made ad by EHuanglu on X; only the motion was copied, with its brand, icons and product shots replaced by neutral shapes and a placeholder photo.
+
+MG-26 to MG-39 are in `site/motion5.js`. MG-26 to MG-33 come from a 73-second documentary reel by Whysaksham on X (X post 2132569578622574629; the post says the reel got 965K views), with the people and film stills swapped for a grey cut-out, paper and placeholder photos. MG-34 to MG-39 come from a fintech app ad shared by gvofeyii as "peak motion design" (X post 2132748829417939356, 22K views), studied at 4K, with its brand, logos and tickers swapped for neutral names and lettered badges. Both were checked frame against frame with the original clips.
 
 All eight come from Nick Saraev, "The World's Shortest Course on Surviving the
 AI Economy" (X post 2130854878608339240, 432K views), studied at 10 to 30 fps
