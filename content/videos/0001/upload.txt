@@ -13,6 +13,6 @@ Sources: PBS NOVA (Mark Lehner) https://www.pbs.org/wgbh/nova/article/who-built-
 
 UPLOAD NOTES:
 - File: 0001-pyramids.mp4 (73 s, 1080x1920, 30 fps). Upload as a Short.
-- The host is shown from his real photo (no AI footage of his face).
+- The host is shown from the real profile photo (no AI footage of the host's face).
 - The narration is a synthetic (AI) voice. Viewers may think it's the host speaking, so tick
   YouTube's "altered or synthetic content" box to be safe.
