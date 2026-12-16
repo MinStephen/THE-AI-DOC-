@@ -9,7 +9,7 @@
 
 [0:04] STAKES — The Great Pyramid holds around 2.3 million stone blocks. The average one weighs more than a car. No iron tools. No pulleys. Just rope, copper and muscle. So how?
 
-[0:16] SCAN — *DEEP SCAN.* Most of the inside is rough limestone, cut right next door. In 2013, archaeologists found Egypt's oldest known papyri: the logbook of an inspector named Merer. His crew shipped white limestone by boat to a harbour at Giza. A Nile branch once ran close to the pyramids. On land, blocks rode wooden sledges. A tomb painting shows a man pouring water in front of one. Physicists tested it: damp sand makes pulling much easier. How blocks reached the top? Still debated. Straight, zigzag, or wrap-around ramps.
+[0:16] SCAN — *DEEP SCAN.* Most of the inside is rough limestone, cut right next door. In 2013, archaeologists found Egypt's oldest known papyrus scrolls: the logbook of an inspector named Merer. His crew shipped white limestone by boat to a harbour at Giza. A Nile branch once ran close to the pyramids. On land, blocks rode wooden sledges. A tomb painting shows a man pouring water in front of one. Physicists tested it: damp sand makes pulling much easier. How blocks reached the top? Still debated. Straight, zigzag, or wrap-around ramps.
 
 [0:51] TWIST — And the slaves? Archaeologists found the builders' town: bakeries, beer jars, cattle bones. Crews worked in shifts, paid in bread and beer. Hard work, but they were buried in tombs near the pyramids. One crew even painted its name inside: Friends of Khufu.
 

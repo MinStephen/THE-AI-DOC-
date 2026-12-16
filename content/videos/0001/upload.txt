@@ -11,4 +11,8 @@ Sources: https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/ · https:
 PINNED COMMENT: Before this, did you think slaves built the pyramids? Yes or no? 🔺
 Sources: PBS NOVA (Mark Lehner) https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/ · Ghoneim et al. 2024 (lost Nile branch) https://www.nature.com/articles/s43247-024-01379-7 · Univ. of Amsterdam wet-sand study https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html
 
-(Upload note: tick YouTube's "altered or synthetic content" box — realistic AI footage of the host.)
+UPLOAD NOTES:
+- File: 0001-pyramids.mp4 (73 s, 1080x1920, 30 fps). Upload as a Short.
+- The host is shown from his real photo (no AI footage of his face).
+- The narration is a synthetic (AI) voice. Viewers may think it's the host speaking, so tick
+  YouTube's "altered or synthetic content" box to be safe.
