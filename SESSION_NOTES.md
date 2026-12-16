@@ -1,7 +1,7 @@
 # Session notes (read this first in a new session)
 
 Short summary of the work so far, so a new session can start here instead of re-reading old chats.
-Last updated: 2026-12-15.
+Last updated: 2026-12-16.
 
 ## Standing rules from the user
 - Never make videos for THE AIDOC unless asked for it by name. If a real video can't be made, say so; no substitutes.
@@ -32,13 +32,14 @@ Last updated: 2026-12-15.
 
 ## Network (this environment)
 - Works: x.com, api.fxtwitter.com, video.twimg.com, pbs.twimg.com, videos.pexels.com, freesound, huggingface, www.tiktok.com (pages only).
-- Blocked: YouTube video downloads, TikTok video file servers (*.tiktok.com CDN), Instagram, Facebook, archive.org, Wikimedia/Flickr (429).
+- Network was opened to all domains on 2026-12-16 (TikTok downloads now work with yt-dlp).
+- Earlier blocked: YouTube video downloads (needs sign-in), Instagram, Facebook, archive.org, Wikimedia/Flickr (429).
 - vidIQ is out of credits: don't call its paid tools.
 
 ## Open items
-- Femi Lazarus sermon edit (requested 2026-12-15): found a 2-minute TikTok clip ("You either rise…", @voice.of.ruach, 372K views,
-  https://www.tiktok.com/@voice.of.ruach/video/7451691606501248289), but its video file server is blocked here, so no download yet.
-  Needs either an uploaded MP4, an X link to a clip, or TikTok's video servers allowed in the environment settings.
+- Femi Lazarus short: done 2026-12-16, in `edits/femi-lazarus-rise/` (31 s vertical edit + before clip + pipeline + README).
+  Source: TikTok repost @voice.of.ruach video 7451691606501248289. Remind the user to get permission and credit before posting.
+  Reusable for the next sermon clip: same pipeline, swap the source and the cut list in build.py.
 - About 20 more graphics still to rebuild from Nick's AI Economy video.
 - Mine the 57-minute AI Video Editing course (downloaded earlier from X).
 - Earlier test edit lives in `test-edit/` (before/after, side-by-side, no-SFX and ducked-SFX versions).
