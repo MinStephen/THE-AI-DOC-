@@ -1,7 +1,7 @@
 # Session notes (read this first in a new session)
 
 Short summary of the work so far, so a new session can start here instead of re-reading old chats.
-Last updated: 2026-12-16.
+Last updated: 2026-12-17.
 
 ## Standing rules from the user
 - Never make videos for THE AIDOC unless asked for it by name. If a real video can't be made, say so; no substitutes.
@@ -40,6 +40,11 @@ Last updated: 2026-12-16.
 - Femi Lazarus short: done 2026-12-16, in `edits/femi-lazarus-rise/` (31 s vertical edit + before clip + pipeline + README).
   Source: TikTok repost @voice.of.ruach video 7451691606501248289. Remind the user to get permission and credit before posting.
   Reusable for the next sermon clip: same pipeline, swap the source and the cut list in build.py.
+  v2 (2026-12-17) in `edits/femi-lazarus-rise/v2/`: user wanted no top/bottom bands (text only on the picture), B-roll from the
+  internet, no brand-style end animation, and their credit "STEPHEN WISDOM / FULL STACK DIGITAL CREATIVE" on purple ribbons
+  (MG-26 move, room purple #6a2e9a). Use that credit on future edits for this user when a credit is wanted.
+- B-roll source that works here: Mixkit (mixkit.co search pages, assets.mixkit.co/videos/<id>/<id>-720.mp4; 1080 only for some).
+  Check each clip page's "license" (videoFree). Pexels search returns 403. YouTube needs sign-in from this server (don't work around it).
 - About 20 more graphics still to rebuild from Nick's AI Economy video.
 - Mine the 57-minute AI Video Editing course (downloaded earlier from X).
 - Earlier test edit lives in `test-edit/` (before/after, side-by-side, no-SFX and ducked-SFX versions).
