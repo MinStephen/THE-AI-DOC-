@@ -27,6 +27,10 @@ Read this file first. Load the skills and references only when you need them, to
     for a dramatic moment, dip the music (`dips`), never stop it.
   - Under speech the music sits about 6–7 LU below the voice; it swells in the pauses.
   - Match the mood to the act: wonder, then mystery, then tension, then the revelation swell.
+- **Sound effects are punctuation, not texture** (a viewer called the first Pyramids upload "terrible
+  sound"): about 8 a minute at most (stamps, reveal hits, act-join whooshes, end-card taps), no
+  paper/tape/typing noise under the narration, synthetic sounds at volume 0.15–0.3. Smooth ducking
+  (fit_music defaults), polished narration, gentle limiter. Check with `remix_audio.py --report`.
 - **End card:** every video ends with a visual-only **subscribe + bell** animation (`endCard`
   prop, about 3.5 s after the last word). It is not in the script and has no narration. The
   music keeps playing under it.
@@ -54,7 +58,7 @@ Read this file first. Load the skills and references only when you need them, to
 4. **Voice.** Use ElevenLabs "Octavius" (`OMCB2ADMp3u6hVkSlUNz`) if the owner has credits.
    Otherwise use Kokoro `am_michael` at speed 1.05 (`vo.py`). Get word times with
    `transcribe.py --json`; make the SRT with `make_srt.py`.
-5. **Music.** Run `fit_music.py plan.json` for real CC0 recordings (`dips`, `hits`, `pieces`),
+5. **Music.** First polish the narration (the ffmpeg chain in doc-channel-daily step 6). Run `fit_music.py plan.json` for real CC0 recordings (`dips`, `hits`, `pieces`),
    or `make_music.py --vo` for an original bed. The bed must cover the end card too.
 6. **Build.** Scaffold with `doc-channel-daily/scripts/new_hybrid_build.sh <dir>`, or reuse
    a scratch build. The worked example is `docs/daily/2026-12-12/six-fake-cases/build/props.ts`:
@@ -64,7 +68,7 @@ Read this file first. Load the skills and references only when you need them, to
 7. **Check stills.** Render about 30 stills at `--scale=0.4` into a contact sheet. Fix the layout
    before the full render, and keep each frame's subject above y ≈ 1380 (captions sit at 1500).
 8. **Render** with `--concurrency=1` (about 20 min for 110 s). Master with
-   `aresample=192000,volume=+XdB,alimiter=limit=0.8,aresample=48000`, AAC 256k, `+faststart`,
+   `aresample=192000,volume=+XdB,alimiter=limit=0.84:attack=5:release=150,aresample=48000`, AAC 256k, `+faststart`,
    to −14 LUFS ±1 and a peak of −1 dBTP or lower. Run `check_render.sh`. Make the upload copy
    with `make_upload.sh` and copy it to `deliver/`.
 9. **Package `youtube.md`:** 3 titles plus the chosen one, a description with every source and

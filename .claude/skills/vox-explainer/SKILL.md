@@ -155,7 +155,9 @@ The full spec is in `references/sound-vox.md`. In short:
   Use it at volume 1. Viewers must hear the music.
 - The paper sounds like paper: sheet slides, photo drops, tape rips, pin taps, marker strokes,
   typewriter keys and rubber stamps. They're synthesized with `scripts/synth_sfx.py`, which is
-  numpy only.
+  numpy only. Use them **sparingly** (about 8 a minute, on stamps, reveals and act joins, at volume
+  0.15–0.3): a dense layer of synthetic paper noise under the voice sounds like "squashing" to
+  viewers (doc-channel-daily step 6, `remix_audio.py --report`).
 - Master at −14 LUFS.
 ```bash
 python3 scripts/synth_sfx.py list

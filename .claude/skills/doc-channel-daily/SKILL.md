@@ -105,9 +105,26 @@ time and music section comes from those word times.
 - **Paper act**: a world in the vox-explainer way (one world, `cameraVertical` keys, pieces stacked
   for a tall frame).
 - **Joins**: enter the paper world with `paper` (a sheet wipes across), return to the story with
-  `whip` or `dip`, and use `flash` only for a shock. Put a whoosh or paper SFX on every join.
+  `whip` or `dip`, and use `flash` only for a shock. A soft whoosh goes on the **act** joins only,
+  not on every camera move (see the sound-mix rules in step 6).
 
 ### 6. Music (required) and sound
+**Sound-mix rules (from viewer feedback, 2026-12-17).** A viewer called the first Pyramids upload
+"terrible sound" and the owner heard "squashing". Measured causes: 131 synthetic paper, tape and
+whoosh effects (70 a minute, audible in 43% of the film, loud moments about as loud as the voice),
+and music that pumped up and down between words (8 dB in the mids, 14 times a minute). So:
+- **Effects are punctuation, not texture.** At most about 8 a minute: verdict stamps, the hit on a
+  reveal, one soft whoosh per act join, the end-card taps. No tape, paper-slide, paper-drop,
+  desk-thud or typing sounds under the narration. Synthetic noise sounds play at volume 0.15–0.3.
+  Check with `remix_audio.py --report`: it fails above 15% coverage or effects louder than the voice.
+- **Smooth ducking.** `fit_music.py` now bridges pauses up to 0.5 s and releases over 1 s
+  (`duck_bridge`, `duck_attack`, `duck_release`); keep `carve` at 2 dB or less.
+- **Polish the narration first** (before `fit_music.py`, which levels the music against it):
+  `ffmpeg -i vo.wav -af "highpass=f=70,deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=0.125:ratio=2.5:attack=10:release=150:knee=4:makeup=1.6" -c:a pcm_s16le vo_polished.wav`
+  (16-bit: `make_music.py` cannot read 24-bit wav).
+- **Gentle master limiter:** `alimiter=limit=0.84:attack=5:release=150`, at 192 kHz as before.
+- To fix a finished film, re-mix with `remix_audio.py` and mux onto the old picture (`-c:v copy`):
+  no re-render.
 The music must be **emotional, captivating and clearly heard**: it is half of what keeps people
 watching. Owner rules:
 - **It plays from the first frame to the last**, end card included. No silent gaps, ever. For a
@@ -254,6 +271,7 @@ Follow `references/channel-rules.md` §6:
 | `scripts/new_day.sh <slug> [<slug2>] [date] [root]` | Scaffold one folder per story with `youtube.md`. Creates the channel files on first run. Warns about repeats |
 | `scripts/check_bed.py bed.wav` | Check the bed has no silent holes (the music-throughout rule) |
 | `scripts/fit_music.py plan.json -o bed.wav` | Fit real licensed recordings (CC0/CC BY) to the beat map. It handles loops, crossfades, dips, hits, a low-pass "drop" and a voice carve, then ducks and levels the result under the narration like `make_music.py` |
+| `scripts/remix_audio.py --public public --sfx sfx.json [--report]` | Re-mix a film's audio offline (vo + bed + sfx) to fix or A/B the sound without re-rendering; `--report` checks sfx coverage and level against the voice |
 | `scripts/make_music.py` | Original music bed by sections, moods and hits: story moods plus catchy genre moods (`phonk`, `trap`, `lofi`, `epic`) with a repeating hook. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
 | `scripts/make_upload.sh <film.mp4> [out.mp4]` | Phone-safe upload copy (H.264 High@4.1, yuv420p, BT.709, constant 30 fps, no B-frames or ICC data, faststart) that mobile editors accept |
 | `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |

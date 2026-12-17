@@ -17,7 +17,8 @@ Plan (JSON):
 {
   "duration": 109.5,
   "vo": "public/vo/vo.wav",
-  "under": 7, "duck": 4, "carve": 4,
+  "under": 7, "duck": 4, "carve": 2,
+  "duck_bridge": 0.5, "duck_attack": 0.12, "duck_release": 1.0,
   "pieces": [
     {"file": "music/trap.mp3", "start": 0, "end": 30.6, "src": 0, "loop": true,
      "fade_in": 0.05, "fade_out": 0.35, "gain_db": 0, "lp": 0, "hp": 0, "sweep_lp": [0, 3.5, 700, 16000]},
@@ -166,10 +167,15 @@ def main(argv=None):
         duck = float(plan.get("duck", 4.0))
         under = float(plan.get("under", 7.0))
         carve = float(plan.get("carve", 0.0))
-        dg, mask = mm.duck_curve(vo, n, duck)
+        # smooth ducking: bridge pauses inside a sentence and release slowly, so the music does not
+        # pump between words (the "squashing" a viewer heard on the Pyramids film)
+        bridge = float(plan.get("duck_bridge", 0.5))
+        att = float(plan.get("duck_attack", 0.12))
+        rel = float(plan.get("duck_release", 1.0))
+        dg, mask = mm.duck_curve(vo, n, duck, attack=att, release=rel, bridge=bridge)
         if carve > 0:
             band = mm.fft_filter(mix, mm.bp(250, 4000))
-            cg, _ = mm.duck_curve(vo, n, carve, attack=0.04, release=0.3)
+            cg, _ = mm.duck_curve(vo, n, carve, attack=att, release=rel, bridge=bridge)
             mix = mix + band * (cg[None, :] - 1)
         mix = mix * dg[None, :]
         vo_pad = np.zeros(n)

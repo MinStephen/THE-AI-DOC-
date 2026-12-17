@@ -1,0 +1,85 @@
+{
+ "duration": 112.2,
+ "vo": "public/vo/vo_polished.wav",
+ "under": 6.5,
+ "duck": 4,
+ "carve": 2,
+ "pieces": [
+  {
+   "file": "music_src/dark_sahara.mp3",
+   "start": 0,
+   "end": 13.3,
+   "src": 10.0,
+   "fade_in": 0.02,
+   "fade_out": 0.5,
+   "gain_db": 2.5
+  },
+  {
+   "file": "music_src/dark_sahara.mp3",
+   "start": 12.9,
+   "end": 18.5,
+   "src": 28.8,
+   "fade_in": 0.4,
+   "fade_out": 0.5,
+   "gain_db": 1.0
+  },
+  {
+   "file": "music_src/egypt_detective.mp3",
+   "start": 18.2,
+   "end": 53.2,
+   "src": 45.0,
+   "fade_in": 0.4,
+   "fade_out": 0.4
+  },
+  {
+   "file": "music_src/egypt_detective.mp3",
+   "start": 52.9,
+   "end": 59.6,
+   "src": 0.0,
+   "fade_in": 0.4,
+   "fade_out": 0.1
+  },
+  {
+   "file": "music_src/egypt_action.mp3",
+   "start": 59.5,
+   "end": 89.25,
+   "src": 0.0,
+   "fade_in": 0.02,
+   "fade_out": 0.15
+  },
+  {
+   "file": "music_src/epic_dark_fantasy.mp3",
+   "start": 89.1,
+   "end": 102.7,
+   "src": 45.0,
+   "fade_in": 0.02,
+   "fade_out": 0.5
+  },
+  {
+   "file": "music_src/dark_sahara.mp3",
+   "start": 102.3,
+   "end": 112.2,
+   "src": 30.0,
+   "fade_in": 0.4,
+   "fade_out": 0.8,
+   "gain_db": 2.0
+  }
+ ],
+ "dips": [
+  [
+   56.6,
+   58.95,
+   9
+  ]
+ ],
+ "hits": [
+  59.5,
+  89.1
+ ],
+ "credits": [
+  "\"Dark Sahara Egypt\" by szegvari (Freesound 557552, CC0)",
+  "\"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround\" by szegvari (Freesound 609748, CC0)",
+  "\"Egypt action - Cinematic soundtrack background music\" by szegvari (Freesound 593911, CC0)",
+  "\"Epic Dark Fantasy\" by Daniel Prellball (Freesound 701688, CC0)"
+ ]
+}

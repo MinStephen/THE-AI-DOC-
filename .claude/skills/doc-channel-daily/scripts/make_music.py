@@ -766,8 +766,11 @@ def read_wav_mono(path):
     return x
 
 
-def duck_curve(vo, n, duck_db, attack=0.05, release=0.45, look=0.08):
-    """Gain curve (linear) that is 1 in pauses and -duck_db while the voice speaks; also the speech mask."""
+def duck_curve(vo, n, duck_db, attack=0.05, release=0.45, look=0.08, bridge=0.12):
+    """Gain curve (linear) that is 1 in pauses and -duck_db while the voice speaks; also the speech mask.
+    Gaps shorter than `bridge` seconds count as speech, so the music does not swell between words.
+    A short bridge with a fast release makes the music pump ("breathe") on every pause; for real
+    recordings use bridge 0.5, attack 0.12, release 1.0 (fit_music.py's smooth defaults)."""
     hop = int(0.01 * SR)
     m = min(len(vo), n)
     frames = max(1, m // hop)
@@ -781,7 +784,7 @@ def duck_curve(vo, n, duck_db, attack=0.05, release=0.45, look=0.08):
         if not active[i]:
             gap += 1
         else:
-            if 0 < gap <= 12:
+            if 0 < gap <= int(round(bridge / 0.01)):
                 act[i - gap:i] = True
             gap = 0
     shift = int(look / 0.01)
