@@ -88,6 +88,10 @@ Read this file first. Load the skills and references only when you need them, to
   Chromium is at `/opt/pw-browsers/chromium`.
 
 ## Status log (keep short; newest first)
+- 2026-12-17:
+  - Viewer comment "Terrible sound" on the Pyramids upload. Fixed: lean effects, smooth ducking, voice polish, gentler
+    limiter (see `docs/daily/2026-12-14/river-built-pyramids/sound_v2.md`). v2 in `deliver/`, same picture.
+  - Antikythera ("The Computer From the Shipwreck"): dossier, script, storyboard done. **Waiting for the owner's OK.**
 - 2026-12-14:
   - Music-throughout rule built in: `dips` (not stops), `check_bed.py`, emotional CC0 scores listed in the skill.
   - Subscribe + bell `endCard` added to the kit; Six Fake Cases v3 has it.
