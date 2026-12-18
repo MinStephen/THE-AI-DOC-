@@ -91,6 +91,8 @@ Read this file first. Load the skills and references only when you need them, to
   - Sound fixed after a viewer's "Terrible sound" comment: `sound-mix.md`, `polish_vo.sh`,
     `master.sh`, `remix_audio.py`, smooth ducking; Pyramids v2 in `deliver/` (same picture).
   - Antikythera ("The Computer From the Shipwreck"): storyboard approved; building.
+  - Moved planning to a claude.ai Project: kit in `projects/` (instructions, knowledge, hand-off). Rebuild the
+    knowledge files with `bash projects/make_kit.sh` after rule changes. Antikythera build is next, in Claude Code.
 - 2026-12-14: Pyramids built and delivered (Kokoro voice, CC0 score, `vox/ancient.tsx` figures);
   end card and music-throughout rules added.
 - 2026-12-13: Six Fake Cases v2 (illustrated); channel moved to ancient secrets.
