@@ -1,0 +1,1002 @@
+id,day,slot,pillar,title,status
+0001,1,AM,Old Testament Stories,Noah builds the ark,todo
+0002,1,PM,What If You Were There,What if you were a shepherd the night Jesus was born,todo
+0003,2,AM,Life of Jesus,The wise men follow the star,todo
+0004,2,PM,Prophets & Visions,Ezekiel's valley of dry bones,todo
+0005,3,AM,Old Testament Stories,Moses parts the Red Sea,todo
+0006,3,PM,Bible Questions,Was Jesus really born on December 25,todo
+0007,4,AM,Life of Jesus,No room at the inn,todo
+0008,4,PM,What If You Were There,What if you were in Egypt when the 10 plagues started,todo
+0009,5,AM,Old Testament Stories,Daniel in the lions' den,todo
+0010,5,PM,Bible Mysteries,What was the star of Bethlehem,todo
+0011,6,AM,Life of Jesus,Shepherds see angels at night,todo
+0012,6,PM,What If You Were There,What if you were inside the fish with Jonah,todo
+0013,7,AM,Old Testament Stories,God creates the world in six days,todo
+0014,7,PM,What If You Were There,What if you were in Eden before the fall,todo
+0015,8,AM,Life of Jesus,An angel visits Mary,todo
+0016,8,PM,Hidden Heroes,Shamgar kills 600 men with an ox goad,todo
+0017,9,AM,Old Testament Stories,Adam is formed from the dust,todo
+0018,9,PM,Bible Mysteries,Where is the Ark of the Covenant now,todo
+0019,10,AM,Battles & Kings,Abraham's 318 men rescue Lot at night,todo
+0020,10,PM,Bible Questions,How tall was Goliath really,todo
+0021,11,AM,Women of the Bible,Rebekah's plan to win Jacob the blessing,todo
+0022,11,PM,Prophets & Visions,Isaiah sees God's throne and the seraphim,todo
+0023,12,AM,Acts & Early Church,Pentecost: tongues of fire,todo
+0024,12,PM,What If You Were There,What if you were Adam naming every animal,todo
+0025,13,AM,Parables,The Good Samaritan,todo
+0026,13,PM,Psalms & Wisdom,Psalm 23: the shepherd's song,todo
+0027,14,AM,Old Testament Stories,God makes clothes for Adam and Eve,todo
+0028,14,PM,Hidden Heroes,"Othniel, Israel's first judge",todo
+0029,15,AM,Life of Jesus,Joseph's dream about Mary,todo
+0030,15,PM,Bible Mysteries,Where is Noah's Ark today,todo
+0031,16,AM,Old Testament Stories,Eve and the forbidden fruit,todo
+0032,16,PM,What If You Were There,What if you were a builder at the Tower of Babel,todo
+0033,17,AM,Battles & Kings,Joshua's ambush at Ai,todo
+0034,17,PM,Bible Questions,How heavy was Goliath's armor,todo
+0035,18,AM,Life of Jesus,King Herod's evil plan,todo
+0036,18,PM,What If You Were There,What if you were a neighbor laughing at Noah,todo
+0037,19,AM,Old Testament Stories,Adam and Eve are thrown out of Eden,todo
+0038,19,PM,Bones of the Bible,The dead man who came back to life touching Elisha's bones,todo
+0039,20,AM,Women of the Bible,Rachel and Leah: two sisters married to one man,todo
+0040,20,PM,Prophets & Visions,Isaiah walks barefoot for 3 years,todo
+0041,21,AM,Acts & Early Church,"Peter preaches and 3,000 believe",todo
+0042,21,PM,Hidden Heroes,"Ibzan, the judge with 30 sons and 30 daughters",todo
+0043,22,AM,Old Testament Stories,The angel with the flaming sword guarding Eden,todo
+0044,22,PM,Bible Mysteries,Where was the Garden of Eden,todo
+0045,23,AM,Life of Jesus,The escape to Egypt,todo
+0046,23,PM,What If You Were There,What if you were on Noah's ark for a whole year,todo
+0047,24,AM,Parables,The Prodigal Son,todo
+0048,24,PM,Bible Questions,How did David's sling really work,todo
+0049,25,AM,Old Testament Stories,Cain and Abel: the first murder,todo
+0050,25,PM,What If You Were There,What if you were inside the ark when the rain started,todo
+0051,26,AM,Women of the Bible,Rachel hides her father's idols,todo
+0052,26,PM,Hidden Heroes,"Eleazar, the warrior whose hand froze to his sword",todo
+0053,27,AM,Battles & Kings,Joshua burns the chariots at Hazor,todo
+0054,27,PM,Bible Mysteries,Has the Tower of Babel been found,todo
+0055,28,AM,Old Testament Stories,The mark of Cain,todo
+0056,28,PM,What If You Were There,What if you were on Mount Ararat when the ark landed,todo
+0057,29,AM,Acts & Early Church,Peter heals the lame man at the Temple gate,todo
+0058,29,PM,Prophets & Visions,Isaiah's prophecy of a virgin birth,todo
+0059,30,AM,Life of Jesus,Simeon meets baby Jesus in the Temple,todo
+0060,30,PM,Psalms & Wisdom,Psalm 91: shelter under His wings,todo
+0061,31,AM,Old Testament Stories,Enoch: the man who never died,todo
+0062,31,PM,Bible Questions,How long did Adam live,todo
+0063,32,AM,Life of Jesus,Boy Jesus lost in the Temple,todo
+0064,32,PM,Hidden Heroes,Benaiah kills a lion in a pit on a snowy day,todo
+0065,33,AM,Old Testament Stories,The animals walk into the ark two by two,todo
+0066,33,PM,Bible Mysteries,What happened to the lost tribes of Israel,todo
+0067,34,AM,Battles & Kings,Deborah and Barak vs 900 iron chariots,todo
+0068,34,PM,What If You Were There,What if you lived in Ur before Abraham left,todo
+0069,35,AM,Parables,The Lost Sheep,todo
+0070,35,PM,Bible Mysteries,Where did the Red Sea crossing happen,todo
+0071,36,AM,Old Testament Stories,Methuselah: the oldest man who ever lived,todo
+0072,36,PM,Hidden Heroes,"Josheb-Basshebeth, David's top warrior",todo
+0073,37,AM,Acts & Early Church,Peter and John arrested,todo
+0074,37,PM,What If You Were There,What if you were in Abraham's caravan to Canaan,todo
+0075,38,AM,Women of the Bible,Jochebed hides baby Moses,todo
+0076,38,PM,Prophets & Visions,Isaiah 53: the suffering servant,todo
+0077,39,AM,Old Testament Stories,The flood covers the whole earth,todo
+0078,39,PM,Bible Questions,How did Moses write about his own death,todo
+0079,40,AM,Life of Jesus,John the Baptist in the wilderness,todo
+0080,40,PM,What If You Were There,What if you were in Sodom the night it burned,todo
+0081,41,AM,Old Testament Stories,Noah sends out a raven and a dove,todo
+0082,41,PM,Bible Mysteries,Where is the real Mount Sinai,todo
+0083,42,AM,Battles & Kings,The 700 left-handed slingers of Benjamin,todo
+0084,42,PM,Hidden Heroes,Shammah defends a field of lentils alone,todo
+0085,43,AM,Life of Jesus,Jesus is baptized and the sky opens,todo
+0086,43,PM,What If You Were There,What if you were the servant sent to find Rebekah,todo
+0087,44,AM,Old Testament Stories,The Tower of Babel,todo
+0088,44,PM,Bible Questions,How many people left Egypt in the Exodus,todo
+0089,45,AM,Parables,The Lost Coin,todo
+0090,45,PM,What If You Were There,What if you were at the well when Jacob met Rachel,todo
+0091,46,AM,Women of the Bible,"Shiphrah and Puah, the midwives who defied Pharaoh",todo
+0092,46,PM,Bones of the Bible,"Samson kills 1,000 men with a donkey's jawbone",todo
+0093,47,AM,Old Testament Stories,The first rainbow promise,todo
+0094,47,PM,Psalms & Wisdom,Psalm 51: David's prayer after his sin,todo
+0095,48,AM,Life of Jesus,Jesus tempted 40 days in the desert,todo
+0096,48,PM,Prophets & Visions,The wolf will live with the lamb,todo
+0097,49,AM,Acts & Early Church,Ananias and Sapphira,todo
+0098,49,PM,Hidden Heroes,David's three mighty men break through for water,todo
+0099,50,AM,Old Testament Stories,Abram leaves everything to follow God,todo
+0100,50,PM,Bible Mysteries,Did the walls of Jericho really fall,todo
+0101,51,AM,Battles & Kings,Saul rescues the city of Jabesh,todo
+0102,51,PM,What If You Were There,What if you were a guest at Jacob's wedding,todo
+0103,52,AM,Old Testament Stories,God shows Abram the stars,todo
+0104,52,PM,Hidden Heroes,Abishai saves David from a giant,todo
+0105,53,AM,Women of the Bible,Pharaoh's daughter adopts a Hebrew baby,todo
+0106,53,PM,Bible Questions,How heavy were the Ten Commandments tablets,todo
+0107,54,AM,Life of Jesus,Jesus calls the fishermen,todo
+0108,54,PM,What If You Were There,What if you were a camel driver who bought Joseph,todo
+0109,55,AM,Old Testament Stories,Abraham and Lot split the land,todo
+0110,55,PM,Bible Mysteries,Who were the Nephilim,todo
+0111,56,AM,Parables,The Sower and the four soils,todo
+0112,56,PM,Prophets & Visions,Who is the morning star that fell from heaven,todo
+0113,57,AM,Acts & Early Church,Peter's shadow heals the sick,todo
+0114,57,PM,What If You Were There,What if you were in Joseph's prison cell,todo
+0115,58,AM,Old Testament Stories,Abraham bargains with God for Sodom,todo
+0116,58,PM,Hidden Heroes,Ittai the foreigner who stayed loyal to David,todo
+0117,59,AM,Battles & Kings,David's night raid to rescue Ziklag's families,todo
+0118,59,PM,What If You Were There,What if you were Pharaoh's baker in prison with Joseph,todo
+0119,60,AM,Life of Jesus,Water into wine at Cana,todo
+0120,60,PM,Bible Questions,How much gold was in Solomon's Temple,todo
+0121,61,AM,Old Testament Stories,Fire falls on Sodom and Gomorrah,todo
+0122,61,PM,Bible Mysteries,What was manna,todo
+0123,62,AM,Women of the Bible,Miriam leads the song by the sea,todo
+0124,62,PM,Psalms & Wisdom,Psalm 22: the psalm Jesus cried from the cross,todo
+0125,63,AM,Old Testament Stories,Lot's wife turns into a pillar of salt,todo
+0126,63,PM,What If You Were There,What if you were a farmer in Egypt's seven years of plenty,todo
+0127,64,AM,Acts & Early Church,An angel opens the apostles' prison,todo
+0128,64,PM,Prophets & Visions,"Jeremiah, the weeping prophet",todo
+0129,65,AM,Life of Jesus,Jesus flips the tables in the Temple,todo
+0130,65,PM,Hidden Heroes,"Hushai, David's undercover spy",todo
+0131,66,AM,Old Testament Stories,Sarah laughs at God's promise,todo
+0132,66,PM,Bible Mysteries,Who were the wise men really,todo
+0133,67,AM,Life of Jesus,Nicodemus visits Jesus at night,todo
+0134,67,PM,What If You Were There,What if you lived through Joseph's seven years of famine,todo
+0135,68,AM,Old Testament Stories,Hagar and Ishmael alone in the desert,todo
+0136,68,PM,Bible Questions,How far did the wise men travel,todo
+0137,69,AM,Battles & Kings,David captures Jerusalem through the water shaft,todo
+0138,69,PM,What If You Were There,What if you were Joseph's brother standing before him in Egypt,todo
+0139,70,AM,Parables,The Mustard Seed,todo
+0140,70,PM,Hidden Heroes,"Ahithophel, the advisor who betrayed David",todo
+0141,71,AM,Old Testament Stories,Three strangers visit Abraham,todo
+0142,71,PM,Bible Mysteries,What did Jesus really look like,todo
+0143,72,AM,Life of Jesus,The miraculous catch of fish,todo
+0144,72,PM,Bones of the Bible,Adam's rib: bone of my bones,todo
+0145,73,AM,Women of the Bible,Miriam struck with leprosy,todo
+0146,73,PM,What If You Were There,What if you were a slave making bricks without straw,todo
+0147,74,AM,Old Testament Stories,The ram caught in the thicket,todo
+0148,74,PM,Prophets & Visions,Jeremiah's ruined linen belt,todo
+0149,75,AM,Battles & Kings,David defeats the Philistines at Baal Perazim,todo
+0150,75,PM,Bible Questions,What was Jesus' job before his ministry,todo
+0151,76,AM,Acts & Early Church,Stephen's face shines like an angel,todo
+0152,76,PM,Hidden Heroes,Mephibosheth eats at the king's table,todo
+0153,77,AM,Old Testament Stories,Abraham buys a cave to bury Sarah,todo
+0154,77,PM,What If You Were There,What if you were Moses' sister watching the basket,todo
+0155,78,AM,Life of Jesus,The paralyzed man lowered through the roof,todo
+0156,78,PM,Bible Mysteries,What language did Jesus speak,todo
+0157,79,AM,Old Testament Stories,Rebekah at the well,todo
+0158,79,PM,Psalms & Wisdom,Psalm 139: known before you were born,todo
+0159,80,AM,Women of the Bible,Zipporah saves Moses' life,todo
+0160,80,PM,What If You Were There,What if you were Pharaoh's daughter at the river,todo
+0161,81,AM,Parables,The Wise and Foolish Builders,todo
+0162,81,PM,Bible Questions,Where did Samson's strength come from,todo
+0163,82,AM,Old Testament Stories,Abraham is told to sacrifice Isaac,todo
+0164,82,PM,Hidden Heroes,"Joab, David's dangerous general",todo
+0165,83,AM,Acts & Early Church,Stephen is stoned while Saul watches,todo
+0166,83,PM,Prophets & Visions,Jeremiah at the potter's house,todo
+0167,84,AM,Old Testament Stories,Jacob and Esau: twins at war from birth,todo
+0168,84,PM,Bible Mysteries,Did Jesus have brothers and sisters,todo
+0169,85,AM,Battles & Kings,The battle in the forest of Ephraim,todo
+0170,85,PM,What If You Were There,What if you were a farmer when the locusts came,todo
+0171,86,AM,Life of Jesus,Jesus calls Matthew the tax collector,todo
+0172,86,PM,Bible Questions,What did John the Baptist eat,todo
+0173,87,AM,Old Testament Stories,Esau sells his birthright for a bowl of stew,todo
+0174,87,PM,Hidden Heroes,"Asahel, the man as fast as a gazelle",todo
+0175,88,AM,Life of Jesus,The Sermon on the Mount,todo
+0176,88,PM,What If You Were There,What if you were Pharaoh's magician,todo
+0177,89,AM,Old Testament Stories,Jacob tricks his blind father,todo
+0178,89,PM,Bible Mysteries,What happened to the 12 apostles,todo
+0179,90,AM,Parables,The Ten Bridesmaids,todo
+0180,90,PM,What If You Were There,What if you were Pharaoh's servant during the darkness,todo
+0181,91,AM,Women of the Bible,The daughters of Zelophehad win their inheritance,todo
+0182,91,PM,Prophets & Visions,Jeremiah smashes a clay jar,todo
+0183,92,AM,Old Testament Stories,Jacob's ladder to heaven,todo
+0184,92,PM,Hidden Heroes,Uriah the loyal soldier,todo
+0185,93,AM,Life of Jesus,Jesus calms the storm,todo
+0186,93,PM,What If You Were There,What if you lived in Goshen during the plagues,todo
+0187,94,AM,Acts & Early Church,Philip and the Ethiopian on the desert road,todo
+0188,94,PM,Bible Mysteries,Where is Jesus' tomb,todo
+0189,95,AM,Old Testament Stories,Isaac digs wells in enemy land,todo
+0190,95,PM,Psalms & Wisdom,Psalm 46: be still and know,todo
+0191,96,AM,Women of the Bible,Rahab: from Jericho's wall to Jesus' family tree,todo
+0192,96,PM,Bible Questions,Who were the Pharisees,todo
+0193,97,AM,Battles & Kings,The deadly contest at the pool of Gibeon,todo
+0194,97,PM,What If You Were There,What if you were at the first Passover,todo
+0195,98,AM,Old Testament Stories,Laban tricks Jacob on his wedding night,todo
+0196,98,PM,Hidden Heroes,"Gehazi, Elisha's greedy servant",todo
+0197,99,AM,Acts & Early Church,Saul is blinded on the road to Damascus,todo
+0198,99,PM,Bones of the Bible,Jacob's dying wish: bury my bones in Canaan,todo
+0199,100,AM,Life of Jesus,The man with a legion of demons,todo
+0200,100,PM,Bible Mysteries,The mystery of the Shroud of Turin,todo
+0201,101,AM,Old Testament Stories,Jacob wrestles with God all night,todo
+0202,101,PM,Prophets & Visions,Jeremiah wears a wooden yoke,todo
+0203,102,AM,Parables,The Parable of the Talents,todo
+0204,102,PM,What If You Were There,What if you were an Israelite crossing the Red Sea,todo
+0205,103,AM,Old Testament Stories,Jacob works 14 years for Rachel,todo
+0206,103,PM,Bible Questions,Who were the Sadducees,todo
+0207,104,AM,Life of Jesus,Jairus' daughter is raised,todo
+0208,104,PM,Hidden Heroes,Obadiah hides 100 prophets in caves,todo
+0209,105,AM,Battles & Kings,David's men kill four more giants,todo
+0210,105,PM,What If You Were There,What if you were an Egyptian soldier chasing Moses into the sea,todo
+0211,106,AM,Old Testament Stories,Jacob and Esau meet again after 20 years,todo
+0212,106,PM,Bible Mysteries,The shepherd boy who found the Dead Sea Scrolls,todo
+0213,107,AM,Life of Jesus,"Feeding the 5,000",todo
+0214,107,PM,What If You Were There,What if you ate manna in the desert for 40 years,todo
+0215,108,AM,Women of the Bible,Achsah asks for springs of water,todo
+0216,108,PM,Hidden Heroes,"Micaiah, the prophet who wouldn't lie to the king",todo
+0217,109,AM,Old Testament Stories,Joseph's dreams make his brothers furious,todo
+0218,109,PM,Prophets & Visions,Jeremiah buys a field during a siege,todo
+0219,110,AM,Acts & Early Church,Saul escapes in a basket over the wall,todo
+0220,110,PM,Bible Questions,Why were the Samaritans hated,todo
+0221,111,AM,Old Testament Stories,Joseph is thrown into a pit and sold as a slave,todo
+0222,111,PM,Psalms & Wisdom,Psalm 121: help from the hills,todo
+0223,112,AM,Life of Jesus,Jesus walks on water,todo
+0224,112,PM,What If You Were There,What if you were at Mount Sinai when God spoke,todo
+0225,113,AM,Battles & Kings,The giant with six fingers on each hand,todo
+0226,113,PM,Bible Mysteries,The Pool of Siloam was found,todo
+0227,114,AM,Old Testament Stories,Joseph runs from Potiphar's wife,todo
+0228,114,PM,What If You Were There,What if you were dancing around the golden calf,todo
+0229,115,AM,Women of the Bible,"Deborah, the judge under the palm tree",todo
+0230,115,PM,Hidden Heroes,Jonathan climbs a cliff to fight an army,todo
+0231,116,AM,Parables,The Rich Fool,todo
+0232,116,PM,Bible Questions,Why were tax collectors so hated,todo
+0233,117,AM,Old Testament Stories,Joseph in prison reads two dreams,todo
+0234,117,PM,Bible Mysteries,Hezekiah's tunnel under Jerusalem,todo
+0235,118,AM,Life of Jesus,Peter sinks in the waves,todo
+0236,118,PM,What If You Were There,What if you were a Levite when the cloud filled the Tabernacle,todo
+0237,119,AM,Old Testament Stories,Joseph explains Pharaoh's dreams,todo
+0238,119,PM,Prophets & Visions,The 70 years in Babylon foretold,todo
+0239,120,AM,Battles & Kings,The arrow that found a gap in King Ahab's armor,todo
+0240,120,PM,Hidden Heroes,Ahimaaz the runner who outran a messenger,todo
+0241,121,AM,Old Testament Stories,Joseph goes from prisoner to ruler of Egypt,todo
+0242,121,PM,What If You Were There,What if you were in Korah's camp when the ground opened,todo
+0243,122,AM,Life of Jesus,"Feeding the 4,000",todo
+0244,122,PM,Bible Mysteries,The Pool of Bethesda was found,todo
+0245,123,AM,Acts & Early Church,Peter's vision of the sheet of animals,todo
+0246,123,PM,Bible Questions,What life was like for a leper,todo
+0247,124,AM,Old Testament Stories,Joseph's brothers bow before him,todo
+0248,124,PM,What If You Were There,What if you were one of the 12 spies in Canaan,todo
+0249,125,AM,Parables,The Rich Man and Lazarus,todo
+0250,125,PM,Bones of the Bible,The brave men who rescued King Saul's bones,todo
+0251,126,AM,Women of the Bible,Jael and the tent peg,todo
+0252,126,PM,Hidden Heroes,"Elihu, the young man who spoke last to Job",todo
+0253,127,AM,Old Testament Stories,The silver cup in Benjamin's sack,todo
+0254,127,PM,Psalms & Wisdom,Psalm 137: by the rivers of Babylon,todo
+0255,128,AM,Battles & Kings,Ahab's small army beats 32 kings,todo
+0256,128,PM,Prophets & Visions,Ezekiel's wheel within a wheel,todo
+0257,129,AM,Old Testament Stories,Joseph reveals who he is,todo
+0258,129,PM,What If You Were There,What if you were in the camp when the snakes came,todo
+0259,130,AM,Acts & Early Church,"Cornelius, the Roman soldier who prayed",todo
+0260,130,PM,Bible Mysteries,The Tel Dan stone: first proof of King David,todo
+0261,131,AM,Life of Jesus,Jesus heals ten lepers,todo
+0262,131,PM,Bible Questions,What was a Roman centurion,todo
+0263,132,AM,Old Testament Stories,Joseph's coat of many colors,todo
+0264,132,PM,Hidden Heroes,"Melchizedek, the mysterious priest-king",todo
+0265,133,AM,Women of the Bible,Naomi loses everything,todo
+0266,133,PM,What If You Were There,What if you were with Balaam when his donkey spoke,todo
+0267,134,AM,Old Testament Stories,Joseph's bones are carried out of Egypt,todo
+0268,134,PM,Bible Mysteries,The Pilate Stone,todo
+0269,135,AM,Battles & Kings,King Asa vs a million-man army,todo
+0270,135,PM,What If You Were There,What if you were a priest carrying the Ark across the Jordan,todo
+0271,136,AM,Life of Jesus,Blind Bartimaeus shouts for Jesus,todo
+0272,136,PM,Prophets & Visions,Ezekiel eats a scroll,todo
+0273,137,AM,Old Testament Stories,Pharaoh orders every baby boy into the Nile,todo
+0274,137,PM,Hidden Heroes,"Eliezer, Abraham's faithful servant",todo
+0275,138,AM,Acts & Early Church,Herod kills the apostle James,todo
+0276,138,PM,What If You Were There,What if you were hiding in Rahab's house,todo
+0277,139,AM,Parables,The Unforgiving Servant,todo
+0278,139,PM,Bible Questions,What was the Sanhedrin,todo
+0279,140,AM,Old Testament Stories,Jacob moves his whole family to Egypt,todo
+0280,140,PM,Bible Mysteries,The bone box of Caiaphas the high priest,todo
+0281,141,AM,Women of the Bible,"Ruth: where you go, I will go",todo
+0282,141,PM,What If You Were There,What if you were a soldier inside Jericho's walls,todo
+0283,142,AM,Life of Jesus,The man born blind,todo
+0284,142,PM,Psalms & Wisdom,Psalm 150: let everything that breathes praise,todo
+0285,143,AM,Old Testament Stories,Moses kills an Egyptian and runs,todo
+0286,143,PM,Hidden Heroes,"Nimrod, the mighty hunter",todo
+0287,144,AM,Life of Jesus,The man at the pool of Bethesda,todo
+0288,144,PM,Prophets & Visions,Ezekiel lies on his side for 390 days,todo
+0289,145,AM,Old Testament Stories,The burning bush,todo
+0290,145,PM,What If You Were There,What if you were in Joshua's army when the sun stood still,todo
+0291,146,AM,Acts & Early Church,Peter's prison escape with an angel,todo
+0292,146,PM,Bible Mysteries,The Cyrus Cylinder,todo
+0293,147,AM,Battles & Kings,Abijah's speech on the battlefield,todo
+0294,147,PM,Bible Questions,What is a covenant in the Bible,todo
+0295,148,AM,Old Testament Stories,Moses' staff turns into a snake,todo
+0296,148,PM,Hidden Heroes,"Lamech, the man who lived 777 years",todo
+0297,149,AM,Life of Jesus,The centurion's servant,todo
+0298,149,PM,What If You Were There,What if you were in Gideon's camp when the fleece was wet,todo
+0299,150,AM,Parables,The Workers in the Vineyard,todo
+0300,150,PM,Bible Mysteries,The Moabite Stone,todo
+0301,151,AM,Old Testament Stories,Baby Moses in a basket on the Nile,todo
+0302,151,PM,Bones of the Bible,King Josiah burns bones on the altar at Bethel,todo
+0303,152,AM,Battles & Kings,Josiah's last battle at Megiddo,todo
+0304,152,PM,What If You Were There,What if you were in Gideon's army of 300,todo
+0305,153,AM,Women of the Bible,Ruth meets Boaz in the field,todo
+0306,153,PM,Bible Questions,What is the Passover meal,todo
+0307,154,AM,Old Testament Stories,The Nile turns to blood,todo
+0308,154,PM,Hidden Heroes,"Jethro, Moses' wise father-in-law",todo
+0309,155,AM,Acts & Early Church,Paul and Barnabas called gods in Lystra,todo
+0310,155,PM,Prophets & Visions,Ezekiel's river flowing from the Temple,todo
+0311,156,AM,Life of Jesus,Jesus heals a deaf man,todo
+0312,156,PM,What If You Were There,What if you were in the Midianite camp when the jars broke,todo
+0313,157,AM,Old Testament Stories,The plague of frogs,todo
+0314,157,PM,Bible Mysteries,The Lachish letters,todo
+0315,158,AM,Life of Jesus,The coin in the fish's mouth,todo
+0316,158,PM,Psalms & Wisdom,Psalm 119: the longest chapter in the Bible,todo
+0317,159,AM,Old Testament Stories,The plagues of gnats and flies,todo
+0318,159,PM,What If You Were There,What if you were a Philistine at Samson's last party,todo
+0319,160,AM,Women of the Bible,Hannah prays for a son,todo
+0320,160,PM,Hidden Heroes,"Bezalel, the artist filled with God's Spirit",todo
+0321,161,AM,Old Testament Stories,The plague of hail mixed with fire,todo
+0322,161,PM,Bible Questions,The Day of Atonement and the scapegoat,todo
+0323,162,AM,Battles & Kings,Sennacherib's siege of Lachish,todo
+0324,162,PM,What If You Were There,What if you were a Moabite when Ruth left for Bethlehem,todo
+0325,163,AM,Parables,The Pharisee and the Tax Collector,todo
+0326,163,PM,Bible Mysteries,The Sennacherib prism,todo
+0327,164,AM,Old Testament Stories,The plague of locusts,todo
+0328,164,PM,Prophets & Visions,Ezekiel's warning to the king of Tyre,todo
+0329,165,AM,Acts & Early Church,Paul is stoned and left for dead,todo
+0330,165,PM,Hidden Heroes,Caleb asks for a mountain at age 85,todo
+0331,166,AM,Life of Jesus,The Transfiguration on the mountain,todo
+0332,166,PM,What If You Were There,What if you worked in Boaz's field at harvest,todo
+0333,167,AM,Old Testament Stories,Three days of darkness over Egypt,todo
+0334,167,PM,Bible Questions,Who were the Levites,todo
+0335,168,AM,Women of the Bible,Michal helps David escape through a window,todo
+0336,168,PM,Bible Mysteries,The Black Obelisk with an Israelite king,todo
+0337,169,AM,Old Testament Stories,The first Passover,todo
+0338,169,PM,What If You Were There,What if you were in Shiloh when the boy Samuel heard God,todo
+0339,170,AM,Battles & Kings,The ditches of water that looked like blood,todo
+0340,170,PM,Hidden Heroes,"Og, the giant king with an iron bed",todo
+0341,171,AM,Life of Jesus,Jesus blesses the children,todo
+0342,171,PM,Prophets & Visions,Daniel's vision of four beasts,todo
+0343,172,AM,Old Testament Stories,The night of the final plague,todo
+0344,172,PM,What If You Were There,What if you were a Philistine when the Ark arrived in your city,todo
+0345,173,AM,Life of Jesus,The rich young ruler,todo
+0346,173,PM,Bible Mysteries,The Ishtar Gate of Babylon,todo
+0347,174,AM,Parables,The Persistent Widow,todo
+0348,174,PM,Bible Questions,What the high priest wore,todo
+0349,175,AM,Old Testament Stories,The pillar of cloud and fire,todo
+0350,175,PM,Psalms & Wisdom,Psalm 117: the shortest chapter in the Bible,todo
+0351,176,AM,Women of the Bible,Abigail stops David's revenge,todo
+0352,176,PM,Hidden Heroes,"Abimelech, the king killed by a millstone",todo
+0353,177,AM,Acts & Early Church,The council of Jerusalem,todo
+0354,177,PM,What If You Were There,What if you were in Saul's army at Michmash with Jonathan,todo
+0355,178,AM,Old Testament Stories,Pharaoh's army drowns in the sea,todo
+0356,178,PM,Bones of the Bible,The prophet's bones no one dared to touch,todo
+0357,179,AM,Life of Jesus,Zacchaeus climbs a tree,todo
+0358,179,PM,What If You Were There,What if you were an Israelite soldier when Goliath shouted for 40 days,todo
+0359,180,AM,Old Testament Stories,Bitter water turns sweet at Marah,todo
+0360,180,PM,Bible Mysteries,The Merneptah Stele: the first mention of Israel,todo
+0361,181,AM,Parables,The Pearl of Great Price,todo
+0362,181,PM,Prophets & Visions,Daniel's vision of the ram and the goat,todo
+0363,182,AM,Battles & Kings,The Arameans run from a sound in the night,todo
+0364,182,PM,Bible Questions,What was inside the Holy of Holies,todo
+0365,183,AM,Old Testament Stories,Bread from heaven: manna,todo
+0366,183,PM,Hidden Heroes,Jotham's parable of the trees,todo
+0367,184,AM,Acts & Early Church,Paul and Barnabas split up,todo
+0368,184,PM,What If You Were There,What if you were a Philistine soldier when David faced Goliath,todo
+0369,185,AM,Old Testament Stories,Quail cover the camp,todo
+0370,185,PM,Bible Mysteries,The silver scrolls with the oldest Bible verse,todo
+0371,186,AM,Women of the Bible,The wise woman of Tekoa,todo
+0372,186,PM,What If You Were There,What if you were Goliath's shield bearer,todo
+0373,187,AM,Life of Jesus,Lazarus is raised from the dead,todo
+0374,187,PM,Hidden Heroes,Manoah meets an angel of fire,todo
+0375,188,AM,Old Testament Stories,Water from the rock,todo
+0376,188,PM,Bible Questions,Why did God choose a shepherd boy,todo
+0377,189,AM,Life of Jesus,The woman caught in adultery,todo
+0378,189,PM,What If You Were There,What if you were in Saul's palace when David played the harp,todo
+0379,190,AM,Battles & Kings,Elisha leads a blinded army into a trap,todo
+0380,190,PM,Prophets & Visions,Daniel's 70 weeks,todo
+0381,191,AM,Old Testament Stories,Moses holds up his arms to win a battle,todo
+0382,191,PM,Psalms & Wisdom,Psalm 1: the tree planted by the water,todo
+0383,192,AM,Acts & Early Church,Paul's vision of the man from Macedonia,todo
+0384,192,PM,Bible Mysteries,"The 2,000-year-old fishing boat from Galilee",todo
+0385,193,AM,Old Testament Stories,Mount Sinai shakes with thunder and fire,todo
+0386,193,PM,Hidden Heroes,Eli the priest and his wicked sons,todo
+0387,194,AM,Life of Jesus,Jesus curses the fig tree,todo
+0388,194,PM,What If You Were There,What if you were hiding in the cave of Adullam with David,todo
+0389,195,AM,Old Testament Stories,God writes the Ten Commandments in stone,todo
+0390,195,PM,Bible Questions,Why striking the rock cost Moses the promised land,todo
+0391,196,AM,Women of the Bible,The wise woman who saved a city,todo
+0392,196,PM,Bible Mysteries,Was Peter's house found in Capernaum,todo
+0393,197,AM,Parables,The Hidden Treasure in the field,todo
+0394,197,PM,What If You Were There,What if you were in Jerusalem the day David danced,todo
+0395,198,AM,Old Testament Stories,Aaron's snake swallows the magicians' snakes,todo
+0396,198,PM,Hidden Heroes,"Barzillai, the old man who fed a king",todo
+0397,199,AM,Life of Jesus,The triumphal entry into Jerusalem,todo
+0398,199,PM,Prophets & Visions,Daniel fasts 21 days and an angel comes,todo
+0399,200,AM,Battles & Kings,Uzziah's war machines on the walls,todo
+0400,200,PM,What If You Were There,What if you were in Absalom's army,todo
+0401,201,AM,Old Testament Stories,Moses smashes the stone tablets,todo
+0402,201,PM,Bible Mysteries,The Western Wall,todo
+0403,202,AM,Acts & Early Church,Paul and Silas sing in prison: the earthquake,todo
+0404,202,PM,Bible Questions,Why did Lot's wife look back,todo
+0405,203,AM,Old Testament Stories,Moses' face glows after meeting God,todo
+0406,203,PM,What If You Were There,What if you were in the crowd at Solomon's judgment of the two mothers,todo
+0407,204,AM,Life of Jesus,Judas makes a deal for 30 silver coins,todo
+0408,204,PM,Hidden Heroes,Shimei throws rocks and curses at King David,todo
+0409,205,AM,Women of the Bible,Bathsheba makes Solomon king,todo
+0410,205,PM,Bones of the Bible,Not one of his bones will be broken,todo
+0411,206,AM,Old Testament Stories,Building the Tabernacle in the desert,todo
+0412,206,PM,Psalms & Wisdom,Psalm 8: what is man,todo
+0413,207,AM,Parables,The Wheat and the Weeds,todo
+0414,207,PM,What If You Were There,What if you were building Solomon's Temple,todo
+0415,208,AM,Battles & Kings,King Saul: the tall king who fell,todo
+0416,208,PM,Prophets & Visions,Joel's army of locusts,todo
+0417,209,AM,Old Testament Stories,The golden calf,todo
+0418,209,PM,Bible Mysteries,The Arch of Titus and the Temple treasures,todo
+0419,210,AM,Acts & Early Church,Paul in Athens: the unknown god,todo
+0420,210,PM,Hidden Heroes,Adonijah's failed grab for the throne,todo
+0421,211,AM,Life of Jesus,The Last Supper,todo
+0422,211,PM,Bible Questions,Why did Jacob walk with a limp,todo
+0423,212,AM,Old Testament Stories,The giants in the promised land,todo
+0424,212,PM,What If You Were There,What if you were a priest when fire fell on Solomon's Temple,todo
+0425,213,AM,Women of the Bible,Rizpah guards her sons for months,todo
+0426,213,PM,Bible Mysteries,Herod's lost tomb was found,todo
+0427,214,AM,Old Testament Stories,Korah's rebellion: the ground swallows them,todo
+0428,214,PM,What If You Were There,What if you were a servant of the Queen of Sheba,todo
+0429,215,AM,Life of Jesus,Jesus washes the disciples' feet,todo
+0430,215,PM,Hidden Heroes,"Hiram, the king who helped build the Temple",todo
+0431,216,AM,Battles & Kings,King David: from shepherd to king,todo
+0432,216,PM,Prophets & Visions,"Amos, the shepherd prophet",todo
+0433,217,AM,Old Testament Stories,Twelve spies explore Canaan,todo
+0434,217,PM,Bible Questions,Why did God change Abram's name,todo
+0435,218,AM,Life of Jesus,The garden of Gethsemane,todo
+0436,218,PM,What If You Were There,What if you were a sailor on Solomon's ships to Ophir,todo
+0437,219,AM,Parables,The Great Banquet,todo
+0438,219,PM,Bible Mysteries,Digging up Goliath's hometown of Gath,todo
+0439,220,AM,Old Testament Stories,The bronze snake on a pole,todo
+0440,220,PM,Hidden Heroes,Jeroboam's golden calves,todo
+0441,221,AM,Acts & Early Church,Paul makes tents in Corinth,todo
+0442,221,PM,What If You Were There,What if you were on Mount Carmel when the fire fell,todo
+0443,222,AM,Old Testament Stories,Balaam's talking donkey,todo
+0444,222,PM,Psalms & Wisdom,Psalm 19: the sky speaks,todo
+0445,223,AM,Battles & Kings,King Solomon: the richest king who ever lived,todo
+0446,223,PM,Bible Questions,Why did Peter cut off a man's ear,todo
+0447,224,AM,Women of the Bible,The Queen of Sheba tests Solomon,todo
+0448,224,PM,What If You Were There,What if you were a prophet of Baal on Mount Carmel,todo
+0449,225,AM,Old Testament Stories,Aaron's staff blossoms overnight,todo
+0450,225,PM,Bible Mysteries,Was Sodom destroyed by a blast from the sky,todo
+0451,226,AM,Parables,The Wicked Tenants,todo
+0452,226,PM,Prophets & Visions,Amos' plumb line,todo
+0453,227,AM,Life of Jesus,Jesus heals the servant's ear,todo
+0454,227,PM,Hidden Heroes,Rehoboam's harsh answer that split a kingdom,todo
+0455,228,AM,Old Testament Stories,Moses sees the promised land but cannot enter,todo
+0456,228,PM,What If You Were There,What if you were in the widow's house when the oil kept pouring,todo
+0457,229,AM,Life of Jesus,Judas' kiss,todo
+0458,229,PM,Bible Mysteries,What were the Urim and Thummim,todo
+0459,230,AM,Old Testament Stories,Israel wanders 40 years in the desert,todo
+0460,230,PM,Bones of the Bible,Whitewashed tombs full of dead men's bones,todo
+0461,231,AM,Women of the Bible,The Shunammite woman builds a room for Elisha,todo
+0462,231,PM,What If You Were There,What if you were at the Jordan when Elijah's chariot of fire came,todo
+0463,232,AM,Acts & Early Church,Paul's handkerchiefs heal the sick,todo
+0464,232,PM,Bible Questions,What did Jesus write in the dirt,todo
+0465,233,AM,Old Testament Stories,The mystery of Moses' grave,todo
+0466,233,PM,Hidden Heroes,The man of God and the lion,todo
+0467,234,AM,Battles & Kings,Solomon's horses and chariots,todo
+0468,234,PM,What If You Were There,What if you were a student in the school of the prophets,todo
+0469,235,AM,Old Testament Stories,Rahab hides the spies,todo
+0470,235,PM,Prophets & Visions,Obadiah's warning to Edom,todo
+0471,236,AM,Battles & Kings,Solomon's 700 wives,todo
+0472,236,PM,Bible Mysteries,Who wrote the Bible,todo
+0473,237,AM,Life of Jesus,Peter denies Jesus three times,todo
+0474,237,PM,Hidden Heroes,Naboth's vineyard,todo
+0475,238,AM,Old Testament Stories,The walls of Jericho fall,todo
+0476,238,PM,What If You Were There,What if you were at the Jordan when Naaman came out clean,todo
+0477,239,AM,Women of the Bible,Naaman's servant girl,todo
+0478,239,PM,Bible Questions,Why did Jesus ride a donkey,todo
+0479,240,AM,Old Testament Stories,Crossing the Jordan on dry ground,todo
+0480,240,PM,Psalms & Wisdom,Psalm 27: the Lord is my light,todo
+0481,241,AM,Life of Jesus,Jesus before Pilate,todo
+0482,241,PM,What If You Were There,What if you were in Naaman's army,todo
+0483,242,AM,Acts & Early Church,The seven sons of Sceva beaten by a demon,todo
+0484,242,PM,Bible Mysteries,How old is the Bible,todo
+0485,243,AM,Old Testament Stories,Achan's hidden treasure,todo
+0486,243,PM,Hidden Heroes,"Ahab, Israel's most wicked king",todo
+0487,244,AM,Parables,The Two Sons,todo
+0488,244,PM,Prophets & Visions,Micah names Bethlehem 700 years early,todo
+0489,245,AM,Old Testament Stories,The sun stands still for Joshua,todo
+0490,245,PM,What If You Were There,What if you were there when the axe head floated,todo
+0491,246,AM,Battles & Kings,"Omri, the king archaeology remembers",todo
+0492,246,PM,Bible Questions,Why are there four Gospels,todo
+0493,247,AM,Life of Jesus,Barabbas is set free,todo
+0494,247,PM,Bible Mysteries,How the books of the Bible were chosen,todo
+0495,248,AM,Old Testament Stories,Joshua's last challenge: choose this day,todo
+0496,248,PM,What If You Were There,What if you were a soldier who saw Elisha's fiery army,todo
+0497,249,AM,Acts & Early Church,The Ephesian book burning,todo
+0498,249,PM,Hidden Heroes,"Joash, the boy king hidden in the Temple",todo
+0499,250,AM,Women of the Bible,Huldah the prophetess,todo
+0500,250,PM,What If You Were There,What if you were a chariot driver for Jehu,todo
+0501,251,AM,Old Testament Stories,The Gibeonites' trick with moldy bread,todo
+0502,251,PM,Prophets & Visions,Nahum and the fall of Nineveh,todo
+0503,252,AM,Parables,The Friend at Midnight,todo
+0504,252,PM,Bible Questions,Why was Jesus laid in a manger,todo
+0505,253,AM,Life of Jesus,The crown of thorns,todo
+0506,253,PM,Bible Mysteries,How the Bible was copied by hand,todo
+0507,254,AM,Old Testament Stories,Gideon's fleece test,todo
+0508,254,PM,Hidden Heroes,"Uzziah, the proud king who became a leper",todo
+0509,255,AM,Life of Jesus,Simon of Cyrene carries the cross,todo
+0510,255,PM,Psalms & Wisdom,Psalm 34: taste and see,todo
+0511,256,AM,Old Testament Stories,Gideon's 300 men with torches and jars,todo
+0512,256,PM,What If You Were There,What if you were on Jerusalem's walls when the Assyrians arrived,todo
+0513,257,AM,Women of the Bible,"Athaliah, the queen who seized the throne",todo
+0514,257,PM,Bones of the Bible,A ghost does not have flesh and bones,todo
+0515,258,AM,Battles & Kings,Josiah becomes king at age 8,todo
+0516,258,PM,What If You Were There,What if you were in the Assyrian camp the night the angel came,todo
+0517,259,AM,Old Testament Stories,Ehud the left-handed judge,todo
+0518,259,PM,Bible Mysteries,The lost books named in the Bible,todo
+0519,260,AM,Life of Jesus,The crucifixion,todo
+0520,260,PM,Hidden Heroes,"Manasseh, the evil king who repented",todo
+0521,261,AM,Acts & Early Church,The riot of Ephesus,todo
+0522,261,PM,Bible Questions,"What gold, frankincense and myrrh were for",todo
+0523,262,AM,Old Testament Stories,Samson kills a lion with his bare hands,todo
+0524,262,PM,Prophets & Visions,Habakkuk asks God: why,todo
+0525,263,AM,Parables,The Shrewd Manager,todo
+0526,263,PM,What If You Were There,What if you were in Jerusalem when Josiah found the scroll,todo
+0527,264,AM,Old Testament Stories,Samson's riddle,todo
+0528,264,PM,Bible Mysteries,The Book of Enoch,todo
+0529,265,AM,Life of Jesus,The sky goes dark at noon,todo
+0530,265,PM,Hidden Heroes,Ebed-Melech rescues Jeremiah from a pit,todo
+0531,266,AM,Battles & Kings,"Zedekiah, the last king of Judah",todo
+0532,266,PM,What If You Were There,What if you were in Jerusalem when Babylon attacked,todo
+0533,267,AM,Old Testament Stories,Jephthah's terrible vow,todo
+0534,267,PM,Bible Questions,Why did the disciples fish at night,todo
+0535,268,AM,Acts & Early Church,Paul's tearful goodbye at Miletus,todo
+0536,268,PM,What If You Were There,What if you were taken to Babylon in the exile,todo
+0537,269,AM,Women of the Bible,Esther becomes queen,todo
+0538,269,PM,Hidden Heroes,"Baruch, Jeremiah's faithful scribe",todo
+0539,270,AM,Old Testament Stories,Samson and the 300 foxes,todo
+0540,270,PM,Bible Mysteries,Why the Bible has chapters and verses,todo
+0541,271,AM,Battles & Kings,"Nebuchadnezzar, the king who built Babylon",todo
+0542,271,PM,Prophets & Visions,Zephaniah and the day of the Lord,todo
+0543,272,AM,Life of Jesus,The Temple curtain tears in two,todo
+0544,272,PM,Psalms & Wisdom,Psalm 103: as far as the east is from the west,todo
+0545,273,AM,Old Testament Stories,Samson brings down the temple,todo
+0546,273,PM,What If You Were There,What if you were a Babylonian astrologer who couldn't read the dream,todo
+0547,274,AM,Women of the Bible,"Esther: if I perish, I perish",todo
+0548,274,PM,Bible Questions,Why was Jesus called a Nazarene,todo
+0549,275,AM,Old Testament Stories,Samson and Delilah,todo
+0550,275,PM,What If You Were There,What if you were a guard at the fiery furnace,todo
+0551,276,AM,Life of Jesus,The thief on the cross,todo
+0552,276,PM,Hidden Heroes,The Rechabites who refused wine,todo
+0553,277,AM,Parables,The Fishing Net,todo
+0554,277,PM,Bible Mysteries,Gutenberg's Bible: the first printed book,todo
+0555,278,AM,Old Testament Stories,God calls the boy Samuel at night,todo
+0556,278,PM,What If You Were There,What if you were in Babylon when Nebuchadnezzar went mad,todo
+0557,279,AM,Life of Jesus,The tomb is sealed and guarded,todo
+0558,279,PM,Prophets & Visions,Haggai: rebuild the Temple,todo
+0559,280,AM,Acts & Early Church,Paul arrested in the Temple,todo
+0560,280,PM,Bible Questions,What Messiah really means,todo
+0561,281,AM,Old Testament Stories,The Philistine idol falls before the Ark,todo
+0562,281,PM,Hidden Heroes,Zerubbabel rebuilds the Temple,todo
+0563,282,AM,Battles & Kings,"Xerxes, the king in Esther's story",todo
+0564,282,PM,Bible Mysteries,William Tyndale died for an English Bible,todo
+0565,283,AM,Old Testament Stories,Israel demands a king,todo
+0566,283,PM,What If You Were There,What if you were at Belshazzar's feast when the hand appeared,todo
+0567,284,AM,Life of Jesus,The empty tomb,todo
+0568,284,PM,Bones of the Bible,"The cave where Abraham, Isaac and Jacob are buried",todo
+0569,285,AM,Women of the Bible,Queen Vashti says no to the king,todo
+0570,285,PM,What If You Were There,What if you were a Persian soldier when Babylon fell in one night,todo
+0571,286,AM,Old Testament Stories,Saul is chosen as Israel's first king,todo
+0572,286,PM,Psalms & Wisdom,"Psalm 90: the oldest psalm, written by Moses",todo
+0573,287,AM,Parables,The Yeast in the dough,todo
+0574,287,PM,Hidden Heroes,Mordecai uncovers a plot to kill the king,todo
+0575,288,AM,Acts & Early Church,40 men vow to kill Paul,todo
+0576,288,PM,Bible Mysteries,The story of the King James Bible,todo
+0577,289,AM,Old Testament Stories,Saul disobeys and loses the kingdom,todo
+0578,289,PM,Bible Questions,What Immanuel really means,todo
+0579,290,AM,Battles & Kings,"Herod the Great, the builder king",todo
+0580,290,PM,Prophets & Visions,Zechariah's flying scroll,todo
+0581,291,AM,Old Testament Stories,Samuel anoints the shepherd boy David,todo
+0582,291,PM,What If You Were There,What if you were a guard at the lions' den,todo
+0583,292,AM,Women of the Bible,"Gomer, the prophet's unfaithful wife",todo
+0584,292,PM,Hidden Heroes,Nathanael under the fig tree,todo
+0585,293,AM,Life of Jesus,Mary Magdalene meets the risen Jesus,todo
+0586,293,PM,What If You Were There,What if you were at Queen Esther's banquet,todo
+0587,294,AM,Old Testament Stories,David plays music for a troubled king,todo
+0588,294,PM,Bible Mysteries,The Septuagint: the first translation,todo
+0589,295,AM,Acts & Early Church,Paul's nephew saves his life,todo
+0590,295,PM,Bible Questions,What the name Israel means,todo
+0591,296,AM,Old Testament Stories,David vs Goliath,todo
+0592,296,PM,What If You Were There,What if you lived in Susa when Haman's decree came out,todo
+0593,297,AM,Parables,The Barren Fig Tree,todo
+0594,297,PM,Prophets & Visions,Zechariah's horses among the myrtle trees,todo
+0595,298,AM,Life of Jesus,The road to Emmaus,todo
+0596,298,PM,Hidden Heroes,Andrew brings his brother to Jesus,todo
+0597,299,AM,Old Testament Stories,Jonathan and David's friendship,todo
+0598,299,PM,Bible Mysteries,What was the forbidden fruit really,todo
+0599,300,AM,Life of Jesus,Doubting Thomas,todo
+0600,300,PM,What If You Were There,What if you were the servant reading to the sleepless king,todo
+0601,301,AM,Battles & Kings,Caesar Augustus and the census,todo
+0602,301,PM,Psalms & Wisdom,Proverbs: the lesson of the ant,todo
+0603,302,AM,Old Testament Stories,Saul throws a spear at David,todo
+0604,302,PM,Bible Questions,Why Bethlehem means house of bread,todo
+0605,303,AM,Acts & Early Church,Paul before Governor Felix,todo
+0606,303,PM,What If You Were There,What if you were the cupbearer to King Artaxerxes,todo
+0607,304,AM,Women of the Bible,Elizabeth's miracle baby,todo
+0608,304,PM,Hidden Heroes,"James and John, the Sons of Thunder",todo
+0609,305,AM,Old Testament Stories,David spares Saul in the cave,todo
+0610,305,PM,Bible Mysteries,Was Jonah's great fish a whale,todo
+0611,306,AM,Life of Jesus,Breakfast on the beach,todo
+0612,306,PM,Prophets & Visions,Zechariah's king riding on a donkey,todo
+0613,307,AM,Old Testament Stories,Saul visits the medium of Endor,todo
+0614,307,PM,What If You Were There,What if you built Nehemiah's wall with a sword in your hand,todo
+0615,308,AM,Parables,The Sheep and the Goats,todo
+0616,308,PM,Hidden Heroes,Simon the Zealot,todo
+0617,309,AM,Battles & Kings,"Zimri, the king who ruled for 7 days",todo
+0618,309,PM,Bible Questions,The 12 tribes of Israel explained,todo
+0619,310,AM,Old Testament Stories,Saul's last battle on Mount Gilboa,todo
+0620,310,PM,What If You Were There,What if you were a sailor on Jonah's ship,todo
+0621,311,AM,Life of Jesus,Peter is asked three times: do you love me,todo
+0622,311,PM,Bones of the Bible,"Death, where is your sting",todo
+0623,312,AM,Women of the Bible,Mary's song of praise,todo
+0624,312,PM,Bible Mysteries,How big was Noah's Ark,todo
+0625,313,AM,Old Testament Stories,David dances before the Ark,todo
+0626,313,PM,What If You Were There,What if you lived in Nineveh when Jonah arrived,todo
+0627,314,AM,Acts & Early Church,Paul before King Agrippa,todo
+0628,314,PM,Hidden Heroes,"Matthias, the apostle chosen by lot",todo
+0629,315,AM,Old Testament Stories,Uzzah touches the Ark,todo
+0630,315,PM,Prophets & Visions,"Malachi, the last prophet of the Old Testament",todo
+0631,316,AM,Life of Jesus,Jesus rises into heaven,todo
+0632,316,PM,Bible Mysteries,How did all the animals fit on the ark,todo
+0633,317,AM,Old Testament Stories,David and Bathsheba,todo
+0634,317,PM,What If You Were There,What if you were a wise man following the star,todo
+0635,318,AM,Women of the Bible,The woman at the well,todo
+0636,318,PM,Bible Questions,Who were the Philistines,todo
+0637,319,AM,Battles & Kings,King Ahaz and the altar copied from Damascus,todo
+0638,319,PM,Psalms & Wisdom,Proverbs: a gentle answer turns away anger,todo
+0639,320,AM,Old Testament Stories,Nathan's story traps King David,todo
+0640,320,PM,What If You Were There,What if you were in the desert with John the Baptist,todo
+0641,321,AM,Life of Jesus,The woman bent over for 18 years,todo
+0642,321,PM,Hidden Heroes,"Barnabas, the encourager",todo
+0643,322,AM,Old Testament Stories,Absalom's rebellion,todo
+0644,322,PM,Bible Mysteries,Why did people live 900 years,todo
+0645,323,AM,Acts & Early Church,Paul's shipwreck,todo
+0646,323,PM,What If You Were There,What if you were in the crowd when Jesus was baptized,todo
+0647,324,AM,Parables,The Lamp under a basket,todo
+0648,324,PM,Bible Questions,Who were the Canaanites,todo
+0649,325,AM,Old Testament Stories,The Ark of the Covenant is captured,todo
+0650,325,PM,Prophets & Visions,Balaam's prophecy: a star out of Jacob,todo
+0651,326,AM,Life of Jesus,The man with the withered hand,todo
+0652,326,PM,Hidden Heroes,The young man who ran away from Gethsemane,todo
+0653,327,AM,Battles & Kings,King Jehoiakim burns God's words,todo
+0654,327,PM,What If You Were There,What if you were in the synagogue when Jesus read Isaiah,todo
+0655,328,AM,Old Testament Stories,Absalom caught by his hair in a tree,todo
+0656,328,PM,Bible Mysteries,What happened to Judas' 30 silver coins,todo
+0657,329,AM,Life of Jesus,The widow of Nain's son,todo
+0658,329,PM,What If You Were There,What if you were a guest at the wedding in Cana,todo
+0659,330,AM,Women of the Bible,The woman who touched Jesus' cloak,todo
+0660,330,PM,Bible Questions,Who were the Babylonians,todo
+0661,331,AM,Old Testament Stories,Solomon and the two mothers,todo
+0662,331,PM,Hidden Heroes,"Ananias, who prayed for the man who hunted Christians",todo
+0663,332,AM,Acts & Early Church,Paul bitten by a viper on Malta,todo
+0664,332,PM,Bible Mysteries,What was Paul's thorn in the flesh,todo
+0665,333,AM,Old Testament Stories,Solomon builds the Temple,todo
+0666,333,PM,Prophets & Visions,Jacob blesses his 12 sons,todo
+0667,334,AM,Battles & Kings,The Philistines and their iron weapons,todo
+0668,334,PM,What If You Were There,What if you were a fisherman with Peter when the nets filled,todo
+0669,335,AM,Parables,The Seed that grows by itself,todo
+0670,335,PM,Psalms & Wisdom,Proverbs 31: the woman of strength,todo
+0671,336,AM,Old Testament Stories,Solomon asks God for wisdom,todo
+0672,336,PM,Bones of the Bible,The two witnesses who rise after three and a half days,todo
+0673,337,AM,Women of the Bible,The Syrophoenician woman's faith,todo
+0674,337,PM,Hidden Heroes,"Apollos, the brilliant preacher",todo
+0675,338,AM,Life of Jesus,Jesus heals Peter's mother-in-law,todo
+0676,338,PM,What If You Were There,What if you were in Capernaum when the roof was opened,todo
+0677,339,AM,Old Testament Stories,Fire falls at the Temple's dedication,todo
+0678,339,PM,Bible Questions,Who were the Assyrians,todo
+0679,340,AM,Acts & Early Church,Paul arrives in Rome in chains,todo
+0680,340,PM,Bible Mysteries,Who was the disciple Jesus loved,todo
+0681,341,AM,Old Testament Stories,Elijah fed by ravens,todo
+0682,341,PM,What If You Were There,What if you were in Capernaum when Jesus healed everyone at sunset,todo
+0683,342,AM,Battles & Kings,"The Amalekites, Israel's oldest enemy",todo
+0684,342,PM,Prophets & Visions,Moses' final song,todo
+0685,343,AM,Life of Jesus,Jesus heals a blind man in two steps,todo
+0686,343,PM,Hidden Heroes,"Aquila and Priscilla, the tentmakers",todo
+0687,344,AM,Old Testament Stories,Solomon's kingdom splits in two,todo
+0688,344,PM,What If You Were There,What if you were in the crowd at the Sermon on the Mount,todo
+0689,345,AM,Women of the Bible,Mary and Martha,todo
+0690,345,PM,Bible Mysteries,Behemoth: the giant beast in Job,todo
+0691,346,AM,Parables,The Wedding Feast for the king's son,todo
+0692,346,PM,Bible Questions,Who were the Persians of the Bible,todo
+0693,347,AM,Old Testament Stories,Elijah raises the widow's son,todo
+0694,347,PM,What If You Were There,"What if you were one of the 5,000 who ate the bread",todo
+0695,348,AM,Battles & Kings,The fall of Samaria to Assyria,todo
+0696,348,PM,Hidden Heroes,"Timothy, Paul's young helper",todo
+0697,349,AM,Life of Jesus,Jesus prays all night on the mountain,todo
+0698,349,PM,Bible Mysteries,Leviathan: the sea monster of the Bible,todo
+0699,350,AM,Old Testament Stories,Elijah vs the 450 prophets of Baal,todo
+0700,350,PM,Psalms & Wisdom,Ecclesiastes: everything is meaningless,todo
+0701,351,AM,Acts & Early Church,Paul writes letters from prison,todo
+0702,351,PM,Prophets & Visions,Jesus predicts the Temple's destruction,todo
+0703,352,AM,Old Testament Stories,Elijah and the widow's flour that never ran out,todo
+0704,352,PM,What If You Were There,What if you were in the boat when Jesus walked on water,todo
+0705,353,AM,Women of the Bible,Mary pours perfume on Jesus' feet,todo
+0706,353,PM,Bible Questions,Who ruled Judea when Jesus was born,todo
+0707,354,AM,Life of Jesus,Jesus sends out the 72,todo
+0708,354,PM,Hidden Heroes,"Onesimus, the runaway slave",todo
+0709,355,AM,Old Testament Stories,God speaks to Elijah in a whisper,todo
+0710,355,PM,What If You Were There,What if you were a disciple in the storm on Galilee,todo
+0711,356,AM,Parables,New wine in old wineskins,todo
+0712,356,PM,Bible Mysteries,Cherubim are not cute babies,todo
+0713,357,AM,Old Testament Stories,Elijah taken up in a chariot of fire,todo
+0714,357,PM,What If You Were There,What if you were at the pool of Bethesda,todo
+0715,358,AM,Battles & Kings,How Assyria moved whole nations,todo
+0716,358,PM,Hidden Heroes,Eutychus falls asleep and falls out a window,todo
+0717,359,AM,Life of Jesus,Jesus wept,todo
+0718,359,PM,Bible Questions,How people traveled in Bible times,todo
+0719,360,AM,Old Testament Stories,Elisha asks for a double portion,todo
+0720,360,PM,Prophets & Visions,Jesus' signs of the end of the age,todo
+0721,361,AM,Life of Jesus,John the Baptist's death at Herod's feast,todo
+0722,361,PM,Bible Mysteries,What do angels really look like in the Bible,todo
+0723,362,AM,Acts & Early Church,Paul's letter about love,todo
+0724,362,PM,What If You Were There,What if you were a leper healed by Jesus,todo
+0725,363,AM,Old Testament Stories,Elisha and the two bears,todo
+0726,363,PM,Bones of the Bible,Daniel's promise: many who sleep in the dust will wake,todo
+0727,364,AM,Women of the Bible,The woman who wept on Jesus' feet,todo
+0728,364,PM,What If You Were There,What if you were one of the nine lepers who didn't come back,todo
+0729,365,AM,Old Testament Stories,The widow's oil that wouldn't stop pouring,todo
+0730,365,PM,Hidden Heroes,Gamaliel's wise warning,todo
+0731,366,AM,Life of Jesus,Jesus is rejected in his hometown,todo
+0732,366,PM,Psalms & Wisdom,Ecclesiastes: a time for everything,todo
+0733,367,AM,Old Testament Stories,Elisha raises the Shunammite's son,todo
+0734,367,PM,Bible Questions,How shepherds cared for their sheep,todo
+0735,368,AM,Parables,The Good Shepherd,todo
+0736,368,PM,Bible Mysteries,Seraphim: the angels with six wings,todo
+0737,369,AM,Battles & Kings,Babylon's hanging gardens and the king of the Bible,todo
+0738,369,PM,What If You Were There,What if you were a Pharisee watching Jesus heal on the Sabbath,todo
+0739,370,AM,Old Testament Stories,Elijah outruns a chariot in the rain,todo
+0740,370,PM,Prophets & Visions,Agabus predicts a famine,todo
+0741,371,AM,Acts & Early Church,Paul: I have fought the good fight,todo
+0742,371,PM,Hidden Heroes,Herod Agrippa struck down by an angel,todo
+0743,372,AM,Old Testament Stories,Naaman washes seven times in the Jordan,todo
+0744,372,PM,What If You Were There,What if you were in the house when Jairus' daughter woke up,todo
+0745,373,AM,Women of the Bible,"Joanna and Susanna, who funded Jesus' ministry",todo
+0746,373,PM,Bible Mysteries,Who is the archangel Michael,todo
+0747,374,AM,Life of Jesus,The crowd tries to throw Jesus off a cliff,todo
+0748,374,PM,Bible Questions,What a threshing floor was for,todo
+0749,375,AM,Old Testament Stories,The floating axe head,todo
+0750,375,PM,What If You Were There,What if you were in Jericho when blind Bartimaeus shouted,todo
+0751,376,AM,Life of Jesus,Give to Caesar what is Caesar's,todo
+0752,376,PM,Hidden Heroes,Simon the sorcerer tries to buy God's power,todo
+0753,377,AM,Battles & Kings,Persia's King Cyrus sends the exiles home,todo
+0754,377,PM,Prophets & Visions,Agabus ties himself with Paul's belt,todo
+0755,378,AM,Old Testament Stories,The four lepers who found an empty camp,todo
+0756,378,PM,Bible Mysteries,Who is the angel Gabriel,todo
+0757,379,AM,Parables,The Vine and the Branches,todo
+0758,379,PM,What If You Were There,What if you were at Zacchaeus' dinner,todo
+0759,380,AM,Acts & Early Church,How did Peter die,todo
+0760,380,PM,Bible Questions,Why Gethsemane means olive press,todo
+0761,381,AM,Old Testament Stories,Elisha's invisible army of fire,todo
+0762,381,PM,Hidden Heroes,Elymas the sorcerer struck blind,todo
+0763,382,AM,Life of Jesus,The widow's two small coins,todo
+0764,382,PM,What If You Were There,What if you were on the mountain at the Transfiguration,todo
+0765,383,AM,Women of the Bible,The mother of James and John asks for thrones,todo
+0766,383,PM,Psalms & Wisdom,Lamentations: Jeremiah weeps over Jerusalem,todo
+0767,384,AM,Old Testament Stories,Jezebel's terrible end,todo
+0768,384,PM,Bible Mysteries,Did the serpent in Eden have legs,todo
+0769,385,AM,Life of Jesus,Jesus teaches the Lord's Prayer,todo
+0770,385,PM,What If You Were There,What if you were at Lazarus' tomb,todo
+0771,386,AM,Battles & Kings,Rome's army in Judea in Jesus' time,todo
+0772,386,PM,Prophets & Visions,Paul's vision of the third heaven,todo
+0773,387,AM,Old Testament Stories,Hezekiah's shadow goes backwards,todo
+0774,387,PM,Hidden Heroes,Rhoda forgets to open the door,todo
+0775,388,AM,Women of the Bible,Pilate's wife's dream,todo
+0776,388,PM,Bible Questions,How ancient scrolls were made,todo
+0777,389,AM,Acts & Early Church,John exiled to Patmos,todo
+0778,389,PM,What If You Were There,What if you were in the crowd on Palm Sunday,todo
+0779,390,AM,Old Testament Stories,The angel that struck the Assyrian army,todo
+0780,390,PM,Bones of the Bible,David's bones were buried at last with honor,todo
+0781,391,AM,Parables,The Two Debtors,todo
+0782,391,PM,Bible Mysteries,Where did Cain's wife come from,todo
+0783,392,AM,Old Testament Stories,Jehu's furious chariot charge,todo
+0784,392,PM,What If You Were There,What if you were a money changer in the Temple,todo
+0785,393,AM,Battles & Kings,King Saul's army at Michmash runs out of swords,todo
+0786,393,PM,Hidden Heroes,Epaphroditus nearly dies serving Paul,todo
+0787,394,AM,Life of Jesus,Jesus heals a boy no one else could,todo
+0788,394,PM,Bible Questions,How people told time in Bible times,todo
+0789,395,AM,Old Testament Stories,Babylon destroys Jerusalem,todo
+0790,395,PM,Bible Mysteries,What was inside the Ark of the Covenant,todo
+0791,396,AM,Acts & Early Church,The Christians in the catacombs,todo
+0792,396,PM,What If You Were There,What if you were at the Last Supper,todo
+0793,397,AM,Old Testament Stories,Daniel refuses the king's food,todo
+0794,397,PM,Prophets & Visions,John sees Jesus with eyes like fire,todo
+0795,398,AM,Women of the Bible,Tabitha raised from the dead,todo
+0796,398,PM,Hidden Heroes,"Luke, the doctor who wrote two books of the Bible",todo
+0797,399,AM,Life of Jesus,Jesus chooses the twelve,todo
+0798,399,PM,Psalms & Wisdom,"Solomon's 3,000 proverbs",todo
+0799,400,AM,Old Testament Stories,Nebuchadnezzar's dream of a giant statue,todo
+0800,400,PM,What If You Were There,What if you were a soldier arresting Jesus in the garden,todo
+0801,401,AM,Battles & Kings,David fights the Philistines in the valley of Rephaim,todo
+0802,401,PM,Bible Mysteries,"Where was Ophir, Solomon's land of gold",todo
+0803,402,AM,Old Testament Stories,Three men in the fiery furnace,todo
+0804,402,PM,What If You Were There,What if you were in the courtyard when Peter denied Jesus,todo
+0805,403,AM,Life of Jesus,The end of Judas,todo
+0806,403,PM,Bible Questions,How people were buried in Jesus' time,todo
+0807,404,AM,Parables,The Faithful and Wise Servant,todo
+0808,404,PM,Hidden Heroes,Zechariah struck silent in the Temple,todo
+0809,405,AM,Old Testament Stories,Josiah finds the lost book of the Law,todo
+0810,405,PM,Prophets & Visions,The letters to the seven churches,todo
+0811,406,AM,Life of Jesus,The soldiers gamble for Jesus' robe,todo
+0812,406,PM,What If You Were There,What if you were in Pilate's crowd,todo
+0813,407,AM,Acts & Early Church,Nero blames the Christians for Rome's fire,todo
+0814,407,PM,Bible Mysteries,Where was the kingdom of Sheba,todo
+0815,408,AM,Old Testament Stories,The writing on the wall,todo
+0816,408,PM,What If You Were There,What if you were Barabbas on the day he was freed,todo
+0817,409,AM,Battles & Kings,Gideon chases two kings across the Jordan,todo
+0818,409,PM,Hidden Heroes,"Tubal-Cain, the first metalworker",todo
+0819,410,AM,Women of the Bible,"Lydia, the seller of purple cloth",todo
+0820,410,PM,Bible Questions,How Solomon's Temple was built without the sound of hammers,todo
+0821,411,AM,Old Testament Stories,Haman's plot to destroy the Jews,todo
+0822,411,PM,Bible Mysteries,Ethiopia's claim to have the Ark,todo
+0823,412,AM,Life of Jesus,Joseph of Arimathea buries Jesus,todo
+0824,412,PM,What If You Were There,What if you were a Roman soldier at the cross,todo
+0825,413,AM,Old Testament Stories,Haman hanged on his own gallows,todo
+0826,413,PM,Prophets & Visions,The throne room of heaven,todo
+0827,414,AM,Acts & Early Church,The armor of God,todo
+0828,414,PM,Psalms & Wisdom,The priestly blessing: the Lord bless you and keep you,todo
+0829,415,AM,Parables,The Narrow Door,todo
+0830,415,PM,Hidden Heroes,"Jubal, the father of music",todo
+0831,416,AM,Old Testament Stories,Nehemiah rebuilds Jerusalem's walls in 52 days,todo
+0832,416,PM,Bones of the Bible,When my bones wasted away: David's silent guilt,todo
+0833,417,AM,Women of the Bible,"Priscilla, the teacher of Apollos",todo
+0834,417,PM,What If You Were There,What if you were in the Temple when the curtain tore,todo
+0835,418,AM,Old Testament Stories,Ezra leads the exiles home,todo
+0836,418,PM,Bible Questions,How big was Solomon's Temple,todo
+0837,419,AM,Battles & Kings,Jonathan's honey breaks Saul's oath,todo
+0838,419,PM,Bible Mysteries,Where exactly is Golgotha,todo
+0839,420,AM,Life of Jesus,The earthquake at the tomb,todo
+0840,420,PM,What If You Were There,What if you were a guard at Jesus' tomb,todo
+0841,421,AM,Old Testament Stories,Nebuchadnezzar lives like a wild animal,todo
+0842,421,PM,Hidden Heroes,"Seth, Adam's third son",todo
+0843,422,AM,Life of Jesus,The guards are paid to lie,todo
+0844,422,PM,Prophets & Visions,The scroll with seven seals,todo
+0845,423,AM,Old Testament Stories,God answers Job from the storm,todo
+0846,423,PM,What If You Were There,What if you were on the road to Emmaus,todo
+0847,424,AM,Parables,Salt of the earth and light of the world,todo
+0848,424,PM,Bible Mysteries,The Church of the Nativity in Bethlehem,todo
+0849,425,AM,Acts & Early Church,The fruit of the Spirit,todo
+0850,425,PM,Bible Questions,How big was Herod's Temple,todo
+0851,426,AM,Old Testament Stories,Job gets back double,todo
+0852,426,PM,Hidden Heroes,"Shem, Ham and Japheth: Noah's three sons",todo
+0853,427,AM,Battles & Kings,The battle where the stars fought from heaven,todo
+0854,427,PM,What If You Were There,What if you were at the ascension,todo
+0855,428,AM,Women of the Bible,Phoebe carries Paul's letter to Rome,todo
+0856,428,PM,Bible Mysteries,The place where Jesus was baptized,todo
+0857,429,AM,Old Testament Stories,Jonah runs from God,todo
+0858,429,PM,What If You Were There,What if you were in the upper room at Pentecost,todo
+0859,430,AM,Acts & Early Church,Faith without works is dead,todo
+0860,430,PM,Psalms & Wisdom,"The Shema: hear, O Israel",todo
+0861,431,AM,Life of Jesus,Jesus appears to 500 people,todo
+0862,431,PM,Bible Questions,How many books are in the Bible,todo
+0863,432,AM,Old Testament Stories,Jonah swallowed by a great fish,todo
+0864,432,PM,Prophets & Visions,The four horsemen,todo
+0865,433,AM,Women of the Bible,Philip's four daughters who prophesied,todo
+0866,433,PM,Hidden Heroes,"Ishmael, the son who became a nation",todo
+0867,434,AM,Life of Jesus,Peter says: You are the Christ,todo
+0868,434,PM,What If You Were There,What if you were in the crowd when Stephen was stoned,todo
+0869,435,AM,Old Testament Stories,Job loses everything in one day,todo
+0870,435,PM,Bible Mysteries,The Sea of Galilee,todo
+0871,436,AM,Battles & Kings,King Hezekiah prays over Sennacherib's letter,todo
+0872,436,PM,What If You Were There,What if you were the Ethiopian official in the chariot,todo
+0873,437,AM,Old Testament Stories,Jonah and the dying plant,todo
+0874,437,PM,Hidden Heroes,Reuben's failed rescue of Joseph,todo
+0875,438,AM,Life of Jesus,Jesus' family tree,todo
+0876,438,PM,Bible Questions,Why Christians celebrate Easter,todo
+0877,439,AM,Parables,Counting the cost of building a tower,todo
+0878,439,PM,What If You Were There,What if you were on the road to Damascus with Saul,todo
+0879,440,AM,Old Testament Stories,Nineveh repents,todo
+0880,440,PM,Prophets & Visions,The seven trumpets,todo
+0881,441,AM,Acts & Early Church,The hall of faith in Hebrews 11,todo
+0882,441,PM,Bible Mysteries,Why nothing lives in the Dead Sea,todo
+0883,442,AM,Old Testament Stories,God changes Abram's name to Abraham,todo
+0884,442,PM,Bones of the Bible,Job's skin and bones: I know my Redeemer lives,todo
+0885,443,AM,Women of the Bible,"Eunice and Lois, Timothy's mother and grandmother",todo
+0886,443,PM,Hidden Heroes,Judah offers himself for Benjamin,todo
+0887,444,AM,Life of Jesus,Jesus teaches in the synagogue at Capernaum,todo
+0888,444,PM,What If You Were There,What if you were at Cornelius' house when the Spirit fell,todo
+0889,445,AM,Old Testament Stories,Moses spends 40 days on the mountain,todo
+0890,445,PM,Bible Questions,Why the fish became a Christian symbol,todo
+0891,446,AM,Life of Jesus,Jesus heals a man with leprosy by touching him,todo
+0892,446,PM,Bible Mysteries,Why the number 40 is everywhere in the Bible,todo
+0893,447,AM,Battles & Kings,The Assyrian commander shouts at Jerusalem's walls,todo
+0894,447,PM,Psalms & Wisdom,John 3:16 explained in 60 seconds,todo
+0895,448,AM,Old Testament Stories,The Ark of the Covenant leads Israel through the desert,todo
+0896,448,PM,What If You Were There,What if you were a guard when Peter escaped prison,todo
+0897,449,AM,Acts & Early Church,Paul's first missionary journey,todo
+0898,449,PM,Hidden Heroes,Ephraim and Manasseh's switched blessing,todo
+0899,450,AM,Parables,The king who goes to war,todo
+0900,450,PM,Prophets & Visions,The woman and the dragon,todo
+0901,451,AM,Old Testament Stories,King David counts his army,todo
+0902,451,PM,What If You Were There,What if you were in Antioch when believers were first called Christians,todo
+0903,452,AM,Women of the Bible,Sarah gives birth at 90,todo
+0904,452,PM,Bible Mysteries,Why the number 7 is everywhere in the Bible,todo
+0905,453,AM,Old Testament Stories,The first sacrifice,todo
+0906,453,PM,Bible Questions,Why the cross became the Christian symbol,todo
+0907,454,AM,Life of Jesus,The disciples pick grain on the Sabbath,todo
+0908,454,PM,Hidden Heroes,"Aaron, the brother who spoke for Moses",todo
+0909,455,AM,Battles & Kings,Nehemiah's builders work with a sword in one hand,todo
+0910,455,PM,What If You Were There,What if you were in Lystra when the crowd called Paul a god,todo
+0911,456,AM,Old Testament Stories,Solomon's wisdom spreads to every nation,todo
+0912,456,PM,Prophets & Visions,Michael fights the dragon in heaven,todo
+0913,457,AM,Life of Jesus,Jesus' mother and brothers come to get him,todo
+0914,457,PM,Bible Mysteries,Why the number 12 is everywhere in the Bible,todo
+0915,458,AM,Old Testament Stories,Elisha heals the poisoned stew,todo
+0916,458,PM,What If You Were There,What if you were the jailer in Philippi at midnight,todo
+0917,459,AM,Parables,The Watchful Servants,todo
+0918,459,PM,Hidden Heroes,Nadab and Abihu's strange fire,todo
+0919,460,AM,Old Testament Stories,Elisha feeds 100 men with 20 loaves,todo
+0920,460,PM,Bible Questions,What happened to Noah's animals after the flood,todo
+0921,461,AM,Women of the Bible,"Eve, the mother of all living",todo
+0922,461,PM,What If You Were There,What if you were in Athens when Paul spoke,todo
+0923,462,AM,Acts & Early Church,Saul's name: why he is also called Paul,todo
+0924,462,PM,Psalms & Wisdom,Romans 8:28 in its real context,todo
+0925,463,AM,Old Testament Stories,Elijah runs from Jezebel,todo
+0926,463,PM,Bible Mysteries,What Amen really means,todo
+0927,464,AM,Battles & Kings,Esther's people fight back on the 13th of Adar,todo
+0928,464,PM,What If You Were There,What if you were in Ephesus during the riot,todo
+0929,465,AM,Old Testament Stories,King Hezekiah's illness and 15 more years,todo
+0930,465,PM,Hidden Heroes,Eldad and Medad prophesy in the camp,todo
+0931,466,AM,Life of Jesus,Jesus forgives his killers from the cross,todo
+0932,466,PM,Bible Questions,Why did God send a flood,todo
+0933,467,AM,Old Testament Stories,The Israelites rebuild the Temple,todo
+0934,467,PM,Prophets & Visions,The beast from the sea,todo
+0935,468,AM,What If You Were There,What if you were on Paul's ship in the storm,todo
+0936,468,PM,Bones of the Bible,The bones of the Passover lamb,todo
+0937,469,AM,Bible Mysteries,What Hallelujah really means,todo
+0938,469,PM,Hidden Heroes,Ahijah tears a cloak into 12 pieces,todo
+0939,470,AM,What If You Were There,What if you were shipwrecked with Paul on Malta,todo
+0940,470,PM,Bible Questions,Why did God harden Pharaoh's heart,todo
+0941,471,AM,What If You Were There,What if you were a Roman soldier chained to Paul,todo
+0942,471,PM,Bible Mysteries,What Selah means in the Psalms,todo
+0943,472,AM,Hidden Heroes,Elijah's servant sees a cloud as small as a hand,todo
+0944,472,PM,Prophets & Visions,The number 666,todo
+0945,473,AM,What If You Were There,What if you were a Christian in Nero's Rome,todo
+0946,473,PM,Psalms & Wisdom,Isaiah 40: wings like eagles,todo
+0947,474,AM,Bible Mysteries,The denarius: the coin Jesus held,todo
+0948,474,PM,Bible Questions,What was the sin of Sodom,todo
+0949,475,AM,What If You Were There,What if you were exiled with John on Patmos,todo
+0950,475,PM,Hidden Heroes,"Hazael, the man Elisha wept over",todo
+0951,476,AM,What If You Were There,What if you were in Jerusalem when the Romans destroyed the Temple in AD 70,todo
+0952,476,PM,Prophets & Visions,Babylon the great falls,todo
+0953,477,AM,Bible Mysteries,How much was a talent of gold,todo
+0954,477,PM,Hidden Heroes,Daniel's friends' real names,todo
+0955,478,AM,Bible Questions,Why did God test Abraham,todo
+0956,478,PM,What If You Were There,What if you were a Philistine giant in Gath,todo
+0957,479,AM,Hidden Heroes,"Darius, the king who couldn't save Daniel",todo
+0958,479,PM,Bible Mysteries,What people ate in Bible times,todo
+0959,480,AM,What If You Were There,What if you were a musician in David's Temple choir,todo
+0960,480,PM,Prophets & Visions,The rider on the white horse,todo
+0961,481,AM,Psalms & Wisdom,Jeremiah 29:11 in its real context,todo
+0962,481,PM,Bones of the Bible,Why the Bible calls death sleep,todo
+0963,482,AM,What If You Were There,What if you were in the crowd shouting crucify him,todo
+0964,482,PM,Bible Questions,Why did Jesus have to die,todo
+0965,483,AM,Bible Mysteries,What a house looked like in Bible times,todo
+0966,483,PM,Hidden Heroes,"Cyrus, the foreign king God called by name",todo
+0967,484,AM,What If You Were There,What if you were at the Jordan when Elijah and Elisha crossed on dry ground,todo
+0968,484,PM,Prophets & Visions,"Satan bound for 1,000 years",todo
+0969,485,AM,Bible Questions,Why did Judas betray Jesus,todo
+0970,485,PM,What If You Were There,What if you were on the walls when Nehemiah's enemies attacked,todo
+0971,486,AM,Bible Mysteries,The Maccabees retake the Temple,todo
+0972,486,PM,Hidden Heroes,Ahimelech gives David the holy bread,todo
+0973,487,AM,What If You Were There,What if you were in the Temple when Zechariah came out silent,todo
+0974,487,PM,Hidden Heroes,"Zadok, the priest who stayed loyal",todo
+0975,488,AM,Bible Mysteries,Who was Pontius Pilate,todo
+0976,488,PM,What If You Were There,What if you were with Mary and Joseph on the road to Bethlehem,todo
+0977,489,AM,Bible Questions,What does it mean to be born again,todo
+0978,489,PM,Psalms & Wisdom,Philippians 4:13 in its real context,todo
+0979,490,AM,Prophets & Visions,A new heaven and a new earth,todo
+0980,490,PM,What If You Were There,What if you were in Egypt when baby Jesus arrived,todo
+0981,491,AM,Bible Mysteries,Who was the Pharaoh of the Exodus,todo
+0982,491,PM,Hidden Heroes,"Asaph, King David's songwriter",todo
+0983,492,AM,What If You Were There,What if you were a child Jesus blessed,todo
+0984,492,PM,Bible Questions,What happened on the day between the cross and the tomb,todo
+0985,493,AM,What If You Were There,"What if you were in the crowd when Jesus fed the 4,000",todo
+0986,493,PM,Bible Mysteries,The Erastus stone found in Corinth,todo
+0987,494,AM,Hidden Heroes,The sons of Korah who wrote psalms,todo
+0988,494,PM,Prophets & Visions,The city with 12 gates of pearl,todo
+0989,495,AM,Bones of the Bible,What the Bible says happens after we die,todo
+0990,495,PM,What If You Were There,What if you were the servant whose ear was healed,todo
+0991,496,AM,Bible Questions,What is the unforgivable sin,todo
+0992,496,PM,What If You Were There,What if you were the soldier who saw the earthquake at the tomb,todo
+0993,497,AM,Bible Mysteries,The Gallio inscription that dates Paul's trip,todo
+0994,497,PM,Hidden Heroes,"Gad, King David's seer",todo
+0995,498,AM,Psalms & Wisdom,Joshua 1:9: be strong and courageous,todo
+0996,498,PM,What If You Were There,What if you were in Jerusalem when the dead walked out of their tombs,todo
+0997,499,AM,Prophets & Visions,The river of life and the tree of life,todo
+0998,499,PM,Bible Questions,What happened to the thief on the cross,todo
+0999,500,AM,Bible Mysteries,The 400 silent years between the testaments,todo
+1000,500,PM,Hidden Heroes,Jehoshaphat sends a choir into battle,todo
+1001,501,AM,What If You Were There,What if you were a guard in Herod's prison with John the Baptist,todo
