@@ -38,6 +38,9 @@ told in under a minute, every detail true to the text.
 5. Deliver the video **and** the upload text in the same message (§8). Set the topic to `produced`, add one line to
    `skeleton-bible/STATUS.md`, commit and push.
 
+**No credits?** If the owner asks to make it anyway with what's available, use the free engine in `skeleton-bible/engine/`
+(code animation + free local voice + synthesized music). Say plainly it's the code-made version, not the AI-clip one.
+
 **"next 3"** → write three storyboards at once (one per topic, in parallel), quote all three, wait for "go".
 **"storyboard #0042"** → same as "next" but for that ID.
 
