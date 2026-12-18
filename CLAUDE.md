@@ -102,6 +102,8 @@ must be recreated (use `$SCRATCH` = the session scratchpad; chromium is preinsta
 - Commit trailers use the model named in the session's attribution reminder, never a hard-coded one.
 
 ## Status log (keep short; newest first)
+- 2026-12-18: Moai ("The Statues That Walked"): dossier, script and storyboard written, waiting for the owner's OK
+  (`docs/daily/2026-12-18/the-moai-that-walked/`); the storyboard tries out the owner's "clearer, more attractive" note.
 - 2026-12-18: Antikythera ("The Computer From the Shipwreck") built and delivered: Kokoro voice (ElevenLabs had no
   credits), five CC0 tracks, 8 effects, new figures in `build/antikythera.tsx`; youtube.md, film.en.srt. Next: pick the next story.
 - 2026-12-17:
