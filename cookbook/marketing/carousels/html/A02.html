@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><title>A02</title><style>@font-face{font-family:PF;src:url(../../../fonts/static/PlayfairDisplay-700.ttf);font-weight:700}@font-face{font-family:PF;src:url(../../../fonts/static/PlayfairDisplay-800.ttf);font-weight:800}@font-face{font-family:PF;src:url(../../../fonts/static/PlayfairDisplay-900.ttf);font-weight:900}@font-face{font-family:IN;src:url(../../../fonts/static/Inter-500.ttf);font-weight:500}@font-face{font-family:IN;src:url(../../../fonts/static/Inter-600.ttf);font-weight:600}@font-face{font-family:IN;src:url(../../../fonts/static/Inter-700.ttf);font-weight:700}@font-face{font-family:IN;src:url(../../../fonts/static/Inter-800.ttf);font-weight:800}
+:root{--forest:#1E3A2E;--deep:#132820;--cream:#F6F0E2;--gold:#D6B05C;--goldd:#8A6A1E;--ink:#1C1B19}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--forest)}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;color:var(--cream);font-family:IN;
+  background:radial-gradient(120% 70% at 50% 0%,rgba(255,255,255,.06),transparent 60%),
+  repeating-linear-gradient(45deg,rgba(0,0,0,.035) 0 2px,transparent 2px 9px),var(--forest)}
+.top{position:absolute;left:72px;right:72px;top:52px;display:flex;justify-content:space-between;
+  font:700 21px IN;letter-spacing:4px;text-transform:uppercase;color:rgba(246,240,226,.7)}
+.top .k{color:var(--gold)}
+.vis{position:absolute;left:72px;top:118px;width:936px;height:640px;border-radius:26px;overflow:hidden;
+  box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.txt{position:absolute;left:72px;right:72px;top:812px;display:flex;flex-direction:column;gap:26px}
+h1,h2{font-family:PF;font-weight:800;line-height:1.04;letter-spacing:-.5px}
+h2{font-size:86px} h1{font-size:112px;line-height:1}
+em{font-style:normal;color:var(--gold)}
+.sup{font:600 41px/1.32 IN;color:rgba(246,240,226,.86)}
+.foot{position:absolute;left:72px;right:72px;bottom:58px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.foot .n{font:800 26px IN;color:var(--gold);letter-spacing:2px;min-width:70px}
+.foot .src{flex:1;text-align:center;font:600 19px/1.3 IN;letter-spacing:2px;text-transform:uppercase;color:rgba(246,240,226,.6)}
+.foot .a{font:700 26px IN;color:var(--gold);letter-spacing:3px;min-width:70px;text-align:right;white-space:nowrap}
+.band{position:absolute;left:0;right:0;bottom:0;height:22px;background:
+  repeating-linear-gradient(90deg,rgba(185,200,168,.55) 0 22px,transparent 22px 44px),
+  repeating-linear-gradient(0deg,rgba(185,200,168,.55) 0 11px,transparent 11px 22px),var(--cream)}
+.band::before{content:'';position:absolute;left:0;right:0;top:-4px;height:4px;background:var(--gold)}
+/* receipt card */
+.rc{background:var(--cream);color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:46px 70px 40px;
+  clip-path:polygon(0.0% 16px,2.5% 0px,5.0% 16px,7.5% 0px,10.0% 16px,12.5% 0px,15.0% 16px,17.5% 0px,20.0% 16px,22.5% 0px,25.0% 16px,27.5% 0px,30.0% 16px,32.5% 0px,35.0% 16px,37.5% 0px,40.0% 16px,42.5% 0px,45.0% 16px,47.5% 0px,50.0% 16px,52.5% 0px,55.0% 16px,57.5% 0px,60.0% 16px,62.5% 0px,65.0% 16px,67.5% 0px,70.0% 16px,72.5% 0px,75.0% 16px,77.5% 0px,80.0% 16px,82.5% 0px,85.0% 16px,87.5% 0px,90.0% 16px,92.5% 0px,95.0% 16px,97.5% 0px,100.0% 16px,100% 100%,0 100%)}
+.rc .h{display:flex;justify-content:space-between;font:700 24px IN;letter-spacing:5px;color:#6b6760}
+.rc .r{border-top:3px dashed #9a958a;margin:20px 0}
+.rc .big{font-family:PF;font-weight:900;color:var(--forest);text-align:center;line-height:1;letter-spacing:-4px}
+.rc .lab{text-align:center;font:800 32px IN;letter-spacing:4px;margin-top:34px}
+.rc .t{display:flex;justify-content:space-between;font:800 32px IN;letter-spacing:3px}
+.rc .t span:last-child{color:var(--goldd)}
+.rc .l{display:flex;justify-content:space-between;font:700 36px/1.4 IN;letter-spacing:1px}
+.rc .x{font:500 29px/1.4 IN;color:#6b6760;padding-left:30px}
+.rc .x::before{content:'+ ';color:var(--goldd);font-weight:800}
+.ph{background-size:cover;background-position:center}
+.pg{position:absolute;background:#fff;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.pg img{display:block;width:100%}
+.book{position:absolute;box-shadow:0 36px 70px rgba(0,0,0,.6)}
+.book img{display:block;width:100%}
+.book::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(255,255,255,.16) 1.4%,transparent 4.5%)}
+.mark{position:absolute;left:50%;top:50%;width:250px;height:330px;transform:translate(-50%,-50%);background:var(--gold);
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%);display:flex;justify-content:center;padding-top:96px;
+  font:800 46px IN;letter-spacing:6px;color:var(--forest)}
+</style></head><body><div class="s"><div class="top"><span>The Non-GMO Master Cookbook</span><span class="k">Cost 1 of 5</span></div><div class="vis"><div class="rc" style="width:100%;height:100%"><div class="h"><span>HIDDEN RECEIPT</span><span>01</span></div><div class="r"></div><div class="big" style="font-size:280px">55%</div><div class="lab">OF DAILY CALORIES</div><div class="r"></div><div class="t"><span>CHARGED TO</span><span>YOUR HEALTH</span></div></div></div><div class="txt"><h2>Over half of what we eat is <em>ultra-processed.</em></h2><div class="sup">For children and teens, it is 62%.</div></div><div class="foot"><span class="n">2/9</span><span class="src">CDC &middot; NCHS Data Brief 536 &middot; 2025</span><span class="a">&rarr;</span></div><div class="band"></div></div></body></html>
