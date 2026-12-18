@@ -3,8 +3,8 @@
 _Update this file at the end of every session. Keep it short: newest first, one line per job._
 
 ## Next up
-- **#0003** (Day 2 AM) How the first cities were built in Mesopotamia — _Ancient Civilizations_ (used so far: C+4, D+2)
-- **#0001 + #0002** produced (free-tools versions) → owner reviews, then uploads with `upload.txt`; set status `published` and log it in `content/log/published.csv`
+- **#0004** (Day 2 PM) How does AI actually pick its next word? — _AI & Future Tech_ (used so far: C+4, D+2, A+1)
+- **#0001 + #0002 + #0003** produced (free-tools versions) → owner reviews, then uploads with `upload.txt`; set status `published` and log it in `content/log/published.csv`
 
 ## Open decisions (owner)
 - **Footage tool:** recommended Higgsfield with a plan that has unlimited generation on the chosen model, plus the full Higgsfield connector added to Claude (https://higgsfield.ai/mcp?tab=claude). The currently connected Higgsfield is read-only.
@@ -19,6 +19,7 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 | Higgsfield | 10 (free plan, read-only connector) | — |
 
 ## Done
+- 18 Dec 2026 — **#0003 scripted + produced with free tools** (0 credits): `content/videos/0003/0003-first-cities.mp4`, 75 s, variant A (Story), hook 1 (Situation in progress), fact-check passed. Caramel-2 voice tested and dropped (about 136× slower than real time on this machine); test clips kept in `content/voice-tests/`.
 - 17 Dec 2026 — **#0002 scripted + produced with free tools** (0 credits): `content/videos/0002/0002-never-sleep.mp4`, 75 s, variant D (Timeline), hook 2 (What happens if), fact-check passed. Same pipeline/voice as #0001.
 - 16 Dec 2026 — **#0001 produced with free tools** (0 credits): `content/videos/0001/0001-pyramids.mp4`, 73 s. Animated graphics drawn in code + host's real photo, Kokoro voice (`am_fenrir`), original music/SFX. Free voice can't laugh, so no chuckles yet; owner's own recording would add them. Build notes: `content/videos/0001/build/README.md`.
 - 15 Dec 2026 — **#0001 scripted** (How the pyramids were built): 193 words / ~77s, variant C (Myth vs Fact), hook 4 (Wrong-belief), 28 shots, fact-check passed. Files: `content/videos/0001/script.md`, `upload.txt`. No credits spent.
