@@ -102,12 +102,14 @@ must be recreated (use `$SCRATCH` = the session scratchpad; chromium is preinsta
 - Commit trailers use the model named in the session's attribution reminder, never a hard-coded one.
 
 ## Status log (keep short; newest first)
+- 2026-12-18: Antikythera ("The Computer From the Shipwreck") built and delivered: Kokoro voice (ElevenLabs had no
+  credits), five CC0 tracks, 8 effects, new figures in `build/antikythera.tsx`; youtube.md, film.en.srt. Next: pick the next story.
 - 2026-12-17:
   - Sound fixed after a viewer's "Terrible sound" comment: `sound-mix.md`, `polish_vo.sh`,
     `master.sh`, `remix_audio.py`, smooth ducking; Pyramids v2 in `deliver/` (same picture).
   - Antikythera ("The Computer From the Shipwreck"): dossier, script and storyboard approved (`docs/daily/2026-12-17/`).
   - The Projects kit in `projects/` was made but the owner no longer uses Projects: ignore it. All work now runs
-    in Claude Code sessions. **Next: build the approved Antikythera video** (pipeline steps 4–10).
+    in Claude Code sessions.
 - 2026-12-14: Pyramids built and delivered (Kokoro voice, CC0 score, `vox/ancient.tsx` figures);
   end card and music-throughout rules added.
 - 2026-12-13: Six Fake Cases v2 (illustrated); channel moved to ancient secrets.

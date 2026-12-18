@@ -1,0 +1,23 @@
+{
+ "duration": 112.9,
+ "vo": "public/vo/vo_polished.wav",
+ "under": 6.5,
+ "duck": 4,
+ "carve": 2,
+ "pieces": [
+  {"file": "music_src/hurricane.mp3", "start": 0, "end": 18.7, "src": 10.0, "fade_in": 0.02, "fade_out": 0.5, "gain_db": 2.0},
+  {"file": "music_src/respect.mp3", "start": 18.3, "end": 61.4, "src": 4.0, "fade_in": 0.4, "fade_out": 0.15, "gain_db": 2.0},
+  {"file": "music_src/war_around_us.mp3", "start": 61.3, "end": 82.3, "src": 8.0, "fade_in": 0.02, "fade_out": 0.15},
+  {"file": "music_src/epic_dark_fantasy.mp3", "start": 82.2, "end": 101.0, "src": 48.0, "fade_in": 0.02, "fade_out": 0.5},
+  {"file": "music_src/for_her.mp3", "start": 100.6, "end": 112.9, "src": 26.0, "fade_in": 0.4, "fade_out": 0.8, "gain_db": 1.0}
+ ],
+ "dips": [[59.3, 61.2, 9]],
+ "hits": [61.3, 82.3],
+ "credits": [
+  "\"Suspense Orchestral Soundtrack - Hurricane\" by MusicByMisterbates (Freesound 608813, CC0)",
+  "\"Emotional Spiritual Soundtrack - Respect\" by MusicByMisterbates (Freesound 603711, CC0)",
+  "\"Uplifting Dramatic Soundtrack - War Around Us\" by MusicByMisterbates (Freesound 608811, CC0)",
+  "\"Epic Dark Fantasy\" by Daniel Prellball (Freesound 701688, CC0)",
+  "\"Emotional Uplifting Soundtrack - For Her\" by MusicByMisterbates (Freesound 596510, CC0)"
+ ]
+}

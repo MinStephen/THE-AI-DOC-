@@ -1,0 +1,194 @@
+[
+ {
+  "beat": "HOOK",
+  "text": "Pulled from a two-thousand-year-old shipwreck: a lump of bronze.",
+  "start": 0.25,
+  "end": 4.059
+ },
+ {
+  "beat": "HOOK",
+  "text": "And inside it, gears.",
+  "start": 4.299,
+  "end": 5.61
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "Around Easter 1900, sponge divers sheltered from a storm at the Greek island of Antikythera.",
+  "start": 6.19,
+  "end": 12.946
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "One dived forty-five metres down.",
+  "start": 13.186,
+  "end": 15.269
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "He found a wreck full of bronze and marble statues.",
+  "start": 15.509,
+  "end": 18.437
+ },
+ {
+  "beat": "QUESTION",
+  "text": "But among the treasure lay a crusted lump, the size of a phone book.",
+  "start": 18.987,
+  "end": 22.807
+ },
+ {
+  "beat": "QUESTION",
+  "text": "So what was it?",
+  "start": 23.047,
+  "end": 24.055
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "In 1902, an archaeologist spotted a gear wheel inside.",
+  "start": 24.635,
+  "end": 28.935
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "A gear, from ancient Greece.",
+  "start": 29.175,
+  "end": 30.726
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "In 1974, a scholar mapped twenty-seven gears.",
+  "start": 31.226,
+  "end": 35.137
+ },
+ {
+  "beat": "EVIDENCE",
+  "text": "But the crust still hid most of its secrets.",
+  "start": 35.377,
+  "end": 37.657
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Clue one.",
+  "start": 38.257,
+  "end": 38.986
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "In 2005, a team scanned every fragment with 3D X-rays.",
+  "start": 39.126,
+  "end": 44.08
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "They looked straight through the rock.",
+  "start": 44.32,
+  "end": 45.805
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Hidden deep inside were more than two thousand letters, unread for two thousand years.",
+  "start": 46.385,
+  "end": 51.581
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Part of it was a user's manual, written in Greek.",
+  "start": 51.821,
+  "end": 54.732
+ },
+ {
+  "beat": "TURN",
+  "text": "But one spiral dial was split into two hundred and twenty-three months.",
+  "start": 55.232,
+  "end": 59.316
+ },
+ {
+  "beat": "TURN",
+  "text": "Why that number?",
+  "start": 59.556,
+  "end": 60.541
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Clue two.",
+  "start": 61.191,
+  "end": 61.96
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Every two hundred and twenty-three lunar months, the pattern of eclipses repeats.",
+  "start": 62.1,
+  "end": 67.007
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "So the dial marked the months when an eclipse was coming.",
+  "start": 67.247,
+  "end": 70.102
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Clue three.",
+  "start": 70.482,
+  "end": 71.301
+ },
+ {
+  "beat": "REVEAL",
+  "text": "The front showed the Sun, the Moon, and all five planets the Greeks knew.",
+  "start": 71.441,
+  "end": 75.623
+ },
+ {
+  "beat": "REVEAL",
+  "text": "A little ball turned to show the Moon's phase.",
+  "start": 75.863,
+  "end": 78.22
+ },
+ {
+  "beat": "REVEAL",
+  "text": "Another dial counted down to the Olympic Games.",
+  "start": 78.46,
+  "end": 81.314
+ },
+ {
+  "beat": "ANSWER",
+  "text": "So it was a calculator for the heavens.",
+  "start": 81.914,
+  "end": 84.049
+ },
+ {
+  "beat": "ANSWER",
+  "text": "A mechanical computer made of bronze gears, more than two thousand years ago.",
+  "start": 84.549,
+  "end": 89.355
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "But only a third of it survives.",
+  "start": 89.735,
+  "end": 91.633
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "The planet gears are lost, so the 2021 model fills the gaps with theory.",
+  "start": 91.873,
+  "end": 96.729
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "And scholars still argue about exactly when it was made.",
+  "start": 96.969,
+  "end": 100.286
+ },
+ {
+  "beat": "ECHO",
+  "text": "Nothing that advanced appears again for at least a thousand years.",
+  "start": 100.986,
+  "end": 104.936
+ },
+ {
+  "beat": "ECHO",
+  "text": "And for almost two thousand years, it lay on the seabed.",
+  "start": 105.176,
+  "end": 108.435
+ }
+]
