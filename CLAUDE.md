@@ -86,13 +86,28 @@ Read this file first. Load the skills and references only when you need them, to
 - Scratch builds: `$SCRATCH/<slug>/`, with `node_modules` symlinked from `$SCRATCH/rtest/node_modules`.
   Chromium is at `/opt/pw-browsers/chromium`.
 
+## Fresh session setup (a new session starts on an empty machine: only the repo survives)
+The repo holds all rules, scripts, scripts, the figure kit and every day's files. These live on the machine and
+must be recreated (use `$SCRATCH` = the session scratchpad; chromium is preinstalled):
+- **Remotion:** a folder `$SCRATCH/rtest` with `npm i remotion @remotion/cli @remotion/google-fonts react react-dom
+  typescript @types/react` (versions used: Remotion 4.0.548). Scratch builds symlink its `node_modules`.
+  `new_hybrid_build.sh <dir>` scaffolds a build; fonts come from `fetch_fonts.sh`.
+- **Python venv** with `kokoro-onnx`, `faster-whisper`, `numpy`, `soundfile`, `scipy`.
+- **Kokoro model files** (`kokoro-v1.0.onnx` 325 MB and `voices-v1.0.bin`) in `$SCRATCH/tts/`; the build's `vo.py`
+  has the path at the top. If the download is blocked, say so and ask the owner: don't probe hosts.
+- **Music:** re-download each track named in `music_plan.json` credits from Freesound (works from here), check the
+  licence page, and keep the files in `<build>/music_src/`. Antikythera's five tracks are in
+  `07`/`storyboard.md` (Freesound ids 608813, 603711, 608811, 701688, 596510).
+- `deliver/` is git-ignored and empty on a new machine: finished MP4s only exist where the owner saved them.
+- Commit trailers use the model named in the session's attribution reminder, never a hard-coded one.
+
 ## Status log (keep short; newest first)
 - 2026-12-17:
   - Sound fixed after a viewer's "Terrible sound" comment: `sound-mix.md`, `polish_vo.sh`,
     `master.sh`, `remix_audio.py`, smooth ducking; Pyramids v2 in `deliver/` (same picture).
-  - Antikythera ("The Computer From the Shipwreck"): storyboard approved; building.
-  - Moved planning to a claude.ai Project: kit in `projects/` (instructions, knowledge, hand-off). Rebuild the
-    knowledge files with `bash projects/make_kit.sh` after rule changes. Antikythera build is next, in Claude Code.
+  - Antikythera ("The Computer From the Shipwreck"): dossier, script and storyboard approved (`docs/daily/2026-12-17/`).
+  - The Projects kit in `projects/` was made but the owner no longer uses Projects: ignore it. All work now runs
+    in Claude Code sessions. **Next: build the approved Antikythera video** (pipeline steps 4–10).
 - 2026-12-14: Pyramids built and delivered (Kokoro voice, CC0 score, `vox/ancient.tsx` figures);
   end card and music-throughout rules added.
 - 2026-12-13: Six Fake Cases v2 (illustrated); channel moved to ancient secrets.
