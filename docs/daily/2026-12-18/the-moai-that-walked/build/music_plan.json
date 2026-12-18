@@ -1,0 +1,23 @@
+{
+ "duration": 122.0,
+ "vo": "public/vo/vo_polished.wav",
+ "under": 6.5,
+ "duck": 4,
+ "carve": 2,
+ "pieces": [
+  {"file": "music_src/wonder.mp3", "start": 0, "end": 18.0, "src": 5.0, "fade_in": 0.02, "fade_out": 0.6, "gain_db": 1.0},
+  {"file": "music_src/darkwood.mp3", "start": 17.6, "end": 67.8, "src": 36.0, "fade_in": 0.5, "fade_out": 0.15, "gain_db": 2.0},
+  {"file": "music_src/building.mp3", "start": 67.7, "end": 85.0, "src": 64.0, "fade_in": 0.02, "fade_out": 0.15, "gain_db": 1.0},
+  {"file": "music_src/epic_orchestra.mp3", "start": 84.9, "end": 112.3, "src": 20.0, "fade_in": 0.02, "fade_out": 0.6},
+  {"file": "music_src/adventure.mp3", "start": 111.8, "end": 122.0, "src": 24.0, "fade_in": 0.5, "fade_out": 1.0}
+ ],
+ "dips": [[65.6, 67.6, 8], [100.0, 111.2, 3]],
+ "hits": [67.75, 84.95],
+ "credits": [
+  "\"Beautiful Emotional Atmosheric Soundtrack\" by MusicByMisterbates (Freesound 720980, CC0)",
+  "\"Dark Moody Orchestral Music (The Darkwood Trail)\" by SG80_MED1A (Freesound 789397, CC0)",
+  "\"Inspirational Orchestral Music Building to a March (The Tiny General)\" by SG80_MED1A (Freesound 789402, CC0)",
+  "\"Epic Orchestra\" by edtijo (Freesound 218744, CC0)",
+  "\"Emotional appealing adventure soundtrack\" by MusicByMisterbates (Freesound 716478, CC0)"
+ ]
+}

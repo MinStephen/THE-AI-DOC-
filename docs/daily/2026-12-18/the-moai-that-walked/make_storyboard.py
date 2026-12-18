@@ -230,7 +230,7 @@ Tracks are picked from Freesound at build time, licence pages checked, and credi
 open(OUT_HTML, "w").write(doc)
 md = ["# Storyboard: The Statues That Walked", "",
       "Hybrid Short, 9:16, about 1:52 of narration plus a 3.6 s end card. Timings come from `script_timing.py` and will move slightly once the narration is recorded. Visual board: `storyboard.png`. Script: `script.md`. Sources: `dossier.md`.", "",
-      "**Status: waiting for the owner's OK.**", "",
+      "**Status: approved 2026-12-18; built 2026-12-18 (see youtube.md and build/).**", "",
       "| # | Time | Beat | Motion devices | Narration | Picture | Sound |", "|---|---|---|---|---|---|---|"]
 for i, p in enumerate(P, 1):
     md.append(f'| {i} | {p["t"]} | {p["beat"]} | {p["dev"]} | {p["vo"]} | {p["pic"]} | {p["snd"]} |')

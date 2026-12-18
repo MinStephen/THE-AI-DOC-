@@ -1,0 +1,242 @@
+[
+ {
+  "beat": "HOOK",
+  "text": "Nearly a thousand stone giants stand on a tiny Pacific island.",
+  "start": 0.25,
+  "end": 4.208
+ },
+ {
+  "beat": "HOOK",
+  "text": "And the islanders say they walked there.",
+  "start": 4.448,
+  "end": 6.294
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "This is Rapa Nui, or Easter Island.",
+  "start": 6.874,
+  "end": 9.344
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "Its statues, the moai, average four metres tall and about twelve tonnes.",
+  "start": 9.584,
+  "end": 14.205
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "The tallest ever raised stood almost ten metres.",
+  "start": 14.445,
+  "end": 17.196
+ },
+ {
+  "beat": "QUESTION",
+  "text": "But almost all of them were carved at one quarry, Rano Raraku.",
+  "start": 17.696,
+  "end": 21.66
+ },
+ {
+  "beat": "QUESTION",
+  "text": "Nearly half never left it.",
+  "start": 21.9,
+  "end": 23.386
+ },
+ {
+  "beat": "QUESTION",
+  "text": "So how did the rest cross the island?",
+  "start": 23.626,
+  "end": 25.576
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "Theory one: aliens.",
+  "start": 26.326,
+  "end": 27.801
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "But hundreds of half-carved statues still lie in the quarry.",
+  "start": 27.941,
+  "end": 31.334
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "People made them.",
+  "start": 31.574,
+  "end": 32.558
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "Busted.",
+  "start": 32.798,
+  "end": 33.495
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "Theory two: wooden sledges and log rollers, hauled by crews of up to a hundred and fifty people.",
+  "start": 33.995,
+  "end": 40.475
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "Possible.",
+  "start": 40.715,
+  "end": 41.421
+ },
+ {
+  "beat": "CONTEXT",
+  "text": "But it doesn't explain the clues the island left behind.",
+  "start": 41.921,
+  "end": 45.015
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Clue one.",
+  "start": 45.615,
+  "end": 46.344
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Along the ancient roads lie sixty-two moai, abandoned where they fell.",
+  "start": 46.484,
+  "end": 50.826
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Statues that never arrived.",
+  "start": 51.066,
+  "end": 52.774
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Clue two.",
+  "start": 53.354,
+  "end": 54.124
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Those road statues have wide, D-shaped bases.",
+  "start": 54.264,
+  "end": 57.189
+ },
+ {
+  "beat": "WITNESS",
+  "text": "And they lean forward, like someone in mid-step.",
+  "start": 57.429,
+  "end": 60.182
+ },
+ {
+  "beat": "TURN",
+  "text": "Clue three.",
+  "start": 60.632,
+  "end": 61.451
+ },
+ {
+  "beat": "TURN",
+  "text": "The roads themselves.",
+  "start": 61.591,
+  "end": 62.882
+ },
+ {
+  "beat": "TURN",
+  "text": "Four and a half metres wide, and curved in the middle, like a shallow bowl.",
+  "start": 63.122,
+  "end": 67.166
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "That's when, in 2012, a team built a concrete copy, three metres tall and over four tonnes.",
+  "start": 67.716,
+  "end": 74.062
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Eighteen people.",
+  "start": 74.302,
+  "end": 75.274
+ },
+ {
+  "beat": "MECHANISM",
+  "text": "Three ropes: one behind, one on each side.",
+  "start": 75.414,
+  "end": 78.195
+ },
+ {
+  "beat": "REVEAL",
+  "text": "They pulled left, then right.",
+  "start": 78.595,
+  "end": 80.16
+ },
+ {
+  "beat": "REVEAL",
+  "text": "The statue rocked, and stepped forward.",
+  "start": 80.4,
+  "end": 82.444
+ },
+ {
+  "beat": "REVEAL",
+  "text": "A hundred metres in under an hour.",
+  "start": 82.684,
+  "end": 84.688
+ },
+ {
+  "beat": "REVEAL",
+  "text": "It walked.",
+  "start": 84.928,
+  "end": 85.693
+ },
+ {
+  "beat": "ANSWER",
+  "text": "For centuries, Rapa Nui's oral traditions said exactly that: the statues walked from the quarry.",
+  "start": 86.493,
+  "end": 92.818
+ },
+ {
+  "beat": "ANSWER",
+  "text": "In 2025, the same team's study of nine hundred and sixty-two moai said the evidence fits.",
+  "start": 93.058,
+  "end": 99.576
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "But not everyone agrees.",
+  "start": 99.956,
+  "end": 101.582
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "One leading moai expert called the 2012 test a stunt, not an experiment.",
+  "start": 101.822,
+  "end": 106.869
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "The copy's shape, the expert said, wasn't accurate.",
+  "start": 107.109,
+  "end": 109.914
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "The debate goes on.",
+  "start": 110.154,
+  "end": 111.303
+ },
+ {
+  "beat": "ECHO",
+  "text": "Maybe the answer was never lost.",
+  "start": 112.203,
+  "end": 114.091
+ },
+ {
+  "beat": "ECHO",
+  "text": "The islanders told us all along.",
+  "start": 114.331,
+  "end": 116.134
+ },
+ {
+  "beat": "ECHO",
+  "text": "The stone giants walked.",
+  "start": 116.374,
+  "end": 117.838
+ }
+]
