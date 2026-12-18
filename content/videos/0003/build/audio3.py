@@ -28,53 +28,127 @@ def env(n, a, r, sus=None):
 
 def add(buf, x, t0, g=1.0):
     i = int(t0 * SR)
+    if i < 0: x = x[-i:]; i = 0
     if i >= len(buf): return
     x = x[:len(buf) - i]; buf[i:i + len(x)] += x * g
 
-# ---------------- music ----------------
-def note(f, dur, detune=0.004):
-    n = int(dur * SR); t = np.arange(n) / SR; y = np.zeros(n)
-    for d in (-detune, detune):
-        for h in range(1, 9):
-            y += np.sin(2 * np.pi * f * (1 + d) * h * t + h) / h
-    return y
-
+# ================= emotional cinematic score (all synthesised here) =================
 def midi(m): return 440 * 2 ** ((m - 69) / 12)
+T_ = R.T_END
+st = R.st; A = R.A; wt = R.wt
+NL = np.zeros(N); NR = np.zeros(N)          # music bus L/R
+def addst(x, t0, g=1.0, pan=0.0):
+    add(NL, x, t0, g * (1 - max(0, pan))); add(NR, x, t0, g * (1 + min(0, pan)))
 
-def pluck(f, d=0.9):
-    tt = np.arange(int(d * SR)) / SR
-    return (np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(4 * np.pi * f * tt) + 0.25 * np.sin(6 * np.pi * f * tt)) * np.exp(-tt * 5)
+TL = 4096
+def saw_table(f):
+    ph = np.arange(TL) / TL; y = np.zeros(TL); h = 1
+    while h * f < 6000 and h < 60:
+        y += np.sin(2 * np.pi * h * ph) / h; h += 1
+    return y / np.max(np.abs(y))
+def strings(f, dur, a=1.4, r=1.8, seed=0):
+    n = int(dur * SR); tt = np.arange(n) / SR; tab = saw_table(f); rs = np.random.default_rng(seed)
+    out = np.zeros(n)
+    for v in range(6):
+        det = rs.uniform(-0.006, 0.006); vr = rs.uniform(4.6, 5.6); vp = rs.uniform(0, 6.28)
+        fr = f * (1 + det) * (1 + 0.0035 * np.sin(2 * np.pi * vr * tt + vp) * np.minimum(1, tt / 1.2))
+        ph = np.cumsum(fr) / SR + rs.uniform()
+        out += tab[(ph * TL).astype(np.int64) % TL]
+    e = np.minimum(1, tt / a) ** 1.6 * np.minimum(1, np.maximum(0, (dur - tt) / r)) ** 2
+    return lowpass(out * e / 6, 2600)
+def piano(f, dur=3.5):
+    n = int(dur * SR); tt = np.arange(n) / SR; y = np.zeros(n)
+    for h in range(1, 9):
+        fh = f * h * np.sqrt(1 + 0.0004 * h * h)
+        y += np.sin(2 * np.pi * fh * tt) * np.exp(-tt * (1.1 + 0.7 * h)) / h ** 1.2
+    y += bandpass(rng.normal(0, 1, n), 1500, 6000) * np.exp(-tt * 90) * 0.15
+    return y * np.minimum(1, tt * 400)
+def taiko(g=1.0):
+    d = 1.6; tt = np.arange(int(d * SR)) / SR
+    body = np.sin(2 * np.pi * np.cumsum(48 + 70 * np.exp(-tt * 18)) / SR) * np.exp(-tt * 3.2)
+    skin = lowpass(rng.normal(0, 1, len(tt)), 900) * np.exp(-tt * 22) * 0.6
+    return (body + skin) * g
+def frame_dum():
+    tt = np.arange(int(0.45 * SR)) / SR
+    return np.sin(2 * np.pi * np.cumsum(80 + 50 * np.exp(-tt * 30)) / SR) * np.exp(-tt * 9)
+def frame_tek():
+    x = bandpass(rng.normal(0, 1, int(0.07 * SR)), 2500, 7000); return x / np.max(np.abs(x)) * np.exp(-np.arange(len(x)) / SR * 55)
+def impact():
+    d = 3.5; tt = np.arange(int(d * SR)) / SR
+    sub = np.sin(2 * np.pi * np.cumsum(32 + 90 * np.exp(-tt * 9)) / SR) * np.exp(-tt * 1.4)
+    crash = bandpass(rng.normal(0, 1, len(tt)), 300, 5000) * np.exp(-tt * 3.5) * 0.35
+    return sub + crash
+def riser(d):
+    n = int(d * SR); tt = np.arange(n) / SR; k = tt / d
+    nz = rng.normal(0, 1, n); y = np.zeros(n); seg = int(0.25 * SR)
+    for i in range(0, n, seg):
+        lo = 300 + 3000 * k[i]; y[i:i + seg] = bandpass(nz[i:i + seg], lo, lo * 3)
+    tone = np.sin(2 * np.pi * np.cumsum(110 * 2 ** (k * 2)) / SR) * 0.4
+    return (y / np.max(np.abs(y)) + tone) * k ** 2.2
 
-music = np.zeros(N)
-BPM = 80; beat = 60 / BPM; bar = 4 * beat
-chords = [[50, 53, 57, 62], [46, 50, 53, 58], [48, 52, 55, 60], [45, 48, 52, 57]]  # Dm Bb C Am
-t = 2.0; ci = 0
-while t < T_END - 2.6:
-    ch = chords[ci % 4]; dur = bar * 2 + 0.6
-    y = sum(note(midi(m), dur) for m in ch[1:]) * 0.16 + note(midi(ch[0] - 12), dur) * 0.33
-    y *= env(len(y), 0.9, 1.0)
-    add(music, y, t)
-    # lyre-like plucks over each chord (old-world colour)
-    if 19.0 < t < 66.0:
-        pat = [ch[0] + 12, ch[2] + 12, ch[1] + 12, ch[3] + 12, ch[2] + 12, ch[1] + 12, ch[0] + 12, ch[2]]
-        for k, m in enumerate(pat * 2):
-            add(music, pluck(midi(m)), t + k * beat / 2, 0.10)
-    t += bar * 2; ci += 1
-music = lowpass(music, 1600)
-music *= 0.8 + 0.2 * np.sin(2 * np.pi * t_all / (bar * 2))
-drone = (np.sin(2 * np.pi * midi(38) * t_all) + 0.5 * np.sin(2 * np.pi * midi(45) * t_all)) * 0.25
-drone *= np.clip(1 - np.abs(t_all - 1.8) / 2.4, 0, 1) + np.clip((t_all - (T_END - 3.6)) / 3.6, 0, 1)
-music += drone
-kick_t = np.arange(int(0.35 * SR)) / SR
-kick = np.sin(2 * np.pi * (48 + 60 * np.exp(-kick_t * 30)) * kick_t) * np.exp(-kick_t * 9)
-hat = bandpass(rng.normal(0, 1, int(0.06 * SR)), 6000, 12000) * np.exp(-np.arange(int(0.06 * SR)) / SR * 70)
-tb = R.A(10)
-while tb < 65.0:
-    add(music, kick, tb, 0.5)
-    add(music, hat, tb + beat / 2, 0.09)
-    tb += beat
-music /= np.max(np.abs(music)) + 1e-9
+# --- harmony plan (D minor, cinematic i-VI-III-VII) ---
+Dm = [50, 57, 62, 65]; Bb = [46, 53, 58, 62]; F_ = [41, 53, 57, 60]; C_ = [48, 55, 60, 64]; Gm = [43, 55, 58, 62]
+plan = [  # (start, end, chord, level)
+ (0.0, 5.3, Dm, 0.55), (5.3, 11.5, Bb, 0.6), (11.5, 15.2, F_, 0.65), (15.2, 19.3, C_, 0.75),
+ (19.3, 26.0, Dm, 0.8), (26.0, 33.0, Bb, 0.85), (33.0, 39.3, F_, 0.85), (39.3, 41.2, C_, 0.9),
+ (41.2, 46.1, Dm, 1.15), (46.1, 52.2, Bb, 1.0),
+ (52.2, 55.8, Gm, 0.35), (55.8, 62.3, Bb, 0.5),
+ (62.6, 65.6, F_, 0.7), (65.6, 68.5, Bb, 1.15), (68.5, 71.7, C_, 1.2), (71.7, T_ + 0.2, Dm, 0.75)]
+for i, (t0, t1, ch, lv) in enumerate(plan):
+    d = t1 - t0 + 1.6
+    for j, m in enumerate(ch):
+        y = strings(midi(m), d, a=0.9 if i else 0.05, r=1.6, seed=i * 10 + j)
+        g = lv * (0.55 if j == 0 else 0.32)
+        addst(y, t0 - 0.2, g, pan=(-0.35, 0.35, -0.2, 0.2)[j])
+    if lv >= 0.8:  # cellos/basses an octave down when it gets big
+        addst(strings(midi(ch[0] - 12), d, 1.2, 1.6, seed=99 + i), t0 - 0.2, 0.45 * lv)
+# --- piano motif: hook, breathing moments, verdict ---
+def motif(t0, notes, step, g=0.5):
+    for k, m in enumerate(notes):
+        if m: addst(piano(midi(m)), t0 + k * step, g, pan=0.15 * ((k % 3) - 1))
+motif(0.35, [69, 74, 77, 76, 0, 74, 72, 74], 0.62, 0.42)            # hook (A D F E . D C D)
+motif(5.4, [70, 0, 74, 0, 77, 0, 74, 0, 72, 0, 69], 0.55, 0.30)     # stakes
+motif(28.9, [74, 77, 81, 0, 79, 77], 0.42, 0.22)                    # "feeds people... like him"
+motif(56.0, [70, 0, 0, 69, 0, 0, 70, 0, 0, 72], 0.62, 0.30)         # tension, sparse
+motif(65.6, [77, 81, 82, 81, 77, 0, 79, 81, 84, 0, 81, 77, 74], 0.46, 0.48)  # verdict swell
+motif(72.0, [69, 74, 77, 76], 0.62, 0.36)                           # back into the hook (loop)
+# --- percussion ---
+addst(impact(), 0.0, 1.0)                                # scroll-stopper on frame 1
+addst(taiko(0.8), st[1] + 0.35, 1.0)                     # ghost city appears
+addst(taiko(0.6), A(7), 1.0)                             # URUK
+addst(riser(1.4), st[9] - 1.45, 0.35)                    # into DEEP SCAN
+addst(impact() * 0.7, st[9] - 0.05, 1.0)
+beat = 60 / 76
+tb = A(10); k = 0
+while tb < 52.0:     # ancient frame-drum groove through the scan
+    bp = k % 8
+    if bp in (0, 3, 6): addst(frame_dum(), tb, 0.55 + (0.2 if tb > 39 else 0))
+    if bp in (2, 5, 7): addst(frame_tek(), tb, 0.16, pan=0.3)
+    if bp in (1, 4) and tb > 33: addst(frame_tek(), tb, 0.10, pan=-0.3)
+    tb += beat / 2; k += 1
+addst(riser(2.2), st[20] - 2.2, 0.35)
+addst(taiko(1.2), st[20] + 0.1, 1.0); addst(taiko(0.8), st[20] + 0.1 + beat, 1.0)   # "stack millions" reveal
+addst(lowpass(taiko(0.6), 300), st[24] + 0.9, 1.0)
+# twist: heartbeat-like pulse, long riser, then a hard silence and a hit on "receipts"
+t_rec = st[29]
+for j in range(8): addst(frame_dum() * 0.8, st[25] + 0.2 + j * 0.85, 0.5)
+addst(riser(t_rec - 0.35 - st[27]), st[27], 0.45)
+addst(lowpass(impact(), 160), t_rec - 0.02, 1.0)
+addst(taiko(1.3), A(31), 1.0)                              # THE VERDICT
+addst(taiko(0.9), st[33], 1.0); addst(taiko(1.0), wt('bookkeeping', st[34]), 1.0)
+musL, musR = NL, NR
+# silence gap right before "It's receipts"
+gate = np.ones(N); i0, i1 = int((t_rec - 0.38) * SR), int((t_rec - 0.03) * SR); gate[i0:i1] = 0.03
+gate = np.convolve(gate, np.ones(600) / 600, 'same')
+musL *= gate; musR *= gate
 
+def reverb_ir(seed, d=2.2):
+    r_ = np.random.default_rng(seed); tt = np.arange(int(d * SR)) / SR
+    return lowpass(r_.normal(0, 1, len(tt)), 6000) * np.exp(-tt * 3.0) * 0.02
+def conv(x, ir):
+    n = len(x) + len(ir); nf = 1 << (n - 1).bit_length()
+    return np.fft.irfft(np.fft.rfft(x, nf) * np.fft.rfft(ir, nf), nf)[:len(x)]
+musL = musL + conv(musL, reverb_ir(1)) * 0.9; musR = musR + conv(musR, reverb_ir(2)) * 0.9
 # ---------------- sfx ----------------
 sfx = np.zeros(N)
 def noise(d): return rng.normal(0, 1, int(d * SR))
@@ -167,21 +241,36 @@ for (t0, fn, whip) in R.SH:
     if whip: add(sfx, whoosh(0.32, 500, 6000), t0 - 0.12, 0.30)
 add(sfx, thud() * 0.5, T_END - 2.0, 0.35)
 
-# ---------------- voice + mix ----------------
+# ---------------- voice ----------------
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{B}/vo.wav', '-ar', str(SR), f'{B}/vo48.wav'], check=True)
 vo, _ = sf.read(f'{B}/vo48.wav'); vo = vo if vo.ndim == 1 else vo.mean(1)
 voice = np.zeros(N); voice[:len(vo)] = vo[:N]
-# gentle warmth: tiny low-mid lift (sum of lowpassed copy)
-voice = voice + 0.15 * lowpass(voice, 350)
-venv = np.convolve(np.abs(voice), np.ones(int(0.15 * SR)) / int(0.15 * SR), 'same')
-duck = 1 - 0.45 * np.clip(venv / (np.max(venv) * 0.25), 0, 1)
-mix = voice * 1.0 + music * 0.11 * duck + sfx * 0.9
-mix = mix[:int(T_END * SR)]
-fade = int(0.04 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
-mix /= np.max(np.abs(mix)) * 1.05
-stereo = np.stack([mix, mix], 1)
-sf.write(f'{B}/mix_raw.wav', stereo, SR)
-# stems for later (owner's own voice can replace vo)
-sf.write(f'{B}/stem_music_sfx.wav', np.stack([(music * 0.11 * duck + sfx * 0.9)[:int(T_END * SR)]] * 2, 1) / (np.max(np.abs(mix)) * 1.05 + 1e-9), SR)
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{B}/mix_raw.wav', '-af', 'loudnorm=I=-14:TP=-1.0:LRA=9', '-ar', str(SR), f'{B}/mix.wav'], check=True)
+voice = voice + 0.18 * lowpass(voice, 300) + 0.15 * bandpass(voice, 2500, 6500)   # warmth + presence
+# compressor (ratio 3:1, fast)
+lvl = np.sqrt(np.convolve(voice ** 2, np.ones(480) / 480, 'same')) + 1e-6
+thr = np.percentile(lvl[lvl > 0.01], 60)
+gain = np.where(lvl > thr, (thr / lvl) ** (1 - 1 / 3), 1.0)
+gain = np.convolve(gain, np.ones(240) / 240, 'same')
+voice = voice * gain
+voice /= np.max(np.abs(voice))
+vrev_l = conv(voice, reverb_ir(3, 0.6)) * 0.12; vrev_r = conv(voice, reverb_ir(4, 0.6)) * 0.12   # small room
+# ---------------- mix ----------------
+active = np.abs(voice) > 0.02
+venv = np.convolve(np.abs(voice), np.ones(int(0.12 * SR)) / int(0.12 * SR), 'same')
+duck = 1 - 0.55 * np.clip(venv / (np.max(venv) * 0.2), 0, 1)
+duck = np.convolve(duck, np.ones(int(0.08 * SR)) / int(0.08 * SR), 'same')
+rms = lambda x: np.sqrt(np.mean(x ** 2))
+vr = rms(voice[active]); mr = rms(np.concatenate([musL, musR]))
+mg = vr / mr * 10 ** (-9 / 20)      # music sits ~9 dB under the voice before ducking
+sg = vr / (rms(sfx[np.abs(sfx) > 1e-4]) + 1e-9) * 10 ** (-12 / 20)
+L_ = voice + vrev_l + musL * mg * duck + sfx * sg
+R_ = voice + vrev_r + musR * mg * duck + sfx * sg
+n_ = int(T_END * SR); L_, R_ = L_[:n_], R_[:n_]
+fade = int(0.04 * SR); L_[-fade:] *= np.linspace(1, 0, fade); R_[-fade:] *= np.linspace(1, 0, fade)
+pk = max(np.max(np.abs(L_)), np.max(np.abs(R_))) * 1.05
+sf.write(f'{B}/mix_raw.wav', np.stack([L_, R_], 1) / pk, SR)
+sf.write(f'{B}/stem_music_sfx.wav', np.stack([(musL * mg * duck + sfx * sg)[:n_], (musR * mg * duck + sfx * sg)[:n_]], 1) / pk, SR)
+d_db = 20 * np.log10(rms((musL * mg * duck)[:n_][active[:n_]]) / vr)
+print('music under voice (dB):', round(d_db, 1))
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{B}/mix_raw.wav', '-af', 'loudnorm=I=-14:TP=-1.0:LRA=11', '-ar', str(SR), f'{B}/mix.wav'], check=True)
 print('audio ok', T_END)
