@@ -60,7 +60,7 @@ Easter Island statues, moai, Rapa Nui, how were the moai moved, walking moai, Ra
 - [x] Music tracks checked with `transcribe.py`: no vocals (only Whisper's usual false readings on instrumental music); one candidate marked AI-generated on Freesound was left out
 - [x] Effects: 8 in all (3 act-join whooshes, 3 verdict stamps, 2 end-card taps), audible in 1% of the film, −8.0 dB under the voice (`remix_audio.py --report` OK)
 - [x] Subscribe + bell end card after the last word (118.4–122.0 s)
-- [ ] `check_render.sh` (filled in after the render)
-- [ ] Upload copy (filled in after the render)
+- [x] `check_render.sh`: 1080×1920, 30 fps, 3,660 frames, 122.0 s; −14.1 LUFS, LRA 3.0 LU, peak −1.4 dBFS; 21 frame jumps, all planned (camera whips, the 1.4 s cut, the globe cut at 117.9 s, the end card)
+- [x] Upload copy: `deliver/2026-12-18_The-Statues-That-Walked_upload.mp4` (H.264 High@4.1, yuv420p, no B-frames, AAC, 154 MB)
 - [ ] Open the upload copy in the YouTube app's Shorts editor before publishing (owner)
 - [x] Nothing repeats an earlier video's script or visuals
