@@ -22,13 +22,17 @@ but it is ducked so it never fights the narration.
 |---|---|---|
 | VO | 0 dB (reference) | Narration, dry, close-miked |
 | Hero SFX | −6 to −10 dB | Impacts, friction, engine, coin rings on key props |
-| Transitions | −10 to −14 dB | Whooshes on whips, risers into act breaks, sub-boom on stamps |
-| Foley ticks | −16 to −20 dB | Typewriter ticks on callouts, paper, pins |
+| Transitions | −10 to −14 dB | A whoosh into each act, a riser into the big break, sub-boom on stamps |
+| Foley ticks | (rarely) | Typewriter ticks, paper and pins only in a pause, never as a layer under the VO |
 | Music bed | about 7 LU under the VO while it speaks; up to about 2 LU under in pauses | Original bed from `make_music.py --vo`, which ducks and levels it for you |
 | Drone (optional) | −26 to −30 dB | Low drone + optional high tension tone, under the music |
 
 `make_music.py --vo` ducks the music under the narration (50 ms attack, 450 ms release) and
-levels it against the voice. Import it at volume 1.
+levels it against the voice. Import it at volume 1. For real recordings use `fit_music.py`, whose
+ducking is smoother (0.5 s bridge, 1 s release) so the music doesn't pump between words.
+
+**Budget:** about 8 effects a minute at most, loud moments at least 4 dB under the voice. The
+full mix rules are in `doc-channel-daily/references/sound-mix.md`, which wins over this file.
 
 ## 2. Voice-over
 - **Character**: mature, low-mid register, measured, unhurried. Authority without drama. No
@@ -135,9 +139,9 @@ shot list or the Remotion `sfx` array, not here.
 - **Check on a phone speaker** (or simulate with a 200 Hz high-pass plus a 6 kHz low-pass). The
   VO must stay intelligible, and the engine and boom still need to read through their upper
   harmonics.
-- **Master with ffmpeg** after rendering:
+- **Master** after rendering (gentle limiter, video copied):
   ```bash
-  ffmpeg -i film_raw.mp4 -af loudnorm=I=-14:TP=-1:LRA=4 -c:v copy -c:a aac -b:a 192k film.mp4
+  bash doc-channel-daily/scripts/master.sh film_raw.mp4 film.mp4
   ```
 - **Verify**: `ffmpeg -i film.mp4 -af ebur128 -f null - 2>&1 | grep -A8 Summary`
 

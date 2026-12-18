@@ -217,13 +217,14 @@ Then list each cue in `sfx` with its `at` time:
 | Stamp | `at` |
 | Whip | 0.1 s before the whip key's start |
 
-Set volumes (linear) to: VO 1.0, a `make_music.py --vo` bed 1.0 (already ducked and levelled),
-an unlevelled library track about 0.2–0.35, and foley 0.4–0.6.
+Set volumes (linear) to: VO 1.0, a `make_music.py --vo` or `fit_music.py` bed 1.0 (already ducked
+and levelled), an unlevelled library track about 0.2–0.35, and effects 0.15–0.3 (stamps about 0.25),
+about 8 a minute at most (`doc-channel-daily/references/sound-mix.md`).
 
 ## 7. Render, master, QC
 ```bash
 npm run render -- --props=props.json                 # one render tab: see the note below
-ffmpeg -i out/film.mp4 -af loudnorm=I=-14:TP=-1:LRA=7 -c:v copy -c:a aac -b:a 192k out/film_master.mp4
+bash doc-channel-daily/scripts/master.sh out/film.mp4 out/film_master.mp4     # -14 LUFS, gentle limiter
 bash $SKILL/scripts/check_render.sh out/film_master.mp4 out/qc
 ```
 `check_render.sh` reports the format and loudness, lists every abrupt frame change, and writes

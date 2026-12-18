@@ -92,6 +92,7 @@ python3 $SKILL/scripts/make_music.py --duration <film seconds> --sections "<star
     --hits <reveal s> --vo public/vo/narration.wav -o public/music/bed.wav
 python3 $SKILL/scripts/synth_sfx.py drone --dur <film seconds + 2> --root 55 --tone 1100 -o public/sfx/bed.wav   # optional
 ```
+Keep to about 8 cues a minute (`doc-channel-daily/references/sound-mix.md`).
 Place each cue in the `sfx` array with its `at` time (seconds), usually aligned to a shot's
 `from` or a transition. Volumes are linear 0–1: VO 1.0, the music bed 1.0 (it is already ducked
 and levelled), the drone 0.12 (fixed), hero SFX 0.4–0.6.
@@ -133,7 +134,7 @@ Rules of thumb:
 ```bash
 npx remotion render src/index.ts HistoryDoc out/film_raw.mp4 --props=props.json --concurrency=1
 # in a cloud container with preinstalled Chromium, add: --browser-executable=/opt/pw-browsers/chromium
-ffmpeg -i out/film_raw.mp4 -af loudnorm=I=-14:TP=-1:LRA=4 -c:v copy -c:a aac -b:a 192k out/film.mp4
+bash .claude/skills/doc-channel-daily/scripts/master.sh out/film_raw.mp4 out/film.mp4   # -14 LUFS, gentle limiter
 ffmpeg -i out/film.mp4 -af ebur128 -f null - 2>&1 | grep -A8 Summary      # expect I ≈ -14 LUFS
 bash $SKILL/scripts/check_render.sh out/film.mp4 out/qc                  # format, loudness, frame jumps
 bash $SKILL/scripts/study_reference.sh out/film.mp4 out/qc               # contact sheets of YOUR film

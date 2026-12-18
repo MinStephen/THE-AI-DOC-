@@ -165,9 +165,11 @@ Full spec: `references/sound-design.md`. In short:
   - modal metal for impacts, coins and parts
   - stick-slip friction for anything grinding, slipping or straining
   - firing-order engine harmonics for machines
-  - whooshes on whips, a riser into each act break, a sub-boom on title stamps
-- Mix to around −14 LUFS integrated with a narrow loudness range (about 3 LU). Narration
-  is always on top.
+  - a whoosh into each act, a riser into the big break, a sub-boom on title stamps
+- Hero sounds are few and earned: about 8 effects a minute at most, never louder than the voice.
+  The budget, ducking and master are in `doc-channel-daily/references/sound-mix.md`.
+- Master with `doc-channel-daily/scripts/master.sh` (−14 LUFS, LRA about 3 LU). Narration is always
+  on top.
 
 ```bash
 python3 scripts/synth_sfx.py list                       # all generators + presets

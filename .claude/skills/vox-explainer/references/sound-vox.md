@@ -1,7 +1,9 @@
 # Sound: the Vox explainer
 
-The reference has narration only, at −24.9 LUFS, which is quiet and dry. Beat it. The paper
-world should *sound* like paper, and a light musical bed keeps a 30 s to 10 min piece moving.
+The reference has narration only, at −24.9 LUFS, which is quiet and dry. Beat it with an audible
+music bed and a *few* well-placed paper sounds. How many, how loud and how to master are set in
+`doc-channel-daily/references/sound-mix.md`, which wins over this file. A dense layer of paper
+foley under the voice made a viewer call a film "terrible sound".
 
 ## Layers
 
@@ -9,9 +11,8 @@ world should *sound* like paper, and a light musical bed keeps a 30 s to 10 min 
 |---|---|---|
 | VO | 0 dB (reference) | Calm, conversational, close. Light compression |
 | Music bed | about 7 LU under the VO while it speaks, swelling in gaps | Soft rhythmic pulse: marimba, plucked bass, light percussion. Original from `make_music.py --vo` (it ducks and levels), or licensed |
-| Paper foley | −12 to −18 dB | Sheet slides, prints settling, map unfolding, tape, pins |
-| Annotation foley | −14 to −18 dB | Marker strokes, typewriter labels, rubber stamps |
-| Accents | −10 to −14 dB | One hit for each fact reveal (year typed, number rises), a soft whoosh on whip pans |
+| Punctuation | loud moments ≥ 4 dB under the VO | Rubber stamps on verdicts, a soft whoosh into each new act, the reveal hit, end-card taps. About 8 a minute at most (`remix_audio.py --report`) |
+| (not used) | n/a | Sheet slides, prints settling, tape, pins, marker strokes and typewriter keys under the narration: seen, not heard |
 
 ## Voice-over
 - **Character**: curious, warm and precise. A knowledgeable friend, not a trailer voice.
@@ -24,6 +25,9 @@ world should *sound* like paper, and a light musical bed keeps a 30 s to 10 min 
   animates.
 
 ## Foley map (synth_sfx.py presets)
+The presets below exist; the budget decides which few you use. Under narration, keep only the
+stamps, the act whoosh and the reveal hit; the rest suit a pause or a silent title.
+
 
 | Event on screen | Preset | Notes |
 |---|---|---|
@@ -65,13 +69,13 @@ python3 scripts/synth_sfx.py batch sound_cues.json -d sfx/
   `musicVolume` 0.2–0.35. A trending song is never safe on a monetized channel. Content ID will
   claim it, and a Short over 1 minute with a claim is blocked.
 - Change the music at act boundaries (QUESTION → CONTEXT, COMPLICATION → ANSWER), not
-  mid-sentence. Drop to near-silence for the key reveal.
+  mid-sentence. For the key reveal, dip it 8–10 dB just before the hit, never to silence.
 
 ## Master
-- Target **−14 LUFS integrated, true peak ≤ −1 dBTP**. YouTube turns down louder audio but
-  doesn't turn up quiet audio, so the reference's −25 LUFS plays back noticeably quieter than
-  other videos.
+- Target **−14 LUFS integrated, peak ≤ −1 dBFS**. YouTube turns down louder audio but doesn't
+  turn up quiet audio, so the reference's −25 LUFS plays back noticeably quieter than others.
   ```bash
-  ffmpeg -i raw.mp4 -af loudnorm=I=-14:TP=-1:LRA=7 -c:v copy -c:a aac -b:a 192k film.mp4
+  bash doc-channel-daily/scripts/master.sh out/film.mp4 out/film_master.mp4
   ```
+  It uses a gentle limiter (5 ms attack, 150 ms release), not `loudnorm`.
 - Long-form can have a wider loudness range (LRA 5–8) than Shorts.

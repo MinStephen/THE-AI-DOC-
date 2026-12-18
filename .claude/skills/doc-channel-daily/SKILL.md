@@ -16,7 +16,7 @@ Every video is **one story, told in both styles**:
 | Format | One **hybrid** film per story: 9:16 Short, 1080×1920, 30 fps |
 | Length | **90–150 s** (sweet spot about 2 min). Hard cap under 3:00, YouTube's Shorts limit |
 | Cadence | **2 videos a day, each a different story.** Never split one story into two videos. If quality slips, publish 1 |
-| Sound | Narration + **original music bed, clearly audible** (`make_music.py`) + SFX, mastered to −14 LUFS |
+| Sound | Polished narration + **emotional music, clearly audible, first frame to last** + a few punctuation SFX, mastered to −14 LUFS (`references/sound-mix.md`) |
 | Story bar | Passes the viral rubric below: hook, emotion, twist, relevance, proof |
 
 The style skills hold the craft of each look. This skill holds **the channel**: choosing stories,
@@ -109,22 +109,16 @@ time and music section comes from those word times.
   not on every camera move (see the sound-mix rules in step 6).
 
 ### 6. Music (required) and sound
-**Sound-mix rules (from viewer feedback, 2026-12-17).** A viewer called the first Pyramids upload
-"terrible sound" and the owner heard "squashing". Measured causes: 131 synthetic paper, tape and
-whoosh effects (70 a minute, audible in 43% of the film, loud moments about as loud as the voice),
-and music that pumped up and down between words (8 dB in the mids, 14 times a minute). So:
-- **Effects are punctuation, not texture.** At most about 8 a minute: verdict stamps, the hit on a
-  reveal, one soft whoosh per act join, the end-card taps. No tape, paper-slide, paper-drop,
-  desk-thud or typing sounds under the narration. Synthetic noise sounds play at volume 0.15–0.3.
-  Check with `remix_audio.py --report`: it fails above 15% coverage or effects louder than the voice.
-- **Smooth ducking.** `fit_music.py` now bridges pauses up to 0.5 s and releases over 1 s
-  (`duck_bridge`, `duck_attack`, `duck_release`); keep `carve` at 2 dB or less.
-- **Polish the narration first** (before `fit_music.py`, which levels the music against it):
-  `ffmpeg -i vo.wav -af "highpass=f=70,deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=0.125:ratio=2.5:attack=10:release=150:knee=4:makeup=1.6" -c:a pcm_s16le vo_polished.wav`
-  (16-bit: `make_music.py` cannot read 24-bit wav).
-- **Gentle master limiter:** `alimiter=limit=0.84:attack=5:release=150`, at 192 kHz as before.
-- To fix a finished film, re-mix with `remix_audio.py` and mux onto the old picture (`-c:v copy`):
-  no re-render.
+**Sound mix: follow `references/sound-mix.md`** (the one set of rules; it wins over the style
+skills). In short:
+- polish the narration first (`polish_vo.sh`);
+- the music fills the film, ducked smoothly (`fit_music.py` defaults);
+- effects are punctuation, about 8 a minute at most, checked with `remix_audio.py --report`
+  before the render;
+- master with `master.sh`.
+It exists because a viewer called the first Pyramids upload "terrible sound": 131 synthetic
+effects and music that pumped between words.
+
 The music must be **emotional, captivating and clearly heard**: it is half of what keeps people
 watching. Owner rules:
 - **It plays from the first frame to the last**, end card included. No silent gaps, ever. For a
@@ -205,11 +199,11 @@ Then add SFX per the style skills (`sound-design.md`, `sound-vox.md`).
    **End card (every video):** set `endCard: {at, dur: 3.6, line: 'NEW CASE EVERY DAY'}` with `at`
    about 0.8 s after the last word, and `duration` = `at + 3.8`. It is visual only, not in the
    script: a torn paper card drops in, a hand taps SUBSCRIBE (it turns to SUBSCRIBED ✓ with
-   confetti), then taps the bell (it rings, "ALL NOTIFICATIONS ON"). Add `tick` SFX at `at + 1.15`
-   and `at + 2.05`. The music bed must run to the end of `duration`. Check stills at
+   confetti), then taps the bell (it rings, "ALL NOTIFICATIONS ON"). Add `tick` SFX (volume 0.25) at
+   `at + 1.15` and `at + 2.05`. The music bed must run to the end of `duration`. Check stills at
    `at + 0.3 … at + 3.4`.
-3. Master to −14 LUFS and true peak ≤ −1 dBTP, then run `check_render.sh` (it ships with both
-   style skills).
+3. Master with `scripts/master.sh out/film.mp4 out/master.mp4` (−14 LUFS, peak ≤ −1 dBFS,
+   gentle limiter), then run `check_render.sh` (it ships with both style skills).
 4. Make the **upload copy** with `scripts/make_upload.sh film.mp4` and deliver that file. It is
    a phone-safe H.264 (High@4.1, BT.709, no B-frames, no ICC data, index at the front). Mobile
    editors such as the YouTube app's Shorts editor can reject unusual masters with "Your video
@@ -272,6 +266,8 @@ Follow `references/channel-rules.md` §6:
 | `scripts/check_bed.py bed.wav` | Check the bed has no silent holes (the music-throughout rule) |
 | `scripts/fit_music.py plan.json -o bed.wav` | Fit real licensed recordings (CC0/CC BY) to the beat map. It handles loops, crossfades, dips, hits, a low-pass "drop" and a voice carve, then ducks and levels the result under the narration like `make_music.py` |
 | `scripts/remix_audio.py --public public --sfx sfx.json [--report]` | Re-mix a film's audio offline (vo + bed + sfx) to fix or A/B the sound without re-rendering; `--report` checks sfx coverage and level against the voice |
+| `scripts/polish_vo.sh vo.wav vo_polished.wav` | Narration polish: low-cut, de-ess, gentle compression. Run before fitting the music |
+| `scripts/master.sh film.mp4 master.mp4 [lufs] [mix.wav]` | Master to −14 LUFS with the gentle limiter, video copied; with `mix.wav` it puts a re-mixed audio on the picture |
 | `scripts/make_music.py` | Original music bed by sections, moods and hits: story moods plus catchy genre moods (`phonk`, `trap`, `lofi`, `epic`) with a repeating hook. With `--vo` it is ducked and levelled under the narration. `make_music.py list` shows the moods |
 | `scripts/make_upload.sh <film.mp4> [out.mp4]` | Phone-safe upload copy (H.264 High@4.1, yuv420p, BT.709, constant 30 fps, no B-frames or ICC data, faststart) that mobile editors accept |
 | `scripts/new_hybrid_build.sh <dir>` | Scaffold the hybrid Remotion project: both style components, the `Hybrid` composition, placeholders, fonts |
@@ -287,6 +283,7 @@ The style skills supply the rest: `script_timing.py`, `transcribe.py`, `check_re
 `synth_sfx.py`, the placeholder makers, and each look's reference files.
 
 ## Reference files
+- `references/sound-mix.md`: the sound rules for every video: layers, the effects budget, ducking, master, fixing a finished film.
 - `references/hybrid-format.md`: the hybrid beat map, joins, retention techniques, the music plan, and a worked example.
 - `references/youtube-packaging.md`: titles, the first frame, descriptions, captions, limits.
 - `references/channel-rules.md`: originality, AI disclosure, copyright and music, sensitive history, cadence, weekly review.

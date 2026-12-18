@@ -153,12 +153,12 @@ The full spec is in `references/sound-vox.md`. In short:
 - VO is calm and close, over an **audible music bed**: original from `scripts/make_music.py`
   (the `curious` mood suits the paper world), ducked and levelled under the voice with `--vo`.
   Use it at volume 1. Viewers must hear the music.
-- The paper sounds like paper: sheet slides, photo drops, tape rips, pin taps, marker strokes,
-  typewriter keys and rubber stamps. They're synthesized with `scripts/synth_sfx.py`, which is
-  numpy only. Use them **sparingly** (about 8 a minute, on stamps, reveals and act joins, at volume
-  0.15–0.3): a dense layer of synthetic paper noise under the voice sounds like "squashing" to
-  viewers (doc-channel-daily step 6, `remix_audio.py --report`).
-- Master at −14 LUFS.
+- Paper sounds are punctuation, not texture: rubber stamps on verdicts, a soft whoosh into a new
+  act, a hit on the reveal. They're synthesized with `scripts/synth_sfx.py` (numpy only). Keep to
+  about 8 a minute at volume 0.15–0.3: a dense layer of synthetic paper and tape noise under the
+  voice sounds like "squashing" to viewers.
+- The mix rules (budget, ducking, voice polish, master) live in
+  `doc-channel-daily/references/sound-mix.md`; master with its `master.sh` at −14 LUFS.
 ```bash
 python3 scripts/synth_sfx.py list
 python3 scripts/synth_sfx.py preset marker-circle -o sfx/circle.wav
@@ -174,7 +174,8 @@ Follow `references/production-remotion-vox.md`:
    and say which one).
 4. Measure the real beat starts.
 5. Encode `pieces`, `camera`, `wipes` and `sfx` as props.
-6. Render with `--concurrency=1`, master to −14 LUFS, then run `scripts/check_render.sh`.
+6. Render with `--concurrency=1`, master with `doc-channel-daily/scripts/master.sh` (−14 LUFS), then run
+   `scripts/check_render.sh`.
 
 Use the `remotion:*` skills for Remotion mechanics (`remotion:remotion-maps` for real map
 animation). If no renderer is available, stop at the package and say exactly what is missing.

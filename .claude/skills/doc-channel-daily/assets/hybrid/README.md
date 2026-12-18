@@ -21,12 +21,12 @@ npm run render         # out/film.mp4, one render tab (no tiled frames)
 | `segments[].props` | cine: `HistoryDocProps` without audio (`palette`, `shots`, `sfx`). vox: `VoxDocProps` without audio or aspect (`palette`, `world`, `cameraVertical`, `pieces`, `wipes`, `sfx`) |
 | `vo` | one narration file for the whole film |
 | `music` | the music bed from `make_music.py --vo`. It is already ducked and levelled, so leave `musicVolume` at 1 |
-| `sfx[]` | film-level sound effects (whooshes on joins). Segment sounds go in the segment's own `sfx` |
+| `sfx[]` | film-level sound effects: stamps, act-join whooshes, end-card taps (about 8 a minute at most; `references/sound-mix.md`). Segment sounds go in the segment's own `sfx` |
 | `duration` | seconds; defaults to the last segment's `to` |
 
 **All times are film time.** That covers shot `from`, camera `t`, piece `at` and every `sfx.at`, so take them
 straight from the narration's word times. Two vox segments can share one `world`; the camera continues where
 it stopped.
 
-Render masters with `--concurrency=1`, then master the mix to −14 LUFS / ≤ −1 dBTP and run `check_render.sh`
-(from either style skill).
+Render masters with `--concurrency=1`, then master with `scripts/master.sh` (−14 LUFS, ≤ −1 dBFS) and run
+`check_render.sh` (from either style skill).

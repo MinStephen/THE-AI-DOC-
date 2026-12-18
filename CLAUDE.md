@@ -22,15 +22,13 @@ Read this file first. Load the skills and references only when you need them, to
     document unroll, guide character, clue cards.
   - Real documents appear only as taped evidence. Never build the film from static document slides.
 - **Burned-in karaoke captions** (the `captions` prop) on every video.
-- **Music:**
-  - **Emotional and captivating, playing from the first frame to the last.** No silent gaps:
-    for a dramatic moment, dip the music (`dips`), never stop it.
-  - Under speech the music sits about 6–7 LU below the voice; it swells in the pauses.
-  - Match the mood to the act: wonder, then mystery, then tension, then the revelation swell.
-- **Sound effects are punctuation, not texture** (a viewer called the first Pyramids upload "terrible
-  sound"): about 8 a minute at most (stamps, reveal hits, act-join whooshes, end-card taps), no
-  paper/tape/typing noise under the narration, synthetic sounds at volume 0.15–0.3. Smooth ducking
-  (fit_music defaults), polished narration, gentle limiter. Check with `remix_audio.py --report`.
+- **Sound** (rules: `doc-channel-daily/references/sound-mix.md`):
+  - **Music: emotional and captivating, from the first frame to the last.** For drama, dip it
+    (`dips`), never stop it. It sits 6–7 LU under the voice and swells in the pauses. Moods follow
+    the acts: wonder, mystery, tension, the revelation swell.
+  - **Effects are punctuation, not texture:** about 8 a minute at most (stamps, the reveal hit,
+    act-join whooshes, end-card taps). No paper, tape or typing noise under the narration. A viewer
+    called the first Pyramids upload "terrible sound" because of 131 effects and pumping music.
 - **End card:** every video ends with a visual-only **subscribe + bell** animation (`endCard`
   prop, about 3.5 s after the last word). It is not in the script and has no narration. The
   music keeps playing under it.
@@ -49,17 +47,19 @@ Read this file first. Load the skills and references only when you need them, to
 - Don't retry a proxy 403, and don't probe hosts. Wikimedia upload, Openverse and Flickr are
   rate-limited from this environment. Freesound and storage.courtlistener.com work.
 
-## Pipeline (tools live in `.claude/skills/`)
+## Pipeline (tools in `.claude/skills/doc-channel-daily/scripts/` unless named)
 1. **Pick the story.** Score it on the rubric in `channel/topics.md` and check for repeats.
    Write `docs/daily/<date>/<slug>/dossier.md` with verified sources.
 2. **Script.** Use `# Style: hybrid`, about 280 words for ~110 s, and check it with
-   `script_timing.py --style hybrid`.
+   `vox-explainer/scripts/script_timing.py --style hybrid`.
 3. **Storyboard.** Write `storyboard.md` and render `storyboard.png`, then wait for the owner's OK.
 4. **Voice.** Use ElevenLabs "Octavius" (`OMCB2ADMp3u6hVkSlUNz`) if the owner has credits.
    Otherwise use Kokoro `am_michael` at speed 1.05 (`vo.py`). Get word times with
    `transcribe.py --json`; make the SRT with `make_srt.py`.
-5. **Music.** First polish the narration (the ffmpeg chain in doc-channel-daily step 6). Run `fit_music.py plan.json` for real CC0 recordings (`dips`, `hits`, `pieces`),
-   or `make_music.py --vo` for an original bed. The bed must cover the end card too.
+5. **Sound.** `polish_vo.sh` the narration, then `fit_music.py plan.json` (real CC0 recordings:
+   `pieces`, `dips`, `hits`; its `vo` is the polished file) or `make_music.py --vo` (an original bed).
+   The bed covers the end card; `check_bed.py` must pass. Check the effects list with
+   `remix_audio.py --report` **before** the render.
 6. **Build.** Scaffold with `doc-channel-daily/scripts/new_hybrid_build.sh <dir>`, or reuse
    a scratch build. The worked example is `docs/daily/2026-12-12/six-fake-cases/build/props.ts`:
    - 16 scenes on a grid of regions;
@@ -67,9 +67,8 @@ Read this file first. Load the skills and references only when you need them, to
    - `shot()` camera whips between regions.
 7. **Check stills.** Render about 30 stills at `--scale=0.4` into a contact sheet. Fix the layout
    before the full render, and keep each frame's subject above y ≈ 1380 (captions sit at 1500).
-8. **Render** with `--concurrency=1` (about 20 min for 110 s). Master with
-   `aresample=192000,volume=+XdB,alimiter=limit=0.84:attack=5:release=150,aresample=48000`, AAC 256k, `+faststart`,
-   to −14 LUFS ±1 and a peak of −1 dBTP or lower. Run `check_render.sh`. Make the upload copy
+8. **Render** with `--concurrency=1` (about 20 min for 110 s). `master.sh film.mp4 master.mp4`
+   (−14 LUFS ±1, peak ≤ −1 dBFS, gentle limiter). Run `vox-explainer/scripts/check_render.sh`. Make the upload copy
    with `make_upload.sh` and copy it to `deliver/`.
 9. **Package `youtube.md`:** 3 titles plus the chosen one, a description with every source and
    credit, hashtags, the disclosure decision, and the SRT.
@@ -89,18 +88,10 @@ Read this file first. Load the skills and references only when you need them, to
 
 ## Status log (keep short; newest first)
 - 2026-12-17:
-  - Viewer comment "Terrible sound" on the Pyramids upload. Fixed: lean effects, smooth ducking, voice polish, gentler
-    limiter (see `docs/daily/2026-12-14/river-built-pyramids/sound_v2.md`). v2 in `deliver/`, same picture.
-  - Antikythera ("The Computer From the Shipwreck"): dossier, script, storyboard done. **Waiting for the owner's OK.**
-- 2026-12-14:
-  - Music-throughout rule built in: `dips` (not stops), `check_bed.py`, emotional CC0 scores listed in the skill.
-  - Subscribe + bell `endCard` added to the kit; Six Fake Cases v3 has it.
-  - Pyramids approved and built: Kokoro narration, CC0 score (4 szegvari/Prellball tracks), new ancient-world
-    figures (`vox/ancient.tsx`, now in the kit and the scaffold), youtube.md and SRT. Delivered: `deliver/2026-12-14_River-Built-the-Pyramids_112s_upload.mp4` (−14.3 LUFS).
-  - Next: the second story of the day from `channel/pitches-ancient-secrets.md`.
-- 2026-12-13:
-  - Six Fake Cases v2 delivered: illustrated, with captions.
-  - Channel moved to ancient secrets.
-  - Next: the Pyramids storyboard ("The River That Built the Pyramids"), then the rest of the slate.
-- 2026-12-12: the ELIZA Shorts and Six Fake Cases v1 were made; the format moved to one hybrid
-  story per video.
+  - Sound fixed after a viewer's "Terrible sound" comment: `sound-mix.md`, `polish_vo.sh`,
+    `master.sh`, `remix_audio.py`, smooth ducking; Pyramids v2 in `deliver/` (same picture).
+  - Antikythera ("The Computer From the Shipwreck"): storyboard approved; building.
+- 2026-12-14: Pyramids built and delivered (Kokoro voice, CC0 score, `vox/ancient.tsx` figures);
+  end card and music-throughout rules added.
+- 2026-12-13: Six Fake Cases v2 (illustrated); channel moved to ancient secrets.
+- 2026-12-12: ELIZA Shorts and Six Fake Cases v1; one hybrid story per video.

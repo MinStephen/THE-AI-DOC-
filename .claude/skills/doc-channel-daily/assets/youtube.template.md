@@ -52,5 +52,5 @@ TODO
 - [ ] Title and thumbnail promise exactly what the video delivers in the first 30 s
 - [ ] Every source in the dossier is in the description; every asset is credited
 - [ ] `check_render.sh`: only planned jumps; −14 LUFS ±1; TP ≤ −1 dBTP
-- [ ] Music audible throughout, ducked under the voice; every join has a sound
+- [ ] Music audible from first frame to last (`check_bed.py`), smoothly ducked; `remix_audio.py --report` passes (≤ ~8 effects a minute, none louder than the voice)
 - [ ] Nothing in this video repeats an earlier one's script or visuals (topic log checked)

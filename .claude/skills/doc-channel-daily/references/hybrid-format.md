@@ -99,14 +99,16 @@ reads as a footnote and keeps the rhythm. Keep it under 10 s.
 
 | Join | Use it for | Picture (Hybrid composition) | Sound |
 |---|---|---|---|
-| `paper` | into the paper world | a torn sheet wipes across (0.9 s); the paper world is set when it clears | paper swish, music hit |
-| `whip` | back to the story, energetic | 0.34 s smear: blur, push, scale | whoosh |
+| `paper` | into the paper world | a torn sheet wipes across (0.9 s); the paper world is set when it clears | soft whoosh (0.2), music hit |
+| `whip` | back to the story, energetic | 0.34 s smear: blur, push, scale | soft whoosh (0.2) on act joins only |
 | `dip` | back to the story, solemn; into the echo | 0.6 s through black | music tail, low boom |
 | `flash` | a shock (a verdict, a number) | 0.3 s white flash | impact |
 | `cut` | inside one look | none | none |
 
 - Put the join on the first word of the new beat. The narration carries the viewer across.
-- Every join gets a sound. A silent change of look feels like a glitch.
+- An **act** join gets one sound (a soft whoosh or the music's hit), so a change of look doesn't feel
+  like a glitch. Camera moves inside an act are silent: the music carries them. Budget and levels:
+  `sound-mix.md`.
 - Inside each act, follow that look's own grammar (`history-documentary/references/visual-grammar.md`,
   `vox-explainer/references/visual-grammar-vox.md`).
 
@@ -120,7 +122,7 @@ Check every script and edit against this list:
 4. **A re-hook every 15–20 s**: a change of look, a new document, a "but", a number, a date, or
    a music change. The checker flags any beat over about 20 s.
 5. **Pattern interrupts**: the music dips hard for half a second before a reveal (never to silence), then hits. A join.
-   A typewriter line typing in. Use one per act, not one per line.
+   A typewriter line typing in (seen, not heard). Use one per act, not one per line.
 6. **Concrete over abstract**: a printout, a name, a sum of money, a date. On-screen text is a
    key phrase of ≤ 6 words, never a full subtitle.
 7. **The answer in one line** a viewer could repeat to a friend.
@@ -214,7 +216,8 @@ Then measure each section against the voice: it should sit about 4–7 LU under.
 music credits in the description. The six-fake-cases build is the worked example.
 
 Each `--hits` time gets a riser, a short dip, then a boom on the beat. A hit at a section
-boundary also clears that section's tail.
+boundary also clears that section's tail. For real recordings (`fit_music.py`) the ducking is
+smoother (0.5 s bridge, 1 s release): see `sound-mix.md`.
 
 With `--vo`, `make_music.py` ducks the bed under the voice (50 ms attack, 450 ms release). It
 then levels the bed so the median momentary loudness sits `--under` LU (default 7) below the
