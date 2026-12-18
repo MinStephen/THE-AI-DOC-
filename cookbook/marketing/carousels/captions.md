@@ -54,6 +54,8 @@ Instant PDF: on your phone today, in your kitchen tonight.
 
 **First comment (pin it):** Also on Leaftin 👉 leaftin.com/book/c5fa9c9c-2fb7-4834-8c2b-7375d4d46c8b
 
+**Animated slides:** `out/anim/A01–A09.mp4` and `B01–B09.mp4` are drop-in replacements for the JPGs (same size, same order). The captions above work unchanged. If you post the animated version, a good first line swap for A is: "Watch what happens when the spoon reads the receipt 👀", and for B: "Our little chef is about to show you everything inside 👇".
+
 ---
 
 **Fact sources (for your reference)**

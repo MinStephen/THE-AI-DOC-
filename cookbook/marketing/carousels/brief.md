@@ -49,3 +49,36 @@ Spine: the cover promises what's inside → one feature per slide, each shown wi
 
 ## Rebuild
 `python3 make_carousels.py && NODE_PATH=/opt/node-tools/node_modules node shoot.cjs && python3 make_carousels.py --jpg`
+
+## Animated version: Sibi the spoon chef
+Sibi ("spoon" in Yoruba) is a gold wooden-spoon chef drawn entirely in code, in the book palette, with the same drop shadow and wood grain as the cards. Sibi appears on every slide of both carousels and touches the slide itself: taps the stats, pushes the +500, sits on the 32, salts the "g", magnifies the nutrition panel, picks food off the shopping pages, ticks the meal plan and swings off the SAVE bookmark. Each slide is a seamless 6-second loop.
+
+| Slide | What Sibi does |
+|---|---|
+| A1 | Shocked by the receipt, stretches to tap YOUR HEALTH, points to Swipe |
+| A2 | Taps the 55%, hands on cheeks, sweats, crosses arms |
+| A3 | Pokes the +500 and it grows, then pushes it back |
+| A4 | Sits on the 32 counting fingers, runs out, flops back |
+| A5 | Salts the "g", hides the shaker, whistles, blows the salt away |
+| A6 | Takes the hat off for 1.89M, then points to the good news on the next slide |
+| A7 | Sniffs both dishes (hearts), taps each photo, double thumbs up |
+| A8 | Knocks on the book, ta-da, hugs it |
+| A9 | Pulls the bookmark, taps SAVE, mimes saving, waves |
+| B1 | Peeks from behind the book, waves, points at "Nothing hidden.", knocks a page |
+| B2 | Hops across the dishes with a mid-air flip |
+| B3 | Taps "step", dives into a pot and stirs, points at the steps |
+| B4 | A magnifying glass that really magnifies the nutrition panel |
+| B5 | Flips a coin, taps the budget swap, the coin bonks the hat |
+| B6 | Picks an egg, bread and a leaf off the guide pages into a basket |
+| B7 | Sits on the corner ticking the week, celebrates, erases |
+| B8 | Full spin (front, side and back), ta-da, hugs the book |
+| B9 | Swings off the bookmark, lands, taps SAVE |
+
+Files:
+- `out/anim/A01.mp4` to `B09.mp4`: 1080x1350, 30 fps, 6 s loops, H.264, no audio.
+- `out/anim/preview_*.mp4`: each carousel played through once, for review.
+- `out/anim_stills/`: one frame per slide plus `overview.jpg`.
+
+Posting: Instagram and TikTok carousels accept video slides. Upload the 9 MP4s of one carousel in order, the same way you would the JPGs. You can also mix them, for example animated cover and CTA with still slides in between. Choose music in the app if you want sound.
+
+Rebuild the animation (after the slides): `NODE_PATH=/opt/node-tools/node_modules node anim/render.cjs video` (or `contact`, `stills`, `at A04 --t 1.5`). The character rig is `anim/sibi.js`, and the choreography for each slide is `anim/scenes.js`.
