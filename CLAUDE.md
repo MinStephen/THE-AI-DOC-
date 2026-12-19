@@ -102,6 +102,8 @@ must be recreated (use `$SCRATCH` = the session scratchpad; chromium is preinsta
 - Commit trailers use the model named in the session's attribution reminder, never a hard-coded one.
 
 ## Status log (keep short; newest first)
+- 2026-12-19: Next story picked: the first emperor's unopened tomb ("The Tomb No One Opens", 25/30). Dossier, script (~107 s)
+  and storyboard in `docs/daily/2026-12-19/the-tomb-no-one-opens/`, waiting for the owner's OK. Next: build it once approved.
 - 2026-12-18: Moai ("The Statues That Walked") built and delivered: Kokoro voice, five new CC0 tracks, 8 effects,
   new figures in `build/moai.tsx` (gradient-lit statues, sky scenery, test rig); first video with the "clearer, more
   attractive" look. youtube.md, film.en.srt. Next: pick the next story.
