@@ -1,0 +1,172 @@
+[
+ {
+  "text": "This is the inside of an A.I.,",
+  "start": 0.15,
+  "end": 1.915
+ },
+ {
+  "text": "one split second before it writes a single word.",
+  "start": 2.015,
+  "end": 4.602
+ },
+ {
+  "text": "Millions of people trust its answers every day.",
+  "start": 5.102,
+  "end": 7.499
+ },
+ {
+  "text": "But it doesn't write the answer all at once.",
+  "start": 7.749,
+  "end": 9.765
+ },
+ {
+  "text": "It builds it one tiny piece at a time.",
+  "start": 9.915,
+  "end": 11.904
+ },
+ {
+  "text": "Deep scan.",
+  "start": 12.354,
+  "end": 13.121
+ },
+ {
+  "text": "Step one: your words get chopped into tokens.",
+  "start": 13.571,
+  "end": 16.085
+ },
+ {
+  "text": "A token is roughly three quarters of a word.",
+  "start": 16.285,
+  "end": 18.624
+ },
+ {
+  "text": "Step two: every token turns into a long list of numbers.",
+  "start": 18.974,
+  "end": 22.312
+ },
+ {
+  "text": "Words with similar meanings get similar numbers.",
+  "start": 22.462,
+  "end": 24.941
+ },
+ {
+  "text": "Step three: attention.",
+  "start": 25.291,
+  "end": 26.568
+ },
+ {
+  "text": "Every token looks back at the others to see what matters.",
+  "start": 26.818,
+  "end": 29.685
+ },
+ {
+  "text": "Take this sentence: the bat flew out of the,",
+  "start": 29.885,
+  "end": 32.115
+ },
+ {
+  "text": "flew tells it this bat has wings.",
+  "start": 32.315,
+  "end": 33.879
+ },
+ {
+  "text": "Step four: it scores every token it knows,",
+  "start": 34.229,
+  "end": 36.589
+ },
+ {
+  "text": "tens of thousands of them,",
+  "start": 36.689,
+  "end": 37.868
+ },
+ {
+  "text": "and turns them into odds.",
+  "start": 37.968,
+  "end": 39.212
+ },
+ {
+  "text": "Cave: very likely.",
+  "start": 39.462,
+  "end": 40.625
+ },
+ {
+  "text": "Pizza: almost zero.",
+  "start": 40.775,
+  "end": 42.014
+ },
+ {
+  "text": "It picks one, adds it to the sentence,",
+  "start": 42.314,
+  "end": 44.208
+ },
+ {
+  "text": "and runs the whole thing again for the next token.",
+  "start": 44.308,
+  "end": 46.577
+ },
+ {
+  "text": "It learned those odds by guessing the next word in hundreds of billions of words of text.",
+  "start": 46.927,
+  "end": 51.717
+ },
+ {
+  "text": "Here's the strange part.",
+  "start": 52.167,
+  "end": 53.383
+ },
+ {
+  "text": "It doesn't always pick the top choice.",
+  "start": 53.633,
+  "end": 55.49
+ },
+ {
+  "text": "A setting called temperature lets it roll the dice.",
+  "start": 55.64,
+  "end": 58.081
+ },
+ {
+  "text": "That's why the same question can get a different answer.",
+  "start": 58.331,
+  "end": 61.023
+ },
+ {
+  "text": "And it's why an A.I. can sound completely sure,",
+  "start": 61.323,
+  "end": 63.936
+ },
+ {
+  "text": "and still be wrong.",
+  "start": 64.286,
+  "end": 65.245
+ },
+ {
+  "text": "The Verdict:",
+  "start": 65.795,
+  "end": 66.489
+ },
+ {
+  "text": "at its core, an A.I. predicts likely words.",
+  "start": 66.739,
+  "end": 69.208
+ },
+ {
+  "text": "That's not the same as knowing facts.",
+  "start": 69.358,
+  "end": 71.039
+ },
+ {
+  "text": "So double-check anything important,",
+  "start": 71.339,
+  "end": 73.145
+ },
+ {
+  "text": "because every answer starts right here,",
+  "start": 73.245,
+  "end": 75.154
+ },
+ {
+  "text": "one split second before a single word.",
+  "start": 75.254,
+  "end": 77.374
+ }
+]

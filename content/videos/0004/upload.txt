@@ -1,0 +1,18 @@
+TITLE: How AI actually picks its next word 🤖
+
+DESCRIPTION:
+Every answer an AI gives you starts with a guess. So how does it choose each word?
+Tokens, a long list of numbers, "attention"… and the dice roll that explains why it can sound sure and still be wrong.
+Follow for a new documentary every day.
+Sources: https://arxiv.org/abs/1706.03762 · https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them · https://openai.com/index/why-language-models-hallucinate/
+
+#Shorts #AI #ArtificialIntelligence #TechExplained #Stephdfilms
+
+PINNED COMMENT: What's the strangest wrong answer an AI has given you? 🤖
+Sources: "Attention Is All You Need" (Vaswani et al., 2017) https://arxiv.org/abs/1706.03762 · OpenAI, what are tokens https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them · OpenAI, why language models hallucinate https://openai.com/index/why-language-models-hallucinate/ · NASA, the Great Wall from space https://www.nasa.gov/image-article/great-wall
+
+UPLOAD NOTES:
+- File: 0004-ai-next-word.mp4 (78 s, 1080x1920, 30 fps). Upload as a Short.
+- The host is shown from the real profile photo (no AI footage of the host's face).
+- The narration is a synthetic (AI) voice. Viewers may think it's the host speaking, so tick
+  YouTube's "altered or synthetic content" box to be safe.
