@@ -1,0 +1,1766 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "text": "There's a tomb in China that no one has ever opened, and the ground above it is full"
+  },
+  {
+   "start": 5.2,
+   "end": 5.8,
+   "text": "of mercury."
+  },
+  {
+   "start": 6.58,
+   "end": 9.96,
+   "text": "It belongs to Qin Shi Wang, the first emperor of China."
+  },
+  {
+   "start": 10.34,
+   "end": 12.12,
+   "text": "He died in 210 BC."
+  },
+  {
+   "start": 12.7,
+   "end": 14.86,
+   "text": "Work on his tomb took nearly 40 years."
+  },
+  {
+   "start": 15.26,
+   "end": 17.24,
+   "text": "Today it hides under a man-made hill."
+  },
+  {
+   "start": 17.88,
+   "end": 22.64,
+   "text": "But about a century later, the historian Sima Caiyan wrote down what was inside."
+  },
+  {
+   "start": 23.12,
+   "end": 28.82,
+   "text": "Stars on the ceiling, crossbows set to fire at intruders, and rivers of mercury flowing"
+  },
+  {
+   "start": 28.82,
+   "end": 32.58,
+   "text": "across a map of the empire, legend or a real description."
+  },
+  {
+   "start": 33.7,
+   "end": 34.06,
+   "text": "Clue 1."
+  },
+  {
+   "start": 34.4,
+   "end": 38.02,
+   "text": "In 1974, farmers digging a well-hit clay."
+  },
+  {
+   "start": 38.38,
+   "end": 39.4,
+   "text": "They'd found an army."
+  },
+  {
+   "start": 40.1,
+   "end": 43.44,
+   "text": "More than 8,000 life-size soldiers guarding the tomb."
+  },
+  {
+   "start": 43.92,
+   "end": 45.7,
+   "text": "Sima Caiyan never mentioned them."
+  },
+  {
+   "start": 45.98,
+   "end": 47.4,
+   "text": "So what else is down there?"
+  },
+  {
+   "start": 47.96,
+   "end": 48.62,
+   "text": "Clue 2."
+  },
+  {
+   "start": 48.92,
+   "end": 52.42,
+   "text": "In the 1980s, scientists tested the soil on the mound."
+  },
+  {
+   "start": 52.88,
+   "end": 56.96,
+   "text": "They found unusually high levels of mercury, right above the tomb."
+  },
+  {
+   "start": 57.64,
+   "end": 62.94,
+   "text": "That's when, in 2016, a team pointed a laser at the hill to measure the air."
+  },
+  {
+   "start": 63.3,
+   "end": 67.04,
+   "text": "Above the mound, mercury reached several times the level around it."
+  },
+  {
+   "start": 67.28,
+   "end": 68.98,
+   "text": "They think it may be leaking through cracks."
+  },
+  {
+   "start": 69.9,
+   "end": 70.74,
+   "text": "So their conclusion?"
+  },
+  {
+   "start": 71.38,
+   "end": 75.26,
+   "text": "That much mercury in the air can only be explained by the mound itself."
+  },
+  {
+   "start": 75.74,
+   "end": 79.86,
+   "text": "The 2,000-year-old story suddenly looks a lot more believable."
+  },
+  {
+   "start": 80.72,
+   "end": 82.24,
+   "text": "But no one has seen the rivers."
+  },
+  {
+   "start": 82.24,
+   "end": 88.24,
+   "text": "A newer study found soil levels that weren't clearly raised, and some blame local pollution."
+  },
+  {
+   "start": 88.58,
+   "end": 91.62,
+   "text": "Without opening it, nobody can prove what's inside."
+  },
+  {
+   "start": 92.52,
+   "end": 94.1,
+   "text": "And opening it could destroy it."
+  },
+  {
+   "start": 94.54,
+   "end": 98.78,
+   "text": "When the clay soldiers were dug up, their painted colors met the dry air."
+  },
+  {
+   "start": 99.1,
+   "end": 102.8,
+   "text": "They could curl in 15 seconds and flake off in four minutes."
+  },
+  {
+   "start": 103.56,
+   "end": 105.0,
+   "text": "So the tomb stays closed."
+  },
+  {
+   "start": 105.46,
+   "end": 106.92,
+   "text": "No one has opened it."
+  },
+  {
+   "start": 106.92,
+   "end": 111.22,
+   "text": "And somewhere under all that mercury, the first emperor is still waiting."
+  }
+ ],
+ "words": [
+  {
+   "start": 0.0,
+   "end": 0.44,
+   "word": "There's"
+  },
+  {
+   "start": 0.44,
+   "end": 0.58,
+   "word": "a"
+  },
+  {
+   "start": 0.58,
+   "end": 0.84,
+   "word": "tomb"
+  },
+  {
+   "start": 0.84,
+   "end": 1.06,
+   "word": "in"
+  },
+  {
+   "start": 1.06,
+   "end": 1.5,
+   "word": "China"
+  },
+  {
+   "start": 1.5,
+   "end": 1.96,
+   "word": "that"
+  },
+  {
+   "start": 1.96,
+   "end": 2.24,
+   "word": "no"
+  },
+  {
+   "start": 2.24,
+   "end": 2.44,
+   "word": "one"
+  },
+  {
+   "start": 2.44,
+   "end": 2.62,
+   "word": "has"
+  },
+  {
+   "start": 2.62,
+   "end": 2.92,
+   "word": "ever"
+  },
+  {
+   "start": 2.92,
+   "end": 3.38,
+   "word": "opened,"
+  },
+  {
+   "start": 3.78,
+   "end": 3.84,
+   "word": "and"
+  },
+  {
+   "start": 3.84,
+   "end": 3.96,
+   "word": "the"
+  },
+  {
+   "start": 3.96,
+   "end": 4.2,
+   "word": "ground"
+  },
+  {
+   "start": 4.2,
+   "end": 4.5,
+   "word": "above"
+  },
+  {
+   "start": 4.5,
+   "end": 4.72,
+   "word": "it"
+  },
+  {
+   "start": 4.72,
+   "end": 4.92,
+   "word": "is"
+  },
+  {
+   "start": 4.92,
+   "end": 5.2,
+   "word": "full"
+  },
+  {
+   "start": 5.2,
+   "end": 5.44,
+   "word": "of"
+  },
+  {
+   "start": 5.44,
+   "end": 5.8,
+   "word": "mercury."
+  },
+  {
+   "start": 6.58,
+   "end": 6.66,
+   "word": "It"
+  },
+  {
+   "start": 6.66,
+   "end": 7.02,
+   "word": "belongs"
+  },
+  {
+   "start": 7.02,
+   "end": 7.34,
+   "word": "to"
+  },
+  {
+   "start": 7.34,
+   "end": 7.54,
+   "word": "Qin"
+  },
+  {
+   "start": 7.54,
+   "end": 7.78,
+   "word": "Shi"
+  },
+  {
+   "start": 7.78,
+   "end": 8.14,
+   "word": "Wang,"
+  },
+  {
+   "start": 8.6,
+   "end": 8.66,
+   "word": "the"
+  },
+  {
+   "start": 8.66,
+   "end": 9.0,
+   "word": "first"
+  },
+  {
+   "start": 9.0,
+   "end": 9.28,
+   "word": "emperor"
+  },
+  {
+   "start": 9.28,
+   "end": 9.6,
+   "word": "of"
+  },
+  {
+   "start": 9.6,
+   "end": 9.96,
+   "word": "China."
+  },
+  {
+   "start": 10.34,
+   "end": 10.44,
+   "word": "He"
+  },
+  {
+   "start": 10.44,
+   "end": 10.68,
+   "word": "died"
+  },
+  {
+   "start": 10.68,
+   "end": 10.92,
+   "word": "in"
+  },
+  {
+   "start": 10.92,
+   "end": 11.66,
+   "word": "210"
+  },
+  {
+   "start": 11.66,
+   "end": 12.12,
+   "word": "BC."
+  },
+  {
+   "start": 12.7,
+   "end": 12.82,
+   "word": "Work"
+  },
+  {
+   "start": 12.82,
+   "end": 12.98,
+   "word": "on"
+  },
+  {
+   "start": 12.98,
+   "end": 13.14,
+   "word": "his"
+  },
+  {
+   "start": 13.14,
+   "end": 13.5,
+   "word": "tomb"
+  },
+  {
+   "start": 13.5,
+   "end": 13.7,
+   "word": "took"
+  },
+  {
+   "start": 13.7,
+   "end": 14.04,
+   "word": "nearly"
+  },
+  {
+   "start": 14.04,
+   "end": 14.34,
+   "word": "40"
+  },
+  {
+   "start": 14.34,
+   "end": 14.86,
+   "word": "years."
+  },
+  {
+   "start": 15.26,
+   "end": 15.46,
+   "word": "Today"
+  },
+  {
+   "start": 15.46,
+   "end": 15.66,
+   "word": "it"
+  },
+  {
+   "start": 15.66,
+   "end": 16.0,
+   "word": "hides"
+  },
+  {
+   "start": 16.0,
+   "end": 16.3,
+   "word": "under"
+  },
+  {
+   "start": 16.3,
+   "end": 16.46,
+   "word": "a"
+  },
+  {
+   "start": 16.46,
+   "end": 16.7,
+   "word": "man"
+  },
+  {
+   "start": 16.7,
+   "end": 16.92,
+   "word": "-made"
+  },
+  {
+   "start": 16.92,
+   "end": 17.24,
+   "word": "hill."
+  },
+  {
+   "start": 17.88,
+   "end": 17.96,
+   "word": "But"
+  },
+  {
+   "start": 17.96,
+   "end": 18.14,
+   "word": "about"
+  },
+  {
+   "start": 18.14,
+   "end": 18.32,
+   "word": "a"
+  },
+  {
+   "start": 18.32,
+   "end": 18.56,
+   "word": "century"
+  },
+  {
+   "start": 18.56,
+   "end": 19.08,
+   "word": "later,"
+  },
+  {
+   "start": 19.48,
+   "end": 19.56,
+   "word": "the"
+  },
+  {
+   "start": 19.56,
+   "end": 20.1,
+   "word": "historian"
+  },
+  {
+   "start": 20.1,
+   "end": 20.62,
+   "word": "Sima"
+  },
+  {
+   "start": 20.62,
+   "end": 21.06,
+   "word": "Caiyan"
+  },
+  {
+   "start": 21.06,
+   "end": 21.3,
+   "word": "wrote"
+  },
+  {
+   "start": 21.3,
+   "end": 21.68,
+   "word": "down"
+  },
+  {
+   "start": 21.68,
+   "end": 21.92,
+   "word": "what"
+  },
+  {
+   "start": 21.92,
+   "end": 22.04,
+   "word": "was"
+  },
+  {
+   "start": 22.04,
+   "end": 22.64,
+   "word": "inside."
+  },
+  {
+   "start": 23.12,
+   "end": 23.42,
+   "word": "Stars"
+  },
+  {
+   "start": 23.42,
+   "end": 23.64,
+   "word": "on"
+  },
+  {
+   "start": 23.64,
+   "end": 23.8,
+   "word": "the"
+  },
+  {
+   "start": 23.8,
+   "end": 24.16,
+   "word": "ceiling,"
+  },
+  {
+   "start": 24.64,
+   "end": 24.96,
+   "word": "crossbows"
+  },
+  {
+   "start": 24.96,
+   "end": 25.22,
+   "word": "set"
+  },
+  {
+   "start": 25.22,
+   "end": 25.4,
+   "word": "to"
+  },
+  {
+   "start": 25.4,
+   "end": 25.7,
+   "word": "fire"
+  },
+  {
+   "start": 25.7,
+   "end": 25.98,
+   "word": "at"
+  },
+  {
+   "start": 25.98,
+   "end": 26.52,
+   "word": "intruders,"
+  },
+  {
+   "start": 26.82,
+   "end": 27.02,
+   "word": "and"
+  },
+  {
+   "start": 27.02,
+   "end": 27.32,
+   "word": "rivers"
+  },
+  {
+   "start": 27.32,
+   "end": 27.6,
+   "word": "of"
+  },
+  {
+   "start": 27.6,
+   "end": 28.14,
+   "word": "mercury"
+  },
+  {
+   "start": 28.14,
+   "end": 28.82,
+   "word": "flowing"
+  },
+  {
+   "start": 28.82,
+   "end": 29.04,
+   "word": "across"
+  },
+  {
+   "start": 29.04,
+   "end": 29.42,
+   "word": "a"
+  },
+  {
+   "start": 29.42,
+   "end": 29.62,
+   "word": "map"
+  },
+  {
+   "start": 29.62,
+   "end": 29.8,
+   "word": "of"
+  },
+  {
+   "start": 29.8,
+   "end": 29.92,
+   "word": "the"
+  },
+  {
+   "start": 29.92,
+   "end": 30.4,
+   "word": "empire,"
+  },
+  {
+   "start": 30.88,
+   "end": 31.16,
+   "word": "legend"
+  },
+  {
+   "start": 31.16,
+   "end": 31.54,
+   "word": "or"
+  },
+  {
+   "start": 31.54,
+   "end": 31.74,
+   "word": "a"
+  },
+  {
+   "start": 31.74,
+   "end": 32.0,
+   "word": "real"
+  },
+  {
+   "start": 32.0,
+   "end": 32.58,
+   "word": "description."
+  },
+  {
+   "start": 33.7,
+   "end": 33.78,
+   "word": "Clue"
+  },
+  {
+   "start": 33.78,
+   "end": 34.06,
+   "word": "1."
+  },
+  {
+   "start": 34.4,
+   "end": 34.48,
+   "word": "In"
+  },
+  {
+   "start": 34.48,
+   "end": 35.44,
+   "word": "1974,"
+  },
+  {
+   "start": 36.62,
+   "end": 36.62,
+   "word": "farmers"
+  },
+  {
+   "start": 36.62,
+   "end": 37.0,
+   "word": "digging"
+  },
+  {
+   "start": 37.0,
+   "end": 37.22,
+   "word": "a"
+  },
+  {
+   "start": 37.22,
+   "end": 37.46,
+   "word": "well"
+  },
+  {
+   "start": 37.46,
+   "end": 37.68,
+   "word": "-hit"
+  },
+  {
+   "start": 37.68,
+   "end": 38.02,
+   "word": "clay."
+  },
+  {
+   "start": 38.38,
+   "end": 38.6,
+   "word": "They'd"
+  },
+  {
+   "start": 38.6,
+   "end": 38.8,
+   "word": "found"
+  },
+  {
+   "start": 38.8,
+   "end": 39.0,
+   "word": "an"
+  },
+  {
+   "start": 39.0,
+   "end": 39.4,
+   "word": "army."
+  },
+  {
+   "start": 40.1,
+   "end": 40.24,
+   "word": "More"
+  },
+  {
+   "start": 40.24,
+   "end": 40.44,
+   "word": "than"
+  },
+  {
+   "start": 40.44,
+   "end": 40.66,
+   "word": "8"
+  },
+  {
+   "start": 40.66,
+   "end": 41.14,
+   "word": ",000"
+  },
+  {
+   "start": 41.14,
+   "end": 41.34,
+   "word": "life"
+  },
+  {
+   "start": 41.34,
+   "end": 41.7,
+   "word": "-size"
+  },
+  {
+   "start": 41.7,
+   "end": 42.22,
+   "word": "soldiers"
+  },
+  {
+   "start": 42.22,
+   "end": 42.88,
+   "word": "guarding"
+  },
+  {
+   "start": 42.88,
+   "end": 43.14,
+   "word": "the"
+  },
+  {
+   "start": 43.14,
+   "end": 43.44,
+   "word": "tomb."
+  },
+  {
+   "start": 43.92,
+   "end": 44.14,
+   "word": "Sima"
+  },
+  {
+   "start": 44.14,
+   "end": 44.58,
+   "word": "Caiyan"
+  },
+  {
+   "start": 44.58,
+   "end": 44.94,
+   "word": "never"
+  },
+  {
+   "start": 44.94,
+   "end": 45.38,
+   "word": "mentioned"
+  },
+  {
+   "start": 45.38,
+   "end": 45.7,
+   "word": "them."
+  },
+  {
+   "start": 45.98,
+   "end": 46.12,
+   "word": "So"
+  },
+  {
+   "start": 46.12,
+   "end": 46.28,
+   "word": "what"
+  },
+  {
+   "start": 46.28,
+   "end": 46.48,
+   "word": "else"
+  },
+  {
+   "start": 46.48,
+   "end": 46.74,
+   "word": "is"
+  },
+  {
+   "start": 46.74,
+   "end": 47.02,
+   "word": "down"
+  },
+  {
+   "start": 47.02,
+   "end": 47.4,
+   "word": "there?"
+  },
+  {
+   "start": 47.96,
+   "end": 48.3,
+   "word": "Clue"
+  },
+  {
+   "start": 48.3,
+   "end": 48.62,
+   "word": "2."
+  },
+  {
+   "start": 48.92,
+   "end": 49.04,
+   "word": "In"
+  },
+  {
+   "start": 49.04,
+   "end": 49.16,
+   "word": "the"
+  },
+  {
+   "start": 49.16,
+   "end": 50.1,
+   "word": "1980s,"
+  },
+  {
+   "start": 50.5,
+   "end": 50.84,
+   "word": "scientists"
+  },
+  {
+   "start": 50.84,
+   "end": 51.28,
+   "word": "tested"
+  },
+  {
+   "start": 51.28,
+   "end": 51.52,
+   "word": "the"
+  },
+  {
+   "start": 51.52,
+   "end": 51.76,
+   "word": "soil"
+  },
+  {
+   "start": 51.76,
+   "end": 51.98,
+   "word": "on"
+  },
+  {
+   "start": 51.98,
+   "end": 52.14,
+   "word": "the"
+  },
+  {
+   "start": 52.14,
+   "end": 52.42,
+   "word": "mound."
+  },
+  {
+   "start": 52.88,
+   "end": 53.04,
+   "word": "They"
+  },
+  {
+   "start": 53.04,
+   "end": 53.38,
+   "word": "found"
+  },
+  {
+   "start": 53.38,
+   "end": 53.94,
+   "word": "unusually"
+  },
+  {
+   "start": 53.94,
+   "end": 54.46,
+   "word": "high"
+  },
+  {
+   "start": 54.46,
+   "end": 54.8,
+   "word": "levels"
+  },
+  {
+   "start": 54.8,
+   "end": 55.02,
+   "word": "of"
+  },
+  {
+   "start": 55.02,
+   "end": 55.48,
+   "word": "mercury,"
+  },
+  {
+   "start": 55.86,
+   "end": 56.16,
+   "word": "right"
+  },
+  {
+   "start": 56.16,
+   "end": 56.42,
+   "word": "above"
+  },
+  {
+   "start": 56.42,
+   "end": 56.64,
+   "word": "the"
+  },
+  {
+   "start": 56.64,
+   "end": 56.96,
+   "word": "tomb."
+  },
+  {
+   "start": 57.52,
+   "end": 57.78,
+   "word": "That's"
+  },
+  {
+   "start": 57.78,
+   "end": 58.02,
+   "word": "when,"
+  },
+  {
+   "start": 58.2,
+   "end": 58.32,
+   "word": "in"
+  },
+  {
+   "start": 58.32,
+   "end": 59.18,
+   "word": "2016,"
+  },
+  {
+   "start": 60.04,
+   "end": 60.1,
+   "word": "a"
+  },
+  {
+   "start": 60.1,
+   "end": 60.4,
+   "word": "team"
+  },
+  {
+   "start": 60.4,
+   "end": 60.8,
+   "word": "pointed"
+  },
+  {
+   "start": 60.8,
+   "end": 61.02,
+   "word": "a"
+  },
+  {
+   "start": 61.02,
+   "end": 61.28,
+   "word": "laser"
+  },
+  {
+   "start": 61.28,
+   "end": 61.52,
+   "word": "at"
+  },
+  {
+   "start": 61.52,
+   "end": 61.64,
+   "word": "the"
+  },
+  {
+   "start": 61.64,
+   "end": 61.88,
+   "word": "hill"
+  },
+  {
+   "start": 61.88,
+   "end": 62.16,
+   "word": "to"
+  },
+  {
+   "start": 62.16,
+   "end": 62.4,
+   "word": "measure"
+  },
+  {
+   "start": 62.4,
+   "end": 62.6,
+   "word": "the"
+  },
+  {
+   "start": 62.6,
+   "end": 62.94,
+   "word": "air."
+  },
+  {
+   "start": 63.3,
+   "end": 63.5,
+   "word": "Above"
+  },
+  {
+   "start": 63.5,
+   "end": 63.76,
+   "word": "the"
+  },
+  {
+   "start": 63.76,
+   "end": 64.04,
+   "word": "mound,"
+  },
+  {
+   "start": 64.6,
+   "end": 64.76,
+   "word": "mercury"
+  },
+  {
+   "start": 64.76,
+   "end": 65.16,
+   "word": "reached"
+  },
+  {
+   "start": 65.16,
+   "end": 65.58,
+   "word": "several"
+  },
+  {
+   "start": 65.58,
+   "end": 65.94,
+   "word": "times"
+  },
+  {
+   "start": 65.94,
+   "end": 66.2,
+   "word": "the"
+  },
+  {
+   "start": 66.2,
+   "end": 66.42,
+   "word": "level"
+  },
+  {
+   "start": 66.42,
+   "end": 66.78,
+   "word": "around"
+  },
+  {
+   "start": 66.78,
+   "end": 67.04,
+   "word": "it."
+  },
+  {
+   "start": 67.28,
+   "end": 67.4,
+   "word": "They"
+  },
+  {
+   "start": 67.4,
+   "end": 67.62,
+   "word": "think"
+  },
+  {
+   "start": 67.62,
+   "end": 67.76,
+   "word": "it"
+  },
+  {
+   "start": 67.76,
+   "end": 67.9,
+   "word": "may"
+  },
+  {
+   "start": 67.9,
+   "end": 68.0,
+   "word": "be"
+  },
+  {
+   "start": 68.0,
+   "end": 68.24,
+   "word": "leaking"
+  },
+  {
+   "start": 68.24,
+   "end": 68.6,
+   "word": "through"
+  },
+  {
+   "start": 68.6,
+   "end": 68.98,
+   "word": "cracks."
+  },
+  {
+   "start": 69.9,
+   "end": 70.04,
+   "word": "So"
+  },
+  {
+   "start": 70.04,
+   "end": 70.2,
+   "word": "their"
+  },
+  {
+   "start": 70.2,
+   "end": 70.74,
+   "word": "conclusion?"
+  },
+  {
+   "start": 71.38,
+   "end": 71.54,
+   "word": "That"
+  },
+  {
+   "start": 71.54,
+   "end": 71.78,
+   "word": "much"
+  },
+  {
+   "start": 71.78,
+   "end": 72.32,
+   "word": "mercury"
+  },
+  {
+   "start": 72.32,
+   "end": 72.52,
+   "word": "in"
+  },
+  {
+   "start": 72.52,
+   "end": 72.64,
+   "word": "the"
+  },
+  {
+   "start": 72.64,
+   "end": 72.92,
+   "word": "air"
+  },
+  {
+   "start": 72.92,
+   "end": 73.08,
+   "word": "can"
+  },
+  {
+   "start": 73.08,
+   "end": 73.46,
+   "word": "only"
+  },
+  {
+   "start": 73.46,
+   "end": 73.62,
+   "word": "be"
+  },
+  {
+   "start": 73.62,
+   "end": 74.14,
+   "word": "explained"
+  },
+  {
+   "start": 74.14,
+   "end": 74.42,
+   "word": "by"
+  },
+  {
+   "start": 74.42,
+   "end": 74.58,
+   "word": "the"
+  },
+  {
+   "start": 74.58,
+   "end": 74.84,
+   "word": "mound"
+  },
+  {
+   "start": 74.84,
+   "end": 75.26,
+   "word": "itself."
+  },
+  {
+   "start": 75.74,
+   "end": 75.88,
+   "word": "The"
+  },
+  {
+   "start": 75.88,
+   "end": 76.14,
+   "word": "2"
+  },
+  {
+   "start": 76.14,
+   "end": 76.66,
+   "word": ",000"
+  },
+  {
+   "start": 76.66,
+   "end": 76.88,
+   "word": "-year"
+  },
+  {
+   "start": 76.88,
+   "end": 77.1,
+   "word": "-old"
+  },
+  {
+   "start": 77.1,
+   "end": 77.64,
+   "word": "story"
+  },
+  {
+   "start": 77.64,
+   "end": 78.36,
+   "word": "suddenly"
+  },
+  {
+   "start": 78.36,
+   "end": 78.76,
+   "word": "looks"
+  },
+  {
+   "start": 78.76,
+   "end": 78.92,
+   "word": "a"
+  },
+  {
+   "start": 78.92,
+   "end": 79.14,
+   "word": "lot"
+  },
+  {
+   "start": 79.14,
+   "end": 79.4,
+   "word": "more"
+  },
+  {
+   "start": 79.4,
+   "end": 79.86,
+   "word": "believable."
+  },
+  {
+   "start": 80.72,
+   "end": 80.96,
+   "word": "But"
+  },
+  {
+   "start": 80.96,
+   "end": 81.18,
+   "word": "no"
+  },
+  {
+   "start": 81.18,
+   "end": 81.38,
+   "word": "one"
+  },
+  {
+   "start": 81.38,
+   "end": 81.56,
+   "word": "has"
+  },
+  {
+   "start": 81.56,
+   "end": 81.78,
+   "word": "seen"
+  },
+  {
+   "start": 81.78,
+   "end": 81.98,
+   "word": "the"
+  },
+  {
+   "start": 81.98,
+   "end": 82.24,
+   "word": "rivers."
+  },
+  {
+   "start": 82.24,
+   "end": 82.84,
+   "word": "A"
+  },
+  {
+   "start": 82.84,
+   "end": 83.08,
+   "word": "newer"
+  },
+  {
+   "start": 83.08,
+   "end": 83.42,
+   "word": "study"
+  },
+  {
+   "start": 83.42,
+   "end": 83.82,
+   "word": "found"
+  },
+  {
+   "start": 83.82,
+   "end": 84.26,
+   "word": "soil"
+  },
+  {
+   "start": 84.26,
+   "end": 84.62,
+   "word": "levels"
+  },
+  {
+   "start": 84.62,
+   "end": 84.82,
+   "word": "that"
+  },
+  {
+   "start": 84.82,
+   "end": 85.06,
+   "word": "weren't"
+  },
+  {
+   "start": 85.06,
+   "end": 85.46,
+   "word": "clearly"
+  },
+  {
+   "start": 85.46,
+   "end": 86.06,
+   "word": "raised,"
+  },
+  {
+   "start": 86.36,
+   "end": 86.58,
+   "word": "and"
+  },
+  {
+   "start": 86.58,
+   "end": 86.8,
+   "word": "some"
+  },
+  {
+   "start": 86.8,
+   "end": 87.22,
+   "word": "blame"
+  },
+  {
+   "start": 87.22,
+   "end": 87.66,
+   "word": "local"
+  },
+  {
+   "start": 87.66,
+   "end": 88.24,
+   "word": "pollution."
+  },
+  {
+   "start": 88.58,
+   "end": 88.84,
+   "word": "Without"
+  },
+  {
+   "start": 88.84,
+   "end": 89.26,
+   "word": "opening"
+  },
+  {
+   "start": 89.26,
+   "end": 89.56,
+   "word": "it,"
+  },
+  {
+   "start": 89.94,
+   "end": 90.12,
+   "word": "nobody"
+  },
+  {
+   "start": 90.12,
+   "end": 90.48,
+   "word": "can"
+  },
+  {
+   "start": 90.48,
+   "end": 90.8,
+   "word": "prove"
+  },
+  {
+   "start": 90.8,
+   "end": 91.12,
+   "word": "what's"
+  },
+  {
+   "start": 91.12,
+   "end": 91.62,
+   "word": "inside."
+  },
+  {
+   "start": 92.52,
+   "end": 92.64,
+   "word": "And"
+  },
+  {
+   "start": 92.64,
+   "end": 92.96,
+   "word": "opening"
+  },
+  {
+   "start": 92.96,
+   "end": 93.18,
+   "word": "it"
+  },
+  {
+   "start": 93.18,
+   "end": 93.32,
+   "word": "could"
+  },
+  {
+   "start": 93.32,
+   "end": 93.78,
+   "word": "destroy"
+  },
+  {
+   "start": 93.78,
+   "end": 94.1,
+   "word": "it."
+  },
+  {
+   "start": 94.54,
+   "end": 94.7,
+   "word": "When"
+  },
+  {
+   "start": 94.7,
+   "end": 94.92,
+   "word": "the"
+  },
+  {
+   "start": 94.92,
+   "end": 95.0,
+   "word": "clay"
+  },
+  {
+   "start": 95.0,
+   "end": 95.46,
+   "word": "soldiers"
+  },
+  {
+   "start": 95.46,
+   "end": 95.76,
+   "word": "were"
+  },
+  {
+   "start": 95.76,
+   "end": 95.98,
+   "word": "dug"
+  },
+  {
+   "start": 95.98,
+   "end": 96.32,
+   "word": "up,"
+  },
+  {
+   "start": 96.56,
+   "end": 96.8,
+   "word": "their"
+  },
+  {
+   "start": 96.8,
+   "end": 97.14,
+   "word": "painted"
+  },
+  {
+   "start": 97.14,
+   "end": 97.56,
+   "word": "colors"
+  },
+  {
+   "start": 97.56,
+   "end": 97.84,
+   "word": "met"
+  },
+  {
+   "start": 97.84,
+   "end": 98.06,
+   "word": "the"
+  },
+  {
+   "start": 98.06,
+   "end": 98.4,
+   "word": "dry"
+  },
+  {
+   "start": 98.4,
+   "end": 98.78,
+   "word": "air."
+  },
+  {
+   "start": 99.1,
+   "end": 99.22,
+   "word": "They"
+  },
+  {
+   "start": 99.22,
+   "end": 99.4,
+   "word": "could"
+  },
+  {
+   "start": 99.4,
+   "end": 99.7,
+   "word": "curl"
+  },
+  {
+   "start": 99.7,
+   "end": 99.96,
+   "word": "in"
+  },
+  {
+   "start": 99.96,
+   "end": 100.36,
+   "word": "15"
+  },
+  {
+   "start": 100.36,
+   "end": 100.88,
+   "word": "seconds"
+  },
+  {
+   "start": 100.88,
+   "end": 101.38,
+   "word": "and"
+  },
+  {
+   "start": 101.38,
+   "end": 101.68,
+   "word": "flake"
+  },
+  {
+   "start": 101.68,
+   "end": 101.92,
+   "word": "off"
+  },
+  {
+   "start": 101.92,
+   "end": 102.16,
+   "word": "in"
+  },
+  {
+   "start": 102.16,
+   "end": 102.4,
+   "word": "four"
+  },
+  {
+   "start": 102.4,
+   "end": 102.8,
+   "word": "minutes."
+  },
+  {
+   "start": 103.56,
+   "end": 103.86,
+   "word": "So"
+  },
+  {
+   "start": 103.86,
+   "end": 103.98,
+   "word": "the"
+  },
+  {
+   "start": 103.98,
+   "end": 104.22,
+   "word": "tomb"
+  },
+  {
+   "start": 104.22,
+   "end": 104.54,
+   "word": "stays"
+  },
+  {
+   "start": 104.54,
+   "end": 105.0,
+   "word": "closed."
+  },
+  {
+   "start": 105.46,
+   "end": 105.7,
+   "word": "No"
+  },
+  {
+   "start": 105.7,
+   "end": 105.92,
+   "word": "one"
+  },
+  {
+   "start": 105.92,
+   "end": 106.12,
+   "word": "has"
+  },
+  {
+   "start": 106.12,
+   "end": 106.54,
+   "word": "opened"
+  },
+  {
+   "start": 106.54,
+   "end": 106.92,
+   "word": "it."
+  },
+  {
+   "start": 106.92,
+   "end": 107.42,
+   "word": "And"
+  },
+  {
+   "start": 107.42,
+   "end": 107.78,
+   "word": "somewhere"
+  },
+  {
+   "start": 107.78,
+   "end": 108.08,
+   "word": "under"
+  },
+  {
+   "start": 108.08,
+   "end": 108.34,
+   "word": "all"
+  },
+  {
+   "start": 108.34,
+   "end": 108.58,
+   "word": "that"
+  },
+  {
+   "start": 108.58,
+   "end": 109.04,
+   "word": "mercury,"
+  },
+  {
+   "start": 109.58,
+   "end": 109.68,
+   "word": "the"
+  },
+  {
+   "start": 109.68,
+   "end": 109.98,
+   "word": "first"
+  },
+  {
+   "start": 109.98,
+   "end": 110.36,
+   "word": "emperor"
+  },
+  {
+   "start": 110.36,
+   "end": 110.7,
+   "word": "is"
+  },
+  {
+   "start": 110.7,
+   "end": 110.88,
+   "word": "still"
+  },
+  {
+   "start": 110.88,
+   "end": 111.22,
+   "word": "waiting."
+  }
+ ],
+ "pauses": [
+  {
+   "at": 5.8,
+   "len": 0.78
+  },
+  {
+   "at": 8.14,
+   "len": 0.46
+  },
+  {
+   "at": 12.12,
+   "len": 0.58
+  },
+  {
+   "at": 17.24,
+   "len": 0.64
+  },
+  {
+   "at": 22.64,
+   "len": 0.48
+  },
+  {
+   "at": 24.16,
+   "len": 0.48
+  },
+  {
+   "at": 30.4,
+   "len": 0.48
+  },
+  {
+   "at": 32.58,
+   "len": 1.12
+  },
+  {
+   "at": 35.44,
+   "len": 1.18
+  },
+  {
+   "at": 39.4,
+   "len": 0.7
+  },
+  {
+   "at": 43.44,
+   "len": 0.48
+  },
+  {
+   "at": 47.4,
+   "len": 0.56
+  },
+  {
+   "at": 52.42,
+   "len": 0.46
+  },
+  {
+   "at": 56.96,
+   "len": 0.56
+  },
+  {
+   "at": 59.18,
+   "len": 0.86
+  },
+  {
+   "at": 64.04,
+   "len": 0.56
+  },
+  {
+   "at": 68.98,
+   "len": 0.92
+  },
+  {
+   "at": 70.74,
+   "len": 0.64
+  },
+  {
+   "at": 75.26,
+   "len": 0.48
+  },
+  {
+   "at": 79.86,
+   "len": 0.86
+  },
+  {
+   "at": 91.62,
+   "len": 0.9
+  },
+  {
+   "at": 102.8,
+   "len": 0.76
+  },
+  {
+   "at": 105.0,
+   "len": 0.46
+  },
+  {
+   "at": 109.04,
+   "len": 0.54
+  }
+ ],
+ "stats": {
+  "words": 298,
+  "speech_span_s": 111.22,
+  "words_per_s": 2.68,
+  "pauses": 24,
+  "avg_gap_between_pauses_s": 4.45
+ }
+}

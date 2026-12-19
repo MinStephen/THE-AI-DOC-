@@ -1,0 +1,24 @@
+{
+ "duration": 116.0,
+ "vo": "public/vo/vo_polished.wav",
+ "under": 6.5,
+ "duck": 4,
+ "carve": 2,
+ "pieces": [
+  {"file": "music_src/840945.mp3", "start": 0, "end": 18.0, "src": 4.0, "fade_in": 0.02, "fade_out": 0.6, "gain_db": 0.0},
+  {"file": "music_src/418210.mp3", "start": 17.6, "end": 57.6, "src": 16.0, "fade_in": 0.5, "fade_out": 0.2, "gain_db": 2.0},
+  {"file": "music_src/608813.mp3", "start": 57.4, "end": 70.0, "src": 52.0, "fade_in": 0.2, "fade_out": 0.15, "gain_db": 0.0},
+  {"file": "music_src/608811.mp3", "start": 69.85, "end": 92.6, "src": 53.0, "fade_in": 0.02, "fade_out": 0.4, "gain_db": -2.0},
+  {"file": "music_src/387223.mp3", "start": 92.3, "end": 104.0, "src": 26.0, "fade_in": 0.3, "fade_out": 0.4, "gain_db": 3.0},
+  {"file": "music_src/840945.mp3", "start": 103.6, "end": 116.0, "src": 8.0, "fade_in": 0.5, "fade_out": 1.2, "gain_db": 0.0}
+ ],
+ "dips": [[80.8, 92.3, 3], [100.9, 103.2, 8]],
+ "hits": [69.9],
+ "credits": [
+  "\"Solemn Asian String Melody Loop (Wind, Water, Wood)\" by CVLTIV8R (Freesound 840945, CC0)",
+  "\"Mystery And Thriller Music\" by akisloukas (Freesound 418210, CC0)",
+  "\"Suspense Orchestral Soundtrack - Hurricane\" by MusicByMisterbates (Freesound 608813, CC0)",
+  "\"Uplifting Dramatic Soundtrack - War Around Us\" by MusicByMisterbates (Freesound 608811, CC0)",
+  "\"Orchestral Suspense Loop 1\" by awrmacd (Freesound 387223, CC0)"
+ ]
+}

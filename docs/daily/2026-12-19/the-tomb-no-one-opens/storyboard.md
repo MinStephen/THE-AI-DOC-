@@ -2,7 +2,7 @@
 
 Hybrid Short, 9:16, about 1:47 of narration plus a 3.6 s end card. Timings come from `script_timing.py` and will move slightly once the narration is recorded. Visual board: `storyboard.png` (made by `make_storyboard.py`). Script: `script.md`. Sources: `dossier.md`.
 
-**Status: waiting for the owner's OK (2026-12-19).**
+**Status: approved 2026-12-19; built 2026-12-19 (see youtube.md and build/).**
 
 | # | Time | Beat | Motion devices | Narration | Picture | Sound |
 |---|---|---|---|---|---|---|

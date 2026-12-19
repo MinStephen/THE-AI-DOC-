@@ -1,0 +1,206 @@
+[
+ {
+  "beat": "HOOK",
+  "text": "There's a tomb in China that no one has ever opened.",
+  "start": 0.25,
+  "end": 3.496
+ },
+ {
+  "beat": "HOOK",
+  "text": "And the ground above it is full of mercury.",
+  "start": 3.736,
+  "end": 5.98
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "It belongs to Qin Shi Huang, the first emperor of China.",
+  "start": 6.56,
+  "end": 10.093
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "He died in 210 BC.",
+  "start": 10.333,
+  "end": 12.363
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "Work on his tomb took nearly forty years.",
+  "start": 12.603,
+  "end": 14.983
+ },
+ {
+  "beat": "PROBLEM",
+  "text": "Today it hides under a man-made hill.",
+  "start": 15.223,
+  "end": 17.36
+ },
+ {
+  "beat": "QUESTION",
+  "text": "But about a century later, the historian Sima Qian wrote down what was inside.",
+  "start": 17.86,
+  "end": 22.842
+ },
+ {
+  "beat": "QUESTION",
+  "text": "Stars on the ceiling.",
+  "start": 23.082,
+  "end": 24.339
+ },
+ {
+  "beat": "QUESTION",
+  "text": "Crossbows set to fire at intruders.",
+  "start": 24.479,
+  "end": 26.727
+ },
+ {
+  "beat": "QUESTION",
+  "text": "And rivers of mercury, flowing across a map of the empire.",
+  "start": 26.867,
+  "end": 30.547
+ },
+ {
+  "beat": "QUESTION",
+  "text": "Legend, or a real description?",
+  "start": 30.787,
+  "end": 32.711
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Clue one.",
+  "start": 33.511,
+  "end": 34.24
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "In 1974, farmers digging a well hit clay.",
+  "start": 34.38,
+  "end": 38.109
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "They'd found an army.",
+  "start": 38.349,
+  "end": 39.527
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "More than eight thousand life-size soldiers, guarding the tomb.",
+  "start": 40.027,
+  "end": 43.511
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "Sima Qian never mentioned them.",
+  "start": 43.751,
+  "end": 45.726
+ },
+ {
+  "beat": "INVESTIGATION",
+  "text": "So what else is down there?",
+  "start": 45.966,
+  "end": 47.44
+ },
+ {
+  "beat": "WITNESS",
+  "text": "Clue two.",
+  "start": 48.04,
+  "end": 48.809
+ },
+ {
+  "beat": "WITNESS",
+  "text": "In the nineteen-eighties, scientists tested the soil on the mound.",
+  "start": 48.949,
+  "end": 52.665
+ },
+ {
+  "beat": "WITNESS",
+  "text": "They found unusually high levels of mercury, right above the tomb.",
+  "start": 52.905,
+  "end": 57.004
+ },
+ {
+  "beat": "TURN",
+  "text": "That's when, in 2016, a team pointed a laser at the hill to measure the air.",
+  "start": 57.504,
+  "end": 63.035
+ },
+ {
+  "beat": "TURN",
+  "text": "Above the mound, mercury reached several times the level around it.",
+  "start": 63.275,
+  "end": 67.027
+ },
+ {
+  "beat": "TURN",
+  "text": "They think it may be leaking through cracks.",
+  "start": 67.267,
+  "end": 69.248
+ },
+ {
+  "beat": "REVEAL",
+  "text": "So their conclusion: that much mercury in the air can only be explained by the mound itself.",
+  "start": 69.898,
+  "end": 75.528
+ },
+ {
+  "beat": "REVEAL",
+  "text": "The two-thousand-year-old story suddenly looks a lot more believable.",
+  "start": 75.768,
+  "end": 80.1
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "But no one has seen the rivers.",
+  "start": 80.85,
+  "end": 82.504
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "A newer study found soil levels that weren't clearly raised, and some blame local pollution.",
+  "start": 82.744,
+  "end": 88.323
+ },
+ {
+  "beat": "COMPLICATION",
+  "text": "Without opening it, nobody can prove what's inside.",
+  "start": 88.563,
+  "end": 91.819
+ },
+ {
+  "beat": "ANSWER",
+  "text": "And opening it could destroy it.",
+  "start": 92.519,
+  "end": 94.099
+ },
+ {
+  "beat": "ANSWER",
+  "text": "When the clay soldiers were dug up, their painted colours met the dry air.",
+  "start": 94.599,
+  "end": 98.873
+ },
+ {
+  "beat": "ANSWER",
+  "text": "They could curl in fifteen seconds, and flake off in four minutes.",
+  "start": 99.113,
+  "end": 103.01
+ },
+ {
+  "beat": "ECHO",
+  "text": "So the tomb stays closed.",
+  "start": 103.71,
+  "end": 105.234
+ },
+ {
+  "beat": "ECHO",
+  "text": "No one has opened it.",
+  "start": 105.474,
+  "end": 106.775
+ },
+ {
+  "beat": "ECHO",
+  "text": "And somewhere under all that mercury, the first emperor is still waiting.",
+  "start": 107.275,
+  "end": 111.353
+ }
+]
