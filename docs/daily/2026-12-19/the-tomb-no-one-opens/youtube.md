@@ -63,7 +63,7 @@ first emperor's tomb, Qin Shi Huang tomb, mercury rivers, Terracotta Army, why h
 - [x] Music tracks checked: no vocals (`transcribe.py` finds only Whisper's usual false readings on instrumental music); no AI-generated tag on any track page
 - [x] Effects: 8 in all (3 clue-card whooshes, 1 spade clink, 1 EVIDENCE stamp, 1 globe whoosh, 2 end-card taps), audible in 2% of the film, −6.9 dB under the voice (`remix_audio.py --report` OK)
 - [x] Subscribe + bell end card after the last word (112.2–116.0 s)
-- [ ] `check_render.sh` (RENDER)
-- [ ] Upload copy (UPLOAD)
+- [x] `check_render.sh`: 1080×1920, 30 fps, 3,480 frames, 116.0 s; −14.1 LUFS, LRA 3.6 LU, peak −1.4 dBFS; 28 frame jumps, all planned (camera whips between scenes, the 1.4 s cut, the globe cut at 112.0 s, the end card)
+- [x] Upload copy: `deliver/2026-12-19_The-Tomb-No-One-Opens_upload.mp4` (H.264 High@4.1, yuv420p, no B-frames, AAC, 141 MB)
 - [ ] Open the upload copy in the YouTube app's Shorts editor before publishing (owner)
 - [x] Nothing repeats an earlier video's script or visuals
