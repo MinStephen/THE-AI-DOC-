@@ -1,0 +1,324 @@
+{
+ "fps": 30,
+ "total": 78.676,
+ "scenes": [
+  {
+   "name": "hook",
+   "start": 0.0,
+   "end": 9.405
+  },
+  {
+   "name": "case",
+   "start": 9.405,
+   "end": 13.303
+  },
+  {
+   "name": "line",
+   "start": 13.303,
+   "end": 27.279
+  },
+  {
+   "name": "trail",
+   "start": 27.279,
+   "end": 32.02
+  },
+  {
+   "name": "reveal",
+   "start": 32.02,
+   "end": 34.036
+  },
+  {
+   "name": "exA",
+   "start": 34.036,
+   "end": 46.875
+  },
+  {
+   "name": "exB",
+   "start": 46.875,
+   "end": 57.698
+  },
+  {
+   "name": "exC",
+   "start": 57.698,
+   "end": 64.965
+  },
+  {
+   "name": "verdict",
+   "start": 64.965,
+   "end": 71.038
+  },
+  {
+   "name": "end",
+   "start": 71.038,
+   "end": 78.676
+  }
+ ],
+ "sents": [
+  {
+   "scene": "hook",
+   "i": 0,
+   "start": 0.7,
+   "dur": 0.738,
+   "cap": "Two books."
+  },
+  {
+   "scene": "hook",
+   "i": 1,
+   "start": 1.638,
+   "dur": 0.809,
+   "cap": "One author."
+  },
+  {
+   "scene": "hook",
+   "i": 2,
+   "start": 2.647,
+   "dur": 0.98,
+   "cap": "No publisher."
+  },
+  {
+   "scene": "hook",
+   "i": 3,
+   "start": 3.827,
+   "dur": 1.171,
+   "cap": "No printing press."
+  },
+  {
+   "scene": "hook",
+   "i": 4,
+   "start": 5.198,
+   "dur": 1.354,
+   "cap": "No waiting for a yes."
+  },
+  {
+   "scene": "hook",
+   "i": 5,
+   "start": 6.752,
+   "dur": 2.653,
+   "cap": "So how are they on sale\u2026 in two currencies?"
+  },
+  {
+   "scene": "case",
+   "i": 0,
+   "start": 9.905,
+   "dur": 3.398,
+   "cap": "To understand how, you first have to understand\u2026 the line."
+  },
+  {
+   "scene": "line",
+   "i": 0,
+   "start": 13.753,
+   "dur": 5.769,
+   "cap": "For most of history, a book had to pass a chain of gatekeepers before a single reader ever saw it."
+  },
+  {
+   "scene": "line",
+   "i": 1,
+   "start": 19.722,
+   "dur": 0.774,
+   "cap": "The agent."
+  },
+  {
+   "scene": "line",
+   "i": 2,
+   "start": 20.696,
+   "dur": 0.815,
+   "cap": "The publisher."
+  },
+  {
+   "scene": "line",
+   "i": 3,
+   "start": 21.711,
+   "dur": 0.755,
+   "cap": "The printer."
+  },
+  {
+   "scene": "line",
+   "i": 4,
+   "start": 22.666,
+   "dur": 0.668,
+   "cap": "The shop."
+  },
+  {
+   "scene": "line",
+   "i": 5,
+   "start": 23.534,
+   "dur": 3.054,
+   "cap": "For a new writer, every link was another chance to hear\u2026"
+  },
+  {
+   "scene": "line",
+   "i": 6,
+   "start": 26.789,
+   "dur": 0.491,
+   "cap": "NO."
+  },
+  {
+   "scene": "trail",
+   "i": 0,
+   "start": 27.879,
+   "dur": 1.272,
+   "cap": "So we followed the trail."
+  },
+  {
+   "scene": "trail",
+   "i": 1,
+   "start": 29.351,
+   "dur": 1.444,
+   "cap": "It didn't lead to an office."
+  },
+  {
+   "scene": "trail",
+   "i": 2,
+   "start": 30.995,
+   "dur": 1.026,
+   "cap": "It led to a phone."
+  },
+  {
+   "scene": "reveal",
+   "i": 0,
+   "start": 32.42,
+   "dur": 0.692,
+   "cap": "Its name?"
+  },
+  {
+   "scene": "reveal",
+   "i": 1,
+   "start": 33.313,
+   "dur": 0.723,
+   "cap": "Leaftin."
+  },
+  {
+   "scene": "exA",
+   "i": 0,
+   "start": 34.936,
+   "dur": 0.836,
+   "cap": "Exhibit A."
+  },
+  {
+   "scene": "exA",
+   "i": 1,
+   "start": 35.972,
+   "dur": 1.154,
+   "cap": "The Authors Studio."
+  },
+  {
+   "scene": "exA",
+   "i": 2,
+   "start": 37.326,
+   "dur": 4.842,
+   "cap": "One workspace to publish a PDF, an EPUB, or an MP3 audiobook."
+  },
+  {
+   "scene": "exA",
+   "i": 3,
+   "start": 42.368,
+   "dur": 0.724,
+   "cap": "Upload it."
+  },
+  {
+   "scene": "exA",
+   "i": 4,
+   "start": 43.293,
+   "dur": 1.234,
+   "cap": "Set a local price."
+  },
+  {
+   "scene": "exA",
+   "i": 5,
+   "start": 44.727,
+   "dur": 2.148,
+   "cap": "Add a dollar price, if you want the world."
+  },
+  {
+   "scene": "exB",
+   "i": 0,
+   "start": 47.475,
+   "dur": 0.919,
+   "cap": "Exhibit B."
+  },
+  {
+   "scene": "exB",
+   "i": 1,
+   "start": 48.594,
+   "dur": 1.714,
+   "cap": "And this is the strange part."
+  },
+  {
+   "scene": "exB",
+   "i": 2,
+   "start": 50.508,
+   "dur": 2.444,
+   "cap": "Every book that goes live gets its own room."
+  },
+  {
+   "scene": "exB",
+   "i": 3,
+   "start": 53.152,
+   "dur": 4.546,
+   "cap": "A lasting place where readers leave notes, ask questions, and find each other."
+  },
+  {
+   "scene": "exC",
+   "i": 0,
+   "start": 58.298,
+   "dur": 0.897,
+   "cap": "Exhibit C."
+  },
+  {
+   "scene": "exC",
+   "i": 1,
+   "start": 59.395,
+   "dur": 1.055,
+   "cap": "Live Spaces."
+  },
+  {
+   "scene": "exC",
+   "i": 2,
+   "start": 60.65,
+   "dur": 4.314,
+   "cap": "Readers and authors, talking out loud, in real time, about the same book."
+  },
+  {
+   "scene": "verdict",
+   "i": 0,
+   "start": 65.665,
+   "dur": 1.206,
+   "cap": "So\u2026 the verdict?"
+  },
+  {
+   "scene": "verdict",
+   "i": 1,
+   "start": 67.071,
+   "dur": 1.278,
+   "cap": "The line still exists."
+  },
+  {
+   "scene": "verdict",
+   "i": 2,
+   "start": 68.549,
+   "dur": 2.489,
+   "cap": "But on Leaftin, a writer can step around it."
+  },
+  {
+   "scene": "end",
+   "i": 0,
+   "start": 71.638,
+   "dur": 1.669,
+   "cap": "Find it at leaftin.com"
+  },
+  {
+   "scene": "end",
+   "i": 1,
+   "start": 73.507,
+   "dur": 1.436,
+   "cap": "And if you published tomorrow\u2026"
+  },
+  {
+   "scene": "end",
+   "i": 2,
+   "start": 75.142,
+   "dur": 1.333,
+   "cap": "what would your room be called?"
+  }
+ ]
+}

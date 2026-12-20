@@ -1,5 +1,9 @@
 # Leaftin promo #01: "The Book That Skipped the Line"
 
+**Status: produced 20 Dec 2026** → `leaftin-01-the-book-that-skipped-the-line.mp4` (1080×1920, 30 fps, 78.7 s).
+Made with free local tools, no credits used: Remotion animation, Kokoro AI narrator voice (af_heart), music and sound effects synthesised in code. The project source is in `source/`.
+The cookbook's wrong category ("Literary fiction") is masked out of the Publications screen in the video. Change it to a food category in the Leaftin app too.
+
 **Format:** vertical 9:16, about 70 seconds
 **Style:** a cold open shot like an investigation (dark desk, one lamp, red string, case-file stamps), then a Vox-style explainer (paper cut-outs, arrows, highlighter on real screens), then the reveal and a verdict from the host.
 **Look:** cream paper, Leaftin green, and red string as the only "alarm" colour. Every frame has **one big subject and one big label**, and key images stay on screen longer. Keep it clear, rich and bright, not cluttered.
