@@ -11,6 +11,7 @@ This repo runs the **Stephdfilms** YouTube channel (@Stephdfilms, ID UCko3X4WGQ8
 4. Don't re-read research files unless asked; the skill already contains what's needed.
 
 ## Owner's rules
+- **Never assume a video request is for Stephdfilms.** The owner will say "Stephdfilms" when it is. For the history/documentary channel they will say so, or give the topic number they're on (e.g. "#0001"). If a request names neither, don't start the Stephdfilms workflow (skill, topics.csv, STATUS.md) — ask which project it's for.
 - Plain, simple language in replies. The owner follows on the Claude app.
 - **Never spend credits or start paid generation (video, image, voice) without the owner asking for that specific job.** Check the tool's balance first and quote the cost.
 - If a real video can't be made (no credits, tool missing), say so. Never deliver a substitute.
