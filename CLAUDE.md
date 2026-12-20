@@ -16,7 +16,8 @@ This repo runs the **Stephdfilms** YouTube channel (@Stephdfilms, ID UCko3X4WGQ8
 - **Never spend credits or start paid generation (video, image, voice) without the owner asking for that specific job.** Check the tool's balance first and quote the cost.
 - If a real video can't be made (no credits, tool missing), say so. Never deliver a substitute.
 - Every finished video is sent WITH its upload text (title, description, hashtags, pinned comment) — see skill §7b.
-- Work only on Stephdfilms. `index.html` and `avatar.jpg` belong to a different project: don't open, use or mention them unless the owner asks.
+- Second channel: **Who Earns More Money** (@whoearnsmoremoney-1) lives in `channels/who-earns-more/` with its own skill `.claude/skills/fast-cut-money-shorts/`. Work on it only when the owner names it. Keep the two channels' brands and files apart.
+- Otherwise work only on Stephdfilms. `index.html` and `avatar.jpg` belong to a different project: don't open, use or mention them unless the owner asks.
 
 ## Brand
 - Art: `brand/channel-art/` (profile picture, banner, YouTube-sized banner). Style notes: `brand/README.md`.
