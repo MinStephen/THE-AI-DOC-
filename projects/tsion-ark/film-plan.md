@@ -1,6 +1,8 @@
-# "ARK" — a cinematic mini documentary (draft 1)
+# "ARK" — a cinematic mini documentary (draft 2, approved by Ark team)
 
-**Length:** ~75 s · **Format:** 9:16 (Reel/Short) or 16:9 (owner to choose) · **Status:** plan only, nothing generated
+**Length:** ~75 s · **Format:** BOTH 9:16 (Reels/Shorts) and 16:9 (widescreen), made in parallel · **Status:** ready to generate — waiting for credits
+
+**Narrator:** George — warm, captivating British storyteller (vidIQ voice `JBFqnCBsd6RMkjVDRZzb`). Slow pace, real breaths, pauses before each chapter. Upgrade option after 24 Dec: design a warm Nigerian narrator in ElevenLabs.
 
 ## Look and sound (the "Netflix" feel)
 - Letterboxed frame, teal-and-amber grade, film grain, shallow focus.
@@ -23,3 +25,30 @@
 | 70–75 s | Rooftop at dawn, one person holding a phone. Silence. Cut to black → white ARK logo, "Your money. Your world. Your call." + "Not investment advice." | "Ark is betting that people want control. The question is — are you ready to hold it?" |
 
 About 175 words of narration.
+
+## Human touches (added in draft 2)
+- **Real faces, real hands, no models:** a mother counting savings into an envelope at a kitchen table; a schoolgirl doing homework by phone light during a power cut; a market woman laughing with a customer; an okada rider at dawn; a young man showing his friend his phone; an old man's hands turning a gold ring.
+- **Small imperfect moments:** a ceiling fan wobbling, a generator coughing to life, a kettle on a gas stove, a hand hesitating before tapping "Fund".
+- **Sound of the city under the music:** Lagos traffic, market chatter, rain on a zinc roof, a bus conductor calling stops. Music drops out completely before the final line — just breath and street noise.
+- **Narration that breathes:** short sentences, pauses, no hype words.
+- No fake interviews or made-up testimonials: the people are scenes, not quotes.
+
+## Shot changes from draft 1
+| Time | Updated shot |
+|---|---|
+| 0–6 s | Generator coughs on in the dark → night drone over Lagos as lights flicker on |
+| 6–16 s | Mother counting notes into an envelope; she sighs and counts again. Schoolgirl studying by phone light |
+| 30–46 s | Young man shows his friend the app on a balcony; both lean in, phone light on their faces |
+| 46–56 s | Old man's hands close around a phone, a gold ring on one finger |
+| 70–75 s | The schoolgirl from the opening, older, on a rooftop at dawn, looking at the city. Music cuts. Breath. Black → ARK |
+
+## Making both formats
+- Each scene is generated twice (once 9:16, once 16:9) at the same time, so both are ready together. This doubles the clip cost.
+- Same narration and music for both versions, generated once.
+
+## Upload text
+**Title:** ARK — The App That Wants to Hand You the Keys | Mini Documentary
+**Description:** In August 2026, LoveWorld unveiled a "New Economy" — and at its centre, Ark, powered by Tsion: one app for stocks, gold, treasuries and crypto, funded in naira, where your money stays in your own account. A short film about the promise, and the questions still open. Not investment advice. Crypto and market products carry risk, including loss of principal.
+**Hashtags:** #TsionArk #Ark #Fintech #Nigeria #Documentary
+**Pinned comment:** Would you trust an app that says no one can freeze your money? Tell us below.
+**Note:** tick YouTube's "altered or synthetic content" box (realistic AI footage).
