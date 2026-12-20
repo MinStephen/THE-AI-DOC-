@@ -10,7 +10,7 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 - **Footage tool:** recommended Higgsfield with a plan that has unlimited generation on the chosen model, plus the full Higgsfield connector added to Claude (https://higgsfield.ai/mcp?tab=claude). The currently connected Higgsfield is read-only.
 - **Voice:** owner records narration on phone (free, most original) **or** ElevenLabs (free plan ≈ 10 Shorts/month).
 
-## Credits (last checked 15 Dec 2026 — re-check before any paid call)
+## Credits (last checked 20 Dec 2026 — re-check before any paid call)
 | Tool | Balance | Refills |
 |---|---|---|
 | vidIQ | 0 | 150 on 21 Dec 2026 |
@@ -19,5 +19,6 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 | Higgsfield | 10 (free plan, read-only connector) | — |
 
 ## Done
+- 20 Dec 2026 — Leaftin promo #01 "The Book That Skipped the Line": script, storyboard, upload text, screens → `leaftin/video-01/`. Not filmed: vidIQ 0 credits (150 on 21 Dec), ElevenLabs 27 chars, invideo 0. X research blocked.
 - 15 Dec 2026 — Setup: research study, `edu-shorts` skill, 1,329 topics (history AM / curiosity PM), channel art fitted to YouTube size, About text, CLAUDE.md + STATUS.md.
 - **No videos published yet.**
