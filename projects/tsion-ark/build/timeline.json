@@ -1,0 +1,416 @@
+{
+ "total": 103.092,
+ "scenes": [
+  {
+   "kind": "cold",
+   "start": 0.0,
+   "dur": 11.663,
+   "caps": [
+    [
+     2.0,
+     5.779,
+     "Somewhere in Lagos tonight, a mother is counting her savings."
+    ],
+    [
+     5.779,
+     7.018,
+     "She counts it twice."
+    ],
+    [
+     7.018,
+     10.363,
+     "Because every month, the same notes buy a little less."
+    ]
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 11.663,
+   "dur": 1.9,
+   "num": "I",
+   "title": "THE WALL"
+  },
+  {
+   "kind": "still",
+   "start": 13.563,
+   "dur": 10.252,
+   "img": 6,
+   "kb": [
+    1.18,
+    1.04,
+    0.5,
+    0.45,
+    0.5,
+    0.55
+   ],
+   "caps": [
+    [
+     13.963,
+     17.338,
+     "For years, the world's markets felt far away."
+    ],
+    [
+     17.338,
+     18.989,
+     "American stocks. Gold."
+    ],
+    [
+     18.989,
+     20.264,
+     "Government bonds."
+    ],
+    [
+     20.264,
+     23.115,
+     "Behind brokers, minimums, and borders."
+    ]
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 23.815,
+   "dur": 1.9,
+   "num": "II",
+   "title": "THE UNVEILING"
+  },
+  {
+   "kind": "still",
+   "start": 25.715,
+   "dur": 11.381,
+   "img": 7,
+   "kb": [
+    1.0,
+    1.12,
+    0.5,
+    0.4,
+    0.5,
+    0.42
+   ],
+   "caps": [
+    [
+     26.115,
+     33.393,
+     "Then, in August 2026, at LoveWorld's New Economy Unveiling, a new name stepped into the light."
+    ],
+    [
+     33.393,
+     35.096,
+     "Ark. Powered by Tsion."
+    ]
+   ],
+   "logo_at": 32.495999999999995
+  },
+  {
+   "kind": "still",
+   "start": 37.096,
+   "dur": 4.576,
+   "img": 1,
+   "kb": [
+    1.0,
+    1.1,
+    0.52,
+    0.5,
+    0.48,
+    0.5
+   ],
+   "caps": [
+    [
+     37.596,
+     39.772,
+     "One app, built for the world's markets."
+    ]
+   ],
+   "label": [
+    "THE SUPER APP FOR GLOBAL MARKETS",
+    37.696000000000005
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 41.672,
+   "dur": 1.9,
+   "num": "III",
+   "title": "THE PROMISE"
+  },
+  {
+   "kind": "still",
+   "start": 43.572,
+   "dur": 6.76,
+   "img": 3,
+   "kb": [
+    1.05,
+    1.16,
+    0.5,
+    0.5,
+    0.5,
+    0.47
+   ],
+   "caps": [
+    [
+     43.872,
+     46.135,
+     "Stocks. Gold. Treasuries. Crypto."
+    ],
+    [
+     46.135,
+     49.632,
+     "All in one place, starting with just a few dollars."
+    ]
+   ],
+   "words": [
+    [
+     "STOCKS",
+     43.872
+    ],
+    [
+     "GOLD",
+     44.6208
+    ],
+    [
+     "TREASURIES",
+     45.2544
+    ],
+    [
+     "CRYPTO",
+     46.2912
+    ]
+   ]
+  },
+  {
+   "kind": "still",
+   "start": 50.332,
+   "dur": 6.269,
+   "img": 4,
+   "kb": [
+    1.12,
+    1.02,
+    0.42,
+    0.5,
+    0.58,
+    0.5
+   ],
+   "caps": [
+    [
+     50.632,
+     52.728,
+     "You pay in naira, from your own bank."
+    ],
+    [
+     52.728,
+     55.901,
+     "And it comes out the other side as a piece of the world."
+    ]
+   ],
+   "label": [
+    "\u20a6  \u2192  THE WORLD",
+    51.132
+   ]
+  },
+  {
+   "kind": "still",
+   "start": 56.601,
+   "dur": 8.88,
+   "img": 2,
+   "kb": [
+    1.0,
+    1.18,
+    0.5,
+    0.48,
+    0.5,
+    0.5
+   ],
+   "caps": [
+    [
+     56.901,
+     58.579,
+     "And the money stays yours."
+    ],
+    [
+     58.579,
+     60.645,
+     "In your own account, not theirs."
+    ],
+    [
+     60.645,
+     62.581,
+     "They say no one can freeze it."
+    ],
+    [
+     62.581,
+     63.484,
+     "Not a company."
+    ],
+    [
+     63.484,
+     64.581,
+     "Not a government."
+    ]
+   ],
+   "label": [
+    "NON-CUSTODIAL  \u00b7  SELF-SOVEREIGN",
+    57.601333333333336
+   ]
+  },
+  {
+   "kind": "still",
+   "start": 65.481,
+   "dur": 8.02,
+   "img": 5,
+   "kb": [
+    1.04,
+    1.14,
+    0.45,
+    0.5,
+    0.55,
+    0.5
+   ],
+   "caps": [
+    [
+     65.781,
+     67.663,
+     "Sign in. Choose your market."
+    ],
+    [
+     67.663,
+     68.738,
+     "Fund, and trade."
+    ],
+    [
+     68.738,
+     72.501,
+     "More than 12,000 people are already waiting at the door."
+    ]
+   ],
+   "counter": [
+    69.00693333333334,
+    12000
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 73.501,
+   "dur": 1.9,
+   "num": "IV",
+   "title": "THE QUESTION"
+  },
+  {
+   "kind": "still",
+   "start": 75.401,
+   "dur": 10.885,
+   "img": 0,
+   "kb": [
+    1.0,
+    1.22,
+    0.4,
+    0.5,
+    0.33,
+    0.48
+   ],
+   "caps": [
+    [
+     75.801,
+     78.449,
+     "But every new door asks something of you."
+    ],
+    [
+     78.449,
+     79.546,
+     "Who regulates it?"
+    ],
+    [
+     79.546,
+     81.096,
+     "When does it fully open?"
+    ],
+    [
+     81.096,
+     85.487,
+     "And these markets carry real risk, including losing what you put in."
+    ]
+   ]
+  },
+  {
+   "kind": "still",
+   "start": 86.287,
+   "dur": 7.605,
+   "img": 8,
+   "kb": [
+    1.0,
+    1.25,
+    0.5,
+    0.5,
+    0.55,
+    0.5
+   ],
+   "caps": [
+    [
+     86.687,
+     89.195,
+     "Ark is betting that people want control."
+    ],
+    [
+     89.195,
+     90.324,
+     "The question is..."
+    ],
+    [
+     90.324,
+     91.892,
+     "are you ready to hold it?"
+    ]
+   ]
+  },
+  {
+   "kind": "end",
+   "start": 93.892,
+   "dur": 5.0
+  },
+  {
+   "kind": "legal",
+   "start": 98.892,
+   "dur": 4.2
+  }
+ ],
+ "voice": [
+  [
+   0,
+   2.0
+  ],
+  [
+   1,
+   13.963
+  ],
+  [
+   2,
+   26.115
+  ],
+  [
+   3,
+   37.596
+  ],
+  [
+   4,
+   43.872
+  ],
+  [
+   5,
+   50.632
+  ],
+  [
+   6,
+   56.901
+  ],
+  [
+   7,
+   65.781
+  ],
+  [
+   8,
+   75.801
+  ],
+  [
+   9,
+   86.687
+  ]
+ ]
+}

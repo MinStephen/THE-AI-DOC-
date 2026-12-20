@@ -19,6 +19,6 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 | Higgsfield | 10 (free plan, read-only connector) | — |
 
 ## Done
-- 20 Dec 2026 — Tsion Ark mini-doc (outside project, owner request): research + script + shot plan in `projects/tsion-ark/`. Waiting for credits to generate (vidIQ 0 → 150 on 21 Dec, ElevenLabs refills 24 Dec).
+- 20 Dec 2026 — Tsion Ark mini-doc (outside project, owner request): DONE, 1:43, 16:9 + 9:16, made free (Ark site stills animated in code, Kokoro voice, code-made score). Videos too big for git (133 MB each), sent to owner; build scripts in `projects/tsion-ark/build/`.
 - 15 Dec 2026 — Setup: research study, `edu-shorts` skill, 1,329 topics (history AM / curiosity PM), channel art fitted to YouTube size, About text, CLAUDE.md + STATUS.md.
 - **No videos published yet.**
