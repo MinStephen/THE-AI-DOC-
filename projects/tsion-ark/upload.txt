@@ -1,24 +1,33 @@
-ARK — "The Keys" · a short cinematic documentary (1:43)
-Files: ARK_documentary_16x9.mp4 (YouTube, X, website) · ARK_documentary_9x16.mp4 (Reels, Shorts, TikTok, Status)
+ARK — "From Clay to Code" · a short cinematic documentary (2:50) · version 2
+Files: ARK_FromClayToCode_16x9.mp4 (YouTube, X, website) · ARK_FromClayToCode_9x16.mp4 (Reels, Shorts, TikTok, Status)
+(The 9:16 cut runs 2:50. YouTube treats vertical videos up to 3:00 as Shorts.)
 
 TITLE
-ARK: The App That Wants to Hand You the Keys | Short Documentary
+4,000 Years of Banking… and the App That Wants to Change It | ARK by Tsion
 
 DESCRIPTION
-Somewhere in Lagos tonight, a mother is counting her savings — twice.
-In August 2026, at LoveWorld's New Economy Unveiling, a new name stepped into the light: Ark, powered by Tsion. One app for stocks, gold, treasuries and crypto, funded in naira, where your money stays in your own account.
-A short film about the promise — and the questions every new door asks.
+This is a receipt. It's almost 4,000 years old.
+From a clay tablet recording a loan of silver, to Hammurabi's laws, the first gold coins of Lydia, West Africa's cowrie shells, and the money changers' benches ("banco") of Renaissance Italy, one rule has never changed: someone else holds your money.
+In August 2026, at LoveWorld's New Economy Unveiling, Pastor Chris Oyakhilome presented Ark, powered by Tsion: one app for stocks, gold, crypto, live charts, predictions and your own Ark ID. Ark says your money stays in your own account, not theirs.
+From clay to code: the 4,000-year story of your money.
 
 Not investment advice. Crypto and market products carry risk, including loss of principal.
-Sources: tsionark.com · LN24 · LN247
+
 Film by Stephen Wisdom.
 
+CREDITS
+App screens recorded from tsionark.com. Facts on Ark: tsionark.com, LN24, LN247.
+Cuneiform tablet (loan of silver, Old Assyrian, c. 20th–19th c. BC), Lydian gold stater (c. 560–546 BC), cowrie shells, Rembrandt "Christ Driving the Money Changers from the Temple" (1635) and "The Money Changers" print: The Metropolitan Museum of Art, Open Access (public domain).
+Code of Hammurabi (Louvre), Palazzo Salimbeni / Monte dei Paschi di Siena, Bank of England, Lagos skyline: Wikimedia Commons (see the file pages for each photographer and licence).
+Stock video, music ("Silent Descent" by Eugenio Mininni) and sound effects: Mixkit, free licence.
+Narration: Kokoro open-source voice "Heart".
+
 HASHTAGS
-#TsionArk #Ark #Tsion #NewEconomy #Fintech #Nigeria #Documentary
+#TsionArk #Ark #Tsion #NewEconomy #HistoryOfMoney #Banking #Fintech #Nigeria #Documentary
 
 PINNED COMMENT
-Would you trust an app that says no one can freeze your money? Tell us below 👇
+For 4,000 years, someone else kept the record of your money. Would you take it back? Tell us below 👇
 
 NOTES
-- Visuals: Ark's own film stills from tsionark.com, animated; original music and sound design.
-- Narration: Kokoro open-source voice "Heart" (Apache-2.0 licence, OK for commercial use).
+- Pastor Chris / Dr. Daysman clip is NOT in this version. YouTube blocks downloads from here. Send the clip file and it goes in at 1:24 (the "August 2026, New Economy Unveiling" moment).
+- Wikimedia photos need a credit line. Keep the CREDITS block in the description.

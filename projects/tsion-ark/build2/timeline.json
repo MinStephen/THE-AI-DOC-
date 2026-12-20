@@ -1,0 +1,1967 @@
+{
+ "total": 170.235,
+ "st": [
+  2.4,
+  6.363999999999999,
+  12.404,
+  18.642666666666667,
+  23.021333333333335,
+  28.62,
+  34.788,
+  39.291999999999994,
+  47.86933333333333,
+  50.67466666666667,
+  61.45066666666666,
+  65.19333333333333,
+  71.112,
+  76.484,
+  84.37466666666666,
+  95.65999999999998,
+  99.98799999999999,
+  105.05999999999999,
+  108.44666666666666,
+  113.39066666666666,
+  121.34266666666666,
+  127.24666666666666,
+  132.44,
+  139.704,
+  146.28400000000002,
+  149.4466666666667,
+  156.68933333333337,
+  163.27200000000002
+ ],
+ "dur": [
+  3.264,
+  5.44,
+  5.738666666666667,
+  1.5786666666666667,
+  5.0986666666666665,
+  5.568,
+  3.904,
+  8.277333333333333,
+  2.005333333333333,
+  10.176,
+  3.2426666666666666,
+  5.418666666666667,
+  4.672,
+  6.890666666666666,
+  9.685333333333332,
+  1.728,
+  4.672,
+  2.986666666666667,
+  4.544,
+  7.552,
+  5.504,
+  4.693333333333333,
+  6.464,
+  6.08,
+  1.9626666666666666,
+  6.442666666666667,
+  5.482666666666667,
+  1.9626666666666666
+ ],
+ "shots": [
+  {
+   "type": "object",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/tablet.jpg",
+   "h0": 0.5,
+   "h1": 0.62,
+   "bg": "auto",
+   "glow": "warm",
+   "t0": 0.0,
+   "t1": 6.214,
+   "line": 0,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/tablet.jpg",
+   "z0": 2.6,
+   "z1": 3.1,
+   "c0": [
+    0.38,
+    0.42
+   ],
+   "c1": [
+    0.62,
+    0.5
+   ],
+   "t0": 6.214,
+   "t1": 12.254,
+   "line": 1,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/tablet.jpg",
+   "z0": 3.1,
+   "z1": 3.4,
+   "c0": [
+    0.62,
+    0.5
+   ],
+   "c1": [
+    0.55,
+    0.62
+   ],
+   "t0": 12.254,
+   "t1": 15.061,
+   "line": 2,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/20816.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 15.061,
+   "t1": 18.493,
+   "line": 2,
+   "xf": 0.45
+  },
+  {
+   "type": "card",
+   "kind": "words",
+   "text": "SOMEONE ELSE\nHOLDS YOUR MONEY.",
+   "t0": 18.493,
+   "t1": 20.332,
+   "line": 3,
+   "xf": 0.0
+  },
+  {
+   "type": "card",
+   "kind": "title",
+   "text": "FROM CLAY TO CODE",
+   "sub": "The 4,000-year story of your money",
+   "t0": 20.332,
+   "t1": 22.871,
+   "line": 3,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/hammurabi.jpg",
+   "z0": 1.05,
+   "z1": 1.25,
+   "c0": [
+    0.5,
+    0.78
+   ],
+   "c1": [
+    0.5,
+    0.3
+   ],
+   "t0": 22.871,
+   "t1": 28.47,
+   "line": 4,
+   "xf": 0.45
+  },
+  {
+   "type": "object",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/stater.jpg",
+   "h0": 0.4,
+   "h1": 0.5,
+   "bg": "auto",
+   "glow": "gold",
+   "t0": 28.47,
+   "t1": 31.862,
+   "line": 5,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/22168.mp4",
+   "ss": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 31.862,
+   "t1": 34.638,
+   "line": 5,
+   "xf": 0.45
+  },
+  {
+   "type": "object",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/cowries2.jpg",
+   "h0": 0.58,
+   "h1": 0.68,
+   "bg": "auto",
+   "glow": "warm",
+   "t0": 34.638,
+   "t1": 39.142,
+   "line": 6,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/4646.mp4",
+   "ss": 2.0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 39.142,
+   "t1": 42.744,
+   "line": 7,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/rembrandt.jpg",
+   "z0": 1.05,
+   "z1": 1.3,
+   "c0": [
+    0.45,
+    0.5
+   ],
+   "c1": [
+    0.58,
+    0.45
+   ],
+   "t0": 42.744,
+   "t1": 47.719,
+   "line": 7,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/changers_painting.jpg",
+   "z0": 1.1,
+   "z1": 1.3,
+   "c0": [
+    0.5,
+    0.55
+   ],
+   "c1": [
+    0.5,
+    0.45
+   ],
+   "t0": 47.719,
+   "t1": 50.525,
+   "line": 8,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/siena.jpg",
+   "z0": 1.0,
+   "z1": 1.12,
+   "c0": [
+    0.5,
+    0.55
+   ],
+   "c1": [
+    0.5,
+    0.45
+   ],
+   "t0": 50.525,
+   "t1": 55.051,
+   "line": 9,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/boe.jpg",
+   "z0": 1.0,
+   "z1": 1.12,
+   "c0": [
+    0.45,
+    0.6
+   ],
+   "c1": [
+    0.55,
+    0.5
+   ],
+   "t0": 55.051,
+   "t1": 57.421,
+   "line": 9,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/lagos.jpg",
+   "z0": 1.0,
+   "z1": 1.1,
+   "c0": [
+    0.4,
+    0.55
+   ],
+   "c1": [
+    0.6,
+    0.5
+   ],
+   "t0": 57.421,
+   "t1": 61.301,
+   "line": 9,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/18261.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 61.301,
+   "t1": 62.536,
+   "line": 10,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/18249.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 62.536,
+   "t1": 63.659,
+   "line": 10,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/1781.mp4",
+   "ss": 2.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 63.659,
+   "t1": 65.043,
+   "line": 10,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/4308.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 65.043,
+   "t1": 67.174,
+   "line": 11,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/47796.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 67.174,
+   "t1": 68.831,
+   "line": 11,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/boe.jpg",
+   "z0": 1.6,
+   "z1": 1.8,
+   "c0": [
+    0.5,
+    0.45
+   ],
+   "c1": [
+    0.5,
+    0.4
+   ],
+   "t0": 68.831,
+   "t1": 70.962,
+   "line": 11,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/46979.mp4",
+   "ss": 2.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 70.962,
+   "t1": 72.574,
+   "line": 12,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/47013.mp4",
+   "ss": 4.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 72.574,
+   "t1": 74.078,
+   "line": 12,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/18303.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 74.078,
+   "t1": 76.334,
+   "line": 12,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/4067.mp4",
+   "ss": 0.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 76.334,
+   "t1": 78.701,
+   "line": 13,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/48004.mp4",
+   "ss": 3.0,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 78.701,
+   "t1": 80.437,
+   "line": 13,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/31413.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 80.437,
+   "t1": 84.225,
+   "line": 13,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/3453.mp4",
+   "ss": 1.0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 84.225,
+   "t1": 88.513,
+   "line": 14,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/4840.mp4",
+   "ss": 2.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 88.513,
+   "t1": 91.899,
+   "line": 14,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/34203.mp4",
+   "ss": 4.0,
+   "z0": 1.04,
+   "z1": 1.12,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 91.899,
+   "t1": 95.51,
+   "line": 14,
+   "xf": 0.45
+  },
+  {
+   "type": "card",
+   "kind": "logo",
+   "t0": 95.51,
+   "t1": 99.838,
+   "line": 15,
+   "xf": 0.0
+  },
+  {
+   "type": "phone",
+   "rec": "welcome",
+   "ss": 0,
+   "skip": 18,
+   "upto": null,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/5435.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 99.838,
+   "t1": 104.91,
+   "line": 16,
+   "xf": 0.0
+  },
+  {
+   "type": "phone",
+   "rec": "tour",
+   "ss": 0,
+   "skip": 0,
+   "upto": null,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/5435.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 104.91,
+   "t1": 108.297,
+   "line": 17,
+   "xf": 0.45
+  },
+  {
+   "type": "phone",
+   "rec": "tabs",
+   "ss": 0,
+   "skip": 0,
+   "upto": null,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/30687.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 108.297,
+   "t1": 113.241,
+   "line": 18,
+   "xf": 0.45
+  },
+  {
+   "type": "phone",
+   "rec": "rwa_scroll",
+   "ss": 0,
+   "skip": 0,
+   "upto": null,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/22168.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 113.241,
+   "t1": 121.193,
+   "line": 19,
+   "xf": 0.45
+  },
+  {
+   "type": "phone",
+   "rec": "perps",
+   "ss": 0.5,
+   "skip": 0,
+   "upto": null,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/47798.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 121.193,
+   "t1": 123.849,
+   "line": 20,
+   "xf": 0.45
+  },
+  {
+   "type": "phone",
+   "rec": "predict_scroll",
+   "ss": 0,
+   "skip": 0,
+   "upto": 140,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/47796.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 123.849,
+   "t1": 127.097,
+   "line": 20,
+   "xf": 0.45
+  },
+  {
+   "type": "phone",
+   "rec": "arkid_scroll",
+   "ss": 0,
+   "skip": 0,
+   "upto": null,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/5435.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 127.097,
+   "t1": 132.29,
+   "line": 21,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/13259.mp4",
+   "ss": 2.0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 132.29,
+   "t1": 134.76,
+   "line": 22,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/41174.mp4",
+   "ss": 0.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/31413.mp4",
+   "t0": 134.76,
+   "t1": 136.939,
+   "line": 22,
+   "xf": 0.45
+  },
+  {
+   "type": "phone",
+   "rec": "home_scroll",
+   "ss": 0,
+   "skip": 100,
+   "upto": 230,
+   "back": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/5435.mp4",
+   "z0": 1.0,
+   "z1": 1.04,
+   "side": "right",
+   "rate": 1.0,
+   "t0": 136.939,
+   "t1": 139.554,
+   "line": 22,
+   "xf": 0.45
+  },
+  {
+   "type": "object",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/tablet.jpg",
+   "h0": 0.62,
+   "h1": 0.52,
+   "bg": "auto",
+   "glow": "warm",
+   "t0": 139.554,
+   "t1": 142.186,
+   "line": 23,
+   "xf": 0.45
+  },
+  {
+   "type": "object",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/stater.jpg",
+   "h0": 0.42,
+   "h1": 0.38,
+   "bg": "auto",
+   "glow": "gold",
+   "t0": 142.186,
+   "t1": 143.502,
+   "line": 23,
+   "xf": 0.45
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/rembrandt.jpg",
+   "z0": 1.3,
+   "z1": 1.4,
+   "c0": [
+    0.5,
+    0.5
+   ],
+   "c1": [
+    0.5,
+    0.5
+   ],
+   "t0": 143.502,
+   "t1": 144.686,
+   "line": 23,
+   "xf": 0.18
+  },
+  {
+   "type": "still",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/commons/boe.jpg",
+   "z0": 1.2,
+   "z1": 1.3,
+   "c0": [
+    0.5,
+    0.5
+   ],
+   "c1": [
+    0.5,
+    0.5
+   ],
+   "t0": 144.686,
+   "t1": 146.134,
+   "line": 23,
+   "xf": 0.18
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/41174.mp4",
+   "ss": 2.5,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/12823.mp4",
+   "t0": 146.134,
+   "t1": 149.297,
+   "line": 24,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/47798.mp4",
+   "ss": 2.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 149.297,
+   "t1": 152.918,
+   "line": 25,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/47948.mp4",
+   "ss": 0.5,
+   "z0": 1.0,
+   "z1": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 152.918,
+   "t1": 156.539,
+   "line": 25,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/50267.mp4",
+   "ss": 3.0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 156.539,
+   "t1": 160.16,
+   "line": 26,
+   "xf": 0.45
+  },
+  {
+   "type": "video",
+   "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/mix/4840.mp4",
+   "ss": 6.0,
+   "z0": 1.0,
+   "z1": 1.06,
+   "cx": 0.5,
+   "cy": 0.5,
+   "dx": 0,
+   "rate": 1.0,
+   "alt": null,
+   "t0": 160.16,
+   "t1": 163.122,
+   "line": 26,
+   "xf": 0.45
+  },
+  {
+   "type": "card",
+   "kind": "end",
+   "t0": 163.122,
+   "t1": 170.235,
+   "line": 27,
+   "xf": 0.0
+  }
+ ],
+ "ov": [
+  {
+   "t0": 6.636,
+   "t1": 12.204,
+   "kind": "year",
+   "text": "c. 1900 BC",
+   "sub": "ASSYRIA  \u00b7  CLAY TABLET RECORDING A LOAN OF SILVER"
+  },
+  {
+   "t0": 23.276,
+   "t1": 28.42,
+   "kind": "year",
+   "text": "c. 1754 BC",
+   "sub": "BABYLON  \u00b7  THE CODE OF HAMMURABI"
+  },
+  {
+   "t0": 28.898,
+   "t1": 34.388,
+   "kind": "year",
+   "text": "c. 560 BC",
+   "sub": "LYDIA  \u00b7  GOLD COIN FROM THE AGE OF KING CROESUS"
+  },
+  {
+   "t0": 34.983,
+   "t1": 39.092,
+   "kind": "year",
+   "text": "WEST AFRICA",
+   "sub": "COWRIE SHELLS  \u00b7  MONEY FOR CENTURIES"
+  },
+  {
+   "t0": 39.706,
+   "t1": 43.845,
+   "kind": "year",
+   "text": "1400s",
+   "sub": "RENAISSANCE ITALY  \u00b7  THE MONEY CHANGERS"
+  },
+  {
+   "t0": 45.914,
+   "t1": 50.375,
+   "kind": "big",
+   "text": "banco",
+   "sub": "Italian  \u00b7  \u201cbench\u201d"
+  },
+  {
+   "t0": 52.913,
+   "t1": 55.152,
+   "kind": "year",
+   "text": "1472",
+   "sub": "SIENA  \u00b7  MONTE DEI PASCHI, OLDEST BANK STILL OPEN"
+  },
+  {
+   "t0": 55.254,
+   "t1": 57.086,
+   "kind": "year",
+   "text": "1694",
+   "sub": "LONDON  \u00b7  BANK OF ENGLAND"
+  },
+  {
+   "t0": 57.391,
+   "t1": 61.351,
+   "kind": "year",
+   "text": "1892",
+   "sub": "LAGOS  \u00b7  NIGERIA\u2019S FIRST BANK"
+  },
+  {
+   "t0": 84.568,
+   "t1": 90.186,
+   "kind": "year",
+   "text": "AUGUST 2026",
+   "sub": "LOVEWORLD  \u00b7  NEW ECONOMY UNVEILING"
+  },
+  {
+   "t0": 102.558,
+   "t1": 104.36,
+   "kind": "side",
+   "text": "One app.\nEvery market.",
+   "sub": "STOCKS  \u00b7  GOLD  \u00b7  CRYPTO"
+  },
+  {
+   "t0": 105.06,
+   "t1": 107.747,
+   "kind": "side",
+   "text": "Money\nthat moves.",
+   "sub": "THE ARK HOME SCREEN"
+  },
+  {
+   "t0": 108.447,
+   "t1": 112.691,
+   "kind": "side",
+   "text": "Crypto.\nLive.",
+   "sub": "SPOT  \u00b7  LEVERAGE  \u00b7  MEMECOINS"
+  },
+  {
+   "t0": 114.523,
+   "t1": 120.643,
+   "kind": "side",
+   "text": "The real\nworld.",
+   "sub": "GOLD  \u00b7  TESLA  \u00b7  NVIDIA  \u00b7  S&P 500"
+  },
+  {
+   "t0": 121.343,
+   "t1": 123.324,
+   "kind": "side",
+   "text": "Live\ncharts.",
+   "sub": "BTC\u2013USDC PERPETUALS"
+  },
+  {
+   "t0": 123.819,
+   "t1": 126.547,
+   "kind": "side",
+   "text": "Predict\nthe future.",
+   "sub": "SPORTS  \u00b7  PRICES  \u00b7  WORLD EVENTS"
+  },
+  {
+   "t0": 127.247,
+   "t1": 131.74,
+   "kind": "side",
+   "text": "One name.\nAlways yours.",
+   "sub": "ARK ID  \u00b7  yourname.ark"
+  },
+  {
+   "t0": 132.763,
+   "t1": 136.189,
+   "kind": "quote",
+   "text": "\u201cYour money stays in your own account, not ours.\u201d",
+   "sub": "\u2014 ARK, TSIONARK.COM"
+  },
+  {
+   "t0": 149.447,
+   "t1": 156.489,
+   "kind": "note",
+   "text": "Not investment advice. Crypto and market products carry risk, including loss of principal.",
+   "sub": ""
+  }
+ ],
+ "caps": [
+  {
+   "t0": 2.4,
+   "t1": 3.558,
+   "text": "This is a receipt."
+  },
+  {
+   "t0": 3.558,
+   "t1": 5.664,
+   "text": "It's almost four thousand years old."
+  },
+  {
+   "t0": 6.364,
+   "t1": 8.871,
+   "text": "Someone in ancient Assyria borrowed silver."
+  },
+  {
+   "t0": 8.871,
+   "t1": 10.631,
+   "text": "And someone else pressed that"
+  },
+  {
+   "t0": 10.631,
+   "t1": 11.804,
+   "text": "promise into clay."
+  },
+  {
+   "t0": 12.404,
+   "t1": 13.713,
+   "text": "It's one of the oldest"
+  },
+  {
+   "t0": 13.713,
+   "t1": 15.173,
+   "text": "banking records on Earth."
+  },
+  {
+   "t0": 15.173,
+   "t1": 16.431,
+   "text": "And it started a rule"
+  },
+  {
+   "t0": 16.431,
+   "t1": 18.143,
+   "text": "that has never really changed."
+  },
+  {
+   "t0": 18.643,
+   "t1": 20.221,
+   "text": "Someone else holds your money."
+  },
+  {
+   "t0": 23.021,
+   "t1": 23.9,
+   "text": "In Babylon,"
+  },
+  {
+   "t0": 23.9,
+   "t1": 25.952,
+   "text": "King Hammurabi carved the rules"
+  },
+  {
+   "t0": 25.952,
+   "t1": 28.12,
+   "text": "of loans and interest into stone."
+  },
+  {
+   "t0": 28.62,
+   "t1": 29.344,
+   "text": "In Lydia,"
+  },
+  {
+   "t0": 29.344,
+   "t1": 31.126,
+   "text": "the first coins were struck."
+  },
+  {
+   "t0": 31.126,
+   "t1": 31.849,
+   "text": "Its king,"
+  },
+  {
+   "t0": 31.849,
+   "t1": 32.518,
+   "text": "Croesus,"
+  },
+  {
+   "t0": 32.518,
+   "t1": 34.188,
+   "text": "became a legend of wealth."
+  },
+  {
+   "t0": 34.788,
+   "t1": 36.035,
+   "text": "Across West Africa,"
+  },
+  {
+   "t0": 36.035,
+   "t1": 37.011,
+   "text": "for centuries,"
+  },
+  {
+   "t0": 37.011,
+   "t1": 38.692,
+   "text": "money was the cowrie shell."
+  },
+  {
+   "t0": 39.292,
+   "t1": 39.813,
+   "text": "Then,"
+  },
+  {
+   "t0": 39.813,
+   "t1": 41.26,
+   "text": "in Renaissance Italy,"
+  },
+  {
+   "t0": 41.26,
+   "t1": 43.112,
+   "text": "money changers sat at wooden"
+  },
+  {
+   "t0": 43.112,
+   "t1": 45.022,
+   "text": "benches in the market square."
+  },
+  {
+   "t0": 45.022,
+   "t1": 46.759,
+   "text": "The Italian word for bench"
+  },
+  {
+   "t0": 46.759,
+   "t1": 47.569,
+   "text": "was banco."
+  },
+  {
+   "t0": 47.869,
+   "t1": 49.003,
+   "text": "That is where the word"
+  },
+  {
+   "t0": 49.003,
+   "t1": 49.875,
+   "text": "bank comes from."
+  },
+  {
+   "t0": 50.675,
+   "t1": 52.598,
+   "text": "The benches became palaces."
+  },
+  {
+   "t0": 52.598,
+   "t1": 53.219,
+   "text": "Siena,"
+  },
+  {
+   "t0": 53.219,
+   "t1": 54.77,
+   "text": "fourteen seventy-two."
+  },
+  {
+   "t0": 54.77,
+   "t1": 55.452,
+   "text": "London,"
+  },
+  {
+   "t0": 55.452,
+   "t1": 56.942,
+   "text": "sixteen ninety-four."
+  },
+  {
+   "t0": 56.942,
+   "t1": 58.865,
+   "text": "And in eighteen ninety-two,"
+  },
+  {
+   "t0": 58.865,
+   "t1": 60.851,
+   "text": "Lagos opened its first bank."
+  },
+  {
+   "t0": 61.451,
+   "t1": 62.956,
+   "text": "Then came paper money."
+  },
+  {
+   "t0": 62.956,
+   "t1": 63.998,
+   "text": "Plastic cards."
+  },
+  {
+   "t0": 63.998,
+   "t1": 64.693,
+   "text": "Screens."
+  },
+  {
+   "t0": 65.193,
+   "t1": 66.404,
+   "text": "Money got faster."
+  },
+  {
+   "t0": 66.404,
+   "t1": 68.133,
+   "text": "But one thing never moved."
+  },
+  {
+   "t0": 68.133,
+   "t1": 69.401,
+   "text": "The bank holds it."
+  },
+  {
+   "t0": 69.401,
+   "t1": 70.612,
+   "text": "The bank decides."
+  },
+  {
+   "t0": 71.112,
+   "t1": 73.043,
+   "text": "Your savings can be frozen."
+  },
+  {
+   "t0": 73.043,
+   "t1": 73.853,
+   "text": "Lent out."
+  },
+  {
+   "t0": 73.853,
+   "t1": 75.784,
+   "text": "Quietly eaten by inflation."
+  },
+  {
+   "t0": 76.484,
+   "t1": 77.353,
+   "text": "So tonight,"
+  },
+  {
+   "t0": 77.353,
+   "t1": 78.684,
+   "text": "somewhere in Lagos,"
+  },
+  {
+   "t0": 78.684,
+   "t1": 81.116,
+   "text": "someone is asking a very old question."
+  },
+  {
+   "t0": 81.116,
+   "t1": 82.274,
+   "text": "What if my money"
+  },
+  {
+   "t0": 82.274,
+   "t1": 83.375,
+   "text": "stayed with me?"
+  },
+  {
+   "t0": 84.375,
+   "t1": 86.469,
+   "text": "In August twenty twenty-six,"
+  },
+  {
+   "t0": 86.469,
+   "t1": 89.152,
+   "text": "at LoveWorld's New Economy Unveiling,"
+  },
+  {
+   "t0": 89.152,
+   "t1": 92.293,
+   "text": "Pastor Chris Oyakhilome presented an answer."
+  },
+  {
+   "t0": 92.293,
+   "t1": 94.06,
+   "text": "A name taken from Zion."
+  },
+  {
+   "t0": 99.988,
+   "t1": 100.655,
+   "text": "Open it,"
+  },
+  {
+   "t0": 100.655,
+   "t1": 102.213,
+   "text": "and it tells you exactly"
+  },
+  {
+   "t0": 102.213,
+   "t1": 103.047,
+   "text": "what it is."
+  },
+  {
+   "t0": 103.047,
+   "t1": 103.714,
+   "text": "One app."
+  },
+  {
+   "t0": 103.714,
+   "t1": 104.66,
+   "text": "Every market."
+  },
+  {
+   "t0": 105.06,
+   "t1": 106.111,
+   "text": "Welcome to Ark."
+  },
+  {
+   "t0": 106.111,
+   "t1": 108.047,
+   "text": "Your home for money that moves."
+  },
+  {
+   "t0": 108.447,
+   "t1": 109.155,
+   "text": "Bitcoin,"
+  },
+  {
+   "t0": 109.155,
+   "t1": 109.922,
+   "text": "Ethereum,"
+  },
+  {
+   "t0": 109.922,
+   "t1": 111.456,
+   "text": "and the newest tokens."
+  },
+  {
+   "t0": 111.456,
+   "t1": 111.987,
+   "text": "Live."
+  },
+  {
+   "t0": 111.987,
+   "t1": 112.991,
+   "text": "One tap away."
+  },
+  {
+   "t0": 113.391,
+   "t1": 114.835,
+   "text": "Real-world assets,"
+  },
+  {
+   "t0": 114.835,
+   "t1": 115.361,
+   "text": "too."
+  },
+  {
+   "t0": 115.361,
+   "t1": 115.952,
+   "text": "Gold."
+  },
+  {
+   "t0": 115.952,
+   "t1": 116.608,
+   "text": "Tesla."
+  },
+  {
+   "t0": 116.608,
+   "t1": 117.331,
+   "text": "Nvidia."
+  },
+  {
+   "t0": 117.331,
+   "t1": 119.235,
+   "text": "The S and P five hundred."
+  },
+  {
+   "t0": 119.235,
+   "t1": 120.943,
+   "text": "As tokens you can own."
+  },
+  {
+   "t0": 121.343,
+   "t1": 122.965,
+   "text": "Live charts for traders."
+  },
+  {
+   "t0": 122.965,
+   "t1": 124.993,
+   "text": "Prediction markets on football,"
+  },
+  {
+   "t0": 124.993,
+   "t1": 125.63,
+   "text": "prices,"
+  },
+  {
+   "t0": 125.63,
+   "t1": 126.847,
+   "text": "and world events."
+  },
+  {
+   "t0": 127.247,
+   "t1": 128.691,
+   "text": "And your own Ark ID."
+  },
+  {
+   "t0": 128.691,
+   "t1": 129.473,
+   "text": "One name,"
+  },
+  {
+   "t0": 129.473,
+   "t1": 130.496,
+   "text": "always yours,"
+  },
+  {
+   "t0": 130.496,
+   "t1": 131.94,
+   "text": "to send and receive."
+  },
+  {
+   "t0": 132.44,
+   "t1": 133.829,
+   "text": "And Ark says the money"
+  },
+  {
+   "t0": 133.829,
+   "t1": 135.432,
+   "text": "stays in your own account,"
+  },
+  {
+   "t0": 135.432,
+   "t1": 136.233,
+   "text": "not theirs."
+  },
+  {
+   "t0": 136.233,
+   "t1": 137.515,
+   "text": "No one to freeze it."
+  },
+  {
+   "t0": 137.515,
+   "t1": 138.904,
+   "text": "No one to lend it out."
+  },
+  {
+   "t0": 139.704,
+   "t1": 141.29,
+   "text": "Remember that clay tablet?"
+  },
+  {
+   "t0": 141.29,
+   "t1": 142.77,
+   "text": "For four thousand years,"
+  },
+  {
+   "t0": 142.77,
+   "t1": 144.251,
+   "text": "the record of your money"
+  },
+  {
+   "t0": 144.251,
+   "t1": 145.784,
+   "text": "was kept by someone else."
+  },
+  {
+   "t0": 146.284,
+   "t1": 146.687,
+   "text": "Now,"
+  },
+  {
+   "t0": 146.687,
+   "t1": 148.247,
+   "text": "the record is in your hand."
+  },
+  {
+   "t0": 149.447,
+   "t1": 150.658,
+   "text": "Like every market,"
+  },
+  {
+   "t0": 150.658,
+   "t1": 152.035,
+   "text": "it carries real risk,"
+  },
+  {
+   "t0": 152.035,
+   "t1": 154.072,
+   "text": "including losing what you put in."
+  },
+  {
+   "t0": 154.072,
+   "t1": 154.788,
+   "text": "So learn,"
+  },
+  {
+   "t0": 154.788,
+   "t1": 155.889,
+   "text": "before you leap."
+  },
+  {
+   "t0": 156.689,
+   "t1": 159.233,
+   "text": "Four thousand years after the first bench"
+  },
+  {
+   "t0": 159.233,
+   "t1": 160.985,
+   "text": "the bank has finally moved."
+  },
+  {
+   "t0": 160.985,
+   "t1": 162.172,
+   "text": "Into your pocket."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.2,
+   "id": 494,
+   "g": 0.55,
+   "ss": 0,
+   "d": 18.442666666666668,
+   "fade": 1.5
+  },
+  {
+   "t": 0.0,
+   "id": 1177,
+   "g": 0.45,
+   "ss": 0,
+   "d": 28.659999999999982,
+   "fade": 2.5
+  },
+  {
+   "t": 2.1,
+   "id": 1486,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 18.593,
+   "id": 788,
+   "g": 0.9,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 21.121,
+   "id": 2290,
+   "g": 0.45,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 22.821,
+   "id": 1471,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 28.42,
+   "id": 1468,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 29.455,
+   "id": 1993,
+   "g": 0.5,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 31.682,
+   "id": 1939,
+   "g": 0.4,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 32.072,
+   "id": 3187,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 34.588,
+   "id": 1471,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 39.092,
+   "id": 1468,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 39.292,
+   "id": 444,
+   "g": 0.18,
+   "ss": 5,
+   "d": 8.577333333333334,
+   "fade": 1.0
+  },
+  {
+   "t": 46.079,
+   "id": 549,
+   "g": 0.6,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 50.475,
+   "id": 1492,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 55.152,
+   "id": 1471,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 57.187,
+   "id": 1471,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 53.219,
+   "id": 619,
+   "g": 0.25,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 61.351,
+   "id": 1492,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 62.521,
+   "id": 2841,
+   "g": 0.4,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 63.526,
+   "id": 1393,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 65.193,
+   "id": 1072,
+   "g": 0.4,
+   "ss": 0,
+   "d": 6.018666666666666,
+   "fade": 0.6
+  },
+  {
+   "t": 68.986,
+   "id": 563,
+   "g": 0.45,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 71.112,
+   "id": 1330,
+   "g": 0.35,
+   "ss": 0,
+   "d": 5.4719999999999995,
+   "fade": 0.8
+  },
+  {
+   "t": 76.084,
+   "id": 1247,
+   "g": 0.35,
+   "ss": 10,
+   "d": 8.290666666666667,
+   "fade": 1.2
+  },
+  {
+   "t": 76.084,
+   "id": 2678,
+   "g": 0.22,
+   "ss": 5,
+   "d": 8.090666666666666,
+   "fade": 1.2
+  },
+  {
+   "t": 80.756,
+   "id": 490,
+   "g": 0.5,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 84.375,
+   "id": 484,
+   "g": 0.22,
+   "ss": 0,
+   "d": 5.326933333333333,
+   "fade": 1.2
+  },
+  {
+   "t": 93.091,
+   "id": 619,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 93.61,
+   "id": 790,
+   "g": 0.8,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 95.61,
+   "id": 2908,
+   "g": 1.0,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 97.788,
+   "id": 1486,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 99.868,
+   "id": 1492,
+   "g": 0.28,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 100.238,
+   "id": 2867,
+   "g": 0.22,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 104.94,
+   "id": 1492,
+   "g": 0.28,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 105.31,
+   "id": 2867,
+   "g": 0.22,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 108.327,
+   "id": 1492,
+   "g": 0.28,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 108.697,
+   "id": 2867,
+   "g": 0.22,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 113.271,
+   "id": 1492,
+   "g": 0.28,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 113.641,
+   "id": 2867,
+   "g": 0.22,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 127.127,
+   "id": 1492,
+   "g": 0.28,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 127.497,
+   "id": 2867,
+   "g": 0.22,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 121.223,
+   "id": 1492,
+   "g": 0.28,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 123.819,
+   "id": 1471,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 128.655,
+   "id": 1393,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 132.34,
+   "id": 1468,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 132.957,
+   "id": 3187,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 139.504,
+   "id": 1486,
+   "g": 0.35,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 142.136,
+   "id": 1492,
+   "g": 0.25,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 143.352,
+   "id": 1492,
+   "g": 0.25,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 144.446,
+   "id": 1492,
+   "g": 0.25,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 146.184,
+   "id": 490,
+   "g": 0.45,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 149.447,
+   "id": 1279,
+   "g": 0.25,
+   "ss": 0,
+   "d": null,
+   "fade": 0.5
+  },
+  {
+   "t": 156.489,
+   "id": 1267,
+   "g": 0.25,
+   "ss": 0,
+   "d": 6.482666666666667,
+   "fade": 1.0
+  },
+  {
+   "t": 163.222,
+   "id": 2902,
+   "g": 0.7,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  },
+  {
+   "t": 166.435,
+   "id": 619,
+   "g": 0.3,
+   "ss": 0.0,
+   "d": null,
+   "fade": 0.3
+  }
+ ],
+ "music": {
+  "src": "/tmp/claude-0/s/401514569639/scratchpad/dl/audio/m614.mp3",
+  "t": 25.66,
+  "ss": 0.0
+ }
+}
