@@ -1,0 +1,235 @@
+{
+ "fps": 30,
+ "total": 76.224,
+ "scenes": [
+  {
+   "name": "hook",
+   "start": 0.0,
+   "end": 5.858
+  },
+  {
+   "name": "gate",
+   "start": 5.858,
+   "end": 18.232
+  },
+  {
+   "name": "trail",
+   "start": 18.232,
+   "end": 27.181
+  },
+  {
+   "name": "reveal",
+   "start": 27.181,
+   "end": 29.04
+  },
+  {
+   "name": "proof",
+   "start": 29.04,
+   "end": 36.301
+  },
+  {
+   "name": "play",
+   "start": 36.301,
+   "end": 64.043
+  },
+  {
+   "name": "finale",
+   "start": 64.043,
+   "end": 76.224
+  }
+ ],
+ "sents": [
+  {
+   "scene": "hook",
+   "i": 0,
+   "start": 0.9,
+   "dur": 2.273,
+   "cap": "Nobody is coming to publish your book.",
+   "spoken": "Nobody is coming to publish your book."
+  },
+  {
+   "scene": "hook",
+   "i": 1,
+   "start": 3.393,
+   "dur": 2.464,
+   "cap": "And that might be the best news you hear today.",
+   "spoken": "And that might be the best news you hear today."
+  },
+  {
+   "scene": "gate",
+   "i": 0,
+   "start": 6.358,
+   "dur": 2.77,
+   "cap": "For centuries, every book had to pass through a gate.",
+   "spoken": "For centuries, every book had to pass through a gate."
+  },
+  {
+   "scene": "gate",
+   "i": 1,
+   "start": 9.348,
+   "dur": 1.02,
+   "cap": "An agent.",
+   "spoken": "An agent."
+  },
+  {
+   "scene": "gate",
+   "i": 2,
+   "start": 10.588,
+   "dur": 1.004,
+   "cap": "A publisher.",
+   "spoken": "A publisher."
+  },
+  {
+   "scene": "gate",
+   "i": 3,
+   "start": 11.812,
+   "dur": 0.887,
+   "cap": "A printer.",
+   "spoken": "A printer."
+  },
+  {
+   "scene": "gate",
+   "i": 4,
+   "start": 12.919,
+   "dur": 0.938,
+   "cap": "A bookshop.",
+   "spoken": "A bookshop."
+  },
+  {
+   "scene": "gate",
+   "i": 5,
+   "start": 14.077,
+   "dur": 4.155,
+   "cap": "Four gatekeepers. Any one of them could end your book\u2026 with one word.",
+   "spoken": "Four gatekeepers. And any one of them could end your book... with one word."
+  },
+  {
+   "scene": "trail",
+   "i": 0,
+   "start": 19.732,
+   "dur": 3.071,
+   "cap": "So we went looking for the writers walking around the gate.",
+   "spoken": "So we went looking for the writers walking around the gate."
+  },
+  {
+   "scene": "trail",
+   "i": 1,
+   "start": 23.023,
+   "dur": 2.489,
+   "cap": "The trail didn't end at a publishing house.",
+   "spoken": "The trail didn't end at a publishing house."
+  },
+  {
+   "scene": "trail",
+   "i": 2,
+   "start": 25.733,
+   "dur": 1.448,
+   "cap": "It ended on a phone.",
+   "spoken": "It ended on a phone."
+  },
+  {
+   "scene": "reveal",
+   "i": 0,
+   "start": 28.081,
+   "dur": 0.959,
+   "cap": "Leaftin.",
+   "spoken": "Leaf-tin."
+  },
+  {
+   "scene": "proof",
+   "i": 0,
+   "start": 30.74,
+   "dur": 2.33,
+   "cap": "Here's the proof. Two books. One author.",
+   "spoken": "Here's the proof. Two books. One author."
+  },
+  {
+   "scene": "proof",
+   "i": 1,
+   "start": 33.29,
+   "dur": 3.011,
+   "cap": "No agent. No printer. Live, and on sale.",
+   "spoken": "No agent. No printer. Live, and on sale."
+  },
+  {
+   "scene": "play",
+   "i": 0,
+   "start": 36.901,
+   "dur": 2.497,
+   "cap": "Here's exactly how it works. Save this.",
+   "spoken": "Here's exactly how it works. Save this."
+  },
+  {
+   "scene": "play",
+   "i": 1,
+   "start": 39.619,
+   "dur": 4.254,
+   "cap": "Step 1. Open the Authors Studio, tap Create a publication.",
+   "spoken": "Step one. Open the Authors Studio, and tap, create a publication."
+  },
+  {
+   "scene": "play",
+   "i": 2,
+   "start": 44.093,
+   "dur": 5.152,
+   "cap": "Step 2. Pick your format: PDF, EPUB or an MP3 audiobook.",
+   "spoken": "Step two. Pick your format. A PDF, an E-pub, or an M-P-three audiobook."
+  },
+  {
+   "scene": "play",
+   "i": 3,
+   "start": 49.465,
+   "dur": 3.896,
+   "cap": "Step 3. Set your price. Naira at home. Dollars for the world.",
+   "spoken": "Step three. Set your price. Naira at home. Dollars for the world."
+  },
+  {
+   "scene": "play",
+   "i": 4,
+   "start": 53.581,
+   "dur": 5.422,
+   "cap": "Step 4. Publish. Your book gets its own room, where readers leave notes and questions.",
+   "spoken": "Step four. Publish. Your book gets its own room, where readers leave notes and questions."
+  },
+  {
+   "scene": "play",
+   "i": 5,
+   "start": 59.223,
+   "dur": 4.82,
+   "cap": "Step 5. Go live. Host a Space and talk to your readers in real time.",
+   "spoken": "Step five. Go live... Host a Space, and talk to your readers in real time."
+  },
+  {
+   "scene": "finale",
+   "i": 0,
+   "start": 64.943,
+   "dur": 1.497,
+   "cap": "The gate is still there.",
+   "spoken": "The gate is still there."
+  },
+  {
+   "scene": "finale",
+   "i": 1,
+   "start": 67.84,
+   "dur": 1.702,
+   "cap": "You just don't need it anymore.",
+   "spoken": "You just don't need it anymore."
+  },
+  {
+   "scene": "finale",
+   "i": 2,
+   "start": 69.763,
+   "dur": 1.519,
+   "cap": "leaftin.com",
+   "spoken": "Leaf-tin dot com."
+  },
+  {
+   "scene": "finale",
+   "i": 3,
+   "start": 71.502,
+   "dur": 2.322,
+   "cap": "Save this for the day your book is ready.",
+   "spoken": "Save this, for the day your book is ready."
+  }
+ ]
+}
