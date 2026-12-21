@@ -1,0 +1,142 @@
+{
+  "name": "Giftarious Empire",
+  "tagline": "Made with love, packed with care",
+  "industry": "Cakes · Treats · Surprises",
+  "about": "Celebration cakes, small chops, event catering, money bouquets and surprise packages, made in Calabar for the people you love.",
+  "website": "giftarious-empire.vercel.app",
+  "email": "eniekebigodsgift87@gmail.com",
+  "handle": "@giftariousempire",
+  "mark": "mark.svg",
+  "lockup": "stacked",
+  "wordmark": {
+    "text": "Giftarious Empire",
+    "case": "none",
+    "letterSpacing": "-0.02em"
+  },
+  "colors": {
+    "primary": "#A3122B",
+    "secondary": "#F3E2A6",
+    "accent": "#E2B84F",
+    "dark": "#4A0614",
+    "light": "#FFFAEB"
+  },
+  "colorNames": {
+    "primary": "Raspberry",
+    "secondary": "Butter",
+    "accent": "Golden Crust",
+    "dark": "Deep Berry",
+    "light": "Fresh Cream"
+  },
+  "fonts": {
+    "display": "Fraunces:600",
+    "body": "Figtree:400"
+  },
+  "story": "Every order at Giftarious Empire is a gift, so the mark starts as one: a box with its ribbon running down the middle. But the bow on top isn't a bow. It's a crown. That's the Empire, and the promise behind it: whoever receives it, for one moment, is treated like royalty. Raspberry for the love it's made with, butter for the kitchen it comes from.",
+  "flyer": {
+    "kicker": "Now taking December orders",
+    "headline": "Surprise them royally.",
+    "body": "Birthday cakes, money bouquets, small chops and full surprise packages, delivered across Calabar. Packages from ₦25,000.",
+    "cta": "Order on WhatsApp · 0705 115 7935",
+    "details": [
+      "Cakes",
+      "Money bouquets",
+      "Small chops",
+      "Catering"
+    ]
+  },
+  "poster": {
+    "headline": "Made with love. Packed with care.",
+    "sub": "Calabar"
+  },
+  "card": {
+    "person": "Giftarious Empire",
+    "role": "Cakes · Treats · Surprises",
+    "phone": "0705 115 7935",
+    "email": "eniekebigodsgift87@gmail.com"
+  },
+  "products": {
+    "reveal": {
+      "bg": "primary",
+      "logo": "light"
+    },
+    "reveal_light": {
+      "bg": "light",
+      "logo": "primary",
+      "word": "dark"
+    },
+    "construction": {
+      "bg": "light",
+      "line": "primary",
+      "logo": "dark"
+    },
+    "palette": {
+      "bg": "light"
+    },
+    "type": {
+      "bg": "dark"
+    },
+    "bottle": {
+      "bg": "secondary",
+      "body": "primary",
+      "cap": "dark",
+      "logo": "light",
+      "layout": "stacked"
+    },
+    "tote": {
+      "bg": "primary",
+      "body": "#F1E6CC",
+      "logo": "primary",
+      "layout": "horizontal"
+    },
+    "cap": {
+      "bg": "secondary",
+      "body": "dark",
+      "logo": "secondary",
+      "layout": "mark"
+    },
+    "tee": {
+      "bg": "light",
+      "body": "primary",
+      "logo": "light"
+    },
+    "cards": {
+      "bg": "secondary",
+      "back": "primary",
+      "front": "light",
+      "backLayout": "mark"
+    },
+    "flyer": {
+      "bg": "dark",
+      "top": "primary",
+      "paper": "light"
+    },
+    "poster": {
+      "bg": "secondary",
+      "paper": "primary"
+    },
+    "car": {
+      "bg": "light",
+      "body": "primary",
+      "logo": "light",
+      "stripe": "secondary",
+      "layout": "horizontal"
+    },
+    "helmet": {
+      "bg": "dark",
+      "body": "primary",
+      "logo": "light",
+      "stripe": "secondary",
+      "layout": "mark"
+    },
+    "cup": {
+      "bg": "primary",
+      "body": "light",
+      "sleeve": "secondary",
+      "logo": "primary",
+      "lid": "dark"
+    },
+    "phone": {
+      "bg": "secondary"
+    }
+  }
+}

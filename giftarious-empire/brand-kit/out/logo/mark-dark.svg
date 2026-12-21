@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#4A0614" style="color:#4A0614">
+  <!-- A gift box whose bow is a crown: every gift, treated like royalty -->
+  <path fill="currentColor" d="M10 48 V36 H22 V19 L37 29 L50 13 L63 29 L78 19 V36 H90 V48 Z
+     M18 15 A4 4 0 1 1 26 15 A4 4 0 1 1 18 15 Z
+     M45.5 9 A4.5 4.5 0 1 1 54.5 9 A4.5 4.5 0 1 1 45.5 9 Z
+     M74 15 A4 4 0 1 1 82 15 A4 4 0 1 1 74 15 Z
+     M14 54 H46 V94 H20 A6 6 0 0 1 14 88 Z
+     M54 54 H86 V88 A6 6 0 0 1 80 94 H54 Z"/>
+</svg>
