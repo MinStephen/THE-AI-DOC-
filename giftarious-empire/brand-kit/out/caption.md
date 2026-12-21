@@ -1,28 +1,26 @@
 # Giftarious Empire — caption & reel voiceover
 
 ## Instagram caption
-Look at this gift twice. 👑
+Look closer at our crest. 👑
 
-Logo design for Giftarious Empire, a cake, treats and surprise-gift brand in Calabar.
+💡 A young baker in her cap, piping a heart onto a fresh cake: every Giftarious order is made by hand and finished with love.
+👑 The crown on top: whoever receives it is treated like royalty.
+🎀 The ribbon below carries our name, like the tag on a gift.
+🎨 Raspberry for the love it's made with, butter for the kitchen it comes from.
 
-💡 The idea: a gift box whose bow is a crown.
-✏️ The ribbon runs down the box; the bow on top became a crown, because every person who receives a Giftarious order is treated like royalty.
-🎨 Colours: Raspberry for the love it's made with, Butter for the kitchen it comes from, Golden Crust for the finishing touch.
-🔤 Type: Fraunces, warm and celebratory, like hand-piped icing.
+Swipe to see it on our van, bags, cups, cake boxes and around Calabar →
 
-Swipe to see it on the box, the cap, the delivery car and more →
+Order on WhatsApp: 0705 115 7935
 
-What would you call this brand next? 👇
-
-#logodesign #branding #brandidentity #logodesigner #bakerybranding #calabarbusiness #cakebusiness #moneybouquet #graphicdesign #visualidentity
+#GiftariousEmpire #CalabarCakes #CalabarBaker #CalabarSmallChops #SurprisePackageCalabar #CakesInCalabar #BrandIdentity
 
 ## Reel voiceover (about 26 s)
 | Slides | Line | Time |
 |---|---|---|
-| 01 reveal | "This is Giftarious Empire, and the logo is hiding something." | 0–3 s |
-| 03 construction | "It starts as a gift box, ribbon down the middle…" | 3–7 s |
-| 02 lockup | "…but the bow on top isn't a bow. It's a crown." | 7–11 s |
+| 01 reveal | "This is Giftarious Empire, and every part of our crest means something." | 0–3 s |
+| 03 construction | "A young baker, piping a heart onto a cake…" | 3–7 s |
+| 02 lockup | "…a crown on top, because you're treated like royalty." | 7–11 s |
 | 04–05 colour/type | "Raspberry for love, butter for the kitchen." | 11–15 s |
-| 06–09 products | "On the bottle, the bag, the cap…" | 15–19 s |
-| 10–15 print + vehicle | "…the flyer, the delivery car." | 19–23 s |
-| 16 social | "Giftarious Empire. Made with love, packed with care. Which brand should I do next?" | 23–28 s |
+| 06–13 real mockups | "On the van, the bags, the cups…" | 15–19 s |
+| 14–18 print + signs | "…the cards, the billboard, the shop sign." | 19–23 s |
+| 19 phone | "Giftarious Empire. Made with love, packed with care. Order yours on WhatsApp." | 23–28 s |

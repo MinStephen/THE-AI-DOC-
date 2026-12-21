@@ -6,8 +6,8 @@
   "website": "giftarious-empire.vercel.app",
   "email": "eniekebigodsgift87@gmail.com",
   "handle": "@giftariousempire",
-  "mark": "mark.svg",
-  "lockup": "stacked",
+  "mark": "logo-mark.svg",
+  "lockup": "mark",
   "wordmark": {
     "text": "Giftarious Empire",
     "case": "none",
@@ -31,7 +31,7 @@
     "display": "Fraunces:600",
     "body": "Figtree:400"
   },
-  "story": "Every order at Giftarious Empire is a gift, so the mark starts as one: a box with its ribbon running down the middle. But the bow on top isn't a bow. It's a crown. That's the Empire, and the promise behind it: whoever receives it, for one moment, is treated like royalty. Raspberry for the love it's made with, butter for the kitchen it comes from.",
+  "story": "The Giftarious Empire crest shows a young baker in her cap, piping a heart onto a fresh cake. That is the whole promise: every order is made by hand, and finished with love. Above her sits a crown, because whoever receives a Giftarious gift is treated like royalty, and below her a ribbon carries the name like the tag on a gift. Raspberry for the love it's made with, butter for the kitchen it comes from.",
   "flyer": {
     "kicker": "Now taking December orders",
     "headline": "Surprise them royally.",
@@ -80,13 +80,13 @@
       "body": "primary",
       "cap": "dark",
       "logo": "light",
-      "layout": "stacked"
+      "layout": "mark"
     },
     "tote": {
       "bg": "primary",
       "body": "#F1E6CC",
       "logo": "primary",
-      "layout": "horizontal"
+      "layout": "mark"
     },
     "cap": {
       "bg": "secondary",
@@ -119,7 +119,7 @@
       "body": "primary",
       "logo": "light",
       "stripe": "secondary",
-      "layout": "horizontal"
+      "layout": "mark"
     },
     "helmet": {
       "bg": "dark",

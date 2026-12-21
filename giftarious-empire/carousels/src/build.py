@@ -9,10 +9,8 @@ PH = '../photos/'
 W, H = 1080, 1350
 WA = '0705 115 7935'
 
-MARK = ('<svg viewBox="0 0 100 100" class="mk"><path fill="currentColor" d="M10 48 V36 H22 V19 L37 29 L50 13 '
-        'L63 29 L78 19 V36 H90 V48 Z M18 15 A4 4 0 1 1 26 15 A4 4 0 1 1 18 15 Z M45.5 9 A4.5 4.5 0 1 1 54.5 9 '
-        'A4.5 4.5 0 1 1 45.5 9 Z M74 15 A4 4 0 1 1 82 15 A4 4 0 1 1 74 15 Z M14 54 H46 V94 H20 A6 6 0 0 1 14 88 Z '
-        'M54 54 H86 V88 A6 6 0 0 1 80 94 H54 Z"/></svg>')
+LOGO_B = '<img class="mk" src="../../assets/logo-butter.png" alt="Giftarious Empire logo">'
+LOGO_R = '<img class="mk" src="../../assets/logo-raspberry.png" alt="Giftarious Empire logo">'
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Figtree:wght@400;500;600;700&display=block');
@@ -24,9 +22,9 @@ html,body{background:#000}
 .f{font-family:Fraunces,serif;font-weight:600;letter-spacing:-.02em;font-variation-settings:'opsz' 144}
 .f i{font-style:italic;font-weight:500}
 .mk{display:block}
-.hd{position:absolute;left:84px;right:84px;top:66px;display:flex;align-items:center;justify-content:space-between;
+.hd{position:absolute;left:84px;right:84px;top:52px;display:flex;align-items:center;justify-content:space-between;
   font-size:20px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;z-index:5}
-.hd .l{display:flex;align-items:center;gap:16px}.hd .mk{width:40px;height:40px}
+.hd .l{display:flex;align-items:center;gap:18px}.hd .mk{width:70px;height:auto}
 .hd .n{font-variant-numeric:tabular-nums;letter-spacing:.12em}
 .ft{position:absolute;left:84px;right:84px;top:1158px;display:flex;justify-content:space-between;align-items:flex-end;
   font-size:21px;font-weight:500;z-index:5}
@@ -35,9 +33,9 @@ html,body{background:#000}
 .rib{position:absolute;left:0;top:1236px;height:44px;z-index:6}
 .rib:before,.rib:after{content:"";position:absolute;left:0;right:0;height:2px;opacity:.55}
 .rib:before{top:7px}.rib:after{bottom:7px}
-.knot{position:absolute;top:1188px;width:140px;height:140px;border-radius:50%;z-index:7;display:grid;place-items:center;
+.knot{position:absolute;top:1173px;width:170px;height:170px;border-radius:50%;z-index:7;display:grid;place-items:center;
   box-shadow:0 10px 30px rgba(74,6,20,.35)}
-.knot .mk{width:76px;height:76px}
+.knot .mk{width:132px;height:auto}
 .pill{display:inline-flex;align-items:center;gap:16px;border-radius:999px;padding:26px 44px;font-weight:700;font-size:34px}
 .pill svg{width:38px;height:38px}
 .kick{font-size:22px;font-weight:700;letter-spacing:.26em;text-transform:uppercase}
@@ -50,15 +48,16 @@ WA_ICON = ('<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 
            'c-.1-.1-.3-.2-.5-.3z"/></svg>')
 
 
-def page(slides, bg, ink, rib, rib_line, knots=(), extra_css=''):
+def page(slides, bg, ink, rib, rib_line, knots=(), extra_css='', logo=None):
+    logo = logo or LOGO_B
     n = len(slides)
     out = []
     for i, body in enumerate(slides):
         sw = '<span class="sw">Swipe &rarr;</span>' if i < n - 1 else '<span class="sw">Save it &#9733;</span>'
         out.append(f'<section class="s" style="left:{i*W}px">'
-                   f'<div class="hd"><span class="l">{MARK}Giftarious Empire</span><span class="n">{i+1:02d} / {n:02d}</span></div>'
+                   f'<div class="hd"><span class="l">{logo}Giftarious Empire</span><span class="n">{i+1:02d} / {n:02d}</span></div>'
                    f'{body}</section>')
-    kn = ''.join(f'<div class="knot" style="left:{x-70}px;background:{kb};color:{kc}">{MARK}</div>' for x, kb, kc in knots)
+    kn = ''.join(f'<div class="knot" style="left:{x-85}px;background:{kb}">{LOGO_R if kb.upper()=="#F3E2A6" else LOGO_B}</div>' for x, kb, kc in knots)
     css = CSS + f"""
 .strip{{width:{n*W}px;background:{bg};color:{ink}}}
 .rib{{width:{n*W}px;background:{rib}}}.rib:before,.rib:after{{background:{rib_line}}}
@@ -188,7 +187,7 @@ c2 = [
     'transform:rotate(-3deg);box-shadow:0 40px 80px rgba(74,6,20,.5);padding:80px 74px">'
     '<div class="kick" style="color:var(--r)">And the card said</div>'
     '<div class="f" style="font-size:84px;line-height:1.08;margin-top:40px"><i>&ldquo;You said nothing.<br>You deserve<br>everything.&rdquo;</i></div>'
-    f'<div style="position:absolute;right:74px;bottom:64px;width:64px;height:64px;color:var(--r)">{MARK}</div></div>'
+    '<div style="position:absolute;right:60px;bottom:46px;width:120px">'+LOGO_R.replace('class="mk"','style="width:120px;display:block"')+'</div></div>'
     '<div style="position:absolute;left:84px;right:84px;top:1010px;text-align:center;color:var(--b);font-size:34px;font-weight:500">That&rsquo;s when she cried.</div>'
     + foot(''),
     '<div style="position:absolute;inset:0;background:var(--r)"></div>'
@@ -218,9 +217,10 @@ def box(n, img, name, items, pos='center'):
             f'<div class="box"><div class="f">{name}</div><div class="it">{items}</div></div>' + foot(''))
 
 
-def ico(n):
-    return (f'<div style="width:260px;text-align:center;color:var(--r)"><div style="width:200px;height:200px;margin:0 auto">{MARK}</div>'
-            f'<div class="f" style="font-size:64px;margin-top:12px">{n}</div></div>')
+def ico(n, img, pos='center'):
+    return (f'<div style="width:270px;text-align:center;color:var(--r)"><div style="width:250px;height:300px;margin:0 auto;border-radius:125px 125px 14px 14px;'
+            f'background:url({PH}{img}) {pos}/cover;outline:3px solid var(--r);outline-offset:8px"></div>'
+            f'<div class="f" style="font-size:64px;margin-top:22px">{n}</div></div>')
 
 
 c3 = [
@@ -228,7 +228,7 @@ c3 = [
     '<div class="kick" style="color:var(--d)">This Christmas</div>'
     '<div class="f" style="font-size:124px;line-height:.98;margin-top:24px">You can only<br>send <i>one</i> box.</div>'
     '<div style="font-size:36px;margin-top:30px;font-weight:600;color:var(--d)">Which one are you picking?</div></div>'
-    f'<div style="position:absolute;left:84px;right:84px;top:650px;display:flex;justify-content:space-between">{ico(1)}{ico(2)}{ico(3)}</div>'
+    f'<div style="position:absolute;left:84px;right:84px;top:600px;display:flex;justify-content:space-between">{ico(1,'15100260.jpg','center 70%')}{ico(2,'6535195.jpg')}{ico(3,'12430960.jpg','center 40%')}</div>'
     + foot(''),
     box(1, '15100260.jpg', 'The Sweet Tooth', 'Cake parfait &middot; Doughnuts &middot; Chin-chin', 'center 70%'),
     box(2, '6535195.jpg', 'The Party Starter', 'Meat pies &middot; Puff-puff &middot; Samosas &middot; Spring rolls'),
@@ -244,7 +244,7 @@ c3 = [
 BUILDS = {
     '1-cake-size-guide': page(c1, '#A3122B', '#F3E2A6', '#F3E2A6', '#A3122B', knots=[(540, '#F3E2A6', '#A3122B'), (W * 7 + 540, '#F3E2A6', '#A3122B')]),
     '2-pov-surprise': page(c2, '#4A0614', '#FFFAEB', '#F3E2A6', '#A3122B', knots=[(540, '#F3E2A6', '#A3122B'), (W * 6 + 540, '#F3E2A6', '#A3122B')], extra_css=PHOTO_CSS),
-    '3-christmas-pick-one': page(c3, '#FFFAEB', '#A3122B', '#A3122B', '#F3E2A6', knots=[(540, '#A3122B', '#F3E2A6'), (W * 4 + 540, '#A3122B', '#F3E2A6')], extra_css=C3_CSS),
+    '3-christmas-pick-one': page(c3, '#FFFAEB', '#A3122B', '#A3122B', '#F3E2A6', knots=[(540, '#A3122B', '#F3E2A6'), (W * 4 + 540, '#A3122B', '#F3E2A6')], extra_css=C3_CSS, logo=LOGO_R),
 }
 for name, html in BUILDS.items():
     with open(os.path.join(HERE, name + '.html'), 'w') as f:

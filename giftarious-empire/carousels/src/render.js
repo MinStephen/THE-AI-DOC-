@@ -7,7 +7,7 @@ const names = process.argv.slice(2).length ? process.argv.slice(2)
 (async () => {
   const b = await chromium.launch();
   for (const name of names) {
-    const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
+    const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
     await p.goto('file://' + path.join(here, name + '.html'));
     await p.evaluate(() => document.fonts.ready);
     await p.waitForTimeout(600);
