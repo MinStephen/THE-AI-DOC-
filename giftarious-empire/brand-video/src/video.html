@@ -1,0 +1,210 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Figtree:wght@500;600;700&display=block" rel="stylesheet">
+<style>
+:root{--r:#A3122B;--b:#F3E2A6;--d:#4A0614;--c:#FFFAEB}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--c)}
+.abs{position:absolute}
+#stage{position:absolute;inset:0;overflow:hidden;background:var(--c)}
+.slide{position:absolute;inset:0;overflow:hidden;will-change:transform,opacity,clip-path}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.lab{position:absolute;left:64px;bottom:66px;font:700 20px Figtree,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--c);
+  text-shadow:0 2px 14px rgba(74,6,20,.65);opacity:0}
+.lab:before{content:"";display:inline-block;width:36px;height:2px;background:var(--b);vertical-align:middle;margin-right:16px}
+.shade{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(to top,rgba(74,6,20,.55),rgba(74,6,20,0))}
+.f{font-family:Fraunces,serif;font-weight:600;letter-spacing:-.02em;font-variation-settings:'opsz' 144}
+.f i{font-style:italic;font-weight:500}
+#ribbon{position:absolute;width:150px;height:2400px;left:0;top:-500px;background:var(--b);opacity:0;
+  box-shadow:inset 12px 0 0 rgba(163,18,43,.55),inset -12px 0 0 rgba(163,18,43,.55),0 0 60px rgba(243,226,166,.6)}
+#ring{position:absolute;border-radius:50%;border:6px solid var(--b);box-shadow:0 0 50px 10px rgba(243,226,166,.55);opacity:0}
+#leak{position:absolute;inset:-200px;opacity:0;mix-blend-mode:screen;
+  background:radial-gradient(closest-side at 30% 40%,rgba(243,226,166,.95),rgba(243,226,166,0) 70%),radial-gradient(closest-side at 75% 65%,rgba(226,120,140,.75),rgba(163,18,43,0) 70%)}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 60%,rgba(40,0,10,.22) 100%)}
+.sp{position:absolute;width:14px;height:14px;opacity:0;background:var(--b);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);filter:drop-shadow(0 0 6px rgba(243,226,166,.9))}
+#intro,#board,#end{position:absolute;inset:0}
+#intro{background:radial-gradient(circle at 50% 42%,#fff 0,var(--c) 55%,#F7EBC4 100%)}
+.tile{position:absolute;width:190px;height:238px;border-radius:12px;overflow:hidden;box-shadow:0 14px 30px rgba(74,6,20,.22);will-change:transform,opacity}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+#banner{position:absolute;left:50%;top:1110px;width:880px;height:150px;margin-left:-440px;opacity:0}
+</style></head><body>
+<div id="stage">
+  <div id="slides"></div>
+  <div id="ribbon"></div><div id="ring"></div><div id="leak"></div>
+  <div id="intro">
+    <img id="icrest" src="../media/logo-raspberry.png" class="abs" style="left:250px;top:250px;width:580px">
+    <div id="iword" class="f abs" style="left:0;right:0;top:870px;text-align:center;font-size:96px;color:var(--r)"></div>
+    <div id="itag" class="abs" style="left:0;right:0;top:1010px;text-align:center;font:700 22px Figtree;letter-spacing:.34em;text-transform:uppercase;color:var(--d)">Made with love · Packed with care</div>
+  </div>
+  <div id="board">
+    <div id="bhead" class="abs" style="left:41px;right:41px;top:70px;height:130px;display:flex;align-items:center;gap:22px">
+      <img src="../media/logo-raspberry.png" style="height:120px"><span class="f" style="font-size:58px;color:var(--r)">Giftarious Empire</span>
+      <span style="margin-left:auto;font:700 16px Figtree;letter-spacing:.24em;text-transform:uppercase;color:var(--d);opacity:.6">Brand guide</span></div>
+    <div id="tiles"></div>
+    <div id="btag" class="abs" style="left:0;right:0;top:1252px;text-align:center;font:700 20px Figtree;letter-spacing:.34em;text-transform:uppercase;color:var(--d)">Made with love · Packed with care</div>
+    <div id="shine" class="abs" style="top:-300px;width:260px;height:2000px;background:linear-gradient(90deg,rgba(255,250,235,0),rgba(255,250,235,.55),rgba(255,250,235,0));transform:rotate(18deg);opacity:0"></div>
+  </div>
+  <div id="end">
+    <div id="glow" class="abs" style="left:-200px;top:-140px;width:1480px;height:1480px;border-radius:50%;background:radial-gradient(circle,rgba(243,226,166,.95),rgba(243,226,166,0) 62%);opacity:0"></div>
+    <img id="ecrest" src="../media/logo-raspberry.png" class="abs" style="left:270px;top:300px;width:540px;opacity:0">
+    <div id="eword" class="f abs" style="left:0;right:0;top:860px;text-align:center;font-size:88px;color:var(--r);opacity:0">Giftarious Empire</div>
+    <div id="etag" class="abs" style="left:0;right:0;top:990px;text-align:center;font:700 22px Figtree;letter-spacing:.34em;text-transform:uppercase;color:var(--d);opacity:0">Calabar · Made with love</div>
+    <svg id="banner" viewBox="0 0 880 150">
+      <path d="M0 22 L80 22 L80 128 L0 128 L34 75 Z" fill="#7d0d20"/><path d="M880 22 L800 22 L800 128 L880 128 L846 75 Z" fill="#7d0d20"/>
+      <path d="M60 10 H820 V140 H60 Z" fill="#A3122B"/><path d="M60 140 L80 128 L80 140 Z M820 140 L800 128 L800 140 Z" fill="#4A0614"/>
+      <rect x="60" y="20" width="760" height="2" fill="#F3E2A6" opacity=".6"/><rect x="60" y="128" width="760" height="2" fill="#F3E2A6" opacity=".6"/>
+      <text id="credit" x="440" y="88" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="500" font-size="44" fill="#F3E2A6"></text>
+      <text x="440" y="117" text-anchor="middle" font-family="Figtree" font-weight="700" font-size="14" letter-spacing="5" fill="#FFFAEB" opacity=".85">BRAND IDENTITY · VISUAL DESIGN</text>
+    </svg>
+  </div>
+  <div id="sparks"></div>
+  <div id="vig"></div>
+</div>
+<script>
+const P = new URLSearchParams(location.search);
+const CREDIT = P.get('credit') || '';            // empty = no credit banner
+const END = +(P.get('end') || 61.5);
+const SL = [ // id, label, object-position, zoom origin, kind of move
+ ['01','The crest','50% 50%','50% 45%'], ['04','Colour palette','50% 50%','60% 40%'], ['05','Typography','50% 50%','30% 30%'],
+ ['06','Delivery van','84% 50%','62% 35%'], ['07','Tote bag','50% 80%','40% 70%'], ['08','Cap','50% 15%','45% 35%'],
+ ['09','T-shirt','50% 45%','50% 55%'], ['10','Coffee cup','50% 55%','47% 55%'], ['11','Cake box','50% 50%','52% 62%'],
+ ['12','Apron','25% 50%','45% 70%'], ['13','Paper bags','48% 50%','50% 55%'], ['14','Business cards','46% 50%','50% 50%'],
+ ['15','Billboard','100% 50%','55% 45%'], ['16','Bus shelter','50% 50%','60% 45%'], ['17','Café board','30% 30%','25% 50%'],
+ ['18','Shop sign','0% 50%','50% 50%','pan'], ['19','Website','46% 50%','50% 40%'],
+ ['c3','Instagram carousel','50% 50%','50% 40%'], ['c2','Instagram carousel','50% 50%','40% 60%'], ['c1','Instagram carousel','50% 50%','40% 40%']];
+const T0 = 4.0, D = 3.0, X = 0.8, STEP = D - X;
+const TR = ['fade', 'ribbon', 'blur', 'iris', 'push', 'leak'];
+const $ = s => document.querySelector(s);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eo = x => 1 - Math.pow(1 - x, 3);
+const back = x => { const c1 = 1.4, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const ph = (t, a, b) => cl((t - a) / (b - a));
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+// slides
+const slides = SL.map((s, i) => {
+  const d = document.createElement('div'); d.className = 'slide';
+  d.innerHTML = `<img src="../media/${s[0]}.jpg" style="object-position:${s[2]};transform-origin:${s[3]}"><div class="shade"></div><div class="lab">${s[1]}</div>`;
+  $('#slides').appendChild(d); return { el: d, img: d.querySelector('img'), lab: d.querySelector('.lab'), s: T0 + i * STEP, tr: TR[i % TR.length], pan: s[4] === 'pan', pos: s[2] };
+});
+// intro wordmark letters
+$('#iword').innerHTML = 'Giftarious Empire'.split('').map(c => `<span style="display:inline-block;opacity:0">${c === ' ' ? '&nbsp;' : c}</span>`).join('');
+const letters = [...document.querySelectorAll('#iword span')];
+// board tiles: 19 images + crest tile, 5 x 4 grid
+const BIMG = ['01','04','05','06','07','08','09','10','11','12','13','14','15','16','17','18','19','c3','c2'];
+const tiles = [];
+for (let k = 0; k < 20; k++) {
+  const c = k % 5, r = Math.floor(k / 5), x = 41 + c * 202, y = 230 + r * 250;
+  const d = document.createElement('div'); d.className = 'tile';
+  if (k < 19) { const s = SL.find(q => q[0] === BIMG[k]); d.innerHTML = `<img src="../media/${BIMG[k]}.jpg" style="object-position:${s[2]}">`; }
+  else { d.style.background = 'var(--r)'; d.innerHTML = `<img src="../media/logo-butter.png" style="width:150px;height:auto;margin:44px auto 0;object-fit:contain">`; }
+  $('#tiles').appendChild(d);
+  const a = rnd() * Math.PI * 2, rad = 900 + rnd() * 500;
+  tiles.push({ el: d, x, y, sx: 540 - 95 + Math.cos(a) * rad, sy: 675 - 119 + Math.sin(a) * rad, sr: (rnd() - .5) * 60, delay: (c + r) * 0.11 + rnd() * 0.15, ph: rnd() * 6.28, sw: 0.25 + rnd() * 0.35 });
+}
+// sparkles
+const sparks = [];
+for (let k = 0; k < 46; k++) {
+  const d = document.createElement('div'); d.className = 'sp'; $('#sparks').appendChild(d);
+  sparks.push({ el: d, x: rnd() * 1080, y: rnd() * 1350, s: .5 + rnd() * 1.3, p: rnd() * 6.28, sp: .6 + rnd() * 1.4, a: rnd() * 6.28, r: 120 + rnd() * 380 });
+}
+$('#credit').textContent = CREDIT ? 'Designed by ' + CREDIT : '';
+
+function slideIn(o, t, prev) {
+  const el = o.el, q = ease(ph(t, o.s, o.s + X));
+  el.style.opacity = 1; el.style.transform = ''; el.style.filter = ''; el.style.clipPath = '';
+  if (q >= 1) return;
+  if (o.tr === 'fade') { el.style.opacity = q; el.style.transform = `scale(${1.08 - .08 * q})`; }
+  if (o.tr === 'blur') { el.style.opacity = q; el.style.filter = `blur(${(1 - q) * 22}px)`; if (prev) prev.el.style.filter = `blur(${q * 22}px)`; }
+  if (o.tr === 'push') { el.style.transform = `translateX(${(1 - q) * 100}%)`; if (prev) { prev.el.style.transform = `translateX(${-q * 35}%) scale(${1 - .06 * q})`; prev.el.style.filter = `brightness(${1 - .35 * q})`; } }
+  if (o.tr === 'iris') { el.style.clipPath = `circle(${q * 95}% at 50% 50%)`; }
+  if (o.tr === 'ribbon') { const e = -400 + q * 1900; el.style.clipPath = `polygon(-400px -400px, ${e + 250}px -400px, ${e - 250}px 1750px, -400px 1750px)`; }
+  if (o.tr === 'leak') { el.style.opacity = cl(q * 1.6 - .3); }
+}
+
+function seek(t) {
+  // ---------- intro
+  const iv = t < 4.9; $('#intro').style.display = iv ? 'block' : 'none';
+  if (iv) {
+    const a = eo(ph(t, .1, 1.6));
+    $('#icrest').style.opacity = a; $('#icrest').style.filter = `blur(${(1 - a) * 14}px)`; $('#icrest').style.transform = `scale(${.88 + .12 * a}) translateY(${(1 - a) * 30}px)`;
+    letters.forEach((l, i) => { const q = eo(ph(t, 1.3 + i * .05, 1.9 + i * .05)); l.style.opacity = q; l.style.transform = `translateY(${(1 - q) * 26}px)`; });
+    const tg = eo(ph(t, 2.5, 3.3)); $('#itag').style.opacity = tg; $('#itag').style.letterSpacing = (.6 - .26 * tg) + 'em';
+    { const fo = ease(ph(t, 3.6, 4.35)); $('#intro').style.opacity = 1 - fo; $('#intro').style.filter = `blur(${fo * 10}px)`; $('#intro').style.transform = `scale(${1 + .06 * fo})`; }
+  }
+  // ---------- slides
+  let topIdx = -1;
+  slides.forEach((o, i) => {
+    const vis = t >= o.s && t <= o.s + D + .05 && t < 49.0; o.el.style.display = vis ? 'block' : 'none';
+    if (!vis) return; topIdx = i;
+    const u = ph(t, o.s, o.s + D);
+    if (o.pan) { o.img.style.objectPosition = `${u * 100}% 50%`; o.img.style.transform = `scale(1.04)`; }
+    else o.img.style.transform = `scale(${1.03 + .1 * u})`;
+    o.lab.style.opacity = cl(ph(t, o.s + .7, o.s + 1.1)) * (1 - ph(t, o.s + D - .5, o.s + D - .2)); o.lab.style.transform = `translateX(${(1 - eo(ph(t, o.s + .7, o.s + 1.2))) * -24}px)`;
+    o.el.style.zIndex = i + 1;
+  });
+  slides.forEach((o, i) => { if (o.el.style.display === 'block') slideIn(o, t, slides[i - 1] && slides[i - 1].el.style.display === 'block' ? slides[i - 1] : null); });
+  // transition helpers on the top slide
+  const rb = $('#ribbon'), rg = $('#ring'), lk = $('#leak'); rb.style.opacity = 0; rg.style.opacity = 0; lk.style.opacity = 0;
+  const cur = slides[topIdx];
+  if (cur && t < cur.s + X) {
+    const q = ease(ph(t, cur.s, cur.s + X));
+    if (cur.tr === 'ribbon') { const e = -400 + q * 1900; rb.style.opacity = 1; rb.style.transform = `translateX(${e - 75}px) rotate(13deg)`; }
+    if (cur.tr === 'iris') { const r = q * 95 / 100 * Math.hypot(1080, 1350) / Math.SQRT2; rg.style.opacity = 1 - q * .4; rg.style.width = rg.style.height = 2 * r + 'px'; rg.style.left = 540 - r + 'px'; rg.style.top = 675 - r + 'px'; }
+    if (cur.tr === 'leak') { lk.style.opacity = Math.sin(q * Math.PI) * .95; lk.style.transform = `translateX(${(q - .5) * 300}px)`; }
+  }
+  // ---------- board finale
+  const bv = t >= 47.9 && t < 57.8; $('#board').style.display = bv ? 'block' : 'none';
+  if (bv) {
+    $('#board').style.background = `rgba(255,250,235,${ease(ph(t, 47.9, 48.8))})`;
+    $('#bhead').style.opacity = eo(ph(t, 50.2, 51.0)) * (1 - ph(t, 55.0, 55.6));
+    $('#btag').style.opacity = eo(ph(t, 50.8, 51.6)) * (1 - ph(t, 55.0, 55.6));
+    tiles.forEach((o, k) => {
+      const qi = ph(t, 48.0 + o.delay, 49.9 + o.delay), b = back(qi), e = eo(qi);
+      let x = o.sx + (o.x - o.sx) * b, y = o.sy + (o.y - o.sy) * b, rot = o.sr * (1 - e), sc = .45 + .55 * e, op = cl(qi * 3);
+      // floating, magical drift
+      const fl = ph(t, 50.0 + o.delay, 51.2 + o.delay);
+      y += Math.sin(t * 2.1 * o.sw + o.ph) * 7 * fl; x += Math.cos(t * 1.7 * o.sw + o.ph) * 4 * fl; rot += Math.sin(t * 1.3 + o.ph) * 1.4 * fl;
+      // swirl into the centre
+      const sw = ease(ph(t, 54.9 + k * .045, 56.9 + k * .045));
+      if (sw > 0) {
+        const cx = 540 - 95, cy = 600 - 119, dx = x - cx, dy = y - cy, ang = Math.atan2(dy, dx) + sw * 4.2, rad = Math.hypot(dx, dy) * (1 - sw);
+        x = cx + Math.cos(ang) * rad; y = cy + Math.sin(ang) * rad; rot += sw * 240; sc *= 1 - .9 * sw; op *= 1 - ph(sw, .7, 1);
+      }
+      o.el.style.opacity = op; o.el.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scale(${sc})`;
+    });
+    const sh = ph(t, 52.3, 54.0); $('#shine').style.opacity = sh > 0 && sh < 1 ? .9 : 0; $('#shine').style.left = (-400 + sh * 1900) + 'px';
+  }
+  // ---------- end card
+  const ev = t >= 56.4; $('#end').style.display = ev ? 'block' : 'none';
+  if (ev) {
+    $('#end').style.background = `rgba(255,250,235,${ph(t, 56.4, 57.4)})`;
+    const c = eo(ph(t, 56.6, 57.9));
+    $('#ecrest').style.opacity = c; $('#ecrest').style.transform = `scale(${.4 + .6 * back(ph(t, 56.6, 57.9))}) rotate(${(1 - c) * -25}deg)`;
+    $('#ecrest').style.filter = `drop-shadow(0 0 ${30 * (1 - ph(t, 57.5, 59.0))}px rgba(243,226,166,1))`;
+    $('#glow').style.opacity = Math.sin(ph(t, 57.2, 59.4) * Math.PI) * .9;
+    $('#eword').style.opacity = eo(ph(t, 57.8, 58.6)); $('#eword').style.transform = `translateY(${(1 - eo(ph(t, 57.8, 58.6))) * 24}px)`;
+    $('#etag').style.opacity = eo(ph(t, 58.4, 59.2));
+    const bn = CREDIT ? eo(ph(t, 59.2, 60.2)) : 0;
+    $('#banner').style.opacity = bn; $('#banner').style.transform = `translateY(${(1 - bn) * 60}px) scale(${.92 + .08 * bn})`;
+    $('#ecrest').style.top = (300 - (CREDIT ? 40 * eo(ph(t, 59.0, 60.0)) : 0)) + 'px';
+    $('#eword').style.top = (860 - (CREDIT ? 40 * eo(ph(t, 59.0, 60.0)) : 0)) + 'px';
+    $('#etag').style.top = (990 - (CREDIT ? 40 * eo(ph(t, 59.0, 60.0)) : 0)) + 'px';
+  }
+  // ---------- sparkles: intro burst, board magic, end glow
+  const sI = 1 - ph(t, 2.6, 3.6), sB = ph(t, 48.2, 49.5) * (1 - ph(t, 57.0, 57.6)), sE = ph(t, 57.2, 58.2);
+  sparks.forEach((o, k) => {
+    let op = 0, x = o.x, y = o.y, s = o.s;
+    if (t < 3.6) { const q = eo(ph(t, .3 + k * .01, 2.4 + k * .01)); x = 540 + Math.cos(o.a) * o.r * q; y = 540 + Math.sin(o.a) * o.r * q; op = Math.sin(q * Math.PI) * sI; }
+    else if (sB > 0) { op = sB * (.35 + .65 * Math.max(0, Math.sin(t * o.sp * 3 + o.p))); y = (o.y - t * 18 * o.sp) % 1350; if (y < 0) y += 1350; }
+    if (sE > 0 && t > 57.0) { const q = ph(t, 57.2 + k * .015, 59.6 + k * .015); x = 540 + Math.cos(o.a) * (160 + o.r * eo(q)); y = 560 + Math.sin(o.a) * (160 + o.r * eo(q)); op = Math.sin(q * Math.PI) * .9; }
+    o.el.style.opacity = op; o.el.style.transform = `translate(${x}px,${y}px) scale(${s}) rotate(${t * 40 * o.sp}deg)`;
+  });
+  // ---------- final fade
+  $('#stage').style.opacity = 1 - ease(ph(t, END - .7, END));
+}
+window.seek = seek;
+window.ready = Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => 0))]);
+</script></body></html>
