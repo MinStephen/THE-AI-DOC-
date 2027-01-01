@@ -19,6 +19,8 @@ credits. That is a separate job the user has to ask for.
 | File | Open it when |
 |---|---|
 | `references/hook-bank.md` | Writing hooks (always, at step 5) |
+| `references/format-breakdown.md` | Choosing a format (step 3), copying the shape of a video the user likes, or planning a batch |
+| `references/brand-and-audience.md` | The product is "boring", the user doesn't know what to post, or wants a series, a brand voice or founder videos |
 | `references/psychology-and-story.md` | Choosing an angle or trigger, or explaining why something works |
 | `references/first-frame-formats.md` | Planning the first frame, thumbnail or cover |
 | `references/worked-example.md` | First use in a session, to see the standard expected |
@@ -40,6 +42,9 @@ Pull these from the request, the repo or the conversation first. Ask only for wh
 - **The one action** wanted: buy, book, message, follow, or just remember.
 - **Proof** that really exists: results, reviews, credentials, numbers, footage.
 - **Where** it runs and how long (default: vertical, 30–45 seconds).
+
+Also decide: is this an **audience video** (brings in the right strangers, product barely there) or a **selling
+video** (ends in an action)? If the request doesn't say, assume selling. See `references/brand-and-audience.md`.
 
 If there is no proof, don't invent any. Write `[PROOF NEEDED: …]` and pick an angle that doesn't
 depend on it (a demo, a challenge, the founder's story).
@@ -66,12 +71,18 @@ weekend.
 | The founder | They have a real, personal reason for building it |
 | The product | It is genuinely fun or strange to watch |
 
+**Lean-in test:** tell the whole story out loud to someone and watch their face. The moment they lean in is the
+hook. It is rarely the part the brand tells you first.
+
 **Name test:** put a competitor's name in the story. If it still works, it is too generic.
 
 ### 3. Borrow a format, then break it
 
 Familiar format + something unexpected inside it. New format = confusing. Familiar format with a
 predictable ending = boring. You need both halves.
+
+**Work in this order: format → hook → topic.** If the topic is already fixed, keep it and choose the format
+and hook around it. For the 15-minute breakdown of a winning video, open `references/format-breakdown.md`.
 
 - Choose a format the audience already watches: reaction, taste test, challenge, street question,
   "how much do you pay for…", day in the life, autocomplete interview, ranking, before/after,
@@ -109,6 +120,8 @@ A hook has to do at least one of these three jobs:
 2. Show something they didn't expect.
 3. Give a credential, so they trust it immediately.
 
+**Aim for two in the same hook.** "I'm a mechanic. I'd never buy this car" is a credential and a question.
+
 And in the first 2 seconds the viewer must be able to tell: where are we, who is this, what's the
 vibe, what should I look at?
 
@@ -141,6 +154,8 @@ tiny, huge). Then you are opening on the surprise, not the product.
   Compare new things to known things.
 - **Give 2 + 2, not 4.** Show the clue and let the viewer work it out.
 - **Every setup pays off.** If a line or shot adds nothing new, cut it.
+- **Swap every vague line for the specific one.** "We grew a lot" is forgettable. "300,000 followers to
+  1.8 million in a year" sticks. Only use numbers the user can prove.
 - **Short, spoken sentences.** About 2.5 words a second: 30s ≈ 75 words, 45s ≈ 110, 60s ≈ 150.
 - No jargon. "Churn" becomes "customers who cancel".
 

@@ -13,6 +13,11 @@ Never quote these numbers to an audience as proof that a video will work.
 
 ## A. The 5 jobs of a video that spreads: Stop → Stay → Feel → Finish → Send
 
+**The idea under all five: attention is a cost.** Every second, the viewer weighs your video against everything
+else on their phone: group chats, friends' stories, a funny cat. So "is this good?" is the wrong question.
+Ask "**is this worth more than what's next in the feed?**" If nobody watches, that is an attention problem
+(fix the first 2 seconds) before it is a content problem **[His view, building on economist Herbert Simon]**.
+
 **1. Stop (under a second).** The viewer half-asks: have I seen this and liked it? Is something
 unexpected? Is it about me? Best case is all three.
 - Familiar formats feel good because we like what we've seen before **[Study: mere exposure]**. It
@@ -35,6 +40,23 @@ small average effect]**. Two ways in: words they can picture, and a story about 
 **5. Send (after).** People share what makes *them* look good **[Craft: social currency]**. High-energy
 feelings (awe, surprise, humour, anger, anxiety) travel further than sadness **[Study, on news articles]**.
 Impress the viewer's *friend*.
+
+---
+
+### What brain-scan studies add, and what they don't
+
+Tuan Le uses these to explain his method. The studies are real, but the claims around them are often bigger than the results.
+
+| He says | What we found | Use it like this |
+|---|---|---|
+| Scans can predict if a video goes viral | Stanford, 2020, 36 people: group brain activity helped forecast views per day on YouTube, and what people *said or did* in the lab didn't **[Study]** | Don't ask "do you like it?" Show the first 2 seconds among other videos and see if they stop |
+| The brain decides to share before you do | 16 studies pooled, 572 people: activity linked to reward and to thinking about other people went with more effective messages **[Study]**. It doesn't show a decision made "before you choose" | A shareable video needs two things: it feels good to watch, **and** it says something about the sender |
+| Dopamine is about expecting, not getting | Broadly right, but simplified **[Study, general]** | Promise something in the first 2 seconds, pay it off later |
+| Proven formats make brains "sync up" | Engaging videos can do this, but we found no test of copied formats **[His view]** | Familiar formats are easier to follow. Leave the brain claim out |
+| Viewers have a 47-second attention span | It measured how long office workers stay on one computer screen before switching, not video watching **[Study, misapplied]** | Give something new in every shot. Never quote "47 seconds" as a video rule |
+
+**Build the reason to share into the format:** a challenge where you tag a friend, or a reaction so extreme you have
+to send it to someone. Early Buldak videos got views but few shares until this changed **[His view]**.
 
 ---
 
@@ -102,6 +124,7 @@ Because of that… Until finally… And ever since…
 - Test hooks free with organic posts, then pay to push the ones that worked.
 - Test for a fixed time you choose in advance. Don't panic after three weeks.
 - Judge a video only against others of similar length.
+- Build a repeatable system instead of starting from a blank page each week. See `format-breakdown.md`.
 
 ## G. Where the advice seems to clash
 
@@ -111,4 +134,6 @@ Because of that… Until finally… And ever since…
 | "End on the peak, no outro" vs needing a call to action | Put the action inside the payoff line, or over the last shot for ≤2s |
 | "Never open with the product" vs review-style videos | Fine if the product itself is the surprise, or the viewer came for a review |
 | "Use proven formats" vs "be different" | Familiar shape, unexpected contents |
+| He says in one video that anger doesn't spread, and in another that it does | The study found anger and anxiety *were* shared more, and sadness less. We still avoid rage bait |
+| "Show it to a friend" vs "don't trust what people say" | Ask the friend to *retell* it, not to rate it |
 | "Negative hooks win" vs "don't rage bait" | Something at stake, yes. Outrage, no |
