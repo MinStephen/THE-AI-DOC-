@@ -1,7 +1,7 @@
 # Finding a format and breaking it down
 
 Open this at step 3 of the workflow, or when the user sends a video and says "make one like this".
-Mostly from Tuan Le's video lessons "Hacking Attention" and "The Art of Copying in Business".
+Mostly from Tuan Le's YouTube lessons (list in `sources.md`).
 
 ## Every video has 3 layers
 
@@ -99,5 +99,16 @@ Three jobs: **question · surprise · credential**. One is the minimum. **Aim fo
 - Roughly 1 in 5 videos brings most of the results, by his estimate. A quiet video is information, not a
   reason to change everything.
 - Change **one thing at a time** (usually the hook), or you won't know what helped.
+
+### When one works, run it back
+
+Keep the format and structure. Change the angle, the person or the topic. Keep going until it stops working.
+Most people do the opposite: something does well, and the next day they try something completely different.
+Expect ups and downs. In his food delivery example, the repeats did not all beat the first video.
+
+### Guess before you post
+
+Write down what you think the video will do, and why. Compare it with what happened a week later. The gap
+between the two is how your judgement gets better.
 
 **For a batch of scripts:** use 2–3 formats, several hooks each, rather than 10 unrelated ideas.
