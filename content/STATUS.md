@@ -19,5 +19,6 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 | Higgsfield | 10 (free plan, read-only connector) | — |
 
 ## Done
+- 1 Jan 2027 — New general skill `marketing-script-skill` (hooks + scripts that sell, for any brand or channel), built from Tuan Le, William Salim and Hitachi posts on X. Sources in its `references/sources.md`.
 - 15 Dec 2026 — Setup: research study, `edu-shorts` skill, 1,329 topics (history AM / curiosity PM), channel art fitted to YouTube size, About text, CLAUDE.md + STATUS.md.
 - **No videos published yet.**
