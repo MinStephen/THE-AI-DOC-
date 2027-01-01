@@ -1,0 +1,151 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400;1,9..144,500&family=Figtree:wght@500;600&display=block" rel="stylesheet">
+<style>
+:root{--r:#A3122B;--b:#F3E2A6;--d:#4A0614;--c:#FFFAEB}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--c)}
+#stage,.sc,.fill{position:absolute;inset:0;overflow:hidden}
+.sc{display:none;will-change:transform,opacity,clip-path}
+.a{position:absolute;will-change:transform,opacity}
+img{display:block}
+.cov{width:100%;height:100%;object-fit:cover}
+.w{font-family:Fraunces,serif;font-style:italic;font-weight:500;font-variation-settings:'opsz' 144;letter-spacing:-.022em;line-height:.95;white-space:nowrap}
+.s{font:600 31px/1.3 Figtree,sans-serif;white-space:nowrap}
+.cen{left:0;right:0;text-align:center}
+.cream{background:radial-gradient(circle at 50% 40%,#fff 0,#FFFAEB 50%,#F6E9C2 100%)}
+.berry{background:radial-gradient(circle at 50% 38%,#A3122B 0,#7A0C20 48%,#4A0614 100%)}
+.butter{background:radial-gradient(circle at 50% 42%,#FFF6D6 0,#F3E2A6 62%,#E6CD83 100%)}
+.arch{overflow:hidden;border-radius:999px 999px 18px 18px;box-shadow:0 30px 60px rgba(74,6,20,.24)}
+.foot{position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(to top,rgba(50,3,13,.82),rgba(50,3,13,.42) 42%,rgba(50,3,13,0))}
+.on{color:var(--c);text-shadow:0 2px 26px rgba(50,3,13,.45)}
+.card{overflow:hidden;border-radius:22px;border:12px solid var(--c);box-shadow:0 34px 70px rgba(50,3,13,.42)}
+.strip{display:flex;flex-direction:column;gap:22px;width:400px}
+.strip img{width:400px;height:520px;object-fit:cover;border-radius:24px}
+.tile{position:absolute;overflow:hidden;border-radius:16px;box-shadow:0 12px 26px rgba(74,6,20,.26);will-change:transform,opacity}
+#rib{position:absolute;left:0;top:-500px;width:300px;height:2400px;display:none;will-change:transform;
+ background:linear-gradient(90deg,#7A0C20 0,#C9304B 9%,#A3122B 22%,#8C0F25 38%,#D24A62 52%,#A3122B 66%,#7A0C20 84%,#B81F3A 94%,#6B0A1B 100%);
+ box-shadow:0 0 70px rgba(50,3,13,.5)}
+#rib:before,#rib:after{content:"";position:absolute;top:0;bottom:0;width:7px;background:#F3E2A6}#rib:before{left:14px}#rib:after{right:14px}
+#fx,#vig{position:absolute;inset:0;pointer-events:none}
+#vig{background:radial-gradient(ellipse at center,rgba(0,0,0,0) 62%,rgba(40,0,10,.16) 100%)}
+</style></head><body><div id="stage">
+
+<section class="sc cream" id="s0"><div class="a arch berry" id="o-arch" style="left:195px;top:170px;width:690px;height:770px;border-radius:999px 999px 0 0"></div>
+ <div class="a" id="o-clip" style="left:80px;top:0;width:920px;height:940px;overflow:hidden"><img class="a" id="o-lady" src="../media/lady.png" style="left:115px;top:104px;width:690px;transform-origin:100% 100%"></div>
+ <div class="a" id="o-sill" style="left:140px;top:932px;width:800px;height:18px;border-radius:9px;background:var(--b);box-shadow:0 12px 24px rgba(74,6,20,.18)"></div>
+ <div class="a cen w" id="o-t1" style="top:998px;font-size:60px;letter-spacing:-.015em;color:var(--d)">Celebrations are sweeter with</div>
+ <div class="a cen w" id="o-t2" style="top:1078px;font-size:138px;color:var(--r)">Giftarious Empire</div></section>
+
+<section class="sc berry" id="s1"><div class="a cen w" id="c-w" style="top:96px;font-size:400px;color:var(--b)">Cakes</div>
+ <img class="a" id="c-sh" src="../media/butterfly-shadow.png" style="left:-30px;top:-40px;width:1140px"><img class="a" id="c-img" src="../media/butterfly.png" style="left:-30px;top:-40px;width:1140px"></section>
+
+<section class="sc cream" id="s2"><div class="a cen w" id="t-w" style="top:104px;font-size:112px;color:var(--r)">for every big moment</div></section>
+
+<section class="sc" id="s3"><img class="a" id="b-img" src="../media/blue.jpg" style="left:0;top:0;width:1080px;transform-origin:0 0"><div class="foot"></div>
+ <div class="a w on" id="b-w" style="left:64px;bottom:128px;font-size:146px">Surprises</div><div class="a s on" id="b-s" style="left:72px;bottom:74px">Balloon, treats, cake and a money bouquet</div></section>
+
+<section class="sc" id="s4"><img class="a" id="p-img" src="../media/pink.jpg" style="left:0;top:0;width:1080px;transform-origin:0 0"><div class="foot"></div>
+ <div class="a w on" id="p-w" style="left:64px;bottom:128px;font-size:130px">made just for them</div><div class="a s on" id="p-s" style="left:72px;bottom:74px">Their name, their colours, their favourites</div></section>
+
+<section class="sc butter" id="s5"><div class="a cen w" id="m-w1" style="top:70px;font-size:330px;color:var(--r)">Money</div>
+ <img class="a" id="m-sh" src="../media/bouquet-shadow.png" style="left:110px;top:300px;width:860px"><img class="a" id="m-img" src="../media/bouquet.png" style="left:110px;top:300px;width:860px">
+ <div class="a cen w" id="m-w2" style="bottom:64px;font-size:190px;color:var(--r)">bouquets</div></section>
+
+<section class="sc berry" id="s6"><div class="a card" id="n-1" style="left:56px;top:90px;width:500px;height:900px"><img class="cov" id="n-i1" src="../media/money-naira.jpg"></div>
+ <div class="a card" id="n-2" style="left:524px;top:270px;width:500px;height:900px"><img class="cov" id="n-i2" src="../media/money-white.jpg"></div>
+ <div class="a w on" id="n-w" style="left:64px;bottom:66px;font-size:104px;color:var(--b)">crisp notes, folded to wow</div></section>
+
+<section class="sc berry" id="s7"><div class="fill" id="f-rot" style="inset:-260px -200px;transform:rotate(-9deg)"></div><div class="fill" style="background:radial-gradient(ellipse 60% 34% at 50% 50%,rgba(50,3,13,.62),rgba(50,3,13,.12) 75%)"></div>
+ <div class="a cen w on" id="f-w" style="top:560px;font-size:236px">Pastries</div></section>
+
+<section class="sc" id="s8"><div class="fill" id="h-bg"><img class="cov" src="../media/samtray.jpg"></div><div class="foot"></div>
+ <div class="a card" id="h-c" style="right:60px;top:84px;width:430px;height:640px"><img class="cov" src="../media/chops.jpg"></div>
+ <div class="a w on" id="h-w" style="left:64px;bottom:86px;font-size:168px">Small chops</div></section>
+
+<section class="sc butter" id="s9"><div class="a cen w" id="e-w" style="top:160px;font-size:292px;color:var(--r)">Catering</div>
+ <img class="a" id="e-sh" src="../media/food-shadow.png" style="left:-144px;bottom:-8px;width:1417px"><img class="a" id="e-img" src="../media/food.png" style="left:-50px;bottom:-8px;width:1230px"></section>
+
+<section class="sc" id="s10"><img class="a" id="y-img" src="../media/trays.jpg" style="left:0;top:0;height:1350px;transform-origin:0 0"><div class="foot"></div>
+ <div class="a w on" id="y-w" style="left:64px;bottom:86px;font-size:98px">for parties, church &amp; office</div></section>
+
+<section class="sc" id="s11"><img class="a" id="z-img" src="../media/zobo.jpg" style="left:0;top:0;width:1080px;transform-origin:50% 50%"></section>
+
+<section class="sc cream" id="s12"><div class="a cen w" id="k-w" style="top:110px;font-size:230px;color:var(--r)">Snacks</div><div class="a cen s" id="k-s" style="bottom:110px;color:var(--d);font-size:38px">Chin-chin and peanuts, packed to share</div></section>
+
+<section class="sc cream" id="s13"><div class="a" id="g-glow" style="left:240px;top:240px;width:600px;height:600px;z-index:49;background:radial-gradient(closest-side,#fff,rgba(246,220,140,.9) 30%,rgba(243,226,166,0))"></div><div class="a cen w" id="g-w" style="top:1130px;font-size:82px;letter-spacing:-.02em;color:var(--r)">Packed with care and just for you</div></section>
+
+<section class="sc cream" id="s14"><div class="a" id="x-glow" style="left:-60px;top:-60px;width:1200px;height:1200px;background:radial-gradient(closest-side,rgba(255,255,255,1),rgba(243,226,166,.75) 38%,rgba(243,226,166,0) 100%)"></div>
+ <img class="a" id="x-crest" src="../media/logo-raspberry.png" style="left:240px;top:255px;width:600px"><div class="a cen w" id="x-w" style="top:890px;font-size:126px;color:var(--r)">Giftarious Empire</div>
+ <div class="a cen s" id="x-t" style="top:1046px;font-size:36px;color:var(--d)">Cakes, catering and surprises in Calabar</div></section>
+
+<div id="rib"></div><canvas id="fx" width="1080" height="1350"></canvas><div id="vig"></div></div>
+<script>
+const $=q=>document.querySelector(q),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ph=(t,a,b)=>cl((t-a)/(b-a));
+const io=x=>x*x*x*(x*(6*x-15)+10),eo=x=>1-Math.pow(1-x,4),mix=(a,b,q)=>a+(b-a)*q;
+const rnd=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+const END=+(new URLSearchParams(location.search).get('end')||64.5);
+const T=(s,tr)=>{const e=$(s);e.style.transform=tr;return e};
+const show=(s,q,y=40,x=0)=>{const e=$(s);e.style.opacity=q;e.style.transform=`translate(${(1-q)*x}px,${(1-q)*y}px)`};
+// scene starts sit on beats of the song
+const SC=[['#s0',0,''],['#s1',5.0,'rib'],['#s2',8.9,'rise'],['#s3',12.7,'heart'],['#s4',16.9,'fade'],['#s5',20.9,'arch'],['#s6',24.3,'rib'],['#s7',27.9,'fade'],['#s8',32.1,'rise'],['#s9',36.2,'heart'],['#s10',39.2,'fade'],['#s11',41.7,'rib'],['#s12',44.2,'arch'],['#s13',47.2,'fade'],['#s14',54.3,'fade']];
+const LEAD=.45,X=1.0;
+// trio of cakes, snacks
+const mk=(par,cls,css,src,img='')=>{const d=document.createElement('div');d.className='a '+cls;d.style.cssText=css;d.innerHTML=`<img class="cov" src="../media/${src}" style="${img}">`;$(par).appendChild(d);return d};
+const trio=['esther','grad','pinkrose'].map((n,i)=>mk('#s2','arch',`left:${46+i*336}px;top:${[320,430,320][i]}px;width:316px;height:690px`,n+'.jpg',['object-position:12% 50%','','object-position:40% 50%'][i]));
+const sn=['bags','chinpile','jars'].map((n,i)=>mk('#s12','arch',`left:${[46,352,720][i]}px;top:${[470,390,470][i]}px;width:${[314,376,314][i]}px;height:${[590,700,590][i]}px;${i==1?'z-index:2;border:10px solid #FFFAEB':''}`,n+'.jpg'));
+// film strips
+const cols=[['meat-pie','doughnuts','parfait-jars','buns','samosas'],['puff-puff','buns','meat-pie','samosas','doughnuts'],['doughnuts','samosas','puff-puff','parfait-jars','meat-pie']].map((c,i)=>{const d=document.createElement('div');d.className='a strip';d.style.left=(105+i*428)+'px';d.style.top='0';d.innerHTML=c.map(n=>`<img src="../media/${n}.jpg">`).join('');$('#f-rot').appendChild(d);return d});
+// heart of photos
+const HT=['.XX.XX.','XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...'];
+const PH=['t-balloon','gift-box','wedding-cake','t-pinkcake','t-bouquet','butterfly','pinkrose','money-naira','grad','meat-pie','t-pinkballoon','samtray','lady-t','esther','money-white','trays','doughnuts','zobo','parfait-jars','chinpile','puff-puff','t-food','morning-bouquet','chops','flyer','jars','pink-cake-stand'];
+const tiles=[];HT.forEach((r,y)=>[...r].forEach((c,x)=>{if(c!='X')return;const k=tiles.length,S=136,g=8,d=document.createElement('div');d.className='tile';d.style.cssText=`width:${S}px;height:${S+14}px;left:0;top:0`;d.innerHTML=`<img class="cov" src="../media/th/${PH[k]}.jpg">`;$('#s13').appendChild(d);
+ tiles.push({d,x:540-3.5*(S+g)+g/2+x*(S+g),y:120+y*(S+14+g),w:S,h:S+14,dl:rnd(k+3)*1.1,an:rnd(k+50)*6.28,ro:(rnd(k+90)-.5)*70})}));
+const heart=(k,cx,cy)=>{const p=[];for(let i=0;i<72;i++){const a=i/72*6.2832,x=16*Math.pow(Math.sin(a),3),y=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a));p.push(`${cx+x*k}px ${cy+(y-1)*k}px`)}return`polygon(${p.join(',')})`};
+// photo camera: keep point (px,py in 0..1 of the image) at frame centre, clamped to the edges
+const cam=(s,iw,ih,px,py,z,top=0,bot=1)=>{const w=iw*z,h=ih*z;let x=540-px*w,y=675-py*h;x=cl(x,1080-w,0);y=cl(y,1350-h*bot,-h*top);T(s,`translate(${x}px,${y}px) scale(${z})`)};
+
+const U=[
+(t)=>{const a=io(ph(t,.15,1.6));$('#o-arch').style.clipPath=`inset(${(1-a)*100}% 0 0 0)`;const l=eo(ph(t,.7,2.3));$('#o-lady').style.opacity=cl(l*1.6);T('#o-lady',`translateY(${(1-l)*120}px) scale(${1+.035*ph(t,.7,5.6)})`);
+ T('#o-sill',`scaleX(${eo(ph(t,.1,1.1))})`);show('#o-t1',eo(ph(t,1.5,2.5)),26);show('#o-t2',eo(ph(t,2.1,3.3)),36)},
+(t)=>{const w=eo(ph(t,.1,1.5)),c=eo(ph(t,0,1.7)),u=t/4.6;$('#c-w').style.opacity=w;T('#c-w',`translateY(${(1-w)*150-u*26}px) scale(${1+.03*u})`);const tr=`translateY(${(1-c)*260}px) scale(${1+.06*u})`;T('#c-img',tr);T('#c-sh',tr)},
+(t)=>{show('#t-w',eo(ph(t,.5,1.6)),40);trio.forEach((d,i)=>{const q=eo(ph(t,.15+i*.22,1.6+i*.22));d.style.opacity=cl(q*2);d.style.transform=`translateY(${(1-q)*420+[-1,1,-1][i]*(t-2)*9}px)`;d.firstChild.style.transform=`scale(${1.06-.012*t})`})},
+(t)=>{const q=io(ph(t,.5,4.3)),z=mix(1.95,1.0,q);cam('#b-img',1080,1440,mix(.215,.5,q),mix(.72,.6,q),z);show('#b-w',eo(ph(t,1.9,2.9)));show('#b-s',eo(ph(t,2.3,3.3)),24)},
+(t)=>{const q=io(ph(t,0,4.6));cam('#p-img',1080,1432,mix(.3,.42,q),mix(.33,.66,q),mix(1.5,1.22,q));show('#p-w',eo(ph(t,1.2,2.2)));show('#p-s',eo(ph(t,1.6,2.6)),24)},
+(t)=>{const a=eo(ph(t,.1,1.3)),b=eo(ph(t,.2,1.7)),c=eo(ph(t,.6,1.8));show('#m-w1',a,120);show('#m-w2',c,-60);const tr=`translateY(${(1-b)*200}px) rotate(${-9+t*3}deg) scale(${.9+.1*b+.014*t})`;T('#m-img',tr);T('#m-sh',`translate(0,26px) ${tr}`);$('#m-img').style.opacity=$('#m-sh').style.opacity=cl(b*2)},
+(t)=>{const a=eo(ph(t,0,1.5)),b=eo(ph(t,.25,1.8));T('#n-1',`translateY(${(1-a)*-500+(t-2)*10}px) rotate(-2.5deg)`);T('#n-2',`translateY(${(1-b)*600-(t-2)*10}px) rotate(2.5deg)`);T('#n-i1',`scale(${1.12-.02*t})`);T('#n-i2',`scale(${1.04+.02*t})`);show('#n-w',eo(ph(t,1.0,2.1)))},
+(t)=>{cols.forEach((d,i)=>{d.style.transform=`translateY(${[-720,-260,-900][i]+[1,-1,1][i]*t*78}px)`});const w=eo(ph(t,.5,1.7));$('#f-w').style.opacity=w;T('#f-w',`scale(${.9+.1*w+.008*t})`)},
+(t)=>{T('#h-bg',`scale(${1.18-.03*t})`);const c=eo(ph(t,.7,2.1));$('#h-c').style.opacity=cl(c*2);T('#h-c',`translate(${(1-c)*420}px,${(t-2)*-7}px) rotate(${3.5+(1-c)*12}deg)`);show('#h-w',eo(ph(t,.5,1.6)))},
+(t)=>{const a=eo(ph(t,.1,1.3)),b=eo(ph(t,.15,1.6));show('#e-w',a,130);const tr=`translateY(${(1-b)*620}px) scale(${1+.014*t})`;$('#e-img').style.transformOrigin=$('#e-sh').style.transformOrigin='50% 100%';T('#e-img',tr);T('#e-sh',tr)},
+(t)=>{const q=ph(t,0,3.3);T('#y-img',`translateX(${mix(-20,-860,io(q)*.6+q*.4)}px) scale(1)`);show('#y-w',eo(ph(t,.5,1.5)))},
+(t)=>{const q=io(ph(t,-.4,3.6));T('#z-img',`translateY(${mix(0,-430,q)}px) scale(${mix(1.22,1.03,q)})`)},
+(t)=>{show('#k-w',eo(ph(t,.2,1.3)),80);show('#k-s',eo(ph(t,1.0,1.9)),24);sn.forEach((d,i)=>{const q=eo(ph(t,[.45,.15,.6][i],[1.9,1.5,2.05][i]));d.style.opacity=cl(q*2);d.style.transform=`translateY(${(1-q)*380+[-1,1,-1][i]*(t-1.5)*9}px)`;d.firstChild.style.transform=`scale(${1.12-.025*t})`})},
+(t)=>{ // heart: gather, beat, swirl into the light
+ const bt=x=>{const u=(t-x)/.55;return u>0&&u<1?Math.sin(u*Math.PI)*(1-u)*.075:0};const beat=1+bt(3.15)+bt(3.65)*.7+bt(4.25)+bt(4.75)*.7,HX=540,HY=540;
+ tiles.forEach((o,k)=>{const q=eo(ph(t,.1+o.dl,1.7+o.dl)),far=(1-q);let x=o.x+Math.cos(o.an+far*1.2)*900*far,y=o.y+Math.sin(o.an+far*1.2)*1000*far,ro=o.ro*far,sc=1+.9*far,op=cl(q*3);
+  const fl=ph(t,2,3);x+=Math.cos(t*1.5+k)*2.5*fl;y+=Math.sin(t*1.9+k*1.7)*4*fl;let cx=x+o.w/2-HX,cy=y+o.h/2-HY;cx*=beat;cy*=beat;sc*=beat;
+  const s=io(ph(t,5.0+k*.025,6.75+k*.025));if(s>0){const r=Math.hypot(cx,cy)*(1-s)*(1+.35*Math.sin(s*3.1416)),g=Math.atan2(cy,cx)+s*s*5.2;cx=Math.cos(g)*r;cy=Math.sin(g)*r;ro+=s*200;sc*=1-.93*s;op*=1-ph(s,.82,1)}
+  o.d.style.transform=`translate(${HX+cx-o.w/2}px,${HY+cy-o.h/2}px) rotate(${ro}deg) scale(${sc})`;o.d.style.opacity=op;o.d.style.zIndex=s>0?50-k:k});
+ const gl=io(ph(t,5.5,7.1));$('#g-glow').style.opacity=gl;T('#g-glow',`scale(${.15+.85*gl})`);const g=eo(ph(t,1.9,3.0));$('#g-w').style.opacity=g*(1-ph(t,5.0,5.7));T('#g-w',`translateY(${(1-g)*36}px)`)},
+(t)=>{const g=eo(ph(t,0,.9));$('#x-glow').style.opacity=cl(g*1.4)*(1-.55*ph(t,1,4));T('#x-glow',`scale(${.3+.8*g})`);const c=eo(ph(t,.1,1.5));$('#x-crest').style.opacity=cl(c*1.8);T('#x-crest',`scale(${.72+.28*c+.006*t})`);
+ show('#x-w',eo(ph(t,1.3,2.7)),40);show('#x-t',eo(ph(t,2.3,3.5)),26)}];
+
+// soft bokeh + gold dust
+const cx=$('#fx').getContext('2d'),spr=(r,c)=>{const k=document.createElement('canvas');k.width=k.height=r*2;const g=k.getContext('2d'),q=g.createRadialGradient(r,r,0,r,r,r);c.forEach(([p,v])=>q.addColorStop(p,v));g.fillStyle=q;g.fillRect(0,0,r*2,r*2);return k};
+const BK=spr(120,[[0,'rgba(255,244,205,.34)'],[.72,'rgba(255,236,180,.26)'],[.86,'rgba(255,236,180,.1)'],[1,'rgba(255,236,180,0)']]),DU=spr(20,[[0,'rgba(255,250,225,1)'],[.18,'rgba(246,214,120,.95)'],[.45,'rgba(236,190,80,.28)'],[1,'rgba(236,190,80,0)']]);
+function fx(t){cx.clearRect(0,0,1080,1350);
+ for(let i=0;i<9;i++){const r=50+rnd(i)*90,x=(rnd(i+20)*1300-100+Math.sin(t*.25+i)*50),y=((rnd(i+40)*1700-t*(9+rnd(i+60)*10))%1700+1700)%1700-170;cx.globalAlpha=.55*(.5+.5*Math.sin(t*.7+i*2));cx.drawImage(BK,x-r,y-r,r*2,r*2)}
+ const boost=t>49&&t<58?1:.5;for(let i=0;i<70;i++){if(rnd(i+7)>boost+.1)continue;const r=5+rnd(i+300)*9,x=(rnd(i+100)*1080+Math.sin(t*.6+i)*26),y=((rnd(i+200)*1450-t*(16+rnd(i+400)*26))%1450+1450)%1450-50;cx.globalAlpha=cl(.5+.5*Math.sin(t*2.2+i*1.9))*.85;cx.drawImage(DU,x-r,y-r,r*2,r*2)}
+ const b=t-54.35;if(b>0&&b<2.6)for(let i=0;i<90;i++){const a=rnd(i+500)*6.283,v=(200+rnd(i+600)*620)*(1-Math.exp(-b*1.9)),r=6+rnd(i+700)*12;cx.globalAlpha=cl(1-b/2.6)*(.6+.4*Math.sin(b*9+i));cx.drawImage(DU,540+Math.cos(a)*v-r,540+Math.sin(a)*v+b*b*16-r,r*2,r*2)}cx.globalAlpha=1}
+
+function seek(t){$('#rib').style.display='none';
+ SC.forEach(([s,st,tr],i)=>{const e=$(s),a=i?st-LEAD:0,nx=SC[i+1],b=nx?nx[1]-LEAD+X+.02:1e9,on=t>=a&&t<b;e.style.display=on?'block':'none';if(!on)return;e.style.zIndex=i+1;e.style.opacity=1;e.style.transform='none';e.style.clipPath='none';U[i](t-a);
+  if(i&&t<a+X){const q=io(ph(t,a,a+X));
+   if(tr==='fade'){e.style.opacity=q;e.style.transform=`scale(${1.06-.06*q})`}
+   if(tr==='heart')e.style.clipPath=q<1?heart(q*q*88,540,640):'none';
+   if(tr==='arch'){const w=mix(0,1500,q),h=mix(0,2300,q);e.style.clipPath=`inset(${1350-h<0?0:1350-h}px ${(1080-w)/2}px 0px ${(1080-w)/2}px round ${w/2}px ${w/2}px 0 0)`;if(q>=1)e.style.clipPath='none'}
+   if(tr==='rise')e.style.clipPath=`ellipse(${mix(700,1500,q)}px ${mix(0,1700,q)}px at 540px ${mix(1350,1350,q)}px)`;
+   if(tr==='rib'){const x=-620+q*2300;e.style.clipPath=`polygon(-900px 0,${x+236}px 0,${x-60}px 1350px,-900px 1350px)`;const r=$('#rib');r.style.display='block';r.style.zIndex=40;r.style.transform=`translateX(${x-62}px) rotate(12.4deg)`}
+   const pv=SC[i-1]&&$(SC[i-1][0]);if(pv&&tr!=='fade'&&tr!=='rib')pv.style.transform=`scale(${1+.05*q})`}});
+ $('#fx').style.zIndex=60;$('#vig').style.zIndex=61;fx(t);$('#stage').style.opacity=ph(t,0,.5)*(1-io(ph(t,END-1.1,END-.05)))}
+document.body.style.background='#FFFAEB';window.seek=seek;window.ready=Promise.all([document.fonts.load("italic 500 100px Fraunces"),document.fonts.load("600 30px Figtree"),...[...document.images].map(i=>i.decode().catch(()=>{window.bad=(window.bad||[]).concat(i.src)}))]);
+</script></body></html>
