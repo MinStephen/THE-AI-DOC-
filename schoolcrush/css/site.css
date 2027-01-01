@@ -317,4 +317,76 @@ dialog.in2::backdrop{opacity:1}
 @media(max-width:600px) and (min-height:800px){.f3{display:block}}
 @media(min-width:601px) and (max-width:900px){.f1{width:14vw;right:4%;bottom:24px}.hero .say .lead{max-width:36ch}}
 @media(max-width:380px){.bagb span{display:none}.logo,.logo .full{width:146px}.stuck .logo,.logo .word{width:124px}.stuck .bar{padding-left:16px}}
+/* phones: big things at about 70%, reading text and tap sizes kept comfortable */
+@media(max-width:600px){
+  :root{--gap:66px;--pad:20px}
+  html{scroll-padding-top:76px}
+  body{font-size:15px}
+  .lead{font-size:16px}
+  .head .s{font-size:46px}.head .b,.kit .head .b{font-size:40px}
+  .head .ln{padding:10px 20px 26px;margin:-10px -20px -26px}.cool .head .ln{margin-left:-20px}
+  .scal{height:15px}.scal::before{-webkit-mask-size:38px 200%;mask-size:38px 200%}
+  #thread path{stroke-width:3}
+  .btn{min-height:46px;font-size:15px}.btn.sm{min-height:44px;padding:0 1em;font-size:14px}
+  .opts{gap:6px}.opts button{font-size:13px;padding:0 11px;min-height:40px}
+
+  .nav{padding-top:10px}
+  .bar{height:54px;gap:8px}.stuck .bar{height:56px;padding:0 7px 0 16px;width:calc(100% - 24px)}
+  .stuck .bar::after{transform:translate(5px,6px)}
+  .logo,.logo .full{width:134px}.logo{height:52px}.stuck .logo,.logo .word{width:118px}.stuck .logo{height:42px}
+  .bagb{height:44px;padding:0 14px 0 10px;font-size:15px}.bagb svg{width:24px;height:26px}
+  .menub{width:44px;height:44px}
+
+  .hero{min-height:min(100svh,620px);padding-top:84px;padding-bottom:34px}
+  .hero h1{margin-top:12px}
+  .hero h1 .s{font-size:17.2vw}
+  .hero h1 .l2{margin-left:4vw}
+  .hero h1 .love{font-size:32vw}
+  .hero h1 .ln:last-child{text-align:left;padding-left:calc(4vw + 7vw)}
+  .hero .say{gap:16px}.hero .say .lead{max-width:24ch}
+  .f1{width:86px;right:4%;bottom:104px}
+  .f3{display:block;width:54px;left:15%;right:auto;top:50%;rotate:-9deg}
+
+  .create .top{gap:12px}
+  .rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(50vw,210px);grid-template-rows:auto auto;gap:0 16px;padding-top:44px;margin-top:0}
+  .it{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+  .pill{height:calc(var(--hm)*.68);align-self:end}
+  .it .tx{min-height:0;padding-top:16px;gap:8px}
+  .it h3,.care h3,.kit h3{font-size:19px}.it p{font-size:14.5px;line-height:1.4}
+  .railnav{padding-top:18px}.rn{width:46px;height:46px}.rn svg{width:18px}
+
+  .sun{padding-block:70px 84px}.sun .in{gap:46px}
+  .disc{width:232px}.sun .tx{gap:18px}.sw{gap:12px}.sw button{width:44px;height:44px}.sun small{font-size:14px}
+
+  .cool .lead{margin-top:10px}.fans{margin-top:26px;gap:14px}
+  .stage{top:74px;height:27svh;min-height:180px;border-radius:34px;margin-inline:0}
+  .list .nm{font-size:26px;min-height:48px}
+  .list .more .row{gap:14px;padding:2px 4px 20px 8px}.list .more .c{gap:10px}
+
+  .tbl{row-gap:50px;margin-top:78px}
+  .c-belt img{width:78%;margin-left:0}.c-belt .tx{margin-top:18px}
+  .c-comb{grid-template-columns:1fr 128px}.c-dry{grid-template-columns:1fr 138px}.c-str{grid-template-columns:96px 1fr;gap:22px}
+  .cx .tx,.kit .tx{gap:10px}
+
+  .kit .in{gap:38px}.badge{width:68%;margin:auto}.kit .side{gap:34px}.kit .crest{grid-template-columns:118px 1fr;gap:18px}
+
+  .how ol{margin-top:34px;gap:36px}.how li{gap:20px}.bead{width:60px;font-size:28px;box-shadow:0 0 0 5px #fff,0 0 0 7.5px var(--plum)}
+  .how li:nth-child(2){padding-left:9vw}
+  .how h3{font-size:25px}.how li p{margin-top:6px}
+
+  .end{padding-bottom:28px}.sigbox{width:80%;margin-left:0}
+  .end .lt{gap:30px;margin-top:22px}.end .big{font-size:22px}.end .big+p{margin-top:12px}
+  .join{padding:16px;gap:18px;border-radius:28px;box-shadow:6px 7px 0 var(--petal)}.join svg{width:96px}.join div{gap:9px}.join strong{font-size:18px}
+  .foot{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin-top:40px;padding-top:18px}.foot dt{font-size:14px}.foot dd a{font-size:16px;padding:10px 0}
+
+  .bag{height:auto;max-height:88dvh;top:auto}.bag .box{max-height:88dvh;border-radius:28px 28px 0 0}
+  .bag header{padding:14px 14px 6px 20px}.bag h2{font-size:28px}.bag .sc{padding:0 20px 16px}
+  .bag .li{grid-template-columns:56px 1fr auto;padding:10px 0}.bag .li .pc{width:56px;height:66px}.bag .li b{font-size:16px}.bag .li small{font-size:14px}
+  .bag label{font-size:14.5px;margin-top:12px}.bag input,.bag textarea{font-size:16px;min-height:46px;padding:9px 16px}
+  .bag footer{padding:12px 18px 16px}.bag footer .btn{min-height:50px;font-size:16px}.bag footer p{font-size:14px}
+  .emp{padding:40px 10px 50px;gap:14px}.emp svg{width:74px}.emp p{font-size:18px}
+  .menu nav{gap:6px}.menu a{font-size:38px}.menu a:nth-child(odd){font-size:44px}
+  .toast{top:78px;padding:6px 6px 6px 16px;border-radius:18px;font-size:14.5px}
+}
+@media(max-width:350px){.f3{display:none}.hero .say .lead{max-width:17ch}.stuck .logo,.logo .word{width:104px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}

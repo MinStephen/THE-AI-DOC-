@@ -1,7 +1,7 @@
 (() => {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, hover = matchMedia('(hover: hover)').matches;
-const small = () => innerWidth <= 900;
+const small = () => innerWidth <= 900, phone = () => innerWidth <= 600;
 const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const src = k => `img/p/${k}.webp`, FL = '<svg class="fl" aria-hidden="true"><use href="#fl"/></svg>';
 gsap.registerPlugin(ScrollTrigger);
@@ -86,7 +86,7 @@ const open = d => { if (d.open) return; d.showModal(); lenis?.stop(); document.d
 const close = (d, then) => { d.classList.remove('in2'); setTimeout(() => { d.close(); document.documentElement.style.overflow = ''; lenis?.start(); then?.(); }, calm ? 0 : 420); };
 bagb.addEventListener('click', () => { $('#toast').classList.remove('on'); open(dBag); }); $('#menub').addEventListener('click', () => open(dMenu));
 for (const d of [dBag, dMenu]) { d.addEventListener('cancel', e => { e.preventDefault(); close(d); }); d.addEventListener('click', e => { if (e.target === d) close(d); }); }
-const go = h => { const t = $(h); if (!t) return; const y = h === '#top' ? 0 : t.getBoundingClientRect().top + scrollY + 4; lenis ? lenis.scrollTo(y, {duration: 1.5}) : scrollTo({top: y, behavior: calm ? 'auto' : 'smooth'}); };
+const go = h => { const t = $(h); if (!t) return; const y = h === '#top' ? 0 : t.getBoundingClientRect().top + scrollY + (phone() ? -16 : 4); lenis ? lenis.scrollTo(y, {duration: 1.5}) : scrollTo({top: y, behavior: calm ? 'auto' : 'smooth'}); };
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]'), c = e.target.closest('[data-close]'), d = e.target.closest('dialog');
   if (a) { e.preventDefault(); const h = a.getAttribute('href'); d ? close(d, () => go(h)) : go(h); } else if (c) close(d);
@@ -164,14 +164,15 @@ const cr = p => { // centripetal Catmull-Rom through points
   for (let i = 0; i < p.length - 1; i++) { const a = p[i - 1] || p[i], b = p[i], c = p[i + 1], e = p[i + 2] || c, q = D(a, b), r = D(b, c), s = D(c, e);
     const f = (b0, k) => i ? (q * q * c[k] - r * r * a[k] + (2 * q * q + 3 * q * r + r * r) * b[k]) / (3 * q * (q + r)) : b[k], g = k => p[i + 2] ? (s * s * b[k] - r * r * e[k] + (2 * s * s + 3 * s * r + r * r) * c[k]) / (3 * s * (s + r)) : c[k];
     d += `C${f(0, 0).toFixed(1)} ${f(0, 1).toFixed(1)} ${g(0).toFixed(1)} ${g(1).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`; } return d; };
+const rest = el => { const a = [el, el.closest('.ln>span')].filter(Boolean), s = a.map(e => e.style.transform); a.forEach(e => { e.style.transform = 'none'; }); const q = el.getBoundingClientRect(); a.forEach((e, i) => { e.style.transform = s[i]; }); return q; };
 function weave() {
   const M = main.getBoundingClientRect(), W = M.width, H = main.offsetHeight, pts = []; let sigI = 0, bar = '';
   for (const el of $$('[data-t]', main)) {
-    const r = el.getBoundingClientRect(), x = r.left - M.left, y = r.top - M.top, w = r.width, h = r.height, X = x + w / 2, Y = y + h / 2;
+    const r = el.dataset.t === 'ring' ? rest(el) : el.getBoundingClientRect(), x = r.left - M.left, y = r.top - M.top, w = r.width, h = r.height, X = x + w / 2, Y = y + h / 2;
     if (el.dataset.t === 'p') pts.push([X, Y]);
     if (el.dataset.t === 'ring') { const R = w * el.dataset.k, l = pts.at(-1), s = Math.atan2(l[1] - Y, l[0] - X) + .5; for (let i = 0; i <= 15; i++) { const a = s + i / 13 * 6.283; pts.push([X + Math.cos(a) * R * (1 + i * .006), Y + Math.sin(a) * R * (1 + i * .006)]); } }
     if (el.dataset.t === 'wave') for (let i = 0; i <= 6; i++) pts.push([W * (i % 2 ? .0 : .0) + W * (.97 - i * .157), Y + (i % 2 ? -1 : 1) * Math.min(80, W * .09)]);
-    if (el.dataset.t === 'coil') { const R = small() ? 14 : 23, n = 6; for (let i = 0; i <= n * 8; i++) { const a = -1.57 + i / 8 * 6.283; pts.push([X + Math.cos(a) * R * 1.5, Y + Math.sin(a) * R + i / 8 * R * 1.15]); } }
+    if (el.dataset.t === 'coil') { const R = phone() ? 9 : small() ? 14 : 23, n = 6; for (let i = 0; i <= n * 8; i++) { const a = -1.57 + i / 8 * 6.283; pts.push([X + Math.cos(a) * R * 1.5, Y + Math.sin(a) * R + i / 8 * R * 1.15]); } }
     if (el.dataset.t === 'bow') { const cx = x + w * .5, cy = y + h * -.02, q = Math.min(w * .17, 112); // two loops and two tails
       for (const [a, b] of [[1.5, -1.1], [.25, -.1], [-.9, -.95], [-1.45, -.35], [-1, .2], [0, 0], [1, -.95], [1.5, -.3], [.95, .25], [0, .02], [-.25, .2], [-.2, .5], [-.75, 1.1]]) pts.push([cx + a * q, cy + b * q]); }
     if (el.dataset.t === 'sig') { const k = w / 153, ox = x + k * 2, oy = y + k * 13; sigI = pts.length; for (let i = 0; i < SIG.length; i += 2) pts.push([ox + SIG[i] * k, oy + SIG[i + 1] * k]); bar = `M${ox + k} ${oy - 4 * k}L${ox + 8 * k} ${oy - 4 * k}`; }
@@ -191,7 +192,7 @@ function pull(dt) {
   let to = end ? TL : Math.min(reach(innerHeight * .7 - M.top), sigAt);
   const gap = to - at, cap = (at >= sigAt - 2 && gap > 0 ? 1500 * Math.max(.5, innerWidth / 1100) : 5200) * dt; at += gsap.utils.clamp(-cap * 2, cap, gap * (1 - Math.exp(-dt * 5)));
   if (Math.abs(at - lastDraw) < .3) return; spin += (at - lastDraw) * .5; lastDraw = at;
-  tp.style.strokeDashoffset = TL - at; const q = tp.getPointAtLength(at); tip.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)}) rotate(${spin.toFixed(1)})`);
+  tp.style.strokeDashoffset = TL - at; const q = tp.getPointAtLength(at); tip.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)}) rotate(${spin.toFixed(1)}) scale(${phone() ? .7 : 1})`);
   tip.style.fill = TIP.find(t => q.y < t[0])?.[1] || '#fff'; tbar.style.strokeDashoffset = at > TL - 60 ? 0 : tbar.dataset.l * 1.05; petals.forEach(f => { f.style.rotate = (scrollY * .12).toFixed(1) + 'deg'; });
 }
 const petals = $$('.logo .fl'); let TIP = []; const tips = () => { TIP = $$('[data-tc]').map(s => [s.offsetTop + s.offsetHeight, s.dataset.tc]); };
@@ -207,7 +208,7 @@ function air(t, dt) {
     b.x += ((wind ? 150 : 10) * b.z + Math.sin(t * .5 + b.p) * 12) * dt; b.y += (wind ? 6 : 16) * b.z * dt - vel * b.z * .35; b.r += (b.s + (wind ? 2.2 : 0)) * dt + vel * .002;
     const dx = b.x - mouse.x, dy = b.y - mouse.y, d = Math.hypot(dx, dy); if (d < 130) { b.x += dx / d * (130 - d) * 3 * dt; b.y += dy / d * (130 - d) * 3 * dt; }
     if (b.x > innerWidth + 50) b.x = -50; if (b.x < -60) b.x = innerWidth + 40; if (b.y > innerHeight + 50) b.y = -50; if (b.y < -60) b.y = innerHeight + 40;
-    const k = b.z * .17; cx2.save(); cx2.translate(b.x, b.y); cx2.rotate(b.r); cx2.scale(k, k); cx2.globalAlpha = .16 + b.z * .3; if (b.line) { cx2.strokeStyle = s[2]; cx2.lineWidth = 9; cx2.stroke(petal); } else { cx2.fillStyle = s[2]; cx2.fill(petal); } cx2.restore();
+    const k = b.z * (phone() ? .12 : .17); cx2.save(); cx2.translate(b.x, b.y); cx2.rotate(b.r); cx2.scale(k, k); cx2.globalAlpha = .16 + b.z * .3; if (b.line) { cx2.strokeStyle = s[2]; cx2.lineWidth = 9; cx2.stroke(petal); } else { cx2.fillStyle = s[2]; cx2.fill(petal); } cx2.restore();
   }
 }
 addEventListener('pointermove', e => { mouse = {x: e.clientX, y: e.clientY}; }, {passive: true});
@@ -243,7 +244,7 @@ function motion() {
   // buttons lean towards the pointer
   if (hover) document.addEventListener('pointermove', e => { const b = e.target.closest?.('.btn'); if (!b) return; const r = b.getBoundingClientRect(); gsap.to(b, {x: (e.clientX - r.left - r.width / 2) * .16, y: (e.clientY - r.top - r.height / 2) * .26, duration: .4}); if (!b._m) { b._m = 1; b.addEventListener('pointerleave', () => gsap.to(b, {x: 0, y: 0, duration: .8, ease: 'elastic.out(1,.4)'})); } });
 }
-function sunAt() { const b = $('.hero .burst'), r = $('#ring').getBoundingClientRect(), h = $('.hero').getBoundingClientRect(); b.style.left = r.left - h.left + r.width / 2 + 'px'; b.style.top = r.top - h.top + r.height / 2 + 'px'; }
+function sunAt() { const b = $('.hero .burst'), r = rest($('#ring')), h = $('.hero').getBoundingClientRect(); b.style.left = r.left - h.left + r.width / 2 + 'px'; b.style.top = r.top - h.top + r.height / 2 + 'px'; }
 function layout() { sunAt(); weave(); tips(); size(); }
 let rz, lw = 0; new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => { sunAt(); weave(); tips(); ScrollTrigger.refresh(); secs = $$('[data-air]').map(s => [s.offsetTop, s.offsetTop + s.offsetHeight, s.dataset.air, !!s.dataset.wind]); if (innerWidth !== lw) { lw = innerWidth; size(); } lastDraw = -1; }, 160); }).observe(main);
 (document.fonts?.ready || Promise.resolve()).then(() => { layout(); motion(); ScrollTrigger.refresh(); if (calm) { air(0, 0); tbar.style.strokeDashoffset = 0; } else gsap.ticker.add((t, d) => { if (document.hidden) return; const dt = Math.min(d / 1000, .05); pull(dt); air(t, dt); }); });
