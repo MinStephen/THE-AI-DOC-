@@ -19,6 +19,7 @@ credits. That is a separate job the user has to ask for.
 | File | Open it when |
 |---|---|
 | `references/hook-bank.md` | Writing hooks (always, at step 5) |
+| `references/format-breakdown.md` | Choosing a format (step 3), copying the shape of a video the user likes, or planning a batch |
 | `references/psychology-and-story.md` | Choosing an angle or trigger, or explaining why something works |
 | `references/first-frame-formats.md` | Planning the first frame, thumbnail or cover |
 | `references/worked-example.md` | First use in a session, to see the standard expected |
@@ -73,6 +74,9 @@ weekend.
 Familiar format + something unexpected inside it. New format = confusing. Familiar format with a
 predictable ending = boring. You need both halves.
 
+**Work in this order: format → hook → topic.** If the topic is already fixed, keep it and choose the format
+and hook around it. For the 15-minute breakdown of a winning video, open `references/format-breakdown.md`.
+
 - Choose a format the audience already watches: reaction, taste test, challenge, street question,
   "how much do you pay for…", day in the life, autocomplete interview, ranking, before/after,
   "I tried X for 7 days", myth vs fact, POV.
@@ -108,6 +112,8 @@ A hook has to do at least one of these three jobs:
 1. Open a question people want answered.
 2. Show something they didn't expect.
 3. Give a credential, so they trust it immediately.
+
+**Aim for two in the same hook.** "I'm a mechanic. I'd never buy this car" is a credential and a question.
 
 And in the first 2 seconds the viewer must be able to tell: where are we, who is this, what's the
 vibe, what should I look at?

@@ -13,6 +13,11 @@ Never quote these numbers to an audience as proof that a video will work.
 
 ## A. The 5 jobs of a video that spreads: Stop → Stay → Feel → Finish → Send
 
+**The idea under all five: attention is a cost.** Every second, the viewer weighs your video against everything
+else on their phone: group chats, friends' stories, a funny cat. So "is this good?" is the wrong question.
+Ask "**is this worth more than what's next in the feed?**" If nobody watches, that is an attention problem
+(fix the first 2 seconds) before it is a content problem **[His view, building on economist Herbert Simon]**.
+
 **1. Stop (under a second).** The viewer half-asks: have I seen this and liked it? Is something
 unexpected? Is it about me? Best case is all three.
 - Familiar formats feel good because we like what we've seen before **[Study: mere exposure]**. It
@@ -102,6 +107,7 @@ Because of that… Until finally… And ever since…
 - Test hooks free with organic posts, then pay to push the ones that worked.
 - Test for a fixed time you choose in advance. Don't panic after three weeks.
 - Judge a video only against others of similar length.
+- Build a repeatable system instead of starting from a blank page each week. See `format-breakdown.md`.
 
 ## G. Where the advice seems to clash
 
