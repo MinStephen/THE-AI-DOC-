@@ -68,7 +68,7 @@ img{display:block}
 <section class="sc" id="s10"><img class="a" id="y-img" src="../media/trays.jpg" style="left:0;top:0;height:1350px;transform-origin:0 0"><div class="foot"></div>
  <div class="a w on" id="y-w" style="left:64px;bottom:86px;font-size:98px">for parties, church &amp; office</div></section>
 
-<section class="sc" id="s11"><img class="a" id="z-img" src="../media/zobo.jpg" style="left:0;top:0;width:1080px;transform-origin:50% 50%"></section>
+<section class="sc" id="s11"><img class="a" id="z-img" src="../media/zobo-crest.jpg" style="left:0;top:0;width:1080px;transform-origin:50% 50%"></section>
 
 <section class="sc cream" id="s12"><div class="a cen w" id="k-w" style="top:110px;font-size:230px;color:var(--r)">Snacks</div><div class="a cen s" id="k-s" style="bottom:110px;color:var(--d);font-size:38px">Chin-chin and peanuts, packed to share</div></section>
 
@@ -86,7 +86,7 @@ const rnd=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)}
 const END=+(new URLSearchParams(location.search).get('end')||64.5);
 const T=(s,tr)=>{const e=$(s);e.style.transform=tr;return e};
 const show=(s,q,y=40,x=0)=>{const e=$(s);e.style.opacity=q;e.style.transform=`translate(${(1-q)*x}px,${(1-q)*y}px)`};
-// scene starts sit on beats of the song
+// scene starts; src/align.py picks the part of a song whose notes land on them
 const SC=[['#s0',0,''],['#s1',5.0,'rib'],['#s2',8.9,'rise'],['#s3',12.7,'heart'],['#s4',16.9,'fade'],['#s5',20.9,'arch'],['#s6',24.3,'rib'],['#s7',27.9,'fade'],['#s8',32.1,'rise'],['#s9',36.2,'heart'],['#s10',39.2,'fade'],['#s11',41.7,'rib'],['#s12',44.2,'arch'],['#s13',47.2,'fade'],['#s14',54.3,'fade']];
 const LEAD=.45,X=1.0;
 // trio of cakes, snacks
@@ -97,7 +97,7 @@ const sn=['bags','chinpile','jars'].map((n,i)=>mk('#s12','arch',`left:${[46,352,
 const cols=[['meat-pie','doughnuts','parfait-jars','buns','samosas'],['puff-puff','buns','meat-pie','samosas','doughnuts'],['doughnuts','samosas','puff-puff','parfait-jars','meat-pie']].map((c,i)=>{const d=document.createElement('div');d.className='a strip';d.style.left=(105+i*428)+'px';d.style.top='0';d.innerHTML=c.map(n=>`<img src="../media/${n}.jpg">`).join('');$('#f-rot').appendChild(d);return d});
 // heart of photos
 const HT=['.XX.XX.','XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...'];
-const PH=['t-balloon','gift-box','wedding-cake','t-pinkcake','t-bouquet','butterfly','pinkrose','money-naira','grad','meat-pie','t-pinkballoon','samtray','lady-t','esther','money-white','trays','doughnuts','zobo','parfait-jars','chinpile','puff-puff','t-food','morning-bouquet','chops','flyer','jars','pink-cake-stand'];
+const PH=['t-balloon','gift-box','wedding-cake','t-pinkcake','t-bouquet','butterfly','pinkrose','money-naira','grad','meat-pie','t-pinkballoon','samtray','lady-t','esther','money-white','trays','doughnuts','zobo','parfait-jars','chinpile','puff-puff','t-food','morning-bouquet','chops','crest','jars','pink-cake-stand'];
 const tiles=[];HT.forEach((r,y)=>[...r].forEach((c,x)=>{if(c!='X')return;const k=tiles.length,S=136,g=8,d=document.createElement('div');d.className='tile';d.style.cssText=`width:${S}px;height:${S+14}px;left:0;top:0`;d.innerHTML=`<img class="cov" src="../media/th/${PH[k]}.jpg">`;$('#s13').appendChild(d);
  tiles.push({d,x:540-3.5*(S+g)+g/2+x*(S+g),y:120+y*(S+14+g),w:S,h:S+14,dl:rnd(k+3)*1.1,an:rnd(k+50)*6.28,ro:(rnd(k+90)-.5)*70})}));
 const heart=(k,cx,cy)=>{const p=[];for(let i=0;i<72;i++){const a=i/72*6.2832,x=16*Math.pow(Math.sin(a),3),y=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a));p.push(`${cx+x*k}px ${cy+(y-1)*k}px`)}return`polygon(${p.join(',')})`};
