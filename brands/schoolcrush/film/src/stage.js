@@ -3,7 +3,7 @@
    half-height in the same units, so full-bleed things use those and everything else stays inside +-460 x +-600. */
 (() => {
 const q = new URLSearchParams(location.search), FM = { '4x5': [1080, 1350], '9x16': [1080, 1920], '1x1': [1080, 1080], '16x9': [1920, 1080] };
-const fmt = FM[q.get('fmt')] ? q.get('fmt') : '4x5', [W, H] = FM[fmt];
+const fmt = FM[q.get('fmt')] ? q.get('fmt') : '4x5', [W, H] = FM[fmt].map(v => v * (+q.get('ss') || 1));
 const out = document.getElementById('out'), oc = out.getContext('2d', { alpha: false }); out.width = W; out.height = H;
 const cv = new OffscreenCanvas(W, H), c = cv.getContext('2d'), k = Math.min(W / 1080, H / 1350), S = { c, W, H, k, fmt, hw: W / 2 / k, hh: H / 2 / k, img: {} };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -77,7 +77,7 @@ window.boot = async () => { const F = window.FILM; const j = async u => { try { 
   await Promise.all(Object.entries(F.images || {}).map(async ([n, u]) => { try { const r = await fetch(u); if (!r.ok) throw 0; const ct = r.headers.get('content-type') || ''; if (/svg/.test(ct)) { const im = new Image(); im.src = u; await im.decode(); S.img[n] = im; } else S.img[n] = await createImageBitmap(await r.blob()); } catch { console.log('MISSING IMAGE ' + n + ' ' + u); } }));
   await Promise.all([...document.fonts].map(f => f.load().catch(() => console.log('MISSING FONT FILE ' + f.family))));
   for (const f of F.fonts || []) { const r = await document.fonts.load(f, 'Aa'); if (!r.length) console.log('MISSING FONT ' + f); } F.init?.(S); return { dur: S.dur, W, H, fps: F.fps || 60 }; };
-window.seek = (t, blur = 1) => { const F = window.FILM, n = blur; oc.globalAlpha = 1; for (let i = 0; i < n; i++) { const tt = clamp(t + (n > 1 ? (i / n - .5) * .5 / (F.fps || 60) * 1.6 : 0), 0, S.dur); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); c.translate(W / 2, H / 2); c.scale(k, k); c.save(); F.draw(S, tt); c.restore(); oc.globalAlpha = 1 / (i + 1); oc.drawImage(cv, 0, 0); } };
+window.seek = (t, blur = 1) => { const F = window.FILM, n = blur; oc.globalAlpha = 1; for (let i = 0; i < n; i++) { const tt = clamp(t + (n > 1 ? (i / n - .5) * (+q.get('sh') || .0133) : 0), 0, S.dur); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); c.translate(W / 2, H / 2); c.scale(k, k); c.save(); F.draw(S, tt); c.restore(); oc.globalAlpha = 1 / (i + 1); oc.drawImage(cv, 0, 0); } };
 window.grab = (q = .95) => out.toDataURL('image/jpeg', q);
 if (!navigator.webdriver) window.addEventListener('load', async () => { const m = await boot(); const t0 = performance.now(); (function f() { seek((performance.now() - t0) / 1000 % m.dur); requestAnimationFrame(f); })(); });
 })();

@@ -4,7 +4,7 @@ const PURPLE = '#9106B7', PETAL = '#DD92ED', CRUSH = '#DA35F3', INK = '#1A0094',
 const A = 330, K = A * Math.SQRT2 / 117.7, R0 = 35.2 * Math.PI / 180, CY = -215, RR = 250;      // paper half-size, flower scale, windmill->flower turn, where round things sit
 let STAR, PIN, L = {};
 // photo: where its round head is (px) and its radius
-const FANS = { orange: [296, 297, 288], teal: [300, 275, 293], yellow: [357, 288, 292], green: [309, 307, 300] };
+const FANS = { rose: [366, 309, 306], teal: [300, 275, 293], yellow: [357, 288, 292], green: [309, 307, 300] };
 function init(S) {
   const c = Math.cos(-R0), s = Math.sin(-R0), raw = S.shape(LOGO.star); STAR = S.poly(raw.rings.map(r => r.map(([x, y]) => [(x * c - y * s) * K, (x * s + y * c) * K])));
   L.star = raw; const pts = []; for (let i = 0; i < 4; i++) for (const [x, y] of [[-A / 2, -A / 2], [0, -A], [A, -A]]) { const q = i * Math.PI / 2; pts.push([x * Math.cos(q) - y * Math.sin(q), x * Math.sin(q) + y * Math.cos(q)]); } 
@@ -59,8 +59,7 @@ const fanDrawn = (t, head = 1) => {                           // the flower beco
 const halo = (t, x = 0, y = CY, r = RR + 34) => { const u = t / S.P, b = u - Math.floor(u); ring(x, y, r + 16 * Math.exp(-b * 6), 13, CRUSH); };
 const pop = (t, n) => S.mix(.9, 1, S.p(t / S.P, n, n + .5, 'back'));
 const fanPhoto = (t, n, k) => { const [x, y, r] = FANS[k]; S.with({ y: CY, s: pop(t, n), rot: .05 * (n % 2 ? -1 : 1) * (1 - S.p(t / S.P, n, n + .9, 'out')) }, () => img(k, 0, 0, RR / r, x, y)); };
-const lightSc = (t, on) => { const u = t / S.P; S.bg(on ? PETAL : INK); const s = 2 * 372 / 1100, cy = -95; S.with({ y: cy, s: pop(t, 24) }, () => { if (on) { disc(0, 0, 300, WHITE); flower(0, 0, 205 * S.p(u, 25, 25.5, 'back'), 0, PETAL); disc(0, 0, 24 * S.p(u, 25.15, 25.5, 'back'), CRUSH); } S.c.save(); if (!on) S.c.filter = 'brightness(.38)'; img('selfie', 0, 0, s, 550, 480); S.c.restore(); }); halo(t, 0, cy, 415); };
-const sunsetSc = t => { S.bg(BLUSH); S.with({ y: CY, s: pop(t, 26) }, () => img('sunset', 0, 0, .84, 250, 182)); halo(t, 0, CY, 225); };
+const lightSc = (t, on) => { const u = t / S.P; S.bg(on ? PETAL : INK); const s = 2 * 372 / 1100, cy = -95; S.with({ y: cy, s: pop(t, 24) }, () => { if (on) { disc(0, 0, 300, WHITE); flower(0, 0, 205 * S.p(u, 25, 25.5, 'back'), 1.5 * Math.PI * S.p(u, 25.5, 28.2, 'io'), PETAL); disc(0, 0, 24 * S.p(u, 25.15, 25.5, 'back'), CRUSH); } S.c.save(); if (!on) S.c.filter = 'brightness(.38)'; img('selfie', 0, 0, s, 550, 480); S.c.restore(); }); halo(t, 0, cy, 415); };
 const micSc = t => { const u = t / S.P; S.bg(CRUSH); const cy = -185, b = u - Math.floor(u); for (let i = 3; i >= 0; i--) { const r = 250 + (i + b) * 175; ring(0, cy, r, S.mix(20, 5, (i + b) / 4), S.rgb(BLUSH, .95 * (1 - (i + b) / 4.6))); } S.with({ y: cy, s: pop(t, 28) * (1 + .03 * Math.exp(-b * 6)) }, () => img('mic', 0, 0, 1.16, 203, 140)); };
 const bagAt = (fx, fy, s, px = 0, py = 0) => img('bag', px, py, s, fx, fy);
 const LAST = [1501, 858], BF = [459, 1500];                  // full stop after "here", and the flower printed on the nylon (bag px)
@@ -88,19 +87,18 @@ function logo(t) {                                           // u 40..52: the re
   if (gone < 1) flower(fx, fy, R * (1 - gone), 2 * Math.PI * (S.p(u, 40, 41, 'io') + P(u, 50, 51.4, 'io') * 2), S.blend(PETAL, CRUSH, P(u, 50.4, 51.2, 'lin'))); const d = P(u, 51, 51.4, 'out'); if (d > 0) disc(0, 0, 16 * d, CRUSH);
 }
 function draw(S, t) {
-  for (const c of [20, 21, 22, 23, 24, 26, 36, 37, 38, 39]) if (t < S.b(c) && t > S.b(c) - .0095) t = S.b(c);   // hard cuts fall between frames, so motion blur never mixes two pictures
-  const u = t / S.P, P = S.p, cuts = [[20, INK, 'orange'], [21, PETAL, 'teal'], [22, PURPLE, 'yellow'], [23, BLUSH, 'green']], sc = n => { const [b, bg, k] = cuts[n]; S.bg(bg); halo(t); fanPhoto(t, b, k); };
+  for (const c of [20, 21, 22, 23, 24, 36, 37, 38, 39]) if (t < S.b(c) && t > S.b(c) - .0095) t = S.b(c);   // hard cuts fall between frames, so motion blur never mixes two pictures
+  const u = t / S.P, P = S.p, cuts = [[20, INK, 'rose'], [21, PETAL, 'teal'], [22, PURPLE, 'yellow'], [23, BLUSH, 'green']], sc = n => { const [b, bg, k] = cuts[n]; S.bg(bg); halo(t); fanPhoto(t, b, k); };
   const drawn = () => { S.bg(PURPLE); if (u >= 17) { const x = P(u, 17.3, 17.8, 'back'); if (x > 0) halo(t, 0, CY, (RR + 34) * x); } };
   if (u < 15.8) note(t);
   else if (u < 20) { S.iris(P(u, 15.8, 16.5, 'io'), 0, 0, () => note(t), drawn); if (u > 16) fanDrawn(t); else { const w = P(u, 15.8, 16, 'lin'); S.with({ rot: turn(t), s: .92 }, () => { if (w > 0) S.fill(STAR, PETAL); }); disc(0, 0, 30, CRUSH); } }
   else if (u < 24) { const n = Math.floor(u - 20); sc(n); }
   else if (u < 25) lightSc(t, 0);
-  else if (u < 26) S.iris(P(u, 25, 25.25, 'out'), 0, -95, () => lightSc(t, 0), () => lightSc(t, 1));
-  else if (u < 27.85) sunsetSc(t);
-  else if (u < 31.5) S.iris(P(u, 27.85, 28.2, 'io'), 0, CY, () => sunsetSc(t), () => micSc(t));
+  else if (u < 27.85) S.iris(P(u, 25, 25.25, 'out'), 0, -95, () => lightSc(t, 0), () => lightSc(t, 1));
+  else if (u < 31.5) S.iris(P(u, 27.85, 28.2, 'io'), 0, -95, () => lightSc(t, 1), () => micSc(t));
   else if (u < 36) { const up = P(u, 31.5, 32.1, 'expo'); if (up < 1) { micSc(t); S.with({ y: (2 * S.hh + 260) * (1 - up) }, () => bagAt(980, 960, .77)); } else { nylon(t); const g = P(u, 31.9, 32.6, 'io'); if (g < 1 && u < 32.6) { const x = (LAST[0] - 980) * .77, y = (LAST[1] - 960) * .77; disc(S.mix(0, x, g), S.mix(-185, y, g) - 120 * Math.sin(Math.PI * g), S.mix(46, 24, g), CRUSH); } } }
   else if (u < 39.85) world(t);
   else { S.iris(P(u, 39.85, 40.35, 'io'), 0, -40, () => world(Math.min(t, S.b(39.99))), () => logo(Math.max(t, S.b(40)))); }
-  S.caption(t, { font: 'Out', weight: 600, size: 46, y: S.fmt === '9x16' ? 640 : S.hh - 92, color: INK, plate: t => t > 8 && t < 18.7 ? BLUSH : 0, skip: ['l8'] });
+  S.caption(t, { font: 'Out', weight: 600, size: 56, y: S.fmt === '9x16' ? 645 : S.hh - 90, color: INK, plate: t => t > 8 && t < 18.7 ? BLUSH : 0, skip: ['l8'] });
 }
-window.FILM = { duration: 26, fps: 60, init, draw, fonts: ['italic 500 40px "Cor"', '600 40px "Out"'], images: { orange: 'photos/fan-orange.webp', teal: 'photos/fan-teal.webp', yellow: 'photos/fan-yellow.webp', green: 'photos/fan-green.webp', selfie: 'photos/selfie.webp', sunset: 'photos/sunset.webp', mic: 'photos/mic-solo.webp', bag: 'photos/bag.webp', w1: 'photos/w1.jpg', w2: 'photos/w2.jpg', w3: 'photos/w3.jpg', w4: 'photos/w4.jpg' } };
+window.FILM = { duration: 26, fps: 60, init, draw, fonts: ['italic 500 40px "Cor"', '600 40px "Out"'], images: { rose: 'photos/fan-rosegold.webp', teal: 'photos/fan-teal.webp', yellow: 'photos/fan-yellow.webp', green: 'photos/fan-green.webp', selfie: 'photos/selfie.webp', mic: 'photos/mic-solo.webp', bag: 'photos/bag.webp', w1: 'photos/w1.jpg', w2: 'photos/w2.jpg', w3: 'photos/w3.jpg', w4: 'photos/w4.jpg' } };
