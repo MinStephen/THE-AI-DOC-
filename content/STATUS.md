@@ -13,13 +13,13 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 ## Credits (last checked 15 Dec 2026 — re-check before any paid call)
 | Tool | Balance | Refills |
 |---|---|---|
-| vidIQ | 0 | 150 on 21 Dec 2026 |
+| vidIQ | 110 (2 Jan 2027) | 21 Jan 2027 |
 | ElevenLabs | 27 characters | 10,000 on 24 Dec 2026 |
 | invideo | 0 (free plan, no generation) | — |
 | Higgsfield | 10 (free plan, read-only connector) | — |
 
 ## Done
-- 2 Jan 2027 — New general skill `frontenddesign` (websites and apps that don't look AI-made), built from Thedezignking's live sites, 14 other praised sites and craft guides. Includes a page checker. No credits used. X posts and his YouTube class transcript not read (blocked). Sources in its `references/sources.md`.
+- 2 Jan 2027 — New general skill `frontenddesign` (websites and apps that don't look AI-made), built from Thedezignking's live sites, 14 other praised sites and craft guides. Includes a page checker. Then added his build process from the full class transcript (5 vidIQ credits, owner approved; 110 left). X posts not read (blocked). Sources in its `references/sources.md`.
 - 1 Jan 2027 — `marketing-script-skill` round 2: added `references/format-breakdown.md` and `references/brand-and-audience.md` from 8 of Tuan Le's YouTube lessons (35 vidIQ credits used for transcripts, owner approved).
 - 1 Jan 2027 — New general skill `marketing-script-skill` (hooks + scripts that sell, for any brand or channel), built from Tuan Le, William Salim and Hitachi posts on X. Sources in its `references/sources.md`.
 - 15 Dec 2026 — Setup: research study, `edu-shorts` skill, 1,329 topics (history AM / curiosity PM), channel art fitted to YouTube size, About text, CLAUDE.md + STATUS.md.

@@ -12,6 +12,7 @@ Use this as the only design skill for the job. Stacked design skills give confli
 | Read | When |
 |---|---|
 | `references/creators.md` | Step 2, when choosing a direction. Who to learn from, what each does well, measured values |
+| `references/build-process.md` | Before step 3, for any app or site with accounts, bookings, payments or saved data. Thedezignking's order of work |
 | `references/craft-values.md` | Step 4 onward. Exact numbers for type, spacing, shadows, motion, forms |
 | `references/sources.md` | Only if asked where a rule came from |
 
@@ -58,6 +59,8 @@ Voice: sample headline, sample button, banned words
 For a multi-page site or an app, show this plan to the owner in a few plain lines. For one page, carry on and mention the direction in the final reply.
 
 ### 4. Build the first screen first
+For an app, get the main path working from start to finish before polishing, using the DESIGN.md look from the start. See `references/build-process.md`.
+
 Get it right before building anything below it. In three seconds a stranger should know what it is, who it is for and what to press.
 
 - The signature or real product is visible without scrolling, on a phone too.
@@ -93,7 +96,9 @@ It saves computer and phone screenshots and lists likely problems. It needs Play
 4. What can be removed?
 5. Does the phone version look designed, or only squeezed?
 
-Fix at least the three weakest things, then run it again. Click through the main action yourself. A button that claims something happened must really do it.
+Fix at least the three weakest things, then run it again. Compare it with the earlier version, but remember that better than before is not the finish line. Thedezignking improved his own demo in one pass and still called it slop.
+
+Use it as a real customer would, all the way through, and note every small annoyance. A button that claims something happened must really do it.
 
 ### 8. Hand over
 Show the screenshots. In plain words say the direction chosen, the signature, what is sample content, and what is still needed from the owner. Publish only when asked.

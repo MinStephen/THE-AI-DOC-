@@ -22,9 +22,13 @@ Public response seen: his free "How to Build Websites & Apps with AI" class had 
 - *Measured:* headline 56.8px, weight 500, line-height 1.08, letter-spacing -0.04em. Blacks are tinted (#262931, #142019).
 - Lesson from a weakness: the first word types itself (Sign, Convert, Compress), so part of the time the headline reads "S your files". If a word must change, swap whole words and keep the width steady.
 
-**Slotly** (booking demo in his class, seen in one frame only)
-- Headline beside a working-looking booking card with real services and naira prices. Local, specific content.
-- His process visible on screen: removed old styles, hosted fonts locally, ran the booking tests, then did a final visual and interaction review.
+**His course page** (learn.thedezignking.com) - he points to it in the class as the quality people pay for.
+- One narrow column, plenty of white, one blue (#0071E3) used only for the button.
+- The only decoration is five app icons of the real tools, tilted in a gentle arc like a hand of cards.
+- *Measured:* Inter, 52px headline at weight 600, letter-spacing -0.035em. Section headings only 24px at weight 500. Calm comes from small headings and steady spacing.
+- It also has a tiny capital label and numbered lessons, both on the slop list. It still looks good because spacing and restraint carry it, and the lessons are a real order.
+
+**Slotly** - do NOT copy the version shown in his class. He says himself that it still looks like AI slop. The live version is stronger. The full before and after is in `build-process.md`.
 
 **thedezignking.com** - very quiet: one narrow column, 14px text, and two strong project pictures do the talking.
 
