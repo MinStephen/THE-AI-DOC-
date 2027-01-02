@@ -19,6 +19,7 @@ _Update this file at the end of every session. Keep it short: newest first, one 
 | Higgsfield | 10 (free plan, read-only connector) | — |
 
 ## Done
+- 2 Jan 2027 — New general skill `frontenddesign` (websites and apps that don't look AI-made), built from Thedezignking's live sites, 14 other praised sites and craft guides. Includes a page checker. No credits used. X posts and his YouTube class transcript not read (blocked). Sources in its `references/sources.md`.
 - 1 Jan 2027 — `marketing-script-skill` round 2: added `references/format-breakdown.md` and `references/brand-and-audience.md` from 8 of Tuan Le's YouTube lessons (35 vidIQ credits used for transcripts, owner approved).
 - 1 Jan 2027 — New general skill `marketing-script-skill` (hooks + scripts that sell, for any brand or channel), built from Tuan Le, William Salim and Hitachi posts on X. Sources in its `references/sources.md`.
 - 15 Dec 2026 — Setup: research study, `edu-shorts` skill, 1,329 topics (history AM / curiosity PM), channel art fitted to YouTube size, About text, CLAUDE.md + STATUS.md.
