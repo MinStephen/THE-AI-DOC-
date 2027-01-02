@@ -1,0 +1,61 @@
+{
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "l1",
+   "say": "In school, a crush starts with a note.",
+   "at": 0.5,
+   "dur": 2.005
+  },
+  {
+   "id": "l2",
+   "say": "So we folded one.",
+   "at": 3.9,
+   "dur": 1.212
+  },
+  {
+   "id": "l3",
+   "say": "And look what it turned into.",
+   "at": 8.5,
+   "dur": 1.354
+  },
+  {
+   "id": "l4",
+   "say": "Something to keep you cool,",
+   "at": 10.3,
+   "dur": 1.434
+  },
+  {
+   "id": "l5",
+   "say": "to light you up,",
+   "at": 12.5,
+   "dur": 0.976
+  },
+  {
+   "id": "l6",
+   "say": "and to get you heard.",
+   "at": 14.3,
+   "dur": 1.079
+  },
+  {
+   "id": "l7",
+   "say": "Packed like a love letter.",
+   "at": 17.0,
+   "dur": 1.303
+  },
+  {
+   "id": "l8",
+   "say": "School Crush.",
+   "show": "SchoolCrush.",
+   "at": 20.6,
+   "dur": 0.949
+  },
+  {
+   "id": "l9",
+   "say": "Everything students love.",
+   "at": 22.1,
+   "dur": 1.386
+  }
+ ]
+}

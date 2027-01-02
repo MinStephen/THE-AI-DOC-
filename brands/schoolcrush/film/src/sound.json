@@ -1,0 +1,238 @@
+{
+ "music_gain": -7.5,
+ "music_keys": [
+  [
+   0,
+   0
+  ],
+  [
+   7.0,
+   0
+  ],
+  [
+   7.7,
+   -7
+  ],
+  [
+   7.95,
+   0
+  ],
+  [
+   25.4,
+   0
+  ],
+  [
+   26,
+   -5
+  ]
+ ],
+ "sfx": [
+  {
+   "name": "pencil",
+   "at": 0.25,
+   "gain": -15,
+   "align": "start",
+   "len": 1.1
+  },
+  {
+   "name": "pencil",
+   "at": 1.65,
+   "gain": -18,
+   "align": "start",
+   "len": 0.8
+  },
+  {
+   "name": "paper",
+   "at": 2.55,
+   "gain": -12
+  },
+  {
+   "name": "slice",
+   "at": 3.075,
+   "gain": -14,
+   "pan": -0.3
+  },
+  {
+   "name": "slice",
+   "at": 3.325,
+   "gain": -14,
+   "pan": 0.3
+  },
+  {
+   "name": "slice",
+   "at": 3.575,
+   "gain": -14,
+   "pan": 0.3
+  },
+  {
+   "name": "slice",
+   "at": 3.825,
+   "gain": -14,
+   "pan": -0.3
+  },
+  {
+   "name": "card",
+   "at": 4.25,
+   "gain": -11,
+   "pan": 0
+  },
+  {
+   "name": "card",
+   "at": 4.75,
+   "gain": -11,
+   "pan": 0.25
+  },
+  {
+   "name": "card",
+   "at": 5.25,
+   "gain": -11,
+   "pan": 0
+  },
+  {
+   "name": "card",
+   "at": 5.75,
+   "gain": -11,
+   "pan": -0.25
+  },
+  {
+   "name": "snap",
+   "at": 6.0,
+   "gain": -8
+  },
+  {
+   "name": "whoosh",
+   "at": 6.8,
+   "gain": -14
+  },
+  {
+   "name": "whoosh_big",
+   "at": 7.95,
+   "gain": -9
+  },
+  {
+   "name": "impact",
+   "at": 8.05,
+   "gain": -9
+  },
+  {
+   "name": "pop",
+   "at": 8.65,
+   "gain": -16
+  },
+  {
+   "name": "set_down",
+   "at": 9.15,
+   "gain": -14
+  },
+  {
+   "name": "wood_tick",
+   "at": 10.0,
+   "gain": -13
+  },
+  {
+   "name": "wood_tick",
+   "at": 10.5,
+   "gain": -13
+  },
+  {
+   "name": "wood_tick",
+   "at": 11.0,
+   "gain": -13
+  },
+  {
+   "name": "wood_tick",
+   "at": 11.5,
+   "gain": -13
+  },
+  {
+   "name": "wood_tick",
+   "at": 12.0,
+   "gain": -13
+  },
+  {
+   "name": "bell",
+   "at": 12.5,
+   "gain": -17
+  },
+  {
+   "name": "wood_tick",
+   "at": 13.0,
+   "gain": -13
+  },
+  {
+   "name": "whoosh",
+   "at": 13.975,
+   "gain": -14
+  },
+  {
+   "name": "thump",
+   "at": 14.05,
+   "gain": -12
+  },
+  {
+   "name": "whoosh",
+   "at": 15.85,
+   "gain": -12
+  },
+  {
+   "name": "thump",
+   "at": 16.025,
+   "gain": -7
+  },
+  {
+   "name": "pop",
+   "at": 16.3,
+   "gain": -12
+  },
+  {
+   "name": "whoosh",
+   "at": 17.9,
+   "gain": -11
+  },
+  {
+   "name": "card",
+   "at": 18.5,
+   "gain": -14
+  },
+  {
+   "name": "card",
+   "at": 19.0,
+   "gain": -14
+  },
+  {
+   "name": "card",
+   "at": 19.5,
+   "gain": -14
+  },
+  {
+   "name": "whoosh",
+   "at": 20.05,
+   "gain": -13
+  },
+  {
+   "name": "set_down",
+   "at": 20.4,
+   "gain": -9
+  },
+  {
+   "name": "pop",
+   "at": 22.05,
+   "gain": -16
+  },
+  {
+   "name": "pop",
+   "at": 22.85,
+   "gain": -14
+  },
+  {
+   "name": "whoosh",
+   "at": 25.15,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "at": 25.65,
+   "gain": -12
+  }
+ ]
+}
